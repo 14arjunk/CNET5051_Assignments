@@ -1,0 +1,232 @@
+Topology against the curveball null, SAE 2024
+Script: src/20_popularity_null/31_table_topology_summary.py
+
+| Area | Share of weight below d* (null) | Weighted median km (null) | Triangle lift | r_type3 (null) | Leiden Q (null) | K_eff (null) |
+|---|---|---|---|---|---|---|
+| ANF | 0.636–0.824 (0.498–0.500) | 1.57–2.72 (4.06–4.55) | 1.05–2.26 | 0.320–0.443 (-0.036–0.009) | 0.25–0.38 (0.00–0.02) | 2.77–3.95 (1.30–2.78) |
+| IQQ | 0.832–0.955 (0.496–0.500) | 1.02–1.47 (3.24–4.32) | 1.79–2.81 | 0.201–0.491 (-0.049–-0.021) | 0.40–0.48 (0.01–0.04) | 1.89–2.95 (2.03–3.36) |
+| LSC | 0.910–0.966 (0.499–0.500) | 1.73–2.18 (5.90–7.44) | 1.87–3.46 | 0.203–0.321 (-0.020–-0.013) | 0.43–0.56 (0.02–0.07) | 3.82–4.71 (3.16–4.40) |
+| VAP | 0.948–0.989 (0.500–0.500) | 1.30–2.17 (8.65–10.98) | 2.68–6.52 | 0.174–0.237 (-0.012–-0.005) | 0.57–0.69 (0.03–0.15) | 3.30–6.33 (4.12–6.18) |
+| CCP | 0.951–0.984 (0.500–0.500) | 1.68–2.43 (11.01–14.61) | 4.05–7.70 | 0.111–0.272 (-0.020–-0.010) | 0.57–0.71 (0.02–0.11) | 4.76–8.11 (3.98–5.56) |
+| All | 0.636–0.989 (0.496–0.500) | 1.02–2.72 (3.24–14.61) | 1.05–7.70 | 0.111–0.491 (-0.049–0.009) | 0.25–0.71 (0.00–0.15) | 1.89–8.11 (1.30–6.18) |
+
+Ranges over the six grade networks of each area; null means in parentheses (1,000 seed-1 curveball draws; K_eff on 200 draws with 10 Leiden seeds). Triangle lift is T_obs / mean T_null, so its null value is 1.
+
+share_below_dstar: p_upper <= 0.05 in 30/30, p_lower <= 0.05 in 0/30
+    ANF: above 6/6, below 0/6
+    IQQ: above 6/6, below 0/6
+    LSC: above 6/6, below 0/6
+    VAP: above 6/6, below 0/6
+    CCP: above 6/6, below 0/6
+median_km: p_upper <= 0.05 in 0/30, p_lower <= 0.05 in 30/30
+    ANF: above 0/6, below 6/6
+    IQQ: above 0/6, below 6/6
+    LSC: above 0/6, below 6/6
+    VAP: above 0/6, below 6/6
+    CCP: above 0/6, below 6/6
+triangle_lift: p_upper <= 0.05 in 30/30, p_lower <= 0.05 in 0/30
+    ANF: above 6/6, below 0/6
+    IQQ: above 6/6, below 0/6
+    LSC: above 6/6, below 0/6
+    VAP: above 6/6, below 0/6
+    CCP: above 6/6, below 0/6
+r_type3: p_upper <= 0.05 in 30/30, p_lower <= 0.05 in 0/30
+    ANF: above 6/6, below 0/6
+    IQQ: above 6/6, below 0/6
+    LSC: above 6/6, below 0/6
+    VAP: above 6/6, below 0/6
+    CCP: above 6/6, below 0/6
+modularity_q: p_upper <= 0.05 in 30/30, p_lower <= 0.05 in 0/30
+    ANF: above 6/6, below 0/6
+    IQQ: above 6/6, below 0/6
+    LSC: above 6/6, below 0/6
+    VAP: above 6/6, below 0/6
+    CCP: above 6/6, below 0/6
+keff: p_upper <= 0.05 in 13/30, p_lower <= 0.05 in 7/30
+    ANF: above 6/6, below 0/6
+    IQQ: above 1/6, below 4/6
+    LSC: above 1/6, below 0/6
+    VAP: above 0/6, below 3/6
+    CCP: above 5/6, below 0/6
+
+city   spec        grade         statistic  observed  null_mean  p_upper  p_lower
+ ANF   prek        Pre-K share_below_dstar    0.8146     0.4991   0.0010   1.0000
+ ANF      k       Kinder share_below_dstar    0.7706     0.4999   0.0010   1.0000
+ ANF     b1    1° básico share_below_dstar    0.7952     0.4999   0.0010   1.0000
+ ANF   b2_6 2°–6° básico share_below_dstar    0.8239     0.4998   0.0010   1.0000
+ ANF   b7_8 7°–8° básico share_below_dstar    0.7213     0.4991   0.0010   1.0000
+ ANF medio1     1° medio share_below_dstar    0.6359     0.4985   0.0010   1.0000
+ ANF   prek        Pre-K         median_km    1.8057     4.5520   1.0000   0.0010
+ ANF      k       Kinder         median_km    1.8454     4.2713   1.0000   0.0010
+ ANF     b1    1° básico         median_km    1.5707     4.0586   1.0000   0.0010
+ ANF   b2_6 2°–6° básico         median_km    1.5745     4.2532   1.0000   0.0010
+ ANF   b7_8 7°–8° básico         median_km    2.0685     4.2578   1.0000   0.0010
+ ANF medio1     1° medio         median_km    2.7191     4.3110   1.0000   0.0010
+ ANF   prek        Pre-K     triangle_lift    2.2575     1.0000   0.0010   1.0000
+ ANF      k       Kinder     triangle_lift    2.0210     1.0000   0.0010   1.0000
+ ANF     b1    1° básico     triangle_lift    1.9963     1.0000   0.0010   1.0000
+ ANF   b2_6 2°–6° básico     triangle_lift    2.2305     1.0000   0.0010   1.0000
+ ANF   b7_8 7°–8° básico     triangle_lift    1.6514     1.0000   0.0010   1.0000
+ ANF medio1     1° medio     triangle_lift    1.0512     1.0000   0.0010   1.0000
+ ANF   prek        Pre-K           r_type3    0.4433    -0.0360   0.0010   1.0000
+ ANF      k       Kinder           r_type3    0.4239    -0.0270   0.0010   1.0000
+ ANF     b1    1° básico           r_type3    0.3199    -0.0209   0.0010   1.0000
+ ANF   b2_6 2°–6° básico           r_type3    0.3956    -0.0195   0.0010   1.0000
+ ANF   b7_8 7°–8° básico           r_type3    0.3539     0.0090   0.0010   1.0000
+ ANF medio1     1° medio           r_type3    0.3932    -0.0349   0.0010   1.0000
+ ANF   prek        Pre-K      modularity_q    0.3763     0.0055   0.0010   1.0000
+ ANF      k       Kinder      modularity_q    0.3066     0.0175   0.0010   1.0000
+ ANF     b1    1° básico      modularity_q    0.3376     0.0160   0.0010   1.0000
+ ANF   b2_6 2°–6° básico      modularity_q    0.3687     0.0116   0.0010   1.0000
+ ANF   b7_8 7°–8° básico      modularity_q    0.2779     0.0247   0.0010   1.0000
+ ANF medio1     1° medio      modularity_q    0.2475     0.0003   0.0010   1.0000
+ ANF   prek        Pre-K              keff    3.9482     1.8529   0.0050   1.0000
+ ANF      k       Kinder              keff    2.9625     2.4306   0.0348   0.9701
+ ANF     b1    1° básico              keff    3.4093     2.7766   0.0398   0.9652
+ ANF   b2_6 2°–6° básico              keff    3.6494     2.4542   0.0050   1.0000
+ ANF   b7_8 7°–8° básico              keff    2.7743     1.8227   0.0050   1.0000
+ ANF medio1     1° medio              keff    2.7875     1.2958   0.0050   1.0000
+ IQQ   prek        Pre-K share_below_dstar    0.9550     0.4984   0.0010   1.0000
+ IQQ      k       Kinder share_below_dstar    0.8390     0.4997   0.0010   1.0000
+ IQQ     b1    1° básico share_below_dstar    0.9277     0.4990   0.0010   1.0000
+ IQQ   b2_6 2°–6° básico share_below_dstar    0.8771     0.4957   0.0010   1.0000
+ IQQ   b7_8 7°–8° básico share_below_dstar    0.8318     0.4990   0.0010   1.0000
+ IQQ medio1     1° medio share_below_dstar    0.8547     0.4999   0.0010   1.0000
+ IQQ   prek        Pre-K         median_km    1.1441     3.9649   1.0000   0.0010
+ IQQ      k       Kinder         median_km    1.2801     3.8897   1.0000   0.0010
+ IQQ     b1    1° básico         median_km    1.0164     4.0206   1.0000   0.0010
+ IQQ   b2_6 2°–6° básico         median_km    1.1726     3.5949   1.0000   0.0010
+ IQQ   b7_8 7°–8° básico         median_km    1.2216     3.2415   1.0000   0.0010
+ IQQ medio1     1° medio         median_km    1.4663     4.3235   1.0000   0.0010
+ IQQ   prek        Pre-K     triangle_lift    2.3045     1.0000   0.0010   1.0000
+ IQQ      k       Kinder     triangle_lift    1.7947     1.0000   0.0010   1.0000
+ IQQ     b1    1° básico     triangle_lift    2.8106     1.0000   0.0010   1.0000
+ IQQ   b2_6 2°–6° básico     triangle_lift    2.5204     1.0000   0.0010   1.0000
+ IQQ   b7_8 7°–8° básico     triangle_lift    2.2977     1.0000   0.0010   1.0000
+ IQQ medio1     1° medio     triangle_lift    1.9242     1.0000   0.0010   1.0000
+ IQQ   prek        Pre-K           r_type3    0.4771    -0.0357   0.0010   1.0000
+ IQQ      k       Kinder           r_type3    0.4838    -0.0474   0.0010   1.0000
+ IQQ     b1    1° básico           r_type3    0.4679    -0.0238   0.0010   1.0000
+ IQQ   b2_6 2°–6° básico           r_type3    0.4907    -0.0212   0.0010   1.0000
+ IQQ   b7_8 7°–8° básico           r_type3    0.2009    -0.0493   0.0010   1.0000
+ IQQ medio1     1° medio           r_type3    0.3574    -0.0326   0.0010   1.0000
+ IQQ   prek        Pre-K      modularity_q    0.4775     0.0178   0.0010   1.0000
+ IQQ      k       Kinder      modularity_q    0.4668     0.0408   0.0010   1.0000
+ IQQ     b1    1° básico      modularity_q    0.4824     0.0320   0.0010   1.0000
+ IQQ   b2_6 2°–6° básico      modularity_q    0.4387     0.0189   0.0010   1.0000
+ IQQ   b7_8 7°–8° básico      modularity_q    0.4042     0.0204   0.0010   1.0000
+ IQQ medio1     1° medio      modularity_q    0.4634     0.0073   0.0010   1.0000
+ IQQ   prek        Pre-K              keff    1.9985     2.6100   0.8905   0.1144
+ IQQ      k       Kinder              keff    2.0048     2.8455   0.9801   0.0249
+ IQQ     b1    1° básico              keff    1.9979     3.3575   1.0000   0.0050
+ IQQ   b2_6 2°–6° básico              keff    1.9676     2.8075   0.9900   0.0149
+ IQQ   b7_8 7°–8° básico              keff    1.8866     2.2812   0.9851   0.0199
+ IQQ medio1     1° medio              keff    2.9457     2.0310   0.0050   1.0000
+ LSC   prek        Pre-K share_below_dstar    0.9572     0.4998   0.0010   1.0000
+ LSC      k       Kinder share_below_dstar    0.9413     0.4999   0.0010   1.0000
+ LSC     b1    1° básico share_below_dstar    0.9664     0.4997   0.0010   1.0000
+ LSC   b2_6 2°–6° básico share_below_dstar    0.9324     0.4995   0.0010   1.0000
+ LSC   b7_8 7°–8° básico share_below_dstar    0.9417     0.4995   0.0010   1.0000
+ LSC medio1     1° medio share_below_dstar    0.9104     0.4997   0.0010   1.0000
+ LSC   prek        Pre-K         median_km    1.7604     7.4385   1.0000   0.0010
+ LSC      k       Kinder         median_km    2.1838     6.3222   1.0000   0.0010
+ LSC     b1    1° básico         median_km    1.7344     7.4080   1.0000   0.0010
+ LSC   b2_6 2°–6° básico         median_km    2.0266     5.9000   1.0000   0.0010
+ LSC   b7_8 7°–8° básico         median_km    2.0769     6.3136   1.0000   0.0010
+ LSC medio1     1° medio         median_km    2.1848     6.7041   1.0000   0.0010
+ LSC   prek        Pre-K     triangle_lift    3.1458     1.0000   0.0010   1.0000
+ LSC      k       Kinder     triangle_lift    3.1629     1.0000   0.0010   1.0000
+ LSC     b1    1° básico     triangle_lift    3.4551     1.0000   0.0010   1.0000
+ LSC   b2_6 2°–6° básico     triangle_lift    2.7381     1.0000   0.0010   1.0000
+ LSC   b7_8 7°–8° básico     triangle_lift    2.4689     1.0000   0.0010   1.0000
+ LSC medio1     1° medio     triangle_lift    1.8735     1.0000   0.0010   1.0000
+ LSC   prek        Pre-K           r_type3    0.3096    -0.0192   0.0010   1.0000
+ LSC      k       Kinder           r_type3    0.3126    -0.0199   0.0010   1.0000
+ LSC     b1    1° básico           r_type3    0.3213    -0.0134   0.0010   1.0000
+ LSC   b2_6 2°–6° básico           r_type3    0.2921    -0.0138   0.0010   1.0000
+ LSC   b7_8 7°–8° básico           r_type3    0.2028    -0.0176   0.0010   1.0000
+ LSC medio1     1° medio           r_type3    0.2049    -0.0170   0.0010   1.0000
+ LSC   prek        Pre-K      modularity_q    0.5477     0.0415   0.0010   1.0000
+ LSC      k       Kinder      modularity_q    0.4857     0.0750   0.0010   1.0000
+ LSC     b1    1° básico      modularity_q    0.5648     0.0539   0.0010   1.0000
+ LSC   b2_6 2°–6° básico      modularity_q    0.4292     0.0274   0.0010   1.0000
+ LSC   b7_8 7°–8° básico      modularity_q    0.4382     0.0334   0.0010   1.0000
+ LSC medio1     1° medio      modularity_q    0.4291     0.0163   0.0010   1.0000
+ LSC   prek        Pre-K              keff    4.3717     3.8004   0.1144   0.8905
+ LSC      k       Kinder              keff    3.9178     4.0368   0.4677   0.5373
+ LSC     b1    1° básico              keff    4.0332     4.4035   0.5473   0.4577
+ LSC   b2_6 2°–6° básico              keff    4.7095     3.5374   0.0199   0.9851
+ LSC   b7_8 7°–8° básico              keff    3.8191     3.6732   0.4030   0.6020
+ LSC medio1     1° medio              keff    3.8618     3.1640   0.1343   0.8706
+ VAP   prek        Pre-K share_below_dstar    0.9872     0.4998   0.0010   1.0000
+ VAP      k       Kinder share_below_dstar    0.9861     0.4999   0.0010   1.0000
+ VAP     b1    1° básico share_below_dstar    0.9886     0.5000   0.0010   1.0000
+ VAP   b2_6 2°–6° básico share_below_dstar    0.9781     0.5000   0.0010   1.0000
+ VAP   b7_8 7°–8° básico share_below_dstar    0.9633     0.5000   0.0010   1.0000
+ VAP medio1     1° medio share_below_dstar    0.9481     0.4996   0.0010   1.0000
+ VAP   prek        Pre-K         median_km    1.4593    10.7641   1.0000   0.0010
+ VAP      k       Kinder         median_km    1.2953    10.6504   1.0000   0.0010
+ VAP     b1    1° básico         median_km    1.4876    10.2637   1.0000   0.0010
+ VAP   b2_6 2°–6° básico         median_km    1.6606    10.9790   1.0000   0.0010
+ VAP   b7_8 7°–8° básico         median_km    1.8456    10.8937   1.0000   0.0010
+ VAP medio1     1° medio         median_km    2.1737     8.6520   1.0000   0.0010
+ VAP   prek        Pre-K     triangle_lift    5.6761     1.0000   0.0010   1.0000
+ VAP      k       Kinder     triangle_lift    6.5182     1.0000   0.0010   1.0000
+ VAP     b1    1° básico     triangle_lift    6.1686     1.0000   0.0010   1.0000
+ VAP   b2_6 2°–6° básico     triangle_lift    5.3448     1.0000   0.0010   1.0000
+ VAP   b7_8 7°–8° básico     triangle_lift    3.5332     1.0000   0.0010   1.0000
+ VAP medio1     1° medio     triangle_lift    2.6788     1.0000   0.0010   1.0000
+ VAP   prek        Pre-K           r_type3    0.1946    -0.0089   0.0010   1.0000
+ VAP      k       Kinder           r_type3    0.1741    -0.0091   0.0010   1.0000
+ VAP     b1    1° básico           r_type3    0.2128    -0.0062   0.0010   1.0000
+ VAP   b2_6 2°–6° básico           r_type3    0.1944    -0.0055   0.0010   1.0000
+ VAP   b7_8 7°–8° básico           r_type3    0.1927    -0.0095   0.0010   1.0000
+ VAP medio1     1° medio           r_type3    0.2371    -0.0123   0.0010   1.0000
+ VAP   prek        Pre-K      modularity_q    0.6832     0.0801   0.0010   1.0000
+ VAP      k       Kinder      modularity_q    0.6850     0.1477   0.0010   1.0000
+ VAP     b1    1° básico      modularity_q    0.6656     0.1107   0.0010   1.0000
+ VAP   b2_6 2°–6° básico      modularity_q    0.6476     0.0875   0.0010   1.0000
+ VAP   b7_8 7°–8° básico      modularity_q    0.6053     0.1003   0.0010   1.0000
+ VAP medio1     1° medio      modularity_q    0.5702     0.0269   0.0010   1.0000
+ VAP   prek        Pre-K              keff    5.0786     5.5604   0.7015   0.3035
+ VAP      k       Kinder              keff    5.1589     6.1822   0.9303   0.0746
+ VAP     b1    1° básico              keff    6.3258     5.8024   0.2139   0.7910
+ VAP   b2_6 2°–6° básico              keff    4.3274     5.3556   0.9950   0.0100
+ VAP   b7_8 7°–8° básico              keff    3.6427     5.4772   1.0000   0.0050
+ VAP medio1     1° medio              keff    3.2986     4.1231   0.9851   0.0199
+ CCP   prek        Pre-K share_below_dstar    0.9835     0.5000   0.0010   1.0000
+ CCP      k       Kinder share_below_dstar    0.9771     0.4997   0.0010   1.0000
+ CCP     b1    1° básico share_below_dstar    0.9838     0.5000   0.0010   1.0000
+ CCP   b2_6 2°–6° básico share_below_dstar    0.9540     0.5000   0.0010   1.0000
+ CCP   b7_8 7°–8° básico share_below_dstar    0.9509     0.5000   0.0010   1.0000
+ CCP medio1     1° medio share_below_dstar    0.9706     0.4999   0.0010   1.0000
+ CCP   prek        Pre-K         median_km    1.6838    13.0305   1.0000   0.0010
+ CCP      k       Kinder         median_km    1.8126    12.6746   1.0000   0.0010
+ CCP     b1    1° básico         median_km    1.8975    13.4603   1.0000   0.0010
+ CCP   b2_6 2°–6° básico         median_km    2.1514    11.0054   1.0000   0.0010
+ CCP   b7_8 7°–8° básico         median_km    2.0601    11.8956   1.0000   0.0010
+ CCP medio1     1° medio         median_km    2.4344    14.6126   1.0000   0.0010
+ CCP   prek        Pre-K     triangle_lift    7.2149     1.0000   0.0010   1.0000
+ CCP      k       Kinder     triangle_lift    5.3548     1.0000   0.0010   1.0000
+ CCP     b1    1° básico     triangle_lift    7.7040     1.0000   0.0010   1.0000
+ CCP   b2_6 2°–6° básico     triangle_lift    4.4521     1.0000   0.0010   1.0000
+ CCP   b7_8 7°–8° básico     triangle_lift    4.0513     1.0000   0.0010   1.0000
+ CCP medio1     1° medio     triangle_lift    4.7302     1.0000   0.0010   1.0000
+ CCP   prek        Pre-K           r_type3    0.2721    -0.0102   0.0010   1.0000
+ CCP      k       Kinder           r_type3    0.2240    -0.0100   0.0010   1.0000
+ CCP     b1    1° básico           r_type3    0.1786    -0.0096   0.0010   1.0000
+ CCP   b2_6 2°–6° básico           r_type3    0.1857    -0.0132   0.0010   1.0000
+ CCP   b7_8 7°–8° básico           r_type3    0.1109    -0.0200   0.0010   1.0000
+ CCP medio1     1° medio           r_type3    0.1663    -0.0114   0.0010   1.0000
+ CCP   prek        Pre-K      modularity_q    0.7084     0.0540   0.0010   1.0000
+ CCP      k       Kinder      modularity_q    0.6844     0.1064   0.0010   1.0000
+ CCP     b1    1° básico      modularity_q    0.7014     0.0768   0.0010   1.0000
+ CCP   b2_6 2°–6° básico      modularity_q    0.5892     0.0511   0.0010   1.0000
+ CCP   b7_8 7°–8° básico      modularity_q    0.5707     0.0454   0.0010   1.0000
+ CCP medio1     1° medio      modularity_q    0.5951     0.0196   0.0010   1.0000
+ CCP   prek        Pre-K              keff    8.1150     5.1654   0.0050   1.0000
+ CCP      k       Kinder              keff    7.5941     5.5616   0.0100   0.9950
+ CCP     b1    1° básico              keff    6.6934     5.4985   0.0348   0.9701
+ CCP   b2_6 2°–6° básico              keff    5.9396     4.7616   0.0199   0.9851
+ CCP   b7_8 7°–8° básico              keff    4.7623     4.1490   0.1294   0.8756
+ CCP medio1     1° medio              keff    5.9288     3.9772   0.0050   1.0000

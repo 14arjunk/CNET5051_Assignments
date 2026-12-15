@@ -1,0 +1,57 @@
+Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024
+
+[pooled] all grades: 24,902 families, 311 schools
+  families listing only 1 city school (add no edges): 3,254 (13.1%); mean city-list length 3.24
+  edges 7,121 of 48,205 possible (density 0.15); w=1 27.2%, median w 4, max w 918
+  coords for 311/311 schools; prioritario share of listings 60.1% (families with missing flag: 0)
+  heaviest edge: 4677 -- 18237, weight 918
+  listings outside the city by its 24,902 families: 469 of 81,270 (0.6%), by 213 families; top comunas: LOS ÁNGELES 49, COELEMU 41, FLORIDA 39
+
+[pooled_cortes] all grades, system-added rows kept (as Cortés 2026): 25,225 families, 314 schools
+  families listing only 1 city school (add no edges): 671 (2.7%); mean city-list length 3.55
+  edges 8,931 of 49,141 possible (density 0.18); w=1 28.8%, median w 3, max w 921
+  coords for 314/314 schools; prioritario share of listings 60.3% (families with missing flag: 0)
+  heaviest edge: 4677 -- 18237, weight 921
+  listings outside the city by its 25,225 families: 1,980 of 91,621 (2.2%), by 959 families; top comunas: LOS ÁNGELES 149, CHILLÁN 137, FLORIDA 89
+
+[prek] Pre-K: 4,874 families, 237 schools
+  families listing only 1 city school (add no edges): 105 (2.2%); mean city-list length 3.01
+  edges 2,642 of 27,966 possible (density 0.09); w=1 37.4%, median w 2, max w 188
+  coords for 237/237 schools; prioritario share of listings 52.5% (families with missing flag: 0)
+  heaviest edge: 18237 -- 31110, weight 188
+  listings outside the city by its 4,874 families: 33 of 14,705 (0.2%), by 16 families; top comunas: SAN JAVIER 6, PUENTE ALTO 5, CHILLÁN 3
+
+[k] Kinder: 1,576 families, 225 schools
+  families listing only 1 city school (add no edges): 140 (8.9%); mean city-list length 2.91
+  edges 1,692 of 25,200 possible (density 0.07); w=1 52.0%, median w 1, max w 55
+  coords for 225/225 schools; prioritario share of listings 53.2% (families with missing flag: 0)
+  heaviest edge: 4677 -- 18237, weight 55
+  listings outside the city by its 1,576 families: 37 of 4,631 (0.8%), by 16 families; top comunas: TEMUCO 5, TALCA 5, LAS CONDES 5
+
+[b1] 1° básico: 2,828 families, 256 schools
+  families listing only 1 city school (add no edges): 255 (9.0%); mean city-list length 3.07
+  edges 2,615 of 32,640 possible (density 0.08); w=1 42.5%, median w 2, max w 114
+  coords for 256/256 schools; prioritario share of listings 61.7% (families with missing flag: 0)
+  heaviest edge: 17788 -- 31130, weight 114
+  listings outside the city by its 2,828 families: 54 of 8,729 (0.6%), by 17 families; top comunas: LOS ÁNGELES 9, INDEPENDENCIA 8, FLORIDA 6
+
+[b2_6] 2°–6° básico: 4,335 families, 248 schools
+  families listing only 1 city school (add no edges): 1,335 (30.8%); mean city-list length 2.64
+  edges 2,459 of 30,628 possible (density 0.08); w=1 39.0%, median w 2, max w 225
+  coords for 248/248 schools; prioritario share of listings 52.2% (families with missing flag: 0)
+  heaviest edge: 4677 -- 18237, weight 225
+  listings outside the city by its 4,335 families: 68 of 11,503 (0.6%), by 26 families; top comunas: LOS ÁNGELES 11, ANTOFAGASTA 10, ARAUCO 4
+
+[b7_8] 7°–8° básico: 2,747 families, 209 schools
+  families listing only 1 city school (add no edges): 731 (26.6%); mean city-list length 2.99
+  edges 2,233 of 21,736 possible (density 0.10); w=1 43.4%, median w 2, max w 308
+  coords for 209/209 schools; prioritario share of listings 56.8% (families with missing flag: 0)
+  heaviest edge: 31103 -- 31130, weight 308
+  listings outside the city by its 2,747 families: 49 of 8,269 (0.6%), by 22 families; top comunas: LOS ÁNGELES 10, CHILLÁN 7, FLORIDA 5
+
+[medio1] 1° medio: 6,797 families, 133 schools
+  families listing only 1 city school (add no edges): 231 (3.4%); mean city-list length 4.10
+  edges 3,605 of 8,778 possible (density 0.41); w=1 25.1%, median w 4, max w 486
+  coords for 133/133 schools; prioritario share of listings 69.3% (families with missing flag: 0)
+  heaviest edge: 17788 -- 31103, weight 486
+  listings outside the city by its 6,797 families: 210 of 28,054 (0.7%), by 105 families; top comunas: COELEMU 37, FLORIDA 24, LOS ÁNGELES 17

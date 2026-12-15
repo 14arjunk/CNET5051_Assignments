@@ -1,0 +1,2214 @@
+Gran Valparaíso, SAE 2024: communities on the backbones of the grade networks (φ 2Z; t-test and shuffle tests from step 20)
+PRIMARY backbone (since 2026-12-14): one-tailed curveball shuffle test on 2Z φ, φ > 0, Benjamini-Hochberg FDR q = 0.05 per grade network (column `bh`). The one-tailed t-test backbone (`ttest1`, primary before) is kept as the Candia et al. 2019 replication; V1 = shuffle test unadjusted.
+
+[prek] Pre-K: 236 schools, 3,031 edges; raw Leiden (stage 10): 6 communities
+  primary (BH, q = 0.05, m = 3,031 tests): 1355 edges = 83.3% of V1's 1627; largest kept p 0.0220; 750 edges at the p floor 1/1001
+
+  ---- PRIMARY: shuffle test, BH-FDR q = 0.05: 1355 edges ----
+  backbone: 1,355 edges on 236 of 236 schools (0 dropped); 1 component(s), sizes [236]; φ kept 0.014-0.707
+  louvain: best Q 0.7942; communities per seed {10: 9, 11: 91}; stability ARI 0.965; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7942; communities per seed {10: 87, 11: 13}; stability ARI 0.930; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI -0.000 (10 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 236 kept schools: ARI 0.661
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4   5  6
+bb                       
+1    8   0   0   0   0  0
+2    0  45   0   0   0  0
+3    0  15   0   0   0  0
+4    0   9   9   0   0  0
+5    0   0  32   0   0  0
+6    0   0   0   0  29  0
+7    0   0   0  50   1  0
+8    0   0  29   0   0  0
+9    0   0   0   0   0  7
+10   0   0   0   0   2  0
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         8       619   -32.931     0.752       0.447      8            0.625
+2        45      2070   -33.009     0.796       0.465     45            0.600
+3        15       553   -33.033     0.858       0.658     15            0.267
+4        18       486   -33.041     0.841       0.632     18            0.389
+5        32      1139   -33.042     0.894       0.695     32            0.406
+6        29      1383   -33.048     0.819       0.513     29            0.655
+7        51      1845   -33.048     0.802       0.481     51            0.686
+8        29      1442   -33.052     0.873       0.585     29            0.483
+9         7       531   -33.120     0.779       0.456      7            0.714
+10        2         5   -33.128     0.844       0.400      2            0.000
+    composition (PRIMARY: shuffle test, BH-FDR q = 0.05; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         8          5            2              0         6             2            0          1
+    2        45         27            9              0        36             9            0          1
+    3        15          4            0              0        15             0            0          2
+    4        18          7            2              0        16             2            0          0
+    5        32         13            2              0        30             2            0          2
+    6        29         19            6              0        20             9            0          0
+    7        51         35            9              0        37            14            0          2
+    8        29         14            1              0        28             1            0          2
+    9         7          5            1              0         6             1            0          1
+    10        2          0            0              0         2             0            0          0
+
+  ---- Candia et al. 2019 t-test, one-tailed (replication): 80 edges ----
+  backbone: 80 edges on 85 of 236 schools (151 dropped); 21 component(s), sizes [13, 7, 7, 7, 6, 6, 5, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.059-0.321
+  louvain: best Q 0.9140; communities per seed {21: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.9140; communities per seed {21: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (21 communities, 21 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 85 kept schools: ARI 0.356
+  crosstab (rows = backbone, cols = raw):
+raw  1  2   3  4  5  6
+bb                    
+1    7  0   0  0  0  0
+2    0  7   0  0  0  0
+3    0  2   0  0  0  0
+4    0  2   0  0  0  0
+5    0  2   0  0  0  0
+6    0  3   0  0  0  0
+7    0  6   0  0  0  0
+8    0  3   0  0  0  0
+9    0  0   5  0  0  0
+10   0  0   0  3  0  0
+11   0  0   0  0  4  0
+12   0  2   0  0  0  0
+13   0  0   2  0  0  0
+14   0  0   0  7  0  0
+15   0  0   2  0  0  0
+16   0  0  13  0  0  0
+17   0  2   0  0  0  0
+18   0  0   0  2  0  0
+19   0  0   0  0  2  0
+20   0  0   0  3  0  0
+21   0  0   0  0  0  6
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       579   -32.931     0.733       0.442      7            0.714
+2         7       706   -32.999     0.746       0.438      7            1.000
+3         2       133   -33.011     0.877       0.714      2            1.000
+4         2        74   -33.014     0.718       0.446      2            0.000
+5         2        65   -33.021     0.869       0.631      2            0.000
+6         3       213   -33.025     0.851       0.657      3            0.667
+7         6       620   -33.029     0.650       0.324      6            1.000
+8         3       132   -33.031     0.790       0.606      3            0.333
+9         5       481   -33.032     0.807       0.657      5            1.000
+10        3        74   -33.038     0.877       0.595      3            0.667
+11        4       559   -33.042     0.601       0.428      4            1.000
+12        2        67   -33.044     0.883       0.657      2            0.500
+13        2       131   -33.046     0.892       0.626      2            1.000
+14        7       767   -33.047     0.690       0.445      7            1.000
+15        2        53   -33.050     0.940       1.000      2            0.500
+16       13      1094   -33.050     0.859       0.565     13            1.000
+17        2        66   -33.053     0.914       0.848      2            0.500
+18        2        64   -33.053     0.908       0.625      2            0.500
+19        2        74   -33.059     0.846       0.595      2            1.000
+20        3       197   -33.066     0.766       0.487      3            1.000
+21        6       512   -33.121     0.776       0.451      6            0.833
+    composition (Candia et al. 2019 t-test, one-tailed (replication); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          5            2              0         5             2            0          1
+    2         7          7            4              0         3             4            0          0
+    3         2          2            0              0         2             0            0          0
+    4         2          0            0              0         2             0            0          1
+    5         2          0            0              0         2             0            0          0
+    6         3          2            0              0         3             0            0          0
+    7         6          6            4              0         2             4            0          1
+    8         3          1            1              0         2             1            0          0
+    9         5          5            1              0         4             1            0          0
+    10        3          2            0              0         3             0            0          0
+    11        4          4            4              0         0             4            0          0
+    12        2          1            0              0         2             0            0          0
+    13        2          2            0              0         2             0            0          0
+    14        7          7            3              0         1             6            0          0
+    15        2          1            0              0         2             0            0          0
+    16       13         13            3              0        10             3            0          0
+    17        2          1            0              0         2             0            0          1
+    18        2          1            0              0         2             0            0          0
+    19        2          2            0              0         1             1            0          0
+    20        3          3            0              0         3             0            0          0
+    21        6          5            1              0         5             1            0          0
+
+  ---- BOTH (t-test one-tailed and shuffle): 80 edges ----
+  backbone: 80 edges on 85 of 236 schools (151 dropped); 21 component(s), sizes [13, 7, 7, 7, 6, 6, 5, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.059-0.321
+  louvain: best Q 0.9140; communities per seed {21: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.9140; communities per seed {21: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (21 communities, 21 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 85 kept schools: ARI 0.356
+  crosstab (rows = backbone, cols = raw):
+raw  1  2   3  4  5  6
+bb                    
+1    7  0   0  0  0  0
+2    0  7   0  0  0  0
+3    0  2   0  0  0  0
+4    0  2   0  0  0  0
+5    0  2   0  0  0  0
+6    0  3   0  0  0  0
+7    0  6   0  0  0  0
+8    0  3   0  0  0  0
+9    0  0   5  0  0  0
+10   0  0   0  3  0  0
+11   0  0   0  0  4  0
+12   0  2   0  0  0  0
+13   0  0   2  0  0  0
+14   0  0   0  7  0  0
+15   0  0   2  0  0  0
+16   0  0  13  0  0  0
+17   0  2   0  0  0  0
+18   0  0   0  2  0  0
+19   0  0   0  0  2  0
+20   0  0   0  3  0  0
+21   0  0   0  0  0  6
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       579   -32.931     0.733       0.442      7            0.714
+2         7       706   -32.999     0.746       0.438      7            1.000
+3         2       133   -33.011     0.877       0.714      2            1.000
+4         2        74   -33.014     0.718       0.446      2            0.000
+5         2        65   -33.021     0.869       0.631      2            0.000
+6         3       213   -33.025     0.851       0.657      3            0.667
+7         6       620   -33.029     0.650       0.324      6            1.000
+8         3       132   -33.031     0.790       0.606      3            0.333
+9         5       481   -33.032     0.807       0.657      5            1.000
+10        3        74   -33.038     0.877       0.595      3            0.667
+11        4       559   -33.042     0.601       0.428      4            1.000
+12        2        67   -33.044     0.883       0.657      2            0.500
+13        2       131   -33.046     0.892       0.626      2            1.000
+14        7       767   -33.047     0.690       0.445      7            1.000
+15        2        53   -33.050     0.940       1.000      2            0.500
+16       13      1094   -33.050     0.859       0.565     13            1.000
+17        2        66   -33.053     0.914       0.848      2            0.500
+18        2        64   -33.053     0.908       0.625      2            0.500
+19        2        74   -33.059     0.846       0.595      2            1.000
+20        3       197   -33.066     0.766       0.487      3            1.000
+21        6       512   -33.121     0.776       0.451      6            0.833
+    composition (BOTH (t-test one-tailed and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          5            2              0         5             2            0          1
+    2         7          7            4              0         3             4            0          0
+    3         2          2            0              0         2             0            0          0
+    4         2          0            0              0         2             0            0          1
+    5         2          0            0              0         2             0            0          0
+    6         3          2            0              0         3             0            0          0
+    7         6          6            4              0         2             4            0          1
+    8         3          1            1              0         2             1            0          0
+    9         5          5            1              0         4             1            0          0
+    10        3          2            0              0         3             0            0          0
+    11        4          4            4              0         0             4            0          0
+    12        2          1            0              0         2             0            0          0
+    13        2          2            0              0         2             0            0          0
+    14        7          7            3              0         1             6            0          0
+    15        2          1            0              0         2             0            0          0
+    16       13         13            3              0        10             3            0          0
+    17        2          1            0              0         2             0            0          1
+    18        2          1            0              0         2             0            0          0
+    19        2          2            0              0         1             1            0          0
+    20        3          3            0              0         3             0            0          0
+    21        6          5            1              0         5             1            0          0
+
+  ---- t-test backbone: 51 edges ----
+  backbone: 51 edges on 57 of 236 schools (179 dropped); 17 component(s), sizes [10, 5, 5, 5, 4, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.076-0.321
+  louvain: best Q 0.8914; communities per seed {17: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8914; communities per seed {17: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (17 communities, 17 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 57 kept schools: ARI 0.405
+  crosstab (rows = backbone, cols = raw):
+raw  1  2   3  4  5  6
+bb                    
+1    2  0   0  0  0  0
+2    5  0   0  0  0  0
+3    0  4   0  0  0  0
+4    0  2   0  0  0  0
+5    0  2   0  0  0  0
+6    0  2   0  0  0  0
+7    0  4   0  0  0  0
+8    0  3   0  0  0  0
+9    0  0   5  0  0  0
+10   0  0   0  0  3  0
+11   0  0   0  2  0  0
+12   0  0   0  2  0  0
+13   0  0  10  0  0  0
+14   0  0   0  2  0  0
+15   0  2   0  0  0  0
+16   0  0   0  2  0  0
+17   0  0   0  0  0  5
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         2       117   -32.930     0.720       0.504      2            0.000
+2         5       462   -32.931     0.737       0.426      5            1.000
+3         4       560   -33.001     0.743       0.430      4            1.000
+4         2       133   -33.011     0.877       0.714      2            1.000
+5         2        65   -33.021     0.869       0.631      2            0.000
+6         2       161   -33.027     0.889       0.640      2            1.000
+7         4       470   -33.031     0.541       0.272      4            1.000
+8         3       132   -33.031     0.790       0.606      3            0.333
+9         5       481   -33.032     0.807       0.657      5            1.000
+10        3       480   -33.042     0.587       0.412      3            1.000
+11        2       208   -33.046     0.524       0.375      2            1.000
+12        2       321   -33.046     0.672       0.442      2            1.000
+13       10       981   -33.048     0.852       0.570     10            1.000
+14        2       194   -33.051     0.790       0.521      2            1.000
+15        2        66   -33.053     0.914       0.848      2            0.500
+16        2        64   -33.053     0.908       0.625      2            0.500
+17        5       480   -33.115     0.774       0.448      5            1.000
+    composition (t-test backbone; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         2          0            0              0         2             0            0          0
+    2         5          5            2              0         3             2            0          1
+    3         4          4            3              0         1             3            0          0
+    4         2          2            0              0         2             0            0          0
+    5         2          0            0              0         2             0            0          0
+    6         2          2            0              0         2             0            0          0
+    7         4          4            4              0         0             4            0          0
+    8         3          1            1              0         2             1            0          0
+    9         5          5            1              0         4             1            0          0
+    10        3          3            3              0         0             3            0          0
+    11        2          2            1              0         0             2            0          0
+    12        2          2            2              0         0             2            0          0
+    13       10         10            3              0         7             3            0          0
+    14        2          2            0              0         1             1            0          0
+    15        2          1            0              0         2             0            0          1
+    16        2          1            0              0         2             0            0          0
+    17        5          5            1              0         4             1            0          0
+
+  ---- BOTH (t-test and shuffle): 51 edges ----
+  backbone: 51 edges on 57 of 236 schools (179 dropped); 17 component(s), sizes [10, 5, 5, 5, 4, 4, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.076-0.321
+  louvain: best Q 0.8914; communities per seed {17: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8914; communities per seed {17: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (17 communities, 17 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 57 kept schools: ARI 0.405
+  crosstab (rows = backbone, cols = raw):
+raw  1  2   3  4  5  6
+bb                    
+1    2  0   0  0  0  0
+2    5  0   0  0  0  0
+3    0  4   0  0  0  0
+4    0  2   0  0  0  0
+5    0  2   0  0  0  0
+6    0  2   0  0  0  0
+7    0  4   0  0  0  0
+8    0  3   0  0  0  0
+9    0  0   5  0  0  0
+10   0  0   0  0  3  0
+11   0  0   0  2  0  0
+12   0  0   0  2  0  0
+13   0  0  10  0  0  0
+14   0  0   0  2  0  0
+15   0  2   0  0  0  0
+16   0  0   0  2  0  0
+17   0  0   0  0  0  5
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         2       117   -32.930     0.720       0.504      2            0.000
+2         5       462   -32.931     0.737       0.426      5            1.000
+3         4       560   -33.001     0.743       0.430      4            1.000
+4         2       133   -33.011     0.877       0.714      2            1.000
+5         2        65   -33.021     0.869       0.631      2            0.000
+6         2       161   -33.027     0.889       0.640      2            1.000
+7         4       470   -33.031     0.541       0.272      4            1.000
+8         3       132   -33.031     0.790       0.606      3            0.333
+9         5       481   -33.032     0.807       0.657      5            1.000
+10        3       480   -33.042     0.587       0.412      3            1.000
+11        2       208   -33.046     0.524       0.375      2            1.000
+12        2       321   -33.046     0.672       0.442      2            1.000
+13       10       981   -33.048     0.852       0.570     10            1.000
+14        2       194   -33.051     0.790       0.521      2            1.000
+15        2        66   -33.053     0.914       0.848      2            0.500
+16        2        64   -33.053     0.908       0.625      2            0.500
+17        5       480   -33.115     0.774       0.448      5            1.000
+    composition (BOTH (t-test and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         2          0            0              0         2             0            0          0
+    2         5          5            2              0         3             2            0          1
+    3         4          4            3              0         1             3            0          0
+    4         2          2            0              0         2             0            0          0
+    5         2          0            0              0         2             0            0          0
+    6         2          2            0              0         2             0            0          0
+    7         4          4            4              0         0             4            0          0
+    8         3          1            1              0         2             1            0          0
+    9         5          5            1              0         4             1            0          0
+    10        3          3            3              0         0             3            0          0
+    11        2          2            1              0         0             2            0          0
+    12        2          2            2              0         0             2            0          0
+    13       10         10            3              0         7             3            0          0
+    14        2          2            0              0         1             1            0          0
+    15        2          1            0              0         2             0            0          1
+    16        2          1            0              0         2             0            0          0
+    17        5          5            1              0         4             1            0          0
+
+  ---- V1 shuffle only (φ > 0, p <= 0.05): 1627 edges ----
+  backbone: 1,627 edges on 236 of 236 schools (0 dropped); 1 component(s), sizes [236]; φ kept 0.010-0.707
+  louvain: best Q 0.7767; communities per seed {10: 100}; stability ARI 0.914; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7767; communities per seed {9: 1, 10: 99}; stability ARI 0.939; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI -0.000 (10 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 236 kept schools: ARI 0.661
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4   5  6
+bb                       
+1    8   0   0   0   0  0
+2    0  45   0   0   0  0
+3    0  15   0   0   0  0
+4    0   9   9   0   0  0
+5    0   0  32   0   0  0
+6    0   0   0   0  29  0
+7    0   0   0  50   1  0
+8    0   0  29   0   0  0
+9    0   0   0   0   0  7
+10   0   0   0   0   2  0
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         8       619   -32.931     0.752       0.447      8            0.625
+2        45      2070   -33.009     0.796       0.465     45            0.600
+3        15       553   -33.033     0.858       0.658     15            0.267
+4        18       486   -33.041     0.841       0.632     18            0.389
+5        32      1139   -33.042     0.894       0.695     32            0.406
+6        29      1383   -33.048     0.819       0.513     29            0.655
+7        51      1845   -33.048     0.802       0.481     51            0.686
+8        29      1442   -33.052     0.873       0.585     29            0.483
+9         7       531   -33.120     0.779       0.456      7            0.714
+10        2         5   -33.128     0.844       0.400      2            0.000
+    composition (V1 shuffle only (φ > 0, p <= 0.05); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         8          5            2              0         6             2            0          1
+    2        45         27            9              0        36             9            0          1
+    3        15          4            0              0        15             0            0          2
+    4        18          7            2              0        16             2            0          0
+    5        32         13            2              0        30             2            0          2
+    6        29         19            6              0        20             9            0          0
+    7        51         35            9              0        37            14            0          2
+    8        29         14            1              0        28             1            0          2
+    9         7          5            1              0         6             1            0          1
+    10        2          0            0              0         2             0            0          0
+
+  ---- V3 shuffle on raw counts (weights: raw counts): 1354 edges ----
+  backbone: 1,354 edges on 236 of 236 schools (0 dropped); 1 component(s), sizes [236]; count (weight) kept 1-104
+  louvain: best Q 0.7668; communities per seed {8: 100}; stability ARI 0.990; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7672; communities per seed {8: 99, 9: 1}; stability ARI 0.964; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.990
+  Leiden vs connected components: ARI -0.000 (8 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 236 kept schools: ARI 0.707
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4   5  6
+bb                       
+1    8   0   0   0   0  0
+2    0  45   0   0   0  0
+3    0  24   8   0   0  0
+4    0   0  19   0   0  0
+5    0   0   0  50   0  0
+6    0   0  43   0   0  0
+7    0   0   0   0  32  0
+8    0   0   0   0   0  7
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        8       619   -32.931     0.752       0.447      8            0.625
+2       45      2070   -33.009     0.796       0.465     45            0.600
+3       32       969   -33.037     0.852       0.667     32            0.312
+4       19       694   -33.037     0.896       0.716     19            0.368
+5       50      1831   -33.048     0.800       0.480     50            0.700
+6       43      1957   -33.051     0.876       0.594     43            0.488
+7       32      1402   -33.053     0.823       0.514     32            0.594
+8        7       531   -33.120     0.779       0.456      7            0.714
+    composition (V3 shuffle on raw counts (weights: raw counts); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        8          5            2              0         6             2            0          1
+    2       45         27            9              0        36             9            0          1
+    3       32         10            1              0        31             1            0          2
+    4       19          7            1              0        18             1            0          2
+    5       50         35            9              0        36            14            0          2
+    6       43         21            3              0        40             3            0          2
+    7       32         19            6              0        23             9            0          0
+    8        7          5            1              0         6             1            0          1
+
+== agreement between partitions (ARI on schools present in both) ==
+            raw_leiden     bh  ttest1  both1  ttest   both     v1     v3
+raw_leiden       1.000  0.661   0.356  0.356  0.405  0.405  0.661  0.707
+bh               0.661  1.000   0.546  0.546  0.560  0.560  1.000  0.846
+ttest1           0.356  0.546   1.000  1.000  0.895  0.895  0.546  0.566
+both1            0.356  0.546   1.000  1.000  0.895  0.895  0.546  0.566
+ttest            0.405  0.560   0.895  0.895  1.000  1.000  0.560  0.636
+both             0.405  0.560   0.895  0.895  1.000  1.000  0.560  0.636
+v1               0.661  1.000   0.546  0.546  0.560  0.560  1.000  0.846
+v3               0.707  0.846   0.566  0.566  0.636  0.636  0.846  1.000
+  communities per partition: raw_leiden 6, bh 10, ttest1 21, both1 21, ttest 17, both 17, v1 10, v3 8
+
+[k] Kinder: 251 schools, 1,707 edges; raw Leiden (stage 10): 7 communities
+  primary (BH, q = 0.05, m = 1,707 tests): 967 edges = 86.6% of V1's 1116; largest kept p 0.0280; 394 edges at the p floor 1/1001
+
+  ---- PRIMARY: shuffle test, BH-FDR q = 0.05: 967 edges ----
+  backbone: 967 edges on 251 of 251 schools (0 dropped); 1 component(s), sizes [251]; φ kept 0.021-0.577
+  louvain: best Q 0.7873; communities per seed {10: 4, 11: 83, 12: 13}; stability ARI 0.919; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7884; communities per seed {9: 1, 10: 12, 11: 76, 12: 8, 13: 3}; stability ARI 0.914; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.920
+  Leiden vs connected components: ARI -0.000 (11 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 251 kept schools: ARI 0.582
+  crosstab (rows = backbone, cols = raw):
+raw  1   2  3   4   5   6  7
+bb                          
+1    9   0  0   0   0   0  0
+2    0  41  0   0   0   0  0
+3    0   0  8   0   0   0  1
+4    0  28  0   0   1   0  0
+5    0   0  0  27   6   0  1
+6    0   0  0   0   0  15  0
+7    0   0  0   0   3   0  0
+8    0   0  0   0   0  31  0
+9    0   0  0   0  38   0  0
+10   0   0  0   0   0  33  0
+11   0   0  0   0   0   0  9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       171   -32.930     0.760       0.497      9            0.667
+2        41       736   -33.007     0.794       0.480     41            0.659
+3         9        26   -33.032     0.866       0.731      9            0.333
+4        29       272   -33.033     0.838       0.574     29            0.310
+5        34       325   -33.043     0.882       0.640     34            0.500
+6        15        76   -33.044     0.857       0.605     15            0.533
+7         3         8   -33.047     0.853       0.750      3            0.333
+8        31       495   -33.049     0.810       0.541     31            0.710
+9        38       774   -33.050     0.856       0.559     38            0.632
+10       33       408   -33.056     0.789       0.441     33            0.727
+11        9       347   -33.120     0.747       0.467      9            0.778
+    composition (PRIMARY: shuffle test, BH-FDR q = 0.05; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2        41         27           10              0        31            10            0          1
+    3         9          3            0              0         9             0            0          1
+    4        29          9            2              0        27             2            0          2
+    5        34         17            4              0        30             4            0          2
+    6        15          8            0              0        14             1            0          0
+    7         3          1            0              0         3             0            0          0
+    8        31         22           11              0        19            12            0          0
+    9        38         24            6              0        32             6            0          3
+    10       33         24           10              0        23            10            0          0
+    11        9          7            3              0         6             3            0          1
+
+  ---- Candia et al. 2019 t-test, one-tailed (replication): 24 edges ----
+  backbone: 24 edges on 32 of 251 schools (219 dropped); 10 component(s), sizes [5, 5, 4, 4, 3, 3, 2, 2, 2, 2]; φ kept 0.084-0.398
+  louvain: best Q 0.8790; communities per seed {10: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8790; communities per seed {10: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (10 communities, 10 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 32 kept schools: ARI 0.691
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6  7
+bb                   
+1    4  0  0  0  0  0
+2    0  4  0  0  0  0
+3    0  3  0  0  0  0
+4    0  0  3  0  0  0
+5    0  0  0  0  2  0
+6    0  0  0  0  2  0
+7    0  0  0  5  0  0
+8    0  0  0  2  0  0
+9    0  0  2  0  0  0
+10   0  0  0  0  0  5
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         4       124   -32.931     0.723       0.435      4              1.0
+2         4       225   -33.001     0.743       0.436      4              1.0
+3         3       171   -33.027     0.556       0.339      3              1.0
+4         3        82   -33.031     0.760       0.561      3              1.0
+5         2       116   -33.040     0.512       0.405      2              1.0
+6         2        78   -33.046     0.524       0.256      2              1.0
+7         5       377   -33.050     0.760       0.520      5              1.0
+8         2        47   -33.051     0.904       0.702      2              1.0
+9         2        28   -33.077     0.964       0.857      2              0.0
+10        5       280   -33.117     0.695       0.450      5              1.0
+    composition (Candia et al. 2019 t-test, one-tailed (replication); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         4          4            2              0         2             2            0          1
+    2         4          4            3              0         1             3            0          0
+    3         3          3            3              0         0             3            0          0
+    4         3          3            1              0         2             1            0          0
+    5         2          2            2              0         0             2            0          0
+    6         2          2            2              0         0             2            0          0
+    7         5          5            5              0         0             5            0          1
+    8         2          2            0              0         2             0            0          0
+    9         2          0            0              0         2             0            0          0
+    10        5          5            3              0         2             3            0          0
+
+  ---- BOTH (t-test one-tailed and shuffle): 24 edges ----
+  backbone: 24 edges on 32 of 251 schools (219 dropped); 10 component(s), sizes [5, 5, 4, 4, 3, 3, 2, 2, 2, 2]; φ kept 0.084-0.398
+  louvain: best Q 0.8790; communities per seed {10: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8790; communities per seed {10: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (10 communities, 10 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 32 kept schools: ARI 0.691
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6  7
+bb                   
+1    4  0  0  0  0  0
+2    0  4  0  0  0  0
+3    0  3  0  0  0  0
+4    0  0  3  0  0  0
+5    0  0  0  0  2  0
+6    0  0  0  0  2  0
+7    0  0  0  5  0  0
+8    0  0  0  2  0  0
+9    0  0  2  0  0  0
+10   0  0  0  0  0  5
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         4       124   -32.931     0.723       0.435      4              1.0
+2         4       225   -33.001     0.743       0.436      4              1.0
+3         3       171   -33.027     0.556       0.339      3              1.0
+4         3        82   -33.031     0.760       0.561      3              1.0
+5         2       116   -33.040     0.512       0.405      2              1.0
+6         2        78   -33.046     0.524       0.256      2              1.0
+7         5       377   -33.050     0.760       0.520      5              1.0
+8         2        47   -33.051     0.904       0.702      2              1.0
+9         2        28   -33.077     0.964       0.857      2              0.0
+10        5       280   -33.117     0.695       0.450      5              1.0
+    composition (BOTH (t-test one-tailed and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         4          4            2              0         2             2            0          1
+    2         4          4            3              0         1             3            0          0
+    3         3          3            3              0         0             3            0          0
+    4         3          3            1              0         2             1            0          0
+    5         2          2            2              0         0             2            0          0
+    6         2          2            2              0         0             2            0          0
+    7         5          5            5              0         0             5            0          1
+    8         2          2            0              0         2             0            0          0
+    9         2          0            0              0         2             0            0          0
+    10        5          5            3              0         2             3            0          0
+
+  ---- t-test backbone: 17 edges ----
+  backbone: 17 edges on 26 of 251 schools (225 dropped); 9 component(s), sizes [5, 4, 3, 3, 3, 2, 2, 2, 2]; φ kept 0.114-0.398
+  louvain: best Q 0.8710; communities per seed {9: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8710; communities per seed {9: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (9 communities, 9 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 26 kept schools: ARI 0.700
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6  7
+bb                   
+1    3  0  0  0  0  0
+2    0  3  0  0  0  0
+3    0  3  0  0  0  0
+4    0  0  0  0  2  0
+5    0  0  0  0  2  0
+6    0  0  0  4  0  0
+7    0  0  0  2  0  0
+8    0  0  2  0  0  0
+9    0  0  0  0  0  5
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        3       101   -32.929     0.679       0.426      3              1.0
+2        3       198   -33.003     0.746       0.439      3              1.0
+3        3       171   -33.027     0.556       0.339      3              1.0
+4        2       116   -33.040     0.512       0.405      2              1.0
+5        2        78   -33.046     0.524       0.256      2              1.0
+6        4       336   -33.050     0.743       0.500      4              1.0
+7        2        47   -33.051     0.904       0.702      2              1.0
+8        2        28   -33.077     0.964       0.857      2              0.0
+9        5       280   -33.117     0.695       0.450      5              1.0
+    composition (t-test backbone; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        3          3            2              0         1             2            0          0
+    2        3          3            2              0         1             2            0          0
+    3        3          3            3              0         0             3            0          0
+    4        2          2            2              0         0             2            0          0
+    5        2          2            2              0         0             2            0          0
+    6        4          4            4              0         0             4            0          0
+    7        2          2            0              0         2             0            0          0
+    8        2          0            0              0         2             0            0          0
+    9        5          5            3              0         2             3            0          0
+
+  ---- BOTH (t-test and shuffle): 17 edges ----
+  backbone: 17 edges on 26 of 251 schools (225 dropped); 9 component(s), sizes [5, 4, 3, 3, 3, 2, 2, 2, 2]; φ kept 0.114-0.398
+  louvain: best Q 0.8710; communities per seed {9: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8710; communities per seed {9: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (9 communities, 9 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 26 kept schools: ARI 0.700
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6  7
+bb                   
+1    3  0  0  0  0  0
+2    0  3  0  0  0  0
+3    0  3  0  0  0  0
+4    0  0  0  0  2  0
+5    0  0  0  0  2  0
+6    0  0  0  4  0  0
+7    0  0  0  2  0  0
+8    0  0  2  0  0  0
+9    0  0  0  0  0  5
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        3       101   -32.929     0.679       0.426      3              1.0
+2        3       198   -33.003     0.746       0.439      3              1.0
+3        3       171   -33.027     0.556       0.339      3              1.0
+4        2       116   -33.040     0.512       0.405      2              1.0
+5        2        78   -33.046     0.524       0.256      2              1.0
+6        4       336   -33.050     0.743       0.500      4              1.0
+7        2        47   -33.051     0.904       0.702      2              1.0
+8        2        28   -33.077     0.964       0.857      2              0.0
+9        5       280   -33.117     0.695       0.450      5              1.0
+    composition (BOTH (t-test and shuffle); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        3          3            2              0         1             2            0          0
+    2        3          3            2              0         1             2            0          0
+    3        3          3            3              0         0             3            0          0
+    4        2          2            2              0         0             2            0          0
+    5        2          2            2              0         0             2            0          0
+    6        4          4            4              0         0             4            0          0
+    7        2          2            0              0         2             0            0          0
+    8        2          0            0              0         2             0            0          0
+    9        5          5            3              0         2             3            0          0
+
+  ---- V1 shuffle only (φ > 0, p <= 0.05): 1116 edges ----
+  backbone: 1,116 edges on 251 of 251 schools (0 dropped); 1 component(s), sizes [251]; φ kept 0.018-0.577
+  louvain: best Q 0.7735; communities per seed {9: 2, 10: 92, 11: 6}; stability ARI 0.936; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7761; communities per seed {9: 16, 10: 62, 11: 22}; stability ARI 0.890; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.952
+  Leiden vs connected components: ARI 0.000 (10 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 251 kept schools: ARI 0.591
+  crosstab (rows = backbone, cols = raw):
+raw  1   2  3   4   5   6  7
+bb                          
+1    9   0  0   0   0   0  0
+2    0  41  0   0   0   0  0
+3    0   0  8   0   0   0  1
+4    0  28  0   0   1   0  0
+5    0   0  0  27   7   0  1
+6    0   0  0   0   0  15  0
+7    0   0  0   0   0  31  0
+8    0   0  0   0  40   0  0
+9    0   0  0   0   0  33  0
+10   0   0  0   0   0   0  9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       171   -32.930     0.760       0.497      9            0.667
+2        41       736   -33.007     0.794       0.480     41            0.659
+3         9        26   -33.032     0.866       0.731      9            0.333
+4        29       272   -33.033     0.838       0.574     29            0.310
+5        35       329   -33.043     0.880       0.638     35            0.514
+6        15        76   -33.044     0.857       0.605     15            0.533
+7        31       495   -33.049     0.810       0.541     31            0.710
+8        40       778   -33.050     0.856       0.562     40            0.600
+9        33       408   -33.056     0.789       0.441     33            0.727
+10        9       347   -33.120     0.747       0.467      9            0.778
+    composition (V1 shuffle only (φ > 0, p <= 0.05); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2        41         27           10              0        31            10            0          1
+    3         9          3            0              0         9             0            0          1
+    4        29          9            2              0        27             2            0          2
+    5        35         18            4              0        31             4            0          2
+    6        15          8            0              0        14             1            0          0
+    7        31         22           11              0        19            12            0          0
+    8        40         24            6              0        34             6            0          3
+    9        33         24           10              0        23            10            0          0
+    10        9          7            3              0         6             3            0          1
+
+  ---- V3 shuffle on raw counts (weights: raw counts): 878 edges ----
+  backbone: 878 edges on 251 of 251 schools (0 dropped); 2 component(s), sizes [242, 9]; count (weight) kept 1-67
+  louvain: best Q 0.7733; communities per seed {8: 5, 9: 38, 10: 57}; stability ARI 0.843; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7733; communities per seed {8: 4, 9: 37, 10: 59}; stability ARI 0.856; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.023 (10 communities, 2 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 251 kept schools: ARI 0.681
+  crosstab (rows = backbone, cols = raw):
+raw  1   2  3   4   5   6   7
+bb                           
+1    9   0  0   0   0   0   0
+2    0   3  0   0   0   0   0
+3    0  38  0   0   0   0   0
+4    0   0  8   0   0   0   1
+5    0  28  0   0   0   0   0
+6    0   0  0  27   3   0   0
+7    0   0  0   0   0  31   0
+8    0   0  0   0  45   0   0
+9    0   0  0   0   0  48   0
+10   0   0  0   0   0   0  10
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       171   -32.930     0.760       0.497      9            0.667
+2         3        14   -32.996     0.826       0.429      3            0.000
+3        38       722   -33.008     0.791       0.481     38            0.711
+4         9        26   -33.032     0.866       0.731      9            0.333
+5        28       261   -33.033     0.835       0.579     28            0.286
+6        30       282   -33.042     0.885       0.624     30            0.533
+7        31       495   -33.049     0.810       0.541     31            0.710
+8        45       835   -33.049     0.856       0.569     45            0.600
+9        48       484   -33.052     0.810       0.467     48            0.667
+10       10       348   -33.114     0.756       0.468     10            0.700
+    composition (V3 shuffle on raw counts (weights: raw counts); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2         3          0            0              0         3             0            0          0
+    3        38         27           10              0        28            10            0          1
+    4         9          3            0              0         9             0            0          1
+    5        28          8            2              0        26             2            0          2
+    6        30         16            3              0        27             3            0          2
+    7        31         22           11              0        19            12            0          0
+    8        45         27            7              0        38             7            0          3
+    9        48         32           10              0        37            11            0          0
+    10       10          7            3              0         7             3            0          1
+
+== agreement between partitions (ARI on schools present in both) ==
+            raw_leiden     bh  ttest1  both1  ttest   both     v1     v3
+raw_leiden       1.000  0.582   0.691  0.691  0.700  0.700  0.591  0.681
+bh               0.582  1.000   0.720  0.720  0.745  0.745  0.972  0.848
+ttest1           0.691  0.720   1.000  1.000  1.000  1.000  0.720  0.720
+both1            0.691  0.720   1.000  1.000  1.000  1.000  0.720  0.720
+ttest            0.700  0.745   1.000  1.000  1.000  1.000  0.745  0.745
+both             0.700  0.745   1.000  1.000  1.000  1.000  0.745  0.745
+v1               0.591  0.972   0.720  0.720  0.745  0.745  1.000  0.857
+v3               0.681  0.848   0.720  0.720  0.745  0.745  0.857  1.000
+  communities per partition: raw_leiden 7, bh 11, ttest1 10, both1 10, ttest 9, both 9, v1 10, v3 10
+
+[b1] 1° básico: 282 schools, 3,474 edges; raw Leiden (stage 10): 8 communities
+  primary (BH, q = 0.05, m = 3,474 tests): 1673 edges = 83.5% of V1's 2004; largest kept p 0.0240; 747 edges at the p floor 1/1001
+
+  ---- PRIMARY: shuffle test, BH-FDR q = 0.05: 1673 edges ----
+  backbone: 1,673 edges on 281 of 282 schools (1 dropped); 1 component(s), sizes [281]; φ kept 0.015-0.400
+  louvain: best Q 0.7699; communities per seed {9: 77, 10: 23}; stability ARI 0.942; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7704; communities per seed {8: 5, 9: 87, 10: 8}; stability ARI 0.955; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.959
+  Leiden vs connected components: ARI 0.000 (9 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 281 kept schools: ARI 0.780
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4   5   6  8
+bb                           
+1    9   0   0   0   0   0  0
+2    0  47   0   0   0   0  0
+3    0   0  25   6   0   0  0
+4    0   0   0  20   0   0  0
+5    0   0  15   0   0   0  0
+6    0   0   0   0  55   4  0
+7    0   0   0  54   0   0  0
+8    0   0   0   0   0  37  0
+9    0   0   0   0   0   0  9
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       360   -32.930     0.760       0.494      9            0.667
+2       47      1334   -33.007     0.836       0.610     47            0.596
+3       31       971   -33.033     0.762       0.487     31            0.484
+4       20       320   -33.034     0.893       0.747     20            0.500
+5       15       452   -33.036     0.887       0.754     15            0.467
+6       59      1504   -33.049     0.808       0.594     59            0.763
+7       54       850   -33.049     0.855       0.607     54            0.611
+8       37      1235   -33.049     0.835       0.570     37            0.649
+9        9       394   -33.120     0.747       0.553      9            0.778
+    composition (PRIMARY: shuffle test, BH-FDR q = 0.05; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       47         28            5              0        42             5            0          1
+    3       31         15           12              0        19            12            0          1
+    4       20         10            2              0        18             2            0          2
+    5       15          7            0              0        15             0            0          1
+    6       59         45           15              0        44            15            0          2
+    7       54         33           10              0        45             9            0          3
+    8       37         24            9              0        28             9            0          0
+    9        9          7            3              0         6             3            0          1
+
+  ---- Candia et al. 2019 t-test, one-tailed (replication): 43 edges ----
+  backbone: 43 edges on 51 of 282 schools (231 dropped); 16 component(s), sizes [7, 5, 5, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.096-0.328
+  louvain: best Q 0.8825; communities per seed {16: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8825; communities per seed {16: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (16 communities, 16 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 51 kept schools: ARI 0.547
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  3  4  5  6  8
+bb                      
+1    5  0  0  0  0  0  0
+2    0  5  0  0  0  0  0
+3    0  2  0  0  0  0  0
+4    0  3  0  0  0  0  0
+5    0  0  4  0  0  0  0
+6    0  0  3  0  0  0  0
+7    0  0  0  4  0  0  0
+8    0  0  0  0  2  0  0
+9    0  0  0  0  0  2  0
+10   0  0  0  0  2  0  0
+11   0  0  0  3  0  0  0
+12   0  0  2  0  0  0  0
+13   0  0  0  0  3  0  0
+14   0  0  0  0  0  2  0
+15   0  0  0  0  2  0  0
+16   0  0  0  0  0  0  7
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         5       296   -32.929     0.743       0.473      5            1.000
+2         5       392   -33.002     0.738       0.500      5            1.000
+3         2       143   -33.011     0.877       0.685      2            1.000
+4         3       140   -33.024     0.898       0.729      3            1.000
+5         4       365   -33.027     0.596       0.378      4            1.000
+6         3       175   -33.028     0.878       0.743      3            1.000
+7         4       198   -33.030     0.783       0.707      4            1.000
+8         2        46   -33.034     0.613       0.391      2            1.000
+9         2       179   -33.040     0.512       0.369      2            1.000
+10        2       136   -33.046     0.524       0.404      2            1.000
+11        3       185   -33.051     0.762       0.503      3            1.000
+12        2        78   -33.054     0.955       0.782      2            1.000
+13        3        66   -33.054     0.884       0.803      3            0.667
+14        2        98   -33.059     0.846       0.714      2            1.000
+15        2        59   -33.069     0.750       0.610      2            1.000
+16        7       351   -33.117     0.734       0.556      7            1.000
+    composition (Candia et al. 2019 t-test, one-tailed (replication); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         5          5            3              0         2             3            0          1
+    2         5          5            4              0         1             4            0          0
+    3         2          2            0              0         2             0            0          0
+    4         3          3            0              0         3             0            0          0
+    5         4          4            4              0         0             4            0          0
+    6         3          3            0              0         3             0            0          0
+    7         4          4            1              0         3             1            0          0
+    8         2          2            2              0         0             2            0          0
+    9         2          2            2              0         0             2            0          0
+    10        2          2            2              0         0             2            0          0
+    11        3          3            3              0         0             3            0          0
+    12        2          2            0              0         2             0            0          0
+    13        3          2            0              0         3             0            0          0
+    14        2          2            1              0         1             1            0          0
+    15        2          2            0              0         2             0            0          0
+    16        7          7            3              0         4             3            0          0
+
+  ---- BOTH (t-test one-tailed and shuffle): 43 edges ----
+  backbone: 43 edges on 51 of 282 schools (231 dropped); 16 component(s), sizes [7, 5, 5, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.096-0.328
+  louvain: best Q 0.8825; communities per seed {16: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8825; communities per seed {16: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (16 communities, 16 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 51 kept schools: ARI 0.547
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  3  4  5  6  8
+bb                      
+1    5  0  0  0  0  0  0
+2    0  5  0  0  0  0  0
+3    0  2  0  0  0  0  0
+4    0  3  0  0  0  0  0
+5    0  0  4  0  0  0  0
+6    0  0  3  0  0  0  0
+7    0  0  0  4  0  0  0
+8    0  0  0  0  2  0  0
+9    0  0  0  0  0  2  0
+10   0  0  0  0  2  0  0
+11   0  0  0  3  0  0  0
+12   0  0  2  0  0  0  0
+13   0  0  0  0  3  0  0
+14   0  0  0  0  0  2  0
+15   0  0  0  0  2  0  0
+16   0  0  0  0  0  0  7
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         5       296   -32.929     0.743       0.473      5            1.000
+2         5       392   -33.002     0.738       0.500      5            1.000
+3         2       143   -33.011     0.877       0.685      2            1.000
+4         3       140   -33.024     0.898       0.729      3            1.000
+5         4       365   -33.027     0.596       0.378      4            1.000
+6         3       175   -33.028     0.878       0.743      3            1.000
+7         4       198   -33.030     0.783       0.707      4            1.000
+8         2        46   -33.034     0.613       0.391      2            1.000
+9         2       179   -33.040     0.512       0.369      2            1.000
+10        2       136   -33.046     0.524       0.404      2            1.000
+11        3       185   -33.051     0.762       0.503      3            1.000
+12        2        78   -33.054     0.955       0.782      2            1.000
+13        3        66   -33.054     0.884       0.803      3            0.667
+14        2        98   -33.059     0.846       0.714      2            1.000
+15        2        59   -33.069     0.750       0.610      2            1.000
+16        7       351   -33.117     0.734       0.556      7            1.000
+    composition (BOTH (t-test one-tailed and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         5          5            3              0         2             3            0          1
+    2         5          5            4              0         1             4            0          0
+    3         2          2            0              0         2             0            0          0
+    4         3          3            0              0         3             0            0          0
+    5         4          4            4              0         0             4            0          0
+    6         3          3            0              0         3             0            0          0
+    7         4          4            1              0         3             1            0          0
+    8         2          2            2              0         0             2            0          0
+    9         2          2            2              0         0             2            0          0
+    10        2          2            2              0         0             2            0          0
+    11        3          3            3              0         0             3            0          0
+    12        2          2            0              0         2             0            0          0
+    13        3          2            0              0         3             0            0          0
+    14        2          2            1              0         1             1            0          0
+    15        2          2            0              0         2             0            0          0
+    16        7          7            3              0         4             3            0          0
+
+  ---- t-test backbone: 24 edges ----
+  backbone: 24 edges on 35 of 282 schools (247 dropped); 13 component(s), sizes [5, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.101-0.328
+  louvain: best Q 0.8844; communities per seed {13: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8844; communities per seed {13: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (13 communities, 13 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 35 kept schools: ARI 0.574
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  3  4  5  6  8
+bb                      
+1    4  0  0  0  0  0  0
+2    0  3  0  0  0  0  0
+3    0  2  0  0  0  0  0
+4    0  0  3  0  0  0  0
+5    0  0  3  0  0  0  0
+6    0  0  0  3  0  0  0
+7    0  0  0  0  0  2  0
+8    0  0  0  0  2  0  0
+9    0  0  0  2  0  0  0
+10   0  0  2  0  0  0  0
+11   0  0  0  0  2  0  0
+12   0  0  0  0  2  0  0
+13   0  0  0  0  0  0  5
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         4       272   -32.931     0.723       0.482      4              1.0
+2         3       280   -33.001     0.726       0.504      3              1.0
+3         2       143   -33.011     0.877       0.685      2              1.0
+4         3       267   -33.027     0.556       0.367      3              1.0
+5         3       175   -33.028     0.878       0.743      3              1.0
+6         3       154   -33.028     0.747       0.688      3              1.0
+7         2       179   -33.040     0.512       0.369      2              1.0
+8         2       136   -33.046     0.524       0.404      2              1.0
+9         2       160   -33.051     0.721       0.531      2              1.0
+10        2        78   -33.054     0.955       0.782      2              1.0
+11        2        53   -33.055     0.884       0.811      2              1.0
+12        2        59   -33.069     0.750       0.610      2              1.0
+13        5       296   -33.117     0.720       0.557      5              1.0
+    composition (t-test backbone; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         4          4            2              0         2             2            0          1
+    2         3          3            3              0         0             3            0          0
+    3         2          2            0              0         2             0            0          0
+    4         3          3            3              0         0             3            0          0
+    5         3          3            0              0         3             0            0          0
+    6         3          3            1              0         2             1            0          0
+    7         2          2            2              0         0             2            0          0
+    8         2          2            2              0         0             2            0          0
+    9         2          2            2              0         0             2            0          0
+    10        2          2            0              0         2             0            0          0
+    11        2          2            0              0         2             0            0          0
+    12        2          2            0              0         2             0            0          0
+    13        5          5            2              0         3             2            0          0
+
+  ---- BOTH (t-test and shuffle): 24 edges ----
+  backbone: 24 edges on 35 of 282 schools (247 dropped); 13 component(s), sizes [5, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.101-0.328
+  louvain: best Q 0.8844; communities per seed {13: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8844; communities per seed {13: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (13 communities, 13 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 35 kept schools: ARI 0.574
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  3  4  5  6  8
+bb                      
+1    4  0  0  0  0  0  0
+2    0  3  0  0  0  0  0
+3    0  2  0  0  0  0  0
+4    0  0  3  0  0  0  0
+5    0  0  3  0  0  0  0
+6    0  0  0  3  0  0  0
+7    0  0  0  0  0  2  0
+8    0  0  0  0  2  0  0
+9    0  0  0  2  0  0  0
+10   0  0  2  0  0  0  0
+11   0  0  0  0  2  0  0
+12   0  0  0  0  2  0  0
+13   0  0  0  0  0  0  5
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         4       272   -32.931     0.723       0.482      4              1.0
+2         3       280   -33.001     0.726       0.504      3              1.0
+3         2       143   -33.011     0.877       0.685      2              1.0
+4         3       267   -33.027     0.556       0.367      3              1.0
+5         3       175   -33.028     0.878       0.743      3              1.0
+6         3       154   -33.028     0.747       0.688      3              1.0
+7         2       179   -33.040     0.512       0.369      2              1.0
+8         2       136   -33.046     0.524       0.404      2              1.0
+9         2       160   -33.051     0.721       0.531      2              1.0
+10        2        78   -33.054     0.955       0.782      2              1.0
+11        2        53   -33.055     0.884       0.811      2              1.0
+12        2        59   -33.069     0.750       0.610      2              1.0
+13        5       296   -33.117     0.720       0.557      5              1.0
+    composition (BOTH (t-test and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         4          4            2              0         2             2            0          1
+    2         3          3            3              0         0             3            0          0
+    3         2          2            0              0         2             0            0          0
+    4         3          3            3              0         0             3            0          0
+    5         3          3            0              0         3             0            0          0
+    6         3          3            1              0         2             1            0          0
+    7         2          2            2              0         0             2            0          0
+    8         2          2            2              0         0             2            0          0
+    9         2          2            2              0         0             2            0          0
+    10        2          2            0              0         2             0            0          0
+    11        2          2            0              0         2             0            0          0
+    12        2          2            0              0         2             0            0          0
+    13        5          5            2              0         3             2            0          0
+
+  ---- V1 shuffle only (φ > 0, p <= 0.05): 2004 edges ----
+  backbone: 2,004 edges on 281 of 282 schools (1 dropped); 1 component(s), sizes [281]; φ kept 0.011-0.400
+  louvain: best Q 0.7515; communities per seed {8: 23, 9: 77}; stability ARI 0.894; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7517; communities per seed {8: 49, 9: 51}; stability ARI 0.904; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.927
+  Leiden vs connected components: ARI 0.000 (9 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 281 kept schools: ARI 0.768
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4   5   6  8
+bb                           
+1    9   0   0   0   0   0  0
+2    0  47   2   0   0   0  0
+3    0   0  23   6   0   0  0
+4    0   0   0  20   0   0  0
+5    0   0  15   0   0   0  0
+6    0   0   0   0  55   4  0
+7    0   0   0  54   0   0  0
+8    0   0   0   0   0  37  0
+9    0   0   0   0   0   0  9
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       360   -32.930     0.760       0.494      9            0.667
+2       49      1365   -33.008     0.836       0.611     49            0.592
+3       29       940   -33.033     0.757       0.482     29            0.483
+4       20       320   -33.034     0.893       0.747     20            0.500
+5       15       452   -33.036     0.887       0.754     15            0.467
+6       59      1504   -33.049     0.808       0.594     59            0.763
+7       54       850   -33.049     0.855       0.607     54            0.611
+8       37      1235   -33.049     0.835       0.570     37            0.649
+9        9       394   -33.120     0.747       0.553      9            0.778
+    composition (V1 shuffle only (φ > 0, p <= 0.05); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       49         29            6              0        43             6            0          1
+    3       29         14           11              0        18            11            0          1
+    4       20         10            2              0        18             2            0          2
+    5       15          7            0              0        15             0            0          1
+    6       59         45           15              0        44            15            0          2
+    7       54         33           10              0        45             9            0          3
+    8       37         24            9              0        28             9            0          0
+    9        9          7            3              0         6             3            0          1
+
+  ---- V3 shuffle on raw counts (weights: raw counts): 1583 edges ----
+  backbone: 1,583 edges on 281 of 282 schools (1 dropped); 1 component(s), sizes [281]; count (weight) kept 1-60
+  louvain: best Q 0.7572; communities per seed {8: 99, 9: 1}; stability ARI 0.966; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7572; communities per seed {8: 86, 9: 14}; stability ARI 0.947; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.000 (8 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 281 kept schools: ARI 0.861
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4   5   6  8
+bb                           
+1    9   0   0   0   0   0  0
+2    0  47   0   0   0   0  0
+3    0   0  40   0   0   0  0
+4    0   0   0  20   0   0  0
+5    0   0   0   0  55   4  0
+6    0   0   0  60   0   0  0
+7    0   0   0   0   0  37  0
+8    0   0   0   0   0   0  9
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       360   -32.930     0.760       0.494      9            0.667
+2       47      1334   -33.007     0.836       0.610     47            0.596
+3       40      1361   -33.033     0.792       0.567     40            0.500
+4       20       320   -33.034     0.893       0.747     20            0.500
+5       59      1498   -33.048     0.807       0.593     59            0.746
+6       60       912   -33.048     0.857       0.612     60            0.583
+7       37      1241   -33.050     0.836       0.571     37            0.676
+8        9       394   -33.120     0.747       0.553      9            0.778
+    composition (V3 shuffle on raw counts (weights: raw counts); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       47         28            5              0        42             5            0          1
+    3       40         20           12              0        28            12            0          2
+    4       20         10            2              0        18             2            0          2
+    5       59         44           15              0        44            15            0          2
+    6       60         35           10              0        51             9            0          3
+    7       37         25            9              0        28             9            0          0
+    8        9          7            3              0         6             3            0          1
+
+== agreement between partitions (ARI on schools present in both) ==
+            raw_leiden     bh  ttest1  both1  ttest   both     v1     v3
+raw_leiden       1.000  0.780   0.547  0.547  0.574  0.574  0.768  0.861
+bh               0.780  1.000   0.643  0.643  0.724  0.724  0.984  0.898
+ttest1           0.547  0.643   1.000  1.000  1.000  1.000  0.643  0.580
+both1            0.547  0.643   1.000  1.000  1.000  1.000  0.643  0.580
+ttest            0.574  0.724   1.000  1.000  1.000  1.000  0.724  0.611
+both             0.574  0.724   1.000  1.000  1.000  1.000  0.724  0.611
+v1               0.768  0.984   0.643  0.643  0.724  0.724  1.000  0.886
+v3               0.861  0.898   0.580  0.580  0.611  0.611  0.886  1.000
+  communities per partition: raw_leiden 8, bh 9, ttest1 16, both1 16, ttest 13, both 13, v1 9, v3 8
+
+[b2_6] 2°–6° básico: 281 schools, 3,634 edges; raw Leiden (stage 10): 6 communities
+  primary (BH, q = 0.05, m = 3,634 tests): 1539 edges = 78.3% of V1's 1966; largest kept p 0.0210; 734 edges at the p floor 1/1001
+
+  ---- PRIMARY: shuffle test, BH-FDR q = 0.05: 1539 edges ----
+  backbone: 1,539 edges on 280 of 281 schools (1 dropped); 1 component(s), sizes [280]; φ kept 0.013-0.707
+  louvain: best Q 0.7731; communities per seed {11: 12, 12: 88}; stability ARI 0.952; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7736; communities per seed {10: 1, 11: 27, 12: 72}; stability ARI 0.938; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.979
+  Leiden vs connected components: ARI 0.000 (12 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 280 kept schools: ARI 0.469
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   4   5  6
+bb                   
+1    9   0   0   0  0
+2    0  28   0   0  0
+3    0  14   0   0  0
+4    0  24   0   0  0
+5    0  20   7   0  0
+6    0   0  26   0  0
+7    0   0   5   0  0
+8    0   0   0  35  0
+9    0   0   0  58  0
+10   0   0  42   0  1
+11   0   0   0   0  9
+12   0   0   0   2  0
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       639   -32.930     0.760       0.449      9            0.667
+2        28      1133   -33.001     0.824       0.538     28            0.714
+3        14       212   -33.025     0.880       0.618     14            0.500
+4        24       406   -33.026     0.847       0.660     24            0.333
+5        27      1295   -33.035     0.759       0.382     27            0.593
+6        26       596   -33.041     0.883       0.636     26            0.423
+7         5        33   -33.045     0.910       0.848      5            0.800
+8        35      1444   -33.048     0.833       0.537     35            0.686
+9        58      1662   -33.048     0.810       0.520     58            0.759
+10       43      1607   -33.050     0.857       0.620     43            0.605
+11        9       945   -33.120     0.747       0.556      9            0.778
+12        2         4   -33.128     0.844       0.250      2            0.000
+    composition (PRIMARY: shuffle test, BH-FDR q = 0.05; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2        28         20            5              0        23             5            0          1
+    3        14          7            0              0        14             0            0          1
+    4        24          8            1              0        23             1            0          1
+    5        27         16           12              0        15            12            0          0
+    6        26         11            3              0        23             3            0          3
+    7         5          4            0              0         5             0            0          0
+    8        35         24            9              0        26             9            0          0
+    9        58         44           15              0        43            15            0          3
+    10       43         26            8              0        36             7            0          2
+    11        9          7            3              0         6             3            0          1
+    12        2          0            0              0         2             0            0          0
+
+  ---- Candia et al. 2019 t-test, one-tailed (replication): 66 edges ----
+  backbone: 66 edges on 61 of 281 schools (220 dropped); 14 component(s), sizes [17, 6, 5, 5, 5, 5, 4, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.061-0.268
+  louvain: best Q 0.8674; communities per seed {15: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8674; communities per seed {15: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.765 (15 communities, 14 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 61 kept schools: ARI 0.438
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6
+bb                
+1    5  0  0  0  0
+2    0  5  0  0  0
+3    0  2  0  0  0
+4    0  2  0  0  0
+5    0  5  0  0  0
+6    0  0  5  0  0
+7    0  2  0  0  0
+8    0  0  0  4  0
+9    0  0  0  2  0
+10   0  0  8  0  0
+11   0  0  0  6  0
+12   0  2  0  0  0
+13   0  0  0  2  0
+14   0  0  0  2  0
+15   0  0  0  0  9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         5       554   -32.929     0.743       0.430      5            1.000
+2         5       669   -33.002     0.738       0.519      5            1.000
+3         2       113   -33.023     0.874       0.664      2            1.000
+4         2        78   -33.027     0.889       0.654      2            1.000
+5         5       743   -33.027     0.608       0.336      5            1.000
+6         5       368   -33.030     0.787       0.601      5            1.000
+7         2       188   -33.035     0.610       0.362      2            1.000
+8         4       573   -33.042     0.601       0.445      4            1.000
+9         2       240   -33.046     0.672       0.525      2            1.000
+10        8       973   -33.048     0.797       0.559      8            1.000
+11        6       543   -33.049     0.704       0.481      6            1.000
+12        2        46   -33.054     0.955       0.870      2            1.000
+13        2        94   -33.056     0.842       0.543      2            1.000
+14        2       142   -33.065     0.763       0.479      2            1.000
+15        9       945   -33.120     0.747       0.556      9            0.778
+    composition (Candia et al. 2019 t-test, one-tailed (replication); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         5          5            3              0         2             3            0          1
+    2         5          5            4              0         1             4            0          0
+    3         2          2            0              0         2             0            0          1
+    4         2          2            0              0         2             0            0          0
+    5         5          5            5              0         0             5            0          0
+    6         5          5            1              0         4             1            0          0
+    7         2          2            2              0         0             2            0          0
+    8         4          4            4              0         0             4            0          0
+    9         2          2            2              0         0             2            0          0
+    10        8          8            5              0         3             5            0          0
+    11        6          6            4              0         2             4            0          0
+    12        2          2            0              0         2             0            0          0
+    13        2          2            0              0         2             0            0          0
+    14        2          2            0              0         2             0            0          0
+    15        9          7            3              0         6             3            0          1
+
+  ---- BOTH (t-test one-tailed and shuffle): 66 edges ----
+  backbone: 66 edges on 61 of 281 schools (220 dropped); 14 component(s), sizes [17, 6, 5, 5, 5, 5, 4, 2, 2, 2, 2, 2, 2, 2]; φ kept 0.061-0.268
+  louvain: best Q 0.8674; communities per seed {15: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8674; communities per seed {15: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.765 (15 communities, 14 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 61 kept schools: ARI 0.438
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6
+bb                
+1    5  0  0  0  0
+2    0  5  0  0  0
+3    0  2  0  0  0
+4    0  2  0  0  0
+5    0  5  0  0  0
+6    0  0  5  0  0
+7    0  2  0  0  0
+8    0  0  0  4  0
+9    0  0  0  2  0
+10   0  0  8  0  0
+11   0  0  0  6  0
+12   0  2  0  0  0
+13   0  0  0  2  0
+14   0  0  0  2  0
+15   0  0  0  0  9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         5       554   -32.929     0.743       0.430      5            1.000
+2         5       669   -33.002     0.738       0.519      5            1.000
+3         2       113   -33.023     0.874       0.664      2            1.000
+4         2        78   -33.027     0.889       0.654      2            1.000
+5         5       743   -33.027     0.608       0.336      5            1.000
+6         5       368   -33.030     0.787       0.601      5            1.000
+7         2       188   -33.035     0.610       0.362      2            1.000
+8         4       573   -33.042     0.601       0.445      4            1.000
+9         2       240   -33.046     0.672       0.525      2            1.000
+10        8       973   -33.048     0.797       0.559      8            1.000
+11        6       543   -33.049     0.704       0.481      6            1.000
+12        2        46   -33.054     0.955       0.870      2            1.000
+13        2        94   -33.056     0.842       0.543      2            1.000
+14        2       142   -33.065     0.763       0.479      2            1.000
+15        9       945   -33.120     0.747       0.556      9            0.778
+    composition (BOTH (t-test one-tailed and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         5          5            3              0         2             3            0          1
+    2         5          5            4              0         1             4            0          0
+    3         2          2            0              0         2             0            0          1
+    4         2          2            0              0         2             0            0          0
+    5         5          5            5              0         0             5            0          0
+    6         5          5            1              0         4             1            0          0
+    7         2          2            2              0         0             2            0          0
+    8         4          4            4              0         0             4            0          0
+    9         2          2            2              0         0             2            0          0
+    10        8          8            5              0         3             5            0          0
+    11        6          6            4              0         2             4            0          0
+    12        2          2            0              0         2             0            0          0
+    13        2          2            0              0         2             0            0          0
+    14        2          2            0              0         2             0            0          0
+    15        9          7            3              0         6             3            0          1
+
+  ---- t-test backbone: 43 edges ----
+  backbone: 43 edges on 45 of 281 schools (236 dropped); 12 component(s), sizes [7, 6, 5, 5, 5, 4, 3, 2, 2, 2, 2, 2]; φ kept 0.079-0.259
+  louvain: best Q 0.8472; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8472; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (12 communities, 12 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 45 kept schools: ARI 0.477
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6
+bb                
+1    5  0  0  0  0
+2    0  5  0  0  0
+3    0  2  0  0  0
+4    0  2  0  0  0
+5    0  5  0  0  0
+6    0  0  4  0  0
+7    0  2  0  0  0
+8    0  0  0  3  0
+9    0  0  0  2  0
+10   0  0  6  0  0
+11   0  0  0  2  0
+12   0  0  0  0  7
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         5       554   -32.929     0.743       0.430      5              1.0
+2         5       669   -33.002     0.738       0.519      5              1.0
+3         2       113   -33.023     0.874       0.664      2              1.0
+4         2        78   -33.027     0.889       0.654      2              1.0
+5         5       743   -33.027     0.608       0.336      5              1.0
+6         4       304   -33.029     0.761       0.586      4              1.0
+7         2       188   -33.035     0.610       0.362      2              1.0
+8         3       470   -33.042     0.587       0.404      3              1.0
+9         2       240   -33.046     0.524       0.462      2              1.0
+10        6       821   -33.047     0.770       0.535      6              1.0
+11        2        94   -33.056     0.842       0.543      2              1.0
+12        7       867   -33.117     0.734       0.554      7              1.0
+    composition (t-test backbone; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         5          5            3              0         2             3            0          1
+    2         5          5            4              0         1             4            0          0
+    3         2          2            0              0         2             0            0          1
+    4         2          2            0              0         2             0            0          0
+    5         5          5            5              0         0             5            0          0
+    6         4          4            1              0         3             1            0          0
+    7         2          2            2              0         0             2            0          0
+    8         3          3            3              0         0             3            0          0
+    9         2          2            2              0         0             2            0          0
+    10        6          6            5              0         1             5            0          0
+    11        2          2            0              0         2             0            0          0
+    12        7          7            3              0         4             3            0          0
+
+  ---- BOTH (t-test and shuffle): 43 edges ----
+  backbone: 43 edges on 45 of 281 schools (236 dropped); 12 component(s), sizes [7, 6, 5, 5, 5, 4, 3, 2, 2, 2, 2, 2]; φ kept 0.079-0.259
+  louvain: best Q 0.8472; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8472; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (12 communities, 12 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 45 kept schools: ARI 0.477
+  crosstab (rows = backbone, cols = raw):
+raw  1  2  4  5  6
+bb                
+1    5  0  0  0  0
+2    0  5  0  0  0
+3    0  2  0  0  0
+4    0  2  0  0  0
+5    0  5  0  0  0
+6    0  0  4  0  0
+7    0  2  0  0  0
+8    0  0  0  3  0
+9    0  0  0  2  0
+10   0  0  6  0  0
+11   0  0  0  2  0
+12   0  0  0  0  7
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         5       554   -32.929     0.743       0.430      5              1.0
+2         5       669   -33.002     0.738       0.519      5              1.0
+3         2       113   -33.023     0.874       0.664      2              1.0
+4         2        78   -33.027     0.889       0.654      2              1.0
+5         5       743   -33.027     0.608       0.336      5              1.0
+6         4       304   -33.029     0.761       0.586      4              1.0
+7         2       188   -33.035     0.610       0.362      2              1.0
+8         3       470   -33.042     0.587       0.404      3              1.0
+9         2       240   -33.046     0.524       0.462      2              1.0
+10        6       821   -33.047     0.770       0.535      6              1.0
+11        2        94   -33.056     0.842       0.543      2              1.0
+12        7       867   -33.117     0.734       0.554      7              1.0
+    composition (BOTH (t-test and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         5          5            3              0         2             3            0          1
+    2         5          5            4              0         1             4            0          0
+    3         2          2            0              0         2             0            0          1
+    4         2          2            0              0         2             0            0          0
+    5         5          5            5              0         0             5            0          0
+    6         4          4            1              0         3             1            0          0
+    7         2          2            2              0         0             2            0          0
+    8         3          3            3              0         0             3            0          0
+    9         2          2            2              0         0             2            0          0
+    10        6          6            5              0         1             5            0          0
+    11        2          2            0              0         2             0            0          0
+    12        7          7            3              0         4             3            0          0
+
+  ---- V1 shuffle only (φ > 0, p <= 0.05): 1966 edges ----
+  backbone: 1,966 edges on 280 of 281 schools (1 dropped); 1 component(s), sizes [280]; φ kept 0.009-0.707
+  louvain: best Q 0.7535; communities per seed {10: 19, 11: 81}; stability ARI 0.988; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7535; communities per seed {10: 26, 11: 74}; stability ARI 0.967; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.000 (11 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 280 kept schools: ARI 0.601
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   4   5   6
+bb                    
+1    9   0   0   0   0
+2    0  28   0   0   0
+3    0  14   0   0   0
+4    0  24   0   0   0
+5    0  20   2   0   0
+6    0   0   5   0   0
+7    0   0  73   0   0
+8    0   0   0  36   0
+9    0   0   0  57   0
+10   0   0   0   0  10
+11   0   0   0   2   0
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       639   -32.930     0.760       0.449      9            0.667
+2        28      1133   -33.001     0.824       0.538     28            0.714
+3        14       212   -33.025     0.880       0.618     14            0.500
+4        24       406   -33.026     0.847       0.660     24            0.333
+5        22      1154   -33.034     0.735       0.367     22            0.591
+6         5        33   -33.045     0.910       0.848      5            0.800
+7        73      2342   -33.046     0.866       0.617     73            0.534
+8        36      1577   -33.048     0.828       0.534     36            0.694
+9        57      1529   -33.048     0.812       0.522     57            0.754
+10       10       947   -33.114     0.759       0.556     10            0.800
+11        2         4   -33.128     0.844       0.250      2            0.000
+    composition (V1 shuffle only (φ > 0, p <= 0.05); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2        28         20            5              0        23             5            0          1
+    3        14          7            0              0        14             0            0          1
+    4        24          8            1              0        23             1            0          1
+    5        22         13           11              0        11            11            0          0
+    6         5          4            0              0         5             0            0          0
+    7        73         39           11              0        62            11            0          5
+    8        36         25           10              0        26            10            0          0
+    9        57         43           14              0        43            14            0          3
+    10       10          8            4              0         7             3            0          1
+    11        2          0            0              0         2             0            0          0
+
+  ---- V3 shuffle on raw counts (weights: raw counts): 1483 edges ----
+  backbone: 1,483 edges on 280 of 281 schools (1 dropped); 1 component(s), sizes [280]; count (weight) kept 1-128
+  louvain: best Q 0.7350; communities per seed {8: 100}; stability ARI 0.945; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7350; communities per seed {8: 100}; stability ARI 0.953; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI -0.000 (8 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 280 kept schools: ARI 0.601
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   4   5  6
+bb                   
+1    9   0   0   0  0
+2    0  48   0   0  0
+3    0  38   2   0  0
+4    0   0  23   0  0
+5    0   0   0  57  0
+6    0   0  55   0  1
+7    0   0   0  38  0
+8    0   0   0   0  9
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       639   -32.930     0.760       0.449      9            0.667
+2       48      1405   -33.007     0.832       0.547     48            0.562
+3       40      1502   -33.035     0.788       0.439     40            0.525
+4       23       568   -33.039     0.900       0.632     23            0.391
+5       57      1529   -33.048     0.812       0.522     57            0.754
+6       56      1807   -33.049     0.864       0.620     56            0.625
+7       38      1581   -33.052     0.829       0.533     38            0.658
+8        9       945   -33.120     0.747       0.556      9            0.778
+    composition (V3 shuffle on raw counts (weights: raw counts); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       48         27            5              0        43             5            0          2
+    3       40         21           13              0        27            13            0          1
+    4       23          9            2              0        21             2            0          2
+    5       57         43           14              0        43            14            0          3
+    6       56         35            9              0        48             8            0          3
+    7       38         25           10              0        28            10            0          0
+    8        9          7            3              0         6             3            0          1
+
+== agreement between partitions (ARI on schools present in both) ==
+            raw_leiden     bh  ttest1  both1  ttest   both     v1     v3
+raw_leiden       1.000  0.469   0.438  0.438  0.477  0.477  0.601  0.601
+bh               0.469  1.000   0.778  0.778  0.827  0.827  0.816  0.769
+ttest1           0.438  0.778   1.000  1.000  1.000  1.000  0.721  0.726
+both1            0.438  0.778   1.000  1.000  1.000  1.000  0.721  0.726
+ttest            0.477  0.827   1.000  1.000  1.000  1.000  0.779  0.779
+both             0.477  0.827   1.000  1.000  1.000  1.000  0.779  0.779
+v1               0.601  0.816   0.721  0.721  0.779  0.779  1.000  0.722
+v3               0.601  0.769   0.726  0.726  0.779  0.779  0.722  1.000
+  communities per partition: raw_leiden 6, bh 12, ttest1 15, both1 15, ttest 12, both 12, v1 11, v3 8
+
+[b7_8] 7°–8° básico: 258 schools, 2,534 edges; raw Leiden (stage 10): 11 communities
+  primary (BH, q = 0.05, m = 2,534 tests): 1085 edges = 80.8% of V1's 1343; largest kept p 0.0210; 453 edges at the p floor 1/1001
+
+  ---- PRIMARY: shuffle test, BH-FDR q = 0.05: 1085 edges ----
+  backbone: 1,085 edges on 253 of 258 schools (5 dropped); 2 component(s), sizes [251, 2]; φ kept 0.017-1.000
+  louvain: best Q 0.7903; communities per seed {12: 1, 13: 12, 14: 57, 15: 30}; stability ARI 0.916; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7907; communities per seed {12: 2, 13: 9, 14: 40, 15: 48, 16: 1}; stability ARI 0.964; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.965
+  Leiden vs connected components: ARI 0.004 (15 communities, 2 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 253 kept schools: ARI 0.478
+  crosstab (rows = backbone, cols = raw):
+raw  1   3   6   8   9   10
+bb                         
+1     9   0   0   0   0   0
+2     0   2   0   0   0   0
+3     0   0  34   0   0   0
+4     0   0  30   0   0   1
+5     0   0   0   6   0   0
+6     0   0   3   0   0   0
+7     0   0   0   0   0  17
+8     0   0   0   0   2   0
+9     0   0   0   0   0   3
+10    0   0   0   0   0  10
+11    0   0   0   0   0  38
+12    0   0   0   0  36   0
+13    0   0   2   0  48   0
+14    0   0   0   0   3   0
+15    0   0   0   0   0   9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       328   -32.930     0.760       0.473      9            0.667
+2         2         3   -32.996     0.772       0.000      2            0.500
+3        34       869   -33.009     0.816       0.529     34            0.735
+4        31       751   -33.032     0.769       0.501     31            0.452
+5         6        22   -33.038     0.916       0.909      6            0.667
+6         3        21   -33.038     0.890       0.714      3            0.333
+7        17       323   -33.039     0.889       0.672     17            0.588
+8         2         3   -33.039     0.802       1.000      2            1.000
+9         3         7   -33.044     0.900       0.714      3            0.333
+10       10        19   -33.046     0.850       0.474     10            0.400
+11       38       957   -33.047     0.857       0.596     38            0.658
+12       36       934   -33.048     0.831       0.618     36            0.667
+13       50       879   -33.048     0.812       0.563     50            0.760
+14        3         7   -33.091     0.750       0.286      3            0.333
+15        9       279   -33.120     0.747       0.502      9            0.778
+    composition (PRIMARY: shuffle test, BH-FDR q = 0.05; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2         2          1            0              0         2             0            0          0
+    3        34         25            7              0        27             7            0          2
+    4        31         14            9              0        22             9            0          3
+    5         6          4            0              0         6             0            0          0
+    6         3          1            1              0         2             1            0          0
+    7        17         10            2              0        15             2            0          1
+    8         2          2            0              0         2             0            0          0
+    9         3          1            0              0         3             0            0          0
+    10       10          4            0              0        10             0            0          0
+    11       38         25            8              0        30             8            0          3
+    12       36         24           10              0        26            10            0          0
+    13       50         38           13              0        37            13            0          4
+    14        3          1            0              0         3             0            0          0
+    15        9          7            3              0         6             3            0          1
+
+  ---- Candia et al. 2019 t-test, one-tailed (replication): 29 edges ----
+  backbone: 29 edges on 31 of 258 schools (227 dropped); 7 component(s), sizes [8, 7, 6, 3, 3, 2, 2]; φ kept 0.082-0.285
+  louvain: best Q 0.7389; communities per seed {7: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7389; communities per seed {7: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (7 communities, 7 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 31 kept schools: ARI 0.732
+  crosstab (rows = backbone, cols = raw):
+raw  1   6   9   10
+bb                 
+1     6   0   0   0
+2     0   8   0   0
+3     0   3   0   0
+4     0   0   3   0
+5     0   0   2   0
+6     0   0   2   0
+7     0   0   0   7
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        6       319   -32.930     0.751       0.483      6              1.0
+2        8       554   -33.002     0.784       0.534      8              1.0
+3        3       257   -33.027     0.556       0.370      3              1.0
+4        3       291   -33.042     0.560       0.502      3              1.0
+5        2       119   -33.046     0.524       0.462      2              1.0
+6        2       136   -33.053     0.784       0.603      2              1.0
+7        7       608   -33.079     0.741       0.544      7              1.0
+    composition (Candia et al. 2019 t-test, one-tailed (replication); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        6          6            3              0         3             3            0          1
+    2        8          8            4              0         4             4            0          1
+    3        3          3            3              0         0             3            0          0
+    4        3          3            3              0         0             3            0          0
+    5        2          2            2              0         0             2            0          0
+    6        2          2            0              0         2             0            0          0
+    7        7          7            4              0         3             4            0          0
+
+  ---- BOTH (t-test one-tailed and shuffle): 29 edges ----
+  backbone: 29 edges on 31 of 258 schools (227 dropped); 7 component(s), sizes [8, 7, 6, 3, 3, 2, 2]; φ kept 0.082-0.285
+  louvain: best Q 0.7389; communities per seed {7: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7389; communities per seed {7: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (7 communities, 7 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 31 kept schools: ARI 0.732
+  crosstab (rows = backbone, cols = raw):
+raw  1   6   9   10
+bb                 
+1     6   0   0   0
+2     0   8   0   0
+3     0   3   0   0
+4     0   0   3   0
+5     0   0   2   0
+6     0   0   2   0
+7     0   0   0   7
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        6       319   -32.930     0.751       0.483      6              1.0
+2        8       554   -33.002     0.784       0.534      8              1.0
+3        3       257   -33.027     0.556       0.370      3              1.0
+4        3       291   -33.042     0.560       0.502      3              1.0
+5        2       119   -33.046     0.524       0.462      2              1.0
+6        2       136   -33.053     0.784       0.603      2              1.0
+7        7       608   -33.079     0.741       0.544      7              1.0
+    composition (BOTH (t-test one-tailed and shuffle); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        6          6            3              0         3             3            0          1
+    2        8          8            4              0         4             4            0          1
+    3        3          3            3              0         0             3            0          0
+    4        3          3            3              0         0             3            0          0
+    5        2          2            2              0         0             2            0          0
+    6        2          2            0              0         2             0            0          0
+    7        7          7            4              0         3             4            0          0
+
+  ---- t-test backbone: 22 edges ----
+  backbone: 22 edges on 26 of 258 schools (232 dropped); 6 component(s), sizes [8, 6, 6, 2, 2, 2]; φ kept 0.095-0.285
+  louvain: best Q 0.7271; communities per seed {6: 14, 7: 86}; stability ARI 0.959; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7271; communities per seed {6: 1, 7: 99}; stability ARI 0.997; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.833 (7 communities, 6 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 26 kept schools: ARI 0.664
+  crosstab (rows = backbone, cols = raw):
+raw  1   6   9   10
+bb                 
+1     6   0   0   0
+2     0   5   0   0
+3     0   3   0   0
+4     0   2   0   0
+5     0   0   2   0
+6     0   0   2   0
+7     0   0   0   6
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        6       319   -32.930     0.751       0.483      6              1.0
+2        5       396   -33.002     0.738       0.487      5              1.0
+3        3       158   -33.002     0.860       0.652      3              1.0
+4        2       166   -33.031     0.591       0.398      2              1.0
+5        2       183   -33.040     0.512       0.454      2              1.0
+6        2       136   -33.053     0.784       0.603      2              1.0
+7        6       545   -33.084     0.714       0.536      6              1.0
+    composition (t-test backbone; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        6          6            3              0         3             3            0          1
+    2        5          5            4              0         1             4            0          0
+    3        3          3            0              0         3             0            0          1
+    4        2          2            2              0         0             2            0          0
+    5        2          2            2              0         0             2            0          0
+    6        2          2            0              0         2             0            0          0
+    7        6          6            4              0         2             4            0          0
+
+  ---- BOTH (t-test and shuffle): 22 edges ----
+  backbone: 22 edges on 26 of 258 schools (232 dropped); 6 component(s), sizes [8, 6, 6, 2, 2, 2]; φ kept 0.095-0.285
+  louvain: best Q 0.7271; communities per seed {6: 14, 7: 86}; stability ARI 0.959; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7271; communities per seed {6: 1, 7: 99}; stability ARI 0.997; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.833 (7 communities, 6 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 26 kept schools: ARI 0.664
+  crosstab (rows = backbone, cols = raw):
+raw  1   6   9   10
+bb                 
+1     6   0   0   0
+2     0   5   0   0
+3     0   3   0   0
+4     0   2   0   0
+5     0   0   2   0
+6     0   0   2   0
+7     0   0   0   6
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        6       319   -32.930     0.751       0.483      6              1.0
+2        5       396   -33.002     0.738       0.487      5              1.0
+3        3       158   -33.002     0.860       0.652      3              1.0
+4        2       166   -33.031     0.591       0.398      2              1.0
+5        2       183   -33.040     0.512       0.454      2              1.0
+6        2       136   -33.053     0.784       0.603      2              1.0
+7        6       545   -33.084     0.714       0.536      6              1.0
+    composition (BOTH (t-test and shuffle); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        6          6            3              0         3             3            0          1
+    2        5          5            4              0         1             4            0          0
+    3        3          3            0              0         3             0            0          1
+    4        2          2            2              0         0             2            0          0
+    5        2          2            2              0         0             2            0          0
+    6        2          2            0              0         2             0            0          0
+    7        6          6            4              0         2             4            0          0
+
+  ---- V1 shuffle only (φ > 0, p <= 0.05): 1343 edges ----
+  backbone: 1,343 edges on 253 of 258 schools (5 dropped); 2 component(s), sizes [251, 2]; φ kept 0.013-1.000
+  louvain: best Q 0.7662; communities per seed {11: 3, 12: 41, 13: 55, 14: 1}; stability ARI 0.865; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7663; communities per seed {11: 5, 12: 36, 13: 57, 14: 2}; stability ARI 0.921; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.991
+  Leiden vs connected components: ARI 0.005 (13 communities, 2 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 253 kept schools: ARI 0.501
+  crosstab (rows = backbone, cols = raw):
+raw  1   3   6   8   9   10
+bb                         
+1     9   0   0   0   0   0
+2     0   2   0   0   0   0
+3     0   0  33   0   0   0
+4     0   0  31   0   0   1
+5     0   0   0   6   0   0
+6     0   0   3   0   0   0
+7     0   0   0   0   0  17
+8     0   0   0   0   2   0
+9     0   0   0   0   0  10
+10    0   0   0   0   0  41
+11    0   0   2   0  47   0
+12    0   0   0   0  40   0
+13    0   0   0   0   0   9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       328   -32.930     0.760       0.473      9            0.667
+2         2         3   -32.996     0.772       0.000      2            0.500
+3        33       866   -33.008     0.819       0.531     33            0.727
+4        32       754   -33.032     0.768       0.499     32            0.469
+5         6        22   -33.038     0.916       0.909      6            0.667
+6         3        21   -33.038     0.890       0.714      3            0.333
+7        17       323   -33.039     0.889       0.672     17            0.588
+8         2         3   -33.039     0.802       1.000      2            1.000
+9        10        19   -33.046     0.850       0.474     10            0.400
+10       41       964   -33.047     0.860       0.596     41            0.634
+11       49       860   -33.048     0.816       0.565     49            0.755
+12       40       960   -33.051     0.820       0.612     40            0.650
+13        9       279   -33.120     0.747       0.502      9            0.778
+    composition (V1 shuffle only (φ > 0, p <= 0.05); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2         2          1            0              0         2             0            0          0
+    3        33         24            6              0        27             6            0          2
+    4        32         15           10              0        22            10            0          3
+    5         6          4            0              0         6             0            0          0
+    6         3          1            1              0         2             1            0          0
+    7        17         10            2              0        15             2            0          1
+    8         2          2            0              0         2             0            0          0
+    9        10          4            0              0        10             0            0          0
+    10       41         26            8              0        33             8            0          3
+    11       49         37           12              0        37            12            0          4
+    12       40         26           11              0        29            11            0          0
+    13        9          7            3              0         6             3            0          1
+
+  ---- V3 shuffle on raw counts (weights: raw counts): 1106 edges ----
+  backbone: 1,106 edges on 253 of 258 schools (5 dropped); 2 component(s), sizes [251, 2]; count (weight) kept 1-68
+  louvain: best Q 0.7082; communities per seed {8: 8, 9: 92}; stability ARI 0.878; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7082; communities per seed {9: 100}; stability ARI 0.929; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 0.989
+  Leiden vs connected components: ARI 0.007 (9 communities, 2 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 253 kept schools: ARI 0.676
+  crosstab (rows = backbone, cols = raw):
+raw  1   3   6   8   9   10
+bb                         
+1     9   0   0   0   0   0
+2     0   2   0   0   0   0
+3     0   0  36   0   0   0
+4     0   0  33   0   0   0
+5     0   0   0   6   0   0
+6     0   0   0   0   0  69
+7     0   0   0   0  49   0
+8     0   0   0   0  40   0
+9     0   0   0   0   0   9
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       328   -32.930     0.760       0.473      9            0.667
+2        2         3   -32.996     0.772       0.000      2            0.500
+3       36       890   -33.009     0.818       0.534     36            0.667
+4       33       748   -33.033     0.778       0.501     33            0.485
+5        6        22   -33.038     0.916       0.909      6            0.667
+6       69      1311   -33.045     0.866       0.613     69            0.580
+7       49       861   -33.049     0.814       0.566     49            0.796
+8       40       960   -33.051     0.820       0.612     40            0.650
+9        9       279   -33.120     0.747       0.502      9            0.778
+    composition (V3 shuffle on raw counts (weights: raw counts); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2        2          1            0              0         2             0            0          0
+    3       36         24            6              0        30             6            0          3
+    4       33         16           11              0        22            11            0          1
+    5        6          4            0              0         6             0            0          0
+    6       69         40           10              0        59            10            0          5
+    7       49         39           12              0        37            12            0          4
+    8       40         26           11              0        29            11            0          0
+    9        9          7            3              0         6             3            0          1
+
+== agreement between partitions (ARI on schools present in both) ==
+            raw_leiden     bh  ttest1  both1  ttest   both     v1     v3
+raw_leiden       1.000  0.478   0.732  0.732  0.664  0.664  0.501  0.676
+bh               0.478  1.000   0.862  0.862  0.712  0.712  0.946  0.733
+ttest1           0.732  0.862   1.000  1.000  0.833  0.833  0.862  0.862
+both1            0.732  0.862   1.000  1.000  0.833  0.833  0.862  0.862
+ttest            0.664  0.712   0.833  0.833  1.000  1.000  0.712  0.712
+both             0.664  0.712   0.833  0.833  1.000  1.000  0.712  0.712
+v1               0.501  0.946   0.862  0.862  0.712  0.712  1.000  0.782
+v3               0.676  0.733   0.862  0.862  0.712  0.712  0.782  1.000
+  communities per partition: raw_leiden 11, bh 15, ttest1 7, both1 7, ttest 7, both 7, v1 13, v3 9
+
+[medio1] 1° medio: 155 schools, 4,192 edges; raw Leiden (stage 10): 4 communities
+  primary (BH, q = 0.05, m = 4,192 tests): 1461 edges = 86.2% of V1's 1695; largest kept p 0.0170; 1036 edges at the p floor 1/1001
+
+  ---- PRIMARY: shuffle test, BH-FDR q = 0.05: 1461 edges ----
+  backbone: 1,461 edges on 155 of 155 schools (0 dropped); 1 component(s), sizes [155]; φ kept 0.008-0.224
+  louvain: best Q 0.7218; communities per seed {5: 100}; stability ARI 0.998; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7218; communities per seed {5: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI -0.000 (5 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 155 kept schools: ARI 0.795
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4
+bb                
+1    7   0   0   0
+2    0  40   0   0
+3    0   0  24   0
+4    0   0   0  43
+5    0   0  41   0
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        7       675   -32.930     0.761       0.597      7            0.857
+2       40      7041   -33.018     0.785       0.630     40            0.800
+3       24      2184   -33.046     0.803       0.700     24            0.792
+4       43      7206   -33.048     0.842       0.725     43            0.674
+5       41      2485   -33.048     0.807       0.635     41            0.756
+    composition (PRIMARY: shuffle test, BH-FDR q = 0.05; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        7          6            3              0         4             3            0          2
+    2       40         32           18              0        22            18            0          8
+    3       24         19            8              0        16             8            0          1
+    4       43         29           11              0        32            11            0         12
+    5       41         31           12              0        29            12            0          7
+
+  ---- Candia et al. 2019 t-test, one-tailed (replication): 142 edges ----
+  backbone: 142 edges on 98 of 155 schools (57 dropped); 9 component(s), sizes [28, 24, 15, 8, 7, 6, 4, 4, 2]; φ kept 0.037-0.224
+  louvain: best Q 0.8526; communities per seed {11: 47, 12: 53}; stability ARI 0.974; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8526; communities per seed {11: 15, 12: 85}; stability ARI 0.988; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.673 (12 communities, 9 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 98 kept schools: ARI 0.425
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4
+bb                
+1    7   0   0   0
+2    0  14   0   0
+3    0   4   0   0
+4    0   3   0   0
+5    0  11   0   0
+6    0   0   0   4
+7    0   0   0  13
+8    0   0   6   0
+9    0   0  15   0
+10   0   0   8   0
+11   0   0   0  11
+12   0   0   2   0
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       675   -32.930     0.761       0.597      7            0.857
+2        14      2429   -33.005     0.827       0.682     14            0.786
+3         4       741   -33.023     0.796       0.669      4            0.000
+4         3       447   -33.025     0.876       0.727      3            1.000
+5        11      2907   -33.029     0.702       0.563     11            1.000
+6         4       434   -33.029     0.761       0.638      4            1.000
+7        13      4051   -33.041     0.889       0.803     13            0.154
+8         6       636   -33.044     0.928       0.770      6            0.167
+9        15      1919   -33.046     0.743       0.674     15            0.867
+10        8       797   -33.050     0.776       0.595      8            1.000
+11       11      2049   -33.067     0.753       0.600     11            0.909
+12        2        95   -33.069     0.750       0.526      2            1.000
+    composition (Candia et al. 2019 t-test, one-tailed (replication); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          6            3              0         4             3            0          2
+    2        14         11            4              0        10             4            0          4
+    3         4          0            0              0         4             0            0          2
+    4         3          3            0              0         3             0            0          1
+    5        11         11           10              0         1            10            0          0
+    6         4          4            1              0         3             1            0          0
+    7        13          2            1              0        12             1            0         11
+    8         6          1            0              0         6             0            0          6
+    9        15         13            9              0         6             9            0          1
+    10        8          8            3              0         5             3            0          0
+    11       11         10            7              0         4             7            0          1
+    12        2          2            0              0         2             0            0          0
+
+  ---- BOTH (t-test one-tailed and shuffle): 142 edges ----
+  backbone: 142 edges on 98 of 155 schools (57 dropped); 9 component(s), sizes [28, 24, 15, 8, 7, 6, 4, 4, 2]; φ kept 0.037-0.224
+  louvain: best Q 0.8526; communities per seed {11: 47, 12: 53}; stability ARI 0.974; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8526; communities per seed {11: 15, 12: 85}; stability ARI 0.988; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.673 (12 communities, 9 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 98 kept schools: ARI 0.425
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4
+bb                
+1    7   0   0   0
+2    0  14   0   0
+3    0   4   0   0
+4    0   3   0   0
+5    0  11   0   0
+6    0   0   0   4
+7    0   0   0  13
+8    0   0   6   0
+9    0   0  15   0
+10   0   0   8   0
+11   0   0   0  11
+12   0   0   2   0
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       675   -32.930     0.761       0.597      7            0.857
+2        14      2429   -33.005     0.827       0.682     14            0.786
+3         4       741   -33.023     0.796       0.669      4            0.000
+4         3       447   -33.025     0.876       0.727      3            1.000
+5        11      2907   -33.029     0.702       0.563     11            1.000
+6         4       434   -33.029     0.761       0.638      4            1.000
+7        13      4051   -33.041     0.889       0.803     13            0.154
+8         6       636   -33.044     0.928       0.770      6            0.167
+9        15      1919   -33.046     0.743       0.674     15            0.867
+10        8       797   -33.050     0.776       0.595      8            1.000
+11       11      2049   -33.067     0.753       0.600     11            0.909
+12        2        95   -33.069     0.750       0.526      2            1.000
+    composition (BOTH (t-test one-tailed and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          6            3              0         4             3            0          2
+    2        14         11            4              0        10             4            0          4
+    3         4          0            0              0         4             0            0          2
+    4         3          3            0              0         3             0            0          1
+    5        11         11           10              0         1            10            0          0
+    6         4          4            1              0         3             1            0          0
+    7        13          2            1              0        12             1            0         11
+    8         6          1            0              0         6             0            0          6
+    9        15         13            9              0         6             9            0          1
+    10        8          8            3              0         5             3            0          0
+    11       11         10            7              0         4             7            0          1
+    12        2          2            0              0         2             0            0          0
+
+  ---- t-test backbone: 88 edges ----
+  backbone: 88 edges on 74 of 155 schools (81 dropped); 12 component(s), sizes [13, 12, 10, 9, 7, 6, 4, 3, 3, 3, 2, 2]; φ kept 0.046-0.224
+  louvain: best Q 0.8320; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8320; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (12 communities, 12 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 74 kept schools: ARI 0.436
+  crosstab (rows = backbone, cols = raw):
+raw  1   2  3   4
+bb               
+1    7   0  0   0
+2    0  12  0   0
+3    0   2  0   0
+4    0   3  0   0
+5    0  10  0   0
+6    0   0  0   4
+7    0   0  0  13
+8    0   0  2   0
+9    0   0  6   0
+10   0   0  3   0
+11   0   0  3   0
+12   0   0  0   9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       675   -32.930     0.761       0.597      7            0.857
+2        12      2215   -33.006     0.825       0.676     12            1.000
+3         2       294   -33.011     0.899       0.755      2            0.000
+4         3       556   -33.021     0.758       0.662      3            0.000
+5        10      2840   -33.027     0.722       0.569     10            1.000
+6         4       434   -33.029     0.761       0.638      4            1.000
+7        13      4051   -33.041     0.889       0.803     13            0.154
+8         2       279   -33.042     0.916       0.778      2            0.000
+9         6       935   -33.044     0.660       0.629      6            1.000
+10        3       437   -33.047     0.859       0.739      3            0.667
+11        3       434   -33.054     0.803       0.613      3            1.000
+12        9      1901   -33.064     0.750       0.598      9            1.000
+    composition (t-test backbone; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          6            3              0         4             3            0          2
+    2        12         12            3              0         9             3            0          2
+    3         2          0            0              0         2             0            0          2
+    4         3          0            0              0         3             0            0          1
+    5        10         10            9              0         1             9            0          0
+    6         4          4            1              0         3             1            0          0
+    7        13          2            1              0        12             1            0         11
+    8         2          0            0              0         2             0            0          2
+    9         6          6            6              0         0             6            0          0
+    10        3          2            0              0         3             0            0          0
+    11        3          3            0              0         3             0            0          0
+    12        9          9            6              0         3             6            0          0
+
+  ---- BOTH (t-test and shuffle): 88 edges ----
+  backbone: 88 edges on 74 of 155 schools (81 dropped); 12 component(s), sizes [13, 12, 10, 9, 7, 6, 4, 3, 3, 3, 2, 2]; φ kept 0.046-0.224
+  louvain: best Q 0.8320; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.8320; communities per seed {12: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 1.000 (12 communities, 12 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 74 kept schools: ARI 0.436
+  crosstab (rows = backbone, cols = raw):
+raw  1   2  3   4
+bb               
+1    7   0  0   0
+2    0  12  0   0
+3    0   2  0   0
+4    0   3  0   0
+5    0  10  0   0
+6    0   0  0   4
+7    0   0  0  13
+8    0   0  2   0
+9    0   0  6   0
+10   0   0  3   0
+11   0   0  3   0
+12   0   0  0   9
+  backbone communities north->south (Leiden):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       675   -32.930     0.761       0.597      7            0.857
+2        12      2215   -33.006     0.825       0.676     12            1.000
+3         2       294   -33.011     0.899       0.755      2            0.000
+4         3       556   -33.021     0.758       0.662      3            0.000
+5        10      2840   -33.027     0.722       0.569     10            1.000
+6         4       434   -33.029     0.761       0.638      4            1.000
+7        13      4051   -33.041     0.889       0.803     13            0.154
+8         2       279   -33.042     0.916       0.778      2            0.000
+9         6       935   -33.044     0.660       0.629      6            1.000
+10        3       437   -33.047     0.859       0.739      3            0.667
+11        3       434   -33.054     0.803       0.613      3            1.000
+12        9      1901   -33.064     0.750       0.598      9            1.000
+    composition (BOTH (t-test and shuffle); exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          6            3              0         4             3            0          2
+    2        12         12            3              0         9             3            0          2
+    3         2          0            0              0         2             0            0          2
+    4         3          0            0              0         3             0            0          1
+    5        10         10            9              0         1             9            0          0
+    6         4          4            1              0         3             1            0          0
+    7        13          2            1              0        12             1            0         11
+    8         2          0            0              0         2             0            0          2
+    9         6          6            6              0         0             6            0          0
+    10        3          2            0              0         3             0            0          0
+    11        3          3            0              0         3             0            0          0
+    12        9          9            6              0         3             6            0          0
+
+  ---- V1 shuffle only (φ > 0, p <= 0.05): 1695 edges ----
+  backbone: 1,695 edges on 155 of 155 schools (0 dropped); 1 component(s), sizes [155]; φ kept 0.005-0.224
+  louvain: best Q 0.7135; communities per seed {5: 100}; stability ARI 0.999; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.7135; communities per seed {5: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI -0.000 (5 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 155 kept schools: ARI 0.795
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4
+bb                
+1    7   0   0   0
+2    0  40   0   0
+3    0   0  24   0
+4    0   0   0  43
+5    0   0  41   0
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        7       675   -32.930     0.761       0.597      7            0.857
+2       40      7041   -33.018     0.785       0.630     40            0.800
+3       24      2184   -33.046     0.803       0.700     24            0.792
+4       43      7206   -33.048     0.842       0.725     43            0.674
+5       41      2485   -33.048     0.807       0.635     41            0.756
+    composition (V1 shuffle only (φ > 0, p <= 0.05); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        7          6            3              0         4             3            0          2
+    2       40         32           18              0        22            18            0          8
+    3       24         19            8              0        16             8            0          1
+    4       43         29           11              0        32            11            0         12
+    5       41         31           12              0        29            12            0          7
+
+  ---- V3 shuffle on raw counts (weights: raw counts): 1612 edges ----
+  backbone: 1,612 edges on 155 of 155 schools (0 dropped); 1 component(s), sizes [155]; count (weight) kept 1-296
+  louvain: best Q 0.6662; communities per seed {4: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  leiden: best Q 0.6662; communities per seed {4: 100}; stability ARI 1.000; disconnected communities over 100 seeds: 0
+  Louvain vs Leiden (best): ARI 1.000
+  Leiden vs connected components: ARI 0.000 (4 communities, 1 components)
+  backbone Leiden vs raw Leiden (stage 10) on the 155 kept schools: ARI 1.000
+  crosstab (rows = backbone, cols = raw):
+raw  1   2   3   4
+bb                
+1    7   0   0   0
+2    0  40   0   0
+3    0   0  65   0
+4    0   0   0  43
+  backbone communities north->south (Leiden):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        7       675   -32.930     0.761       0.597      7            0.857
+2       40      7041   -33.018     0.785       0.630     40            0.800
+3       65      4669   -33.047     0.805       0.666     65            0.769
+4       43      7206   -33.048     0.842       0.725     43            0.674
+    composition (V3 shuffle on raw counts (weights: raw counts); exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        7          6            3              0         4             3            0          2
+    2       40         32           18              0        22            18            0          8
+    3       65         50           20              0        45            20            0          8
+    4       43         29           11              0        32            11            0         12
+
+== agreement between partitions (ARI on schools present in both) ==
+            raw_leiden     bh  ttest1  both1  ttest   both     v1     v3
+raw_leiden       1.000  0.795   0.425  0.425  0.436  0.436  0.795  1.000
+bh               0.795  1.000   0.462  0.462  0.448  0.448  1.000  0.795
+ttest1           0.425  0.462   1.000  1.000  0.887  0.887  0.462  0.425
+both1            0.425  0.462   1.000  1.000  0.887  0.887  0.462  0.425
+ttest            0.436  0.448   0.887  0.887  1.000  1.000  0.448  0.436
+both             0.436  0.448   0.887  0.887  1.000  1.000  0.448  0.436
+v1               0.795  1.000   0.462  0.462  0.448  0.448  1.000  0.795
+v3               1.000  0.795   0.425  0.425  0.436  0.436  0.795  1.000
+  communities per partition: raw_leiden 4, bh 5, ttest1 12, both1 12, ttest 12, both 12, v1 5, v3 4
+

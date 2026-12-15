@@ -1,0 +1,4127 @@
+rbd,c,raw,copay,network,variant
+4531,12,6,0,prek,orig: t-test two-tailed
+4569,6,6,0,prek,orig: t-test two-tailed
+4617,1,7,0,prek,orig: t-test two-tailed
+4626,13,7,0,prek,orig: t-test two-tailed
+4629,1,7,0,prek,orig: t-test two-tailed
+4630,6,6,1,prek,orig: t-test two-tailed
+4631,2,8,0,prek,orig: t-test two-tailed
+4644,1,7,0,prek,orig: t-test two-tailed
+4646,6,6,0,prek,orig: t-test two-tailed
+4656,1,7,1,prek,orig: t-test two-tailed
+4658,2,8,0,prek,orig: t-test two-tailed
+4659,6,6,0,prek,orig: t-test two-tailed
+4662,1,7,1,prek,orig: t-test two-tailed
+4663,6,6,1,prek,orig: t-test two-tailed
+4664,6,6,0,prek,orig: t-test two-tailed
+4666,12,6,0,prek,orig: t-test two-tailed
+4667,2,8,0,prek,orig: t-test two-tailed
+4669,0,6,1,prek,orig: t-test two-tailed
+4675,13,7,0,prek,orig: t-test two-tailed
+4677,1,7,0,prek,orig: t-test two-tailed
+4691,2,8,1,prek,orig: t-test two-tailed
+4754,10,2,0,prek,orig: t-test two-tailed
+4762,0,2,0,prek,orig: t-test two-tailed
+4767,7,4,1,prek,orig: t-test two-tailed
+4772,7,4,1,prek,orig: t-test two-tailed
+4778,0,2,1,prek,orig: t-test two-tailed
+4779,0,2,1,prek,orig: t-test two-tailed
+4782,7,4,0,prek,orig: t-test two-tailed
+4785,0,2,0,prek,orig: t-test two-tailed
+4786,7,4,0,prek,orig: t-test two-tailed
+4806,3,3,0,prek,orig: t-test two-tailed
+4807,3,3,0,prek,orig: t-test two-tailed
+4820,3,3,1,prek,orig: t-test two-tailed
+4822,3,3,0,prek,orig: t-test two-tailed
+4830,4,1,0,prek,orig: t-test two-tailed
+4835,4,1,0,prek,orig: t-test two-tailed
+4838,4,1,0,prek,orig: t-test two-tailed
+4839,4,1,0,prek,orig: t-test two-tailed
+4865,4,1,0,prek,orig: t-test two-tailed
+4866,4,1,0,prek,orig: t-test two-tailed
+4898,9,10,0,prek,orig: t-test two-tailed
+4922,9,10,0,prek,orig: t-test two-tailed
+4952,5,13,0,prek,orig: t-test two-tailed
+4958,5,13,0,prek,orig: t-test two-tailed
+4960,5,13,0,prek,orig: t-test two-tailed
+4973,5,13,0,prek,orig: t-test two-tailed
+5005,8,11,0,prek,orig: t-test two-tailed
+5009,8,11,0,prek,orig: t-test two-tailed
+11394,4,1,0,prek,orig: t-test two-tailed
+11397,5,13,1,prek,orig: t-test two-tailed
+11707,5,13,0,prek,orig: t-test two-tailed
+11741,6,6,0,prek,orig: t-test two-tailed
+11743,10,2,0,prek,orig: t-test two-tailed
+12008,8,11,0,prek,orig: t-test two-tailed
+12058,9,10,0,prek,orig: t-test two-tailed
+17607,0,6,1,prek,orig: t-test two-tailed
+17657,8,11,0,prek,orig: t-test two-tailed
+17660,1,7,1,prek,orig: t-test two-tailed
+17692,2,8,1,prek,orig: t-test two-tailed
+17693,14,2,0,prek,orig: t-test two-tailed
+17703,0,2,1,prek,orig: t-test two-tailed
+17765,2,8,0,prek,orig: t-test two-tailed
+17779,2,8,0,prek,orig: t-test two-tailed
+17785,14,2,0,prek,orig: t-test two-tailed
+17812,2,8,1,prek,orig: t-test two-tailed
+17833,0,2,1,prek,orig: t-test two-tailed
+17850,5,13,0,prek,orig: t-test two-tailed
+17855,0,6,1,prek,orig: t-test two-tailed
+17858,0,2,1,prek,orig: t-test two-tailed
+17859,1,7,1,prek,orig: t-test two-tailed
+17912,15,6,1,prek,orig: t-test two-tailed
+18014,3,3,0,prek,orig: t-test two-tailed
+18042,8,11,0,prek,orig: t-test two-tailed
+18049,0,2,1,prek,orig: t-test two-tailed
+18065,9,10,0,prek,orig: t-test two-tailed
+18069,7,4,1,prek,orig: t-test two-tailed
+18093,9,10,0,prek,orig: t-test two-tailed
+18097,0,6,1,prek,orig: t-test two-tailed
+18102,11,7,0,prek,orig: t-test two-tailed
+18111,3,3,0,prek,orig: t-test two-tailed
+18114,3,3,0,prek,orig: t-test two-tailed
+18127,3,3,0,prek,orig: t-test two-tailed
+18149,7,4,0,prek,orig: t-test two-tailed
+18158,11,7,0,prek,orig: t-test two-tailed
+18181,2,8,0,prek,orig: t-test two-tailed
+18237,1,7,1,prek,orig: t-test two-tailed
+18247,15,6,1,prek,orig: t-test two-tailed
+31110,1,7,1,prek,orig: t-test two-tailed
+4531,0,6,0,prek,orig: shuffle only (V1)
+4548,0,6,0,prek,orig: shuffle only (V1)
+4560,5,8,0,prek,orig: shuffle only (V1)
+4563,0,6,0,prek,orig: shuffle only (V1)
+4564,0,6,0,prek,orig: shuffle only (V1)
+4565,0,6,0,prek,orig: shuffle only (V1)
+4569,0,6,0,prek,orig: shuffle only (V1)
+4571,5,8,0,prek,orig: shuffle only (V1)
+4572,0,6,0,prek,orig: shuffle only (V1)
+4574,0,6,0,prek,orig: shuffle only (V1)
+4575,5,8,0,prek,orig: shuffle only (V1)
+4576,5,8,0,prek,orig: shuffle only (V1)
+4577,0,6,0,prek,orig: shuffle only (V1)
+4578,2,7,0,prek,orig: shuffle only (V1)
+4579,0,6,0,prek,orig: shuffle only (V1)
+4581,0,6,0,prek,orig: shuffle only (V1)
+4582,0,6,0,prek,orig: shuffle only (V1)
+4585,0,6,0,prek,orig: shuffle only (V1)
+4586,5,8,0,prek,orig: shuffle only (V1)
+4588,0,6,0,prek,orig: shuffle only (V1)
+4589,0,6,0,prek,orig: shuffle only (V1)
+4591,5,8,0,prek,orig: shuffle only (V1)
+4592,0,6,0,prek,orig: shuffle only (V1)
+4593,2,7,0,prek,orig: shuffle only (V1)
+4594,2,7,0,prek,orig: shuffle only (V1)
+4595,2,7,0,prek,orig: shuffle only (V1)
+4603,0,6,0,prek,orig: shuffle only (V1)
+4609,0,6,0,prek,orig: shuffle only (V1)
+4611,2,7,0,prek,orig: shuffle only (V1)
+4612,0,6,0,prek,orig: shuffle only (V1)
+4613,0,6,0,prek,orig: shuffle only (V1)
+4614,0,6,0,prek,orig: shuffle only (V1)
+4615,2,7,0,prek,orig: shuffle only (V1)
+4616,2,7,0,prek,orig: shuffle only (V1)
+4617,2,7,0,prek,orig: shuffle only (V1)
+4622,0,6,0,prek,orig: shuffle only (V1)
+4626,2,7,0,prek,orig: shuffle only (V1)
+4628,5,8,0,prek,orig: shuffle only (V1)
+4629,2,7,0,prek,orig: shuffle only (V1)
+4630,0,6,1,prek,orig: shuffle only (V1)
+4631,5,8,0,prek,orig: shuffle only (V1)
+4633,5,8,0,prek,orig: shuffle only (V1)
+4635,0,6,0,prek,orig: shuffle only (V1)
+4636,0,6,1,prek,orig: shuffle only (V1)
+4641,2,7,0,prek,orig: shuffle only (V1)
+4644,2,7,0,prek,orig: shuffle only (V1)
+4645,0,6,0,prek,orig: shuffle only (V1)
+4646,0,6,0,prek,orig: shuffle only (V1)
+4647,0,6,0,prek,orig: shuffle only (V1)
+4650,2,7,0,prek,orig: shuffle only (V1)
+4655,0,6,1,prek,orig: shuffle only (V1)
+4656,2,7,1,prek,orig: shuffle only (V1)
+4658,5,8,0,prek,orig: shuffle only (V1)
+4659,0,6,0,prek,orig: shuffle only (V1)
+4662,2,7,1,prek,orig: shuffle only (V1)
+4663,0,6,1,prek,orig: shuffle only (V1)
+4664,0,6,0,prek,orig: shuffle only (V1)
+4666,0,6,0,prek,orig: shuffle only (V1)
+4667,5,8,0,prek,orig: shuffle only (V1)
+4669,0,6,1,prek,orig: shuffle only (V1)
+4675,2,7,0,prek,orig: shuffle only (V1)
+4677,2,7,0,prek,orig: shuffle only (V1)
+4691,5,8,1,prek,orig: shuffle only (V1)
+4711,6,4,0,prek,orig: shuffle only (V1)
+4712,6,4,0,prek,orig: shuffle only (V1)
+4713,6,4,0,prek,orig: shuffle only (V1)
+4714,6,4,0,prek,orig: shuffle only (V1)
+4717,6,4,0,prek,orig: shuffle only (V1)
+4719,6,4,0,prek,orig: shuffle only (V1)
+4720,6,4,0,prek,orig: shuffle only (V1)
+4722,6,4,0,prek,orig: shuffle only (V1)
+4724,1,2,0,prek,orig: shuffle only (V1)
+4725,1,2,0,prek,orig: shuffle only (V1)
+4726,1,2,0,prek,orig: shuffle only (V1)
+4727,1,2,0,prek,orig: shuffle only (V1)
+4728,1,2,0,prek,orig: shuffle only (V1)
+4730,6,4,0,prek,orig: shuffle only (V1)
+4731,6,4,0,prek,orig: shuffle only (V1)
+4732,1,2,0,prek,orig: shuffle only (V1)
+4733,1,2,0,prek,orig: shuffle only (V1)
+4734,1,2,0,prek,orig: shuffle only (V1)
+4736,1,2,0,prek,orig: shuffle only (V1)
+4737,6,4,0,prek,orig: shuffle only (V1)
+4742,1,2,0,prek,orig: shuffle only (V1)
+4744,1,2,0,prek,orig: shuffle only (V1)
+4746,1,2,0,prek,orig: shuffle only (V1)
+4747,1,2,0,prek,orig: shuffle only (V1)
+4750,1,2,0,prek,orig: shuffle only (V1)
+4753,1,2,0,prek,orig: shuffle only (V1)
+4754,1,2,0,prek,orig: shuffle only (V1)
+4760,6,4,0,prek,orig: shuffle only (V1)
+4762,1,2,0,prek,orig: shuffle only (V1)
+4767,6,4,1,prek,orig: shuffle only (V1)
+4772,6,4,1,prek,orig: shuffle only (V1)
+4777,6,4,0,prek,orig: shuffle only (V1)
+4778,1,2,1,prek,orig: shuffle only (V1)
+4779,1,2,1,prek,orig: shuffle only (V1)
+4781,1,2,0,prek,orig: shuffle only (V1)
+4782,6,4,0,prek,orig: shuffle only (V1)
+4785,1,2,0,prek,orig: shuffle only (V1)
+4786,6,4,0,prek,orig: shuffle only (V1)
+4791,6,4,0,prek,orig: shuffle only (V1)
+4806,7,3,0,prek,orig: shuffle only (V1)
+4807,7,3,0,prek,orig: shuffle only (V1)
+4808,7,3,0,prek,orig: shuffle only (V1)
+4809,7,3,0,prek,orig: shuffle only (V1)
+4810,7,3,0,prek,orig: shuffle only (V1)
+4811,7,3,0,prek,orig: shuffle only (V1)
+4812,7,3,0,prek,orig: shuffle only (V1)
+4813,7,3,0,prek,orig: shuffle only (V1)
+4814,7,3,0,prek,orig: shuffle only (V1)
+4817,4,6,0,prek,orig: shuffle only (V1)
+4818,7,3,0,prek,orig: shuffle only (V1)
+4820,7,3,1,prek,orig: shuffle only (V1)
+4822,7,3,0,prek,orig: shuffle only (V1)
+4830,4,1,0,prek,orig: shuffle only (V1)
+4831,4,1,0,prek,orig: shuffle only (V1)
+4832,4,1,0,prek,orig: shuffle only (V1)
+4834,4,1,0,prek,orig: shuffle only (V1)
+4835,4,1,0,prek,orig: shuffle only (V1)
+4836,4,1,0,prek,orig: shuffle only (V1)
+4837,4,1,0,prek,orig: shuffle only (V1)
+4838,4,1,0,prek,orig: shuffle only (V1)
+4839,4,1,0,prek,orig: shuffle only (V1)
+4840,4,1,0,prek,orig: shuffle only (V1)
+4842,4,1,0,prek,orig: shuffle only (V1)
+4843,4,1,0,prek,orig: shuffle only (V1)
+4844,4,1,0,prek,orig: shuffle only (V1)
+4845,4,1,0,prek,orig: shuffle only (V1)
+4848,4,1,0,prek,orig: shuffle only (V1)
+4852,4,1,0,prek,orig: shuffle only (V1)
+4855,4,1,0,prek,orig: shuffle only (V1)
+4860,4,1,0,prek,orig: shuffle only (V1)
+4865,4,1,0,prek,orig: shuffle only (V1)
+4866,4,1,0,prek,orig: shuffle only (V1)
+4867,4,1,0,prek,orig: shuffle only (V1)
+4898,9,10,0,prek,orig: shuffle only (V1)
+4902,5,8,0,prek,orig: shuffle only (V1)
+4908,9,10,0,prek,orig: shuffle only (V1)
+4922,9,10,0,prek,orig: shuffle only (V1)
+4952,8,13,0,prek,orig: shuffle only (V1)
+4953,8,13,0,prek,orig: shuffle only (V1)
+4954,8,13,0,prek,orig: shuffle only (V1)
+4955,8,13,0,prek,orig: shuffle only (V1)
+4956,8,13,0,prek,orig: shuffle only (V1)
+4958,8,13,0,prek,orig: shuffle only (V1)
+4960,8,13,0,prek,orig: shuffle only (V1)
+4961,8,13,0,prek,orig: shuffle only (V1)
+4967,8,13,0,prek,orig: shuffle only (V1)
+4969,8,13,0,prek,orig: shuffle only (V1)
+4973,8,13,0,prek,orig: shuffle only (V1)
+4974,8,13,0,prek,orig: shuffle only (V1)
+4984,3,11,0,prek,orig: shuffle only (V1)
+4985,3,11,0,prek,orig: shuffle only (V1)
+4986,3,11,0,prek,orig: shuffle only (V1)
+4987,3,11,0,prek,orig: shuffle only (V1)
+4988,3,11,0,prek,orig: shuffle only (V1)
+4989,3,11,0,prek,orig: shuffle only (V1)
+4990,3,11,0,prek,orig: shuffle only (V1)
+4991,3,11,0,prek,orig: shuffle only (V1)
+4992,3,11,0,prek,orig: shuffle only (V1)
+4994,3,11,0,prek,orig: shuffle only (V1)
+4995,3,11,0,prek,orig: shuffle only (V1)
+4996,3,11,0,prek,orig: shuffle only (V1)
+4997,3,11,0,prek,orig: shuffle only (V1)
+4998,3,11,0,prek,orig: shuffle only (V1)
+4999,3,11,0,prek,orig: shuffle only (V1)
+5001,3,11,0,prek,orig: shuffle only (V1)
+5005,3,11,0,prek,orig: shuffle only (V1)
+5009,3,11,0,prek,orig: shuffle only (V1)
+5015,3,11,0,prek,orig: shuffle only (V1)
+5016,3,11,0,prek,orig: shuffle only (V1)
+5019,3,11,0,prek,orig: shuffle only (V1)
+11394,4,1,0,prek,orig: shuffle only (V1)
+11397,8,13,1,prek,orig: shuffle only (V1)
+11398,3,11,0,prek,orig: shuffle only (V1)
+11414,5,8,0,prek,orig: shuffle only (V1)
+11705,2,7,0,prek,orig: shuffle only (V1)
+11706,2,7,0,prek,orig: shuffle only (V1)
+11707,8,13,0,prek,orig: shuffle only (V1)
+11708,6,4,0,prek,orig: shuffle only (V1)
+11715,2,7,0,prek,orig: shuffle only (V1)
+11741,0,6,0,prek,orig: shuffle only (V1)
+11743,1,2,0,prek,orig: shuffle only (V1)
+12008,3,11,0,prek,orig: shuffle only (V1)
+12023,1,2,0,prek,orig: shuffle only (V1)
+12058,9,10,0,prek,orig: shuffle only (V1)
+17607,0,6,1,prek,orig: shuffle only (V1)
+17648,5,8,0,prek,orig: shuffle only (V1)
+17657,3,11,0,prek,orig: shuffle only (V1)
+17660,2,7,1,prek,orig: shuffle only (V1)
+17689,5,8,0,prek,orig: shuffle only (V1)
+17692,5,8,1,prek,orig: shuffle only (V1)
+17693,1,2,0,prek,orig: shuffle only (V1)
+17703,1,2,1,prek,orig: shuffle only (V1)
+17709,5,8,0,prek,orig: shuffle only (V1)
+17733,0,6,0,prek,orig: shuffle only (V1)
+17750,0,6,0,prek,orig: shuffle only (V1)
+17765,5,8,0,prek,orig: shuffle only (V1)
+17779,5,8,0,prek,orig: shuffle only (V1)
+17782,7,3,0,prek,orig: shuffle only (V1)
+17785,1,2,0,prek,orig: shuffle only (V1)
+17812,5,8,1,prek,orig: shuffle only (V1)
+17833,1,2,1,prek,orig: shuffle only (V1)
+17840,2,7,0,prek,orig: shuffle only (V1)
+17850,8,13,0,prek,orig: shuffle only (V1)
+17854,0,6,0,prek,orig: shuffle only (V1)
+17855,0,6,1,prek,orig: shuffle only (V1)
+17858,1,2,1,prek,orig: shuffle only (V1)
+17859,2,7,1,prek,orig: shuffle only (V1)
+17860,1,2,0,prek,orig: shuffle only (V1)
+17875,0,6,0,prek,orig: shuffle only (V1)
+17912,0,6,1,prek,orig: shuffle only (V1)
+17915,3,11,0,prek,orig: shuffle only (V1)
+18014,7,3,0,prek,orig: shuffle only (V1)
+18015,7,3,0,prek,orig: shuffle only (V1)
+18042,3,11,0,prek,orig: shuffle only (V1)
+18049,1,2,1,prek,orig: shuffle only (V1)
+18065,9,10,0,prek,orig: shuffle only (V1)
+18069,6,4,1,prek,orig: shuffle only (V1)
+18093,9,10,0,prek,orig: shuffle only (V1)
+18097,0,6,1,prek,orig: shuffle only (V1)
+18102,2,7,0,prek,orig: shuffle only (V1)
+18111,7,3,0,prek,orig: shuffle only (V1)
+18114,7,3,0,prek,orig: shuffle only (V1)
+18127,7,3,0,prek,orig: shuffle only (V1)
+18149,6,4,0,prek,orig: shuffle only (V1)
+18158,2,7,0,prek,orig: shuffle only (V1)
+18172,1,2,1,prek,orig: shuffle only (V1)
+18181,5,8,0,prek,orig: shuffle only (V1)
+18218,2,7,0,prek,orig: shuffle only (V1)
+18237,2,7,1,prek,orig: shuffle only (V1)
+18247,0,6,1,prek,orig: shuffle only (V1)
+31110,2,7,1,prek,orig: shuffle only (V1)
+4531,0,6,0,prek,2Z: t-test two-tailed
+4569,0,6,0,prek,2Z: t-test two-tailed
+4617,1,7,0,prek,2Z: t-test two-tailed
+4626,14,7,0,prek,2Z: t-test two-tailed
+4629,1,7,0,prek,2Z: t-test two-tailed
+4630,0,6,1,prek,2Z: t-test two-tailed
+4631,3,8,0,prek,2Z: t-test two-tailed
+4636,0,6,1,prek,2Z: t-test two-tailed
+4644,1,7,0,prek,2Z: t-test two-tailed
+4646,0,6,0,prek,2Z: t-test two-tailed
+4650,1,7,0,prek,2Z: t-test two-tailed
+4655,0,6,1,prek,2Z: t-test two-tailed
+4656,1,7,1,prek,2Z: t-test two-tailed
+4658,3,8,0,prek,2Z: t-test two-tailed
+4659,0,6,0,prek,2Z: t-test two-tailed
+4662,1,7,1,prek,2Z: t-test two-tailed
+4663,0,6,1,prek,2Z: t-test two-tailed
+4664,0,6,0,prek,2Z: t-test two-tailed
+4666,0,6,0,prek,2Z: t-test two-tailed
+4667,3,8,0,prek,2Z: t-test two-tailed
+4669,0,6,1,prek,2Z: t-test two-tailed
+4675,14,7,0,prek,2Z: t-test two-tailed
+4677,1,7,0,prek,2Z: t-test two-tailed
+4691,3,8,1,prek,2Z: t-test two-tailed
+4754,11,2,0,prek,2Z: t-test two-tailed
+4762,2,2,0,prek,2Z: t-test two-tailed
+4767,7,4,1,prek,2Z: t-test two-tailed
+4772,7,4,1,prek,2Z: t-test two-tailed
+4778,2,2,1,prek,2Z: t-test two-tailed
+4779,2,2,1,prek,2Z: t-test two-tailed
+4782,7,4,0,prek,2Z: t-test two-tailed
+4785,2,2,0,prek,2Z: t-test two-tailed
+4786,7,4,0,prek,2Z: t-test two-tailed
+4806,4,3,0,prek,2Z: t-test two-tailed
+4807,4,3,0,prek,2Z: t-test two-tailed
+4820,4,3,1,prek,2Z: t-test two-tailed
+4822,4,3,0,prek,2Z: t-test two-tailed
+4830,5,1,0,prek,2Z: t-test two-tailed
+4835,5,1,0,prek,2Z: t-test two-tailed
+4838,5,1,0,prek,2Z: t-test two-tailed
+4839,5,1,0,prek,2Z: t-test two-tailed
+4865,5,1,0,prek,2Z: t-test two-tailed
+4866,5,1,0,prek,2Z: t-test two-tailed
+4898,9,10,0,prek,2Z: t-test two-tailed
+4922,9,10,0,prek,2Z: t-test two-tailed
+4952,6,13,0,prek,2Z: t-test two-tailed
+4958,6,13,0,prek,2Z: t-test two-tailed
+4960,6,13,0,prek,2Z: t-test two-tailed
+4973,6,13,0,prek,2Z: t-test two-tailed
+5005,8,11,0,prek,2Z: t-test two-tailed
+5009,8,11,0,prek,2Z: t-test two-tailed
+11394,5,1,0,prek,2Z: t-test two-tailed
+11397,6,13,1,prek,2Z: t-test two-tailed
+11707,6,13,0,prek,2Z: t-test two-tailed
+11741,0,6,0,prek,2Z: t-test two-tailed
+11743,11,2,0,prek,2Z: t-test two-tailed
+12008,8,11,0,prek,2Z: t-test two-tailed
+12058,9,10,0,prek,2Z: t-test two-tailed
+17607,0,6,1,prek,2Z: t-test two-tailed
+17657,8,11,0,prek,2Z: t-test two-tailed
+17660,1,7,1,prek,2Z: t-test two-tailed
+17692,3,8,1,prek,2Z: t-test two-tailed
+17693,10,2,0,prek,2Z: t-test two-tailed
+17703,2,2,1,prek,2Z: t-test two-tailed
+17750,0,6,0,prek,2Z: t-test two-tailed
+17765,3,8,0,prek,2Z: t-test two-tailed
+17779,3,8,0,prek,2Z: t-test two-tailed
+17785,10,2,0,prek,2Z: t-test two-tailed
+17812,3,8,1,prek,2Z: t-test two-tailed
+17833,2,2,1,prek,2Z: t-test two-tailed
+17850,6,13,0,prek,2Z: t-test two-tailed
+17855,0,6,1,prek,2Z: t-test two-tailed
+17858,2,2,1,prek,2Z: t-test two-tailed
+17859,1,7,1,prek,2Z: t-test two-tailed
+17912,12,6,1,prek,2Z: t-test two-tailed
+18014,4,3,0,prek,2Z: t-test two-tailed
+18042,8,11,0,prek,2Z: t-test two-tailed
+18049,2,2,1,prek,2Z: t-test two-tailed
+18065,9,10,0,prek,2Z: t-test two-tailed
+18069,7,4,1,prek,2Z: t-test two-tailed
+18093,9,10,0,prek,2Z: t-test two-tailed
+18097,0,6,1,prek,2Z: t-test two-tailed
+18102,13,7,0,prek,2Z: t-test two-tailed
+18111,4,3,0,prek,2Z: t-test two-tailed
+18114,4,3,0,prek,2Z: t-test two-tailed
+18127,4,3,0,prek,2Z: t-test two-tailed
+18149,7,4,0,prek,2Z: t-test two-tailed
+18158,13,7,0,prek,2Z: t-test two-tailed
+18172,2,2,1,prek,2Z: t-test two-tailed
+18181,3,8,0,prek,2Z: t-test two-tailed
+18237,1,7,1,prek,2Z: t-test two-tailed
+18247,12,6,1,prek,2Z: t-test two-tailed
+31110,1,7,1,prek,2Z: t-test two-tailed
+4531,0,6,0,prek,2Z: t-test one-tailed
+4564,0,6,0,prek,2Z: t-test one-tailed
+4569,0,6,0,prek,2Z: t-test one-tailed
+4614,14,6,0,prek,2Z: t-test one-tailed
+4617,1,7,0,prek,2Z: t-test one-tailed
+4622,14,6,0,prek,2Z: t-test one-tailed
+4626,11,7,0,prek,2Z: t-test one-tailed
+4628,2,8,0,prek,2Z: t-test one-tailed
+4629,1,7,0,prek,2Z: t-test one-tailed
+4630,0,6,1,prek,2Z: t-test one-tailed
+4631,2,8,0,prek,2Z: t-test one-tailed
+4636,0,6,1,prek,2Z: t-test one-tailed
+4644,1,7,0,prek,2Z: t-test one-tailed
+4646,0,6,0,prek,2Z: t-test one-tailed
+4650,1,7,0,prek,2Z: t-test one-tailed
+4655,0,6,1,prek,2Z: t-test one-tailed
+4656,1,7,1,prek,2Z: t-test one-tailed
+4658,2,8,0,prek,2Z: t-test one-tailed
+4659,0,6,0,prek,2Z: t-test one-tailed
+4662,1,7,1,prek,2Z: t-test one-tailed
+4663,0,6,1,prek,2Z: t-test one-tailed
+4664,0,6,0,prek,2Z: t-test one-tailed
+4666,0,6,0,prek,2Z: t-test one-tailed
+4667,2,8,0,prek,2Z: t-test one-tailed
+4669,0,6,1,prek,2Z: t-test one-tailed
+4675,11,7,0,prek,2Z: t-test one-tailed
+4677,1,7,0,prek,2Z: t-test one-tailed
+4691,2,8,1,prek,2Z: t-test one-tailed
+4737,7,4,0,prek,2Z: t-test one-tailed
+4746,9,2,0,prek,2Z: t-test one-tailed
+4754,9,2,0,prek,2Z: t-test one-tailed
+4762,3,2,0,prek,2Z: t-test one-tailed
+4767,7,4,1,prek,2Z: t-test one-tailed
+4772,7,4,1,prek,2Z: t-test one-tailed
+4778,3,2,1,prek,2Z: t-test one-tailed
+4779,3,2,1,prek,2Z: t-test one-tailed
+4782,7,4,0,prek,2Z: t-test one-tailed
+4785,3,2,0,prek,2Z: t-test one-tailed
+4786,7,4,0,prek,2Z: t-test one-tailed
+4806,4,3,0,prek,2Z: t-test one-tailed
+4807,4,3,0,prek,2Z: t-test one-tailed
+4820,4,3,1,prek,2Z: t-test one-tailed
+4822,4,3,0,prek,2Z: t-test one-tailed
+4830,6,1,0,prek,2Z: t-test one-tailed
+4835,6,1,0,prek,2Z: t-test one-tailed
+4838,6,1,0,prek,2Z: t-test one-tailed
+4839,6,1,0,prek,2Z: t-test one-tailed
+4865,6,1,0,prek,2Z: t-test one-tailed
+4866,6,1,0,prek,2Z: t-test one-tailed
+4898,10,10,0,prek,2Z: t-test one-tailed
+4922,10,10,0,prek,2Z: t-test one-tailed
+4952,5,13,0,prek,2Z: t-test one-tailed
+4956,5,13,0,prek,2Z: t-test one-tailed
+4958,5,13,0,prek,2Z: t-test one-tailed
+4960,5,13,0,prek,2Z: t-test one-tailed
+4973,5,13,0,prek,2Z: t-test one-tailed
+4984,15,11,0,prek,2Z: t-test one-tailed
+4988,13,11,0,prek,2Z: t-test one-tailed
+4990,15,11,0,prek,2Z: t-test one-tailed
+4996,13,11,0,prek,2Z: t-test one-tailed
+5005,8,11,0,prek,2Z: t-test one-tailed
+5009,8,11,0,prek,2Z: t-test one-tailed
+5016,8,11,0,prek,2Z: t-test one-tailed
+11394,6,1,0,prek,2Z: t-test one-tailed
+11397,5,13,1,prek,2Z: t-test one-tailed
+11707,5,13,0,prek,2Z: t-test one-tailed
+11741,0,6,0,prek,2Z: t-test one-tailed
+11743,9,2,0,prek,2Z: t-test one-tailed
+12008,8,11,0,prek,2Z: t-test one-tailed
+12058,10,10,0,prek,2Z: t-test one-tailed
+17607,0,6,1,prek,2Z: t-test one-tailed
+17648,2,8,0,prek,2Z: t-test one-tailed
+17657,8,11,0,prek,2Z: t-test one-tailed
+17660,1,7,1,prek,2Z: t-test one-tailed
+17692,2,8,1,prek,2Z: t-test one-tailed
+17693,9,2,0,prek,2Z: t-test one-tailed
+17703,3,2,1,prek,2Z: t-test one-tailed
+17733,0,6,0,prek,2Z: t-test one-tailed
+17750,0,6,0,prek,2Z: t-test one-tailed
+17765,2,8,0,prek,2Z: t-test one-tailed
+17779,2,8,0,prek,2Z: t-test one-tailed
+17785,9,2,0,prek,2Z: t-test one-tailed
+17812,2,8,1,prek,2Z: t-test one-tailed
+17833,3,2,1,prek,2Z: t-test one-tailed
+17850,5,13,0,prek,2Z: t-test one-tailed
+17855,0,6,1,prek,2Z: t-test one-tailed
+17858,3,2,1,prek,2Z: t-test one-tailed
+17859,1,7,1,prek,2Z: t-test one-tailed
+17860,3,2,0,prek,2Z: t-test one-tailed
+17912,12,6,1,prek,2Z: t-test one-tailed
+18014,4,3,0,prek,2Z: t-test one-tailed
+18042,8,11,0,prek,2Z: t-test one-tailed
+18049,3,2,1,prek,2Z: t-test one-tailed
+18065,10,10,0,prek,2Z: t-test one-tailed
+18069,7,4,1,prek,2Z: t-test one-tailed
+18093,10,10,0,prek,2Z: t-test one-tailed
+18097,0,6,1,prek,2Z: t-test one-tailed
+18102,11,7,0,prek,2Z: t-test one-tailed
+18111,4,3,0,prek,2Z: t-test one-tailed
+18114,4,3,0,prek,2Z: t-test one-tailed
+18127,4,3,0,prek,2Z: t-test one-tailed
+18149,7,4,0,prek,2Z: t-test one-tailed
+18158,11,7,0,prek,2Z: t-test one-tailed
+18172,3,2,1,prek,2Z: t-test one-tailed
+18181,2,8,0,prek,2Z: t-test one-tailed
+18237,1,7,1,prek,2Z: t-test one-tailed
+18247,12,6,1,prek,2Z: t-test one-tailed
+31110,1,7,1,prek,2Z: t-test one-tailed
+4531,0,6,0,prek,2Z: shuffle only (V1)
+4548,0,6,0,prek,2Z: shuffle only (V1)
+4560,5,8,0,prek,2Z: shuffle only (V1)
+4563,0,6,0,prek,2Z: shuffle only (V1)
+4564,0,6,0,prek,2Z: shuffle only (V1)
+4565,0,6,0,prek,2Z: shuffle only (V1)
+4569,0,6,0,prek,2Z: shuffle only (V1)
+4571,5,8,0,prek,2Z: shuffle only (V1)
+4572,0,6,0,prek,2Z: shuffle only (V1)
+4574,0,6,0,prek,2Z: shuffle only (V1)
+4575,5,8,0,prek,2Z: shuffle only (V1)
+4576,5,8,0,prek,2Z: shuffle only (V1)
+4577,0,6,0,prek,2Z: shuffle only (V1)
+4578,2,7,0,prek,2Z: shuffle only (V1)
+4579,0,6,0,prek,2Z: shuffle only (V1)
+4581,0,6,0,prek,2Z: shuffle only (V1)
+4582,0,6,0,prek,2Z: shuffle only (V1)
+4585,0,6,0,prek,2Z: shuffle only (V1)
+4586,5,8,0,prek,2Z: shuffle only (V1)
+4588,0,6,0,prek,2Z: shuffle only (V1)
+4589,0,6,0,prek,2Z: shuffle only (V1)
+4591,5,8,0,prek,2Z: shuffle only (V1)
+4592,0,6,0,prek,2Z: shuffle only (V1)
+4593,2,7,0,prek,2Z: shuffle only (V1)
+4594,2,7,0,prek,2Z: shuffle only (V1)
+4595,2,7,0,prek,2Z: shuffle only (V1)
+4603,0,6,0,prek,2Z: shuffle only (V1)
+4609,0,6,0,prek,2Z: shuffle only (V1)
+4611,2,7,0,prek,2Z: shuffle only (V1)
+4612,0,6,0,prek,2Z: shuffle only (V1)
+4613,0,6,0,prek,2Z: shuffle only (V1)
+4614,0,6,0,prek,2Z: shuffle only (V1)
+4615,2,7,0,prek,2Z: shuffle only (V1)
+4616,2,7,0,prek,2Z: shuffle only (V1)
+4617,2,7,0,prek,2Z: shuffle only (V1)
+4622,0,6,0,prek,2Z: shuffle only (V1)
+4626,2,7,0,prek,2Z: shuffle only (V1)
+4628,5,8,0,prek,2Z: shuffle only (V1)
+4629,2,7,0,prek,2Z: shuffle only (V1)
+4630,0,6,1,prek,2Z: shuffle only (V1)
+4631,5,8,0,prek,2Z: shuffle only (V1)
+4633,5,8,0,prek,2Z: shuffle only (V1)
+4635,0,6,0,prek,2Z: shuffle only (V1)
+4636,0,6,1,prek,2Z: shuffle only (V1)
+4641,2,7,0,prek,2Z: shuffle only (V1)
+4644,2,7,0,prek,2Z: shuffle only (V1)
+4645,0,6,0,prek,2Z: shuffle only (V1)
+4646,0,6,0,prek,2Z: shuffle only (V1)
+4647,0,6,0,prek,2Z: shuffle only (V1)
+4650,2,7,0,prek,2Z: shuffle only (V1)
+4655,0,6,1,prek,2Z: shuffle only (V1)
+4656,2,7,1,prek,2Z: shuffle only (V1)
+4658,5,8,0,prek,2Z: shuffle only (V1)
+4659,0,6,0,prek,2Z: shuffle only (V1)
+4662,2,7,1,prek,2Z: shuffle only (V1)
+4663,0,6,1,prek,2Z: shuffle only (V1)
+4664,0,6,0,prek,2Z: shuffle only (V1)
+4666,0,6,0,prek,2Z: shuffle only (V1)
+4667,5,8,0,prek,2Z: shuffle only (V1)
+4669,0,6,1,prek,2Z: shuffle only (V1)
+4675,2,7,0,prek,2Z: shuffle only (V1)
+4677,2,7,0,prek,2Z: shuffle only (V1)
+4691,5,8,1,prek,2Z: shuffle only (V1)
+4711,6,4,0,prek,2Z: shuffle only (V1)
+4712,6,4,0,prek,2Z: shuffle only (V1)
+4713,6,4,0,prek,2Z: shuffle only (V1)
+4714,6,4,0,prek,2Z: shuffle only (V1)
+4717,6,4,0,prek,2Z: shuffle only (V1)
+4719,6,4,0,prek,2Z: shuffle only (V1)
+4720,6,4,0,prek,2Z: shuffle only (V1)
+4722,6,4,0,prek,2Z: shuffle only (V1)
+4724,1,2,0,prek,2Z: shuffle only (V1)
+4725,1,2,0,prek,2Z: shuffle only (V1)
+4726,1,2,0,prek,2Z: shuffle only (V1)
+4727,1,2,0,prek,2Z: shuffle only (V1)
+4728,1,2,0,prek,2Z: shuffle only (V1)
+4730,6,4,0,prek,2Z: shuffle only (V1)
+4731,6,4,0,prek,2Z: shuffle only (V1)
+4732,1,2,0,prek,2Z: shuffle only (V1)
+4733,1,2,0,prek,2Z: shuffle only (V1)
+4734,1,2,0,prek,2Z: shuffle only (V1)
+4736,1,2,0,prek,2Z: shuffle only (V1)
+4737,6,4,0,prek,2Z: shuffle only (V1)
+4742,1,2,0,prek,2Z: shuffle only (V1)
+4744,1,2,0,prek,2Z: shuffle only (V1)
+4746,1,2,0,prek,2Z: shuffle only (V1)
+4747,1,2,0,prek,2Z: shuffle only (V1)
+4750,1,2,0,prek,2Z: shuffle only (V1)
+4753,1,2,0,prek,2Z: shuffle only (V1)
+4754,1,2,0,prek,2Z: shuffle only (V1)
+4760,6,4,0,prek,2Z: shuffle only (V1)
+4762,1,2,0,prek,2Z: shuffle only (V1)
+4767,6,4,1,prek,2Z: shuffle only (V1)
+4772,6,4,1,prek,2Z: shuffle only (V1)
+4777,6,4,0,prek,2Z: shuffle only (V1)
+4778,1,2,1,prek,2Z: shuffle only (V1)
+4779,1,2,1,prek,2Z: shuffle only (V1)
+4781,1,2,0,prek,2Z: shuffle only (V1)
+4782,6,4,0,prek,2Z: shuffle only (V1)
+4785,1,2,0,prek,2Z: shuffle only (V1)
+4786,6,4,0,prek,2Z: shuffle only (V1)
+4791,6,4,0,prek,2Z: shuffle only (V1)
+4806,7,3,0,prek,2Z: shuffle only (V1)
+4807,7,3,0,prek,2Z: shuffle only (V1)
+4808,7,3,0,prek,2Z: shuffle only (V1)
+4809,7,3,0,prek,2Z: shuffle only (V1)
+4810,7,3,0,prek,2Z: shuffle only (V1)
+4811,7,3,0,prek,2Z: shuffle only (V1)
+4812,7,3,0,prek,2Z: shuffle only (V1)
+4813,7,3,0,prek,2Z: shuffle only (V1)
+4814,7,3,0,prek,2Z: shuffle only (V1)
+4817,4,6,0,prek,2Z: shuffle only (V1)
+4818,7,3,0,prek,2Z: shuffle only (V1)
+4820,7,3,1,prek,2Z: shuffle only (V1)
+4822,7,3,0,prek,2Z: shuffle only (V1)
+4830,4,1,0,prek,2Z: shuffle only (V1)
+4831,4,1,0,prek,2Z: shuffle only (V1)
+4832,4,1,0,prek,2Z: shuffle only (V1)
+4834,4,1,0,prek,2Z: shuffle only (V1)
+4835,4,1,0,prek,2Z: shuffle only (V1)
+4836,4,1,0,prek,2Z: shuffle only (V1)
+4837,4,1,0,prek,2Z: shuffle only (V1)
+4838,4,1,0,prek,2Z: shuffle only (V1)
+4839,4,1,0,prek,2Z: shuffle only (V1)
+4840,4,1,0,prek,2Z: shuffle only (V1)
+4842,4,1,0,prek,2Z: shuffle only (V1)
+4843,4,1,0,prek,2Z: shuffle only (V1)
+4844,4,1,0,prek,2Z: shuffle only (V1)
+4845,4,1,0,prek,2Z: shuffle only (V1)
+4848,4,1,0,prek,2Z: shuffle only (V1)
+4852,4,1,0,prek,2Z: shuffle only (V1)
+4855,4,1,0,prek,2Z: shuffle only (V1)
+4860,4,1,0,prek,2Z: shuffle only (V1)
+4865,4,1,0,prek,2Z: shuffle only (V1)
+4866,4,1,0,prek,2Z: shuffle only (V1)
+4867,4,1,0,prek,2Z: shuffle only (V1)
+4898,9,10,0,prek,2Z: shuffle only (V1)
+4902,5,8,0,prek,2Z: shuffle only (V1)
+4908,9,10,0,prek,2Z: shuffle only (V1)
+4922,9,10,0,prek,2Z: shuffle only (V1)
+4952,8,13,0,prek,2Z: shuffle only (V1)
+4953,8,13,0,prek,2Z: shuffle only (V1)
+4954,8,13,0,prek,2Z: shuffle only (V1)
+4955,8,13,0,prek,2Z: shuffle only (V1)
+4956,8,13,0,prek,2Z: shuffle only (V1)
+4958,8,13,0,prek,2Z: shuffle only (V1)
+4960,8,13,0,prek,2Z: shuffle only (V1)
+4961,8,13,0,prek,2Z: shuffle only (V1)
+4967,8,13,0,prek,2Z: shuffle only (V1)
+4969,8,13,0,prek,2Z: shuffle only (V1)
+4973,8,13,0,prek,2Z: shuffle only (V1)
+4974,8,13,0,prek,2Z: shuffle only (V1)
+4984,3,11,0,prek,2Z: shuffle only (V1)
+4985,3,11,0,prek,2Z: shuffle only (V1)
+4986,3,11,0,prek,2Z: shuffle only (V1)
+4987,3,11,0,prek,2Z: shuffle only (V1)
+4988,3,11,0,prek,2Z: shuffle only (V1)
+4989,3,11,0,prek,2Z: shuffle only (V1)
+4990,3,11,0,prek,2Z: shuffle only (V1)
+4991,3,11,0,prek,2Z: shuffle only (V1)
+4992,3,11,0,prek,2Z: shuffle only (V1)
+4994,3,11,0,prek,2Z: shuffle only (V1)
+4995,3,11,0,prek,2Z: shuffle only (V1)
+4996,3,11,0,prek,2Z: shuffle only (V1)
+4997,3,11,0,prek,2Z: shuffle only (V1)
+4998,3,11,0,prek,2Z: shuffle only (V1)
+4999,3,11,0,prek,2Z: shuffle only (V1)
+5001,3,11,0,prek,2Z: shuffle only (V1)
+5005,3,11,0,prek,2Z: shuffle only (V1)
+5009,3,11,0,prek,2Z: shuffle only (V1)
+5015,3,11,0,prek,2Z: shuffle only (V1)
+5016,3,11,0,prek,2Z: shuffle only (V1)
+5019,3,11,0,prek,2Z: shuffle only (V1)
+11394,4,1,0,prek,2Z: shuffle only (V1)
+11397,8,13,1,prek,2Z: shuffle only (V1)
+11398,3,11,0,prek,2Z: shuffle only (V1)
+11414,5,8,0,prek,2Z: shuffle only (V1)
+11705,2,7,0,prek,2Z: shuffle only (V1)
+11706,2,7,0,prek,2Z: shuffle only (V1)
+11707,8,13,0,prek,2Z: shuffle only (V1)
+11708,6,4,0,prek,2Z: shuffle only (V1)
+11715,2,7,0,prek,2Z: shuffle only (V1)
+11741,0,6,0,prek,2Z: shuffle only (V1)
+11743,1,2,0,prek,2Z: shuffle only (V1)
+12008,3,11,0,prek,2Z: shuffle only (V1)
+12023,1,2,0,prek,2Z: shuffle only (V1)
+12058,9,10,0,prek,2Z: shuffle only (V1)
+17607,0,6,1,prek,2Z: shuffle only (V1)
+17648,5,8,0,prek,2Z: shuffle only (V1)
+17657,3,11,0,prek,2Z: shuffle only (V1)
+17660,2,7,1,prek,2Z: shuffle only (V1)
+17689,5,8,0,prek,2Z: shuffle only (V1)
+17692,5,8,1,prek,2Z: shuffle only (V1)
+17693,1,2,0,prek,2Z: shuffle only (V1)
+17703,1,2,1,prek,2Z: shuffle only (V1)
+17709,5,8,0,prek,2Z: shuffle only (V1)
+17733,0,6,0,prek,2Z: shuffle only (V1)
+17750,0,6,0,prek,2Z: shuffle only (V1)
+17765,5,8,0,prek,2Z: shuffle only (V1)
+17779,5,8,0,prek,2Z: shuffle only (V1)
+17782,7,3,0,prek,2Z: shuffle only (V1)
+17785,1,2,0,prek,2Z: shuffle only (V1)
+17812,5,8,1,prek,2Z: shuffle only (V1)
+17833,1,2,1,prek,2Z: shuffle only (V1)
+17840,2,7,0,prek,2Z: shuffle only (V1)
+17850,8,13,0,prek,2Z: shuffle only (V1)
+17854,0,6,0,prek,2Z: shuffle only (V1)
+17855,0,6,1,prek,2Z: shuffle only (V1)
+17858,1,2,1,prek,2Z: shuffle only (V1)
+17859,2,7,1,prek,2Z: shuffle only (V1)
+17860,1,2,0,prek,2Z: shuffle only (V1)
+17875,0,6,0,prek,2Z: shuffle only (V1)
+17912,0,6,1,prek,2Z: shuffle only (V1)
+17915,3,11,0,prek,2Z: shuffle only (V1)
+18014,7,3,0,prek,2Z: shuffle only (V1)
+18015,7,3,0,prek,2Z: shuffle only (V1)
+18042,3,11,0,prek,2Z: shuffle only (V1)
+18049,1,2,1,prek,2Z: shuffle only (V1)
+18065,9,10,0,prek,2Z: shuffle only (V1)
+18069,6,4,1,prek,2Z: shuffle only (V1)
+18093,9,10,0,prek,2Z: shuffle only (V1)
+18097,0,6,1,prek,2Z: shuffle only (V1)
+18102,2,7,0,prek,2Z: shuffle only (V1)
+18111,7,3,0,prek,2Z: shuffle only (V1)
+18114,7,3,0,prek,2Z: shuffle only (V1)
+18127,7,3,0,prek,2Z: shuffle only (V1)
+18149,6,4,0,prek,2Z: shuffle only (V1)
+18158,2,7,0,prek,2Z: shuffle only (V1)
+18172,1,2,1,prek,2Z: shuffle only (V1)
+18181,5,8,0,prek,2Z: shuffle only (V1)
+18218,2,7,0,prek,2Z: shuffle only (V1)
+18237,2,7,1,prek,2Z: shuffle only (V1)
+18247,0,6,1,prek,2Z: shuffle only (V1)
+31110,2,7,1,prek,2Z: shuffle only (V1)
+4531,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+4569,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+4617,1,7,0,prek,2Z: t-test two-tailed AND shuffle
+4626,14,7,0,prek,2Z: t-test two-tailed AND shuffle
+4629,1,7,0,prek,2Z: t-test two-tailed AND shuffle
+4630,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+4631,3,8,0,prek,2Z: t-test two-tailed AND shuffle
+4636,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+4644,1,7,0,prek,2Z: t-test two-tailed AND shuffle
+4646,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+4650,1,7,0,prek,2Z: t-test two-tailed AND shuffle
+4655,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+4656,1,7,1,prek,2Z: t-test two-tailed AND shuffle
+4658,3,8,0,prek,2Z: t-test two-tailed AND shuffle
+4659,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+4662,1,7,1,prek,2Z: t-test two-tailed AND shuffle
+4663,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+4664,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+4666,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+4667,3,8,0,prek,2Z: t-test two-tailed AND shuffle
+4669,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+4675,14,7,0,prek,2Z: t-test two-tailed AND shuffle
+4677,1,7,0,prek,2Z: t-test two-tailed AND shuffle
+4691,3,8,1,prek,2Z: t-test two-tailed AND shuffle
+4754,11,2,0,prek,2Z: t-test two-tailed AND shuffle
+4762,2,2,0,prek,2Z: t-test two-tailed AND shuffle
+4767,7,4,1,prek,2Z: t-test two-tailed AND shuffle
+4772,7,4,1,prek,2Z: t-test two-tailed AND shuffle
+4778,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+4779,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+4782,7,4,0,prek,2Z: t-test two-tailed AND shuffle
+4785,2,2,0,prek,2Z: t-test two-tailed AND shuffle
+4786,7,4,0,prek,2Z: t-test two-tailed AND shuffle
+4806,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+4807,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+4820,4,3,1,prek,2Z: t-test two-tailed AND shuffle
+4822,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+4830,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+4835,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+4838,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+4839,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+4865,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+4866,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+4898,9,10,0,prek,2Z: t-test two-tailed AND shuffle
+4922,9,10,0,prek,2Z: t-test two-tailed AND shuffle
+4952,6,13,0,prek,2Z: t-test two-tailed AND shuffle
+4958,6,13,0,prek,2Z: t-test two-tailed AND shuffle
+4960,6,13,0,prek,2Z: t-test two-tailed AND shuffle
+4973,6,13,0,prek,2Z: t-test two-tailed AND shuffle
+5005,8,11,0,prek,2Z: t-test two-tailed AND shuffle
+5009,8,11,0,prek,2Z: t-test two-tailed AND shuffle
+11394,5,1,0,prek,2Z: t-test two-tailed AND shuffle
+11397,6,13,1,prek,2Z: t-test two-tailed AND shuffle
+11707,6,13,0,prek,2Z: t-test two-tailed AND shuffle
+11741,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+11743,11,2,0,prek,2Z: t-test two-tailed AND shuffle
+12008,8,11,0,prek,2Z: t-test two-tailed AND shuffle
+12058,9,10,0,prek,2Z: t-test two-tailed AND shuffle
+17607,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+17657,8,11,0,prek,2Z: t-test two-tailed AND shuffle
+17660,1,7,1,prek,2Z: t-test two-tailed AND shuffle
+17692,3,8,1,prek,2Z: t-test two-tailed AND shuffle
+17693,10,2,0,prek,2Z: t-test two-tailed AND shuffle
+17703,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+17750,0,6,0,prek,2Z: t-test two-tailed AND shuffle
+17765,3,8,0,prek,2Z: t-test two-tailed AND shuffle
+17779,3,8,0,prek,2Z: t-test two-tailed AND shuffle
+17785,10,2,0,prek,2Z: t-test two-tailed AND shuffle
+17812,3,8,1,prek,2Z: t-test two-tailed AND shuffle
+17833,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+17850,6,13,0,prek,2Z: t-test two-tailed AND shuffle
+17855,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+17858,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+17859,1,7,1,prek,2Z: t-test two-tailed AND shuffle
+17912,12,6,1,prek,2Z: t-test two-tailed AND shuffle
+18014,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+18042,8,11,0,prek,2Z: t-test two-tailed AND shuffle
+18049,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+18065,9,10,0,prek,2Z: t-test two-tailed AND shuffle
+18069,7,4,1,prek,2Z: t-test two-tailed AND shuffle
+18093,9,10,0,prek,2Z: t-test two-tailed AND shuffle
+18097,0,6,1,prek,2Z: t-test two-tailed AND shuffle
+18102,13,7,0,prek,2Z: t-test two-tailed AND shuffle
+18111,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+18114,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+18127,4,3,0,prek,2Z: t-test two-tailed AND shuffle
+18149,7,4,0,prek,2Z: t-test two-tailed AND shuffle
+18158,13,7,0,prek,2Z: t-test two-tailed AND shuffle
+18172,2,2,1,prek,2Z: t-test two-tailed AND shuffle
+18181,3,8,0,prek,2Z: t-test two-tailed AND shuffle
+18237,1,7,1,prek,2Z: t-test two-tailed AND shuffle
+18247,12,6,1,prek,2Z: t-test two-tailed AND shuffle
+31110,1,7,1,prek,2Z: t-test two-tailed AND shuffle
+4627,14,9,1,k,orig: t-test two-tailed
+4644,0,8,0,k,orig: t-test two-tailed
+4656,1,8,1,k,orig: t-test two-tailed
+4662,1,8,1,k,orig: t-test two-tailed
+4677,0,8,0,k,orig: t-test two-tailed
+4691,4,9,1,k,orig: t-test two-tailed
+4760,8,5,0,k,orig: t-test two-tailed
+4779,10,2,1,k,orig: t-test two-tailed
+4785,6,2,0,k,orig: t-test two-tailed
+4790,8,5,0,k,orig: t-test two-tailed
+4822,5,3,0,k,orig: t-test two-tailed
+4865,9,1,0,k,orig: t-test two-tailed
+4866,9,1,0,k,orig: t-test two-tailed
+4922,13,10,0,k,orig: t-test two-tailed
+4973,2,12,0,k,orig: t-test two-tailed
+5005,3,11,0,k,orig: t-test two-tailed
+5009,12,11,0,k,orig: t-test two-tailed
+11397,2,12,1,k,orig: t-test two-tailed
+11707,2,12,0,k,orig: t-test two-tailed
+12008,11,11,0,k,orig: t-test two-tailed
+16770,3,11,1,k,orig: t-test two-tailed
+17607,7,6,1,k,orig: t-test two-tailed
+17657,11,11,0,k,orig: t-test two-tailed
+17660,3,11,1,k,orig: t-test two-tailed
+17708,6,2,0,k,orig: t-test two-tailed
+17812,4,9,1,k,orig: t-test two-tailed
+17858,10,2,1,k,orig: t-test two-tailed
+17859,1,8,1,k,orig: t-test two-tailed
+18042,12,11,0,k,orig: t-test two-tailed
+18094,13,10,0,k,orig: t-test two-tailed
+18097,7,6,1,k,orig: t-test two-tailed
+18114,5,3,0,k,orig: t-test two-tailed
+18181,14,9,0,k,orig: t-test two-tailed
+18237,0,8,1,k,orig: t-test two-tailed
+31085,1,8,1,k,orig: t-test two-tailed
+31110,0,8,1,k,orig: t-test two-tailed
+4531,0,6,0,k,orig: shuffle only (V1)
+4548,0,6,0,k,orig: shuffle only (V1)
+4563,0,6,0,k,orig: shuffle only (V1)
+4564,0,6,0,k,orig: shuffle only (V1)
+4565,0,6,0,k,orig: shuffle only (V1)
+4569,0,6,0,k,orig: shuffle only (V1)
+4571,4,9,0,k,orig: shuffle only (V1)
+4572,0,6,0,k,orig: shuffle only (V1)
+4574,0,6,0,k,orig: shuffle only (V1)
+4575,4,9,0,k,orig: shuffle only (V1)
+4576,4,9,0,k,orig: shuffle only (V1)
+4577,0,6,0,k,orig: shuffle only (V1)
+4578,3,8,0,k,orig: shuffle only (V1)
+4579,0,6,0,k,orig: shuffle only (V1)
+4581,0,6,0,k,orig: shuffle only (V1)
+4585,0,6,0,k,orig: shuffle only (V1)
+4586,4,9,0,k,orig: shuffle only (V1)
+4588,0,6,0,k,orig: shuffle only (V1)
+4589,0,6,0,k,orig: shuffle only (V1)
+4591,4,9,0,k,orig: shuffle only (V1)
+4592,0,6,0,k,orig: shuffle only (V1)
+4593,3,8,0,k,orig: shuffle only (V1)
+4594,3,8,0,k,orig: shuffle only (V1)
+4595,3,8,0,k,orig: shuffle only (V1)
+4603,0,6,0,k,orig: shuffle only (V1)
+4609,0,6,0,k,orig: shuffle only (V1)
+4611,3,8,0,k,orig: shuffle only (V1)
+4613,3,8,0,k,orig: shuffle only (V1)
+4615,3,8,0,k,orig: shuffle only (V1)
+4616,3,8,0,k,orig: shuffle only (V1)
+4617,3,8,0,k,orig: shuffle only (V1)
+4622,0,6,0,k,orig: shuffle only (V1)
+4626,3,8,0,k,orig: shuffle only (V1)
+4627,4,9,1,k,orig: shuffle only (V1)
+4628,4,9,0,k,orig: shuffle only (V1)
+4629,3,8,0,k,orig: shuffle only (V1)
+4630,0,6,1,k,orig: shuffle only (V1)
+4631,4,9,0,k,orig: shuffle only (V1)
+4633,4,9,0,k,orig: shuffle only (V1)
+4635,0,6,0,k,orig: shuffle only (V1)
+4636,0,6,1,k,orig: shuffle only (V1)
+4641,3,8,0,k,orig: shuffle only (V1)
+4644,3,8,0,k,orig: shuffle only (V1)
+4645,0,6,0,k,orig: shuffle only (V1)
+4646,0,6,0,k,orig: shuffle only (V1)
+4647,0,6,0,k,orig: shuffle only (V1)
+4648,0,6,0,k,orig: shuffle only (V1)
+4650,3,8,0,k,orig: shuffle only (V1)
+4655,0,6,1,k,orig: shuffle only (V1)
+4656,3,8,1,k,orig: shuffle only (V1)
+4658,4,9,0,k,orig: shuffle only (V1)
+4659,0,6,0,k,orig: shuffle only (V1)
+4662,3,8,1,k,orig: shuffle only (V1)
+4663,0,6,1,k,orig: shuffle only (V1)
+4664,0,6,0,k,orig: shuffle only (V1)
+4665,0,6,0,k,orig: shuffle only (V1)
+4666,0,6,0,k,orig: shuffle only (V1)
+4667,4,9,0,k,orig: shuffle only (V1)
+4669,0,6,1,k,orig: shuffle only (V1)
+4675,3,8,0,k,orig: shuffle only (V1)
+4677,3,8,0,k,orig: shuffle only (V1)
+4691,4,9,1,k,orig: shuffle only (V1)
+4711,11,4,0,k,orig: shuffle only (V1)
+4712,1,2,0,k,orig: shuffle only (V1)
+4713,5,5,0,k,orig: shuffle only (V1)
+4714,5,5,0,k,orig: shuffle only (V1)
+4717,5,5,0,k,orig: shuffle only (V1)
+4719,5,5,0,k,orig: shuffle only (V1)
+4720,11,4,0,k,orig: shuffle only (V1)
+4722,5,5,0,k,orig: shuffle only (V1)
+4723,1,2,0,k,orig: shuffle only (V1)
+4724,1,2,0,k,orig: shuffle only (V1)
+4725,1,2,0,k,orig: shuffle only (V1)
+4726,1,2,0,k,orig: shuffle only (V1)
+4727,1,2,0,k,orig: shuffle only (V1)
+4728,1,2,0,k,orig: shuffle only (V1)
+4730,5,5,0,k,orig: shuffle only (V1)
+4731,0,6,0,k,orig: shuffle only (V1)
+4732,1,2,0,k,orig: shuffle only (V1)
+4733,1,2,0,k,orig: shuffle only (V1)
+4734,1,2,0,k,orig: shuffle only (V1)
+4736,1,2,0,k,orig: shuffle only (V1)
+4737,5,5,0,k,orig: shuffle only (V1)
+4742,1,2,0,k,orig: shuffle only (V1)
+4744,1,2,0,k,orig: shuffle only (V1)
+4746,1,2,0,k,orig: shuffle only (V1)
+4747,1,2,0,k,orig: shuffle only (V1)
+4750,1,2,0,k,orig: shuffle only (V1)
+4754,1,2,0,k,orig: shuffle only (V1)
+4760,5,5,0,k,orig: shuffle only (V1)
+4762,1,2,0,k,orig: shuffle only (V1)
+4767,5,5,1,k,orig: shuffle only (V1)
+4772,5,5,1,k,orig: shuffle only (V1)
+4777,1,2,0,k,orig: shuffle only (V1)
+4778,1,2,1,k,orig: shuffle only (V1)
+4779,1,2,1,k,orig: shuffle only (V1)
+4781,1,2,0,k,orig: shuffle only (V1)
+4782,5,5,0,k,orig: shuffle only (V1)
+4785,1,2,0,k,orig: shuffle only (V1)
+4786,5,5,0,k,orig: shuffle only (V1)
+4790,5,5,0,k,orig: shuffle only (V1)
+4791,5,5,0,k,orig: shuffle only (V1)
+4806,7,3,0,k,orig: shuffle only (V1)
+4807,7,3,0,k,orig: shuffle only (V1)
+4808,7,3,0,k,orig: shuffle only (V1)
+4811,7,3,0,k,orig: shuffle only (V1)
+4812,10,3,0,k,orig: shuffle only (V1)
+4814,10,3,0,k,orig: shuffle only (V1)
+4818,7,3,0,k,orig: shuffle only (V1)
+4820,7,3,1,k,orig: shuffle only (V1)
+4822,7,3,0,k,orig: shuffle only (V1)
+4830,6,1,0,k,orig: shuffle only (V1)
+4831,6,1,0,k,orig: shuffle only (V1)
+4832,6,1,0,k,orig: shuffle only (V1)
+4834,6,1,0,k,orig: shuffle only (V1)
+4835,6,1,0,k,orig: shuffle only (V1)
+4836,6,1,0,k,orig: shuffle only (V1)
+4838,6,1,0,k,orig: shuffle only (V1)
+4839,6,1,0,k,orig: shuffle only (V1)
+4840,6,1,0,k,orig: shuffle only (V1)
+4841,6,1,0,k,orig: shuffle only (V1)
+4843,6,1,0,k,orig: shuffle only (V1)
+4845,6,1,0,k,orig: shuffle only (V1)
+4852,6,1,0,k,orig: shuffle only (V1)
+4865,6,1,0,k,orig: shuffle only (V1)
+4866,6,1,0,k,orig: shuffle only (V1)
+4898,9,10,0,k,orig: shuffle only (V1)
+4902,9,10,0,k,orig: shuffle only (V1)
+4922,9,10,0,k,orig: shuffle only (V1)
+4952,8,12,0,k,orig: shuffle only (V1)
+4953,8,12,0,k,orig: shuffle only (V1)
+4954,8,12,0,k,orig: shuffle only (V1)
+4956,8,12,0,k,orig: shuffle only (V1)
+4958,8,12,0,k,orig: shuffle only (V1)
+4960,8,12,0,k,orig: shuffle only (V1)
+4967,8,12,0,k,orig: shuffle only (V1)
+4973,8,12,0,k,orig: shuffle only (V1)
+4974,8,12,0,k,orig: shuffle only (V1)
+4984,2,11,0,k,orig: shuffle only (V1)
+4985,2,11,0,k,orig: shuffle only (V1)
+4986,2,11,0,k,orig: shuffle only (V1)
+4987,2,11,0,k,orig: shuffle only (V1)
+4988,2,11,0,k,orig: shuffle only (V1)
+4989,2,11,0,k,orig: shuffle only (V1)
+4990,2,11,0,k,orig: shuffle only (V1)
+4991,2,11,0,k,orig: shuffle only (V1)
+4992,2,11,0,k,orig: shuffle only (V1)
+4994,2,11,0,k,orig: shuffle only (V1)
+4995,2,11,0,k,orig: shuffle only (V1)
+4996,2,11,0,k,orig: shuffle only (V1)
+4999,2,11,0,k,orig: shuffle only (V1)
+5001,2,11,0,k,orig: shuffle only (V1)
+5003,2,11,0,k,orig: shuffle only (V1)
+5005,2,11,0,k,orig: shuffle only (V1)
+5009,2,11,0,k,orig: shuffle only (V1)
+5010,2,11,0,k,orig: shuffle only (V1)
+5012,2,11,0,k,orig: shuffle only (V1)
+5015,2,11,0,k,orig: shuffle only (V1)
+5016,2,11,0,k,orig: shuffle only (V1)
+5019,2,11,0,k,orig: shuffle only (V1)
+11394,6,1,0,k,orig: shuffle only (V1)
+11397,8,12,1,k,orig: shuffle only (V1)
+11398,2,11,0,k,orig: shuffle only (V1)
+11420,2,11,0,k,orig: shuffle only (V1)
+11706,3,8,0,k,orig: shuffle only (V1)
+11707,8,12,0,k,orig: shuffle only (V1)
+11708,5,5,0,k,orig: shuffle only (V1)
+11715,3,8,0,k,orig: shuffle only (V1)
+11741,0,6,0,k,orig: shuffle only (V1)
+12008,2,11,0,k,orig: shuffle only (V1)
+12023,1,2,0,k,orig: shuffle only (V1)
+12058,9,10,0,k,orig: shuffle only (V1)
+16770,2,11,1,k,orig: shuffle only (V1)
+17607,0,6,1,k,orig: shuffle only (V1)
+17648,4,9,0,k,orig: shuffle only (V1)
+17657,2,11,0,k,orig: shuffle only (V1)
+17660,2,11,1,k,orig: shuffle only (V1)
+17689,4,9,0,k,orig: shuffle only (V1)
+17692,4,9,1,k,orig: shuffle only (V1)
+17693,1,2,0,k,orig: shuffle only (V1)
+17703,1,2,1,k,orig: shuffle only (V1)
+17708,1,2,0,k,orig: shuffle only (V1)
+17733,0,6,0,k,orig: shuffle only (V1)
+17750,0,6,0,k,orig: shuffle only (V1)
+17765,4,9,0,k,orig: shuffle only (V1)
+17779,4,9,1,k,orig: shuffle only (V1)
+17782,7,3,0,k,orig: shuffle only (V1)
+17785,1,2,0,k,orig: shuffle only (V1)
+17812,4,9,1,k,orig: shuffle only (V1)
+17824,1,2,1,k,orig: shuffle only (V1)
+17833,1,2,1,k,orig: shuffle only (V1)
+17840,3,8,0,k,orig: shuffle only (V1)
+17850,8,12,0,k,orig: shuffle only (V1)
+17854,0,6,0,k,orig: shuffle only (V1)
+17855,0,6,1,k,orig: shuffle only (V1)
+17858,1,2,1,k,orig: shuffle only (V1)
+17859,3,8,1,k,orig: shuffle only (V1)
+17860,1,2,0,k,orig: shuffle only (V1)
+17875,0,6,0,k,orig: shuffle only (V1)
+17900,0,6,1,k,orig: shuffle only (V1)
+17912,0,6,1,k,orig: shuffle only (V1)
+17915,2,11,0,k,orig: shuffle only (V1)
+18014,7,3,0,k,orig: shuffle only (V1)
+18015,7,3,0,k,orig: shuffle only (V1)
+18042,2,11,0,k,orig: shuffle only (V1)
+18049,1,2,1,k,orig: shuffle only (V1)
+18065,9,10,0,k,orig: shuffle only (V1)
+18069,5,5,1,k,orig: shuffle only (V1)
+18093,9,10,0,k,orig: shuffle only (V1)
+18094,9,10,0,k,orig: shuffle only (V1)
+18097,0,6,1,k,orig: shuffle only (V1)
+18102,3,8,0,k,orig: shuffle only (V1)
+18111,7,3,0,k,orig: shuffle only (V1)
+18114,7,3,0,k,orig: shuffle only (V1)
+18127,7,3,0,k,orig: shuffle only (V1)
+18149,5,5,0,k,orig: shuffle only (V1)
+18158,3,8,0,k,orig: shuffle only (V1)
+18172,1,2,1,k,orig: shuffle only (V1)
+18181,4,9,0,k,orig: shuffle only (V1)
+18218,3,8,0,k,orig: shuffle only (V1)
+18237,3,8,1,k,orig: shuffle only (V1)
+18247,0,6,1,k,orig: shuffle only (V1)
+31085,3,8,1,k,orig: shuffle only (V1)
+31110,3,8,1,k,orig: shuffle only (V1)
+4627,9,9,1,k,2Z: t-test two-tailed
+4644,0,8,0,k,2Z: t-test two-tailed
+4656,1,8,1,k,2Z: t-test two-tailed
+4662,1,8,1,k,2Z: t-test two-tailed
+4677,0,8,0,k,2Z: t-test two-tailed
+4691,13,9,1,k,2Z: t-test two-tailed
+4760,10,5,0,k,2Z: t-test two-tailed
+4779,7,2,1,k,2Z: t-test two-tailed
+4785,6,2,0,k,2Z: t-test two-tailed
+4790,10,5,0,k,2Z: t-test two-tailed
+4822,5,3,0,k,2Z: t-test two-tailed
+4865,12,1,0,k,2Z: t-test two-tailed
+4866,12,1,0,k,2Z: t-test two-tailed
+4922,14,10,0,k,2Z: t-test two-tailed
+4973,3,12,0,k,2Z: t-test two-tailed
+5005,2,11,0,k,2Z: t-test two-tailed
+5009,8,11,0,k,2Z: t-test two-tailed
+11397,3,12,1,k,2Z: t-test two-tailed
+11707,3,12,0,k,2Z: t-test two-tailed
+12008,11,11,0,k,2Z: t-test two-tailed
+16770,2,11,1,k,2Z: t-test two-tailed
+17607,4,6,1,k,2Z: t-test two-tailed
+17657,11,11,0,k,2Z: t-test two-tailed
+17660,2,11,1,k,2Z: t-test two-tailed
+17708,6,2,0,k,2Z: t-test two-tailed
+17812,13,9,1,k,2Z: t-test two-tailed
+17855,4,6,1,k,2Z: t-test two-tailed
+17858,7,2,1,k,2Z: t-test two-tailed
+17859,1,8,1,k,2Z: t-test two-tailed
+18042,8,11,0,k,2Z: t-test two-tailed
+18094,14,10,0,k,2Z: t-test two-tailed
+18097,4,6,1,k,2Z: t-test two-tailed
+18111,5,3,0,k,2Z: t-test two-tailed
+18114,5,3,0,k,2Z: t-test two-tailed
+18181,9,9,0,k,2Z: t-test two-tailed
+18237,0,8,1,k,2Z: t-test two-tailed
+31085,1,8,1,k,2Z: t-test two-tailed
+31110,0,8,1,k,2Z: t-test two-tailed
+4617,0,8,0,k,2Z: t-test one-tailed
+4627,7,9,1,k,2Z: t-test one-tailed
+4644,0,8,0,k,2Z: t-test one-tailed
+4656,0,8,1,k,2Z: t-test one-tailed
+4662,0,8,1,k,2Z: t-test one-tailed
+4677,0,8,0,k,2Z: t-test one-tailed
+4691,12,9,1,k,2Z: t-test one-tailed
+4760,6,5,0,k,2Z: t-test one-tailed
+4778,8,2,1,k,2Z: t-test one-tailed
+4779,4,2,1,k,2Z: t-test one-tailed
+4785,8,2,0,k,2Z: t-test one-tailed
+4786,6,5,0,k,2Z: t-test one-tailed
+4790,6,5,0,k,2Z: t-test one-tailed
+4820,5,3,1,k,2Z: t-test one-tailed
+4822,5,3,0,k,2Z: t-test one-tailed
+4865,10,1,0,k,2Z: t-test one-tailed
+4866,10,1,0,k,2Z: t-test one-tailed
+4898,2,10,0,k,2Z: t-test one-tailed
+4922,2,10,0,k,2Z: t-test one-tailed
+4973,3,12,0,k,2Z: t-test one-tailed
+5005,1,11,0,k,2Z: t-test one-tailed
+5009,11,11,0,k,2Z: t-test one-tailed
+11397,3,12,1,k,2Z: t-test one-tailed
+11707,3,12,0,k,2Z: t-test one-tailed
+12008,1,11,0,k,2Z: t-test one-tailed
+16770,1,11,1,k,2Z: t-test one-tailed
+17607,9,6,1,k,2Z: t-test one-tailed
+17657,1,11,0,k,2Z: t-test one-tailed
+17660,1,11,1,k,2Z: t-test one-tailed
+17708,8,2,0,k,2Z: t-test one-tailed
+17765,7,9,0,k,2Z: t-test one-tailed
+17812,12,9,1,k,2Z: t-test one-tailed
+17833,4,2,1,k,2Z: t-test one-tailed
+17850,3,12,0,k,2Z: t-test one-tailed
+17855,9,6,1,k,2Z: t-test one-tailed
+17858,4,2,1,k,2Z: t-test one-tailed
+17859,0,8,1,k,2Z: t-test one-tailed
+18042,11,11,0,k,2Z: t-test one-tailed
+18049,4,2,1,k,2Z: t-test one-tailed
+18093,2,10,0,k,2Z: t-test one-tailed
+18094,2,10,0,k,2Z: t-test one-tailed
+18097,9,6,1,k,2Z: t-test one-tailed
+18111,5,3,0,k,2Z: t-test one-tailed
+18114,5,3,0,k,2Z: t-test one-tailed
+18149,6,5,0,k,2Z: t-test one-tailed
+18181,7,9,0,k,2Z: t-test one-tailed
+18237,0,8,1,k,2Z: t-test one-tailed
+31085,0,8,1,k,2Z: t-test one-tailed
+31110,0,8,1,k,2Z: t-test one-tailed
+4531,0,6,0,k,2Z: shuffle only (V1)
+4548,0,6,0,k,2Z: shuffle only (V1)
+4563,0,6,0,k,2Z: shuffle only (V1)
+4564,0,6,0,k,2Z: shuffle only (V1)
+4565,0,6,0,k,2Z: shuffle only (V1)
+4569,0,6,0,k,2Z: shuffle only (V1)
+4571,4,9,0,k,2Z: shuffle only (V1)
+4572,0,6,0,k,2Z: shuffle only (V1)
+4574,0,6,0,k,2Z: shuffle only (V1)
+4575,4,9,0,k,2Z: shuffle only (V1)
+4576,4,9,0,k,2Z: shuffle only (V1)
+4577,0,6,0,k,2Z: shuffle only (V1)
+4578,3,8,0,k,2Z: shuffle only (V1)
+4579,0,6,0,k,2Z: shuffle only (V1)
+4581,0,6,0,k,2Z: shuffle only (V1)
+4585,0,6,0,k,2Z: shuffle only (V1)
+4586,4,9,0,k,2Z: shuffle only (V1)
+4588,0,6,0,k,2Z: shuffle only (V1)
+4589,0,6,0,k,2Z: shuffle only (V1)
+4591,4,9,0,k,2Z: shuffle only (V1)
+4592,0,6,0,k,2Z: shuffle only (V1)
+4593,3,8,0,k,2Z: shuffle only (V1)
+4594,3,8,0,k,2Z: shuffle only (V1)
+4595,3,8,0,k,2Z: shuffle only (V1)
+4603,0,6,0,k,2Z: shuffle only (V1)
+4609,0,6,0,k,2Z: shuffle only (V1)
+4611,3,8,0,k,2Z: shuffle only (V1)
+4613,3,8,0,k,2Z: shuffle only (V1)
+4615,3,8,0,k,2Z: shuffle only (V1)
+4616,3,8,0,k,2Z: shuffle only (V1)
+4617,3,8,0,k,2Z: shuffle only (V1)
+4622,0,6,0,k,2Z: shuffle only (V1)
+4626,3,8,0,k,2Z: shuffle only (V1)
+4627,4,9,1,k,2Z: shuffle only (V1)
+4628,4,9,0,k,2Z: shuffle only (V1)
+4629,3,8,0,k,2Z: shuffle only (V1)
+4630,0,6,1,k,2Z: shuffle only (V1)
+4631,4,9,0,k,2Z: shuffle only (V1)
+4633,4,9,0,k,2Z: shuffle only (V1)
+4635,0,6,0,k,2Z: shuffle only (V1)
+4636,0,6,1,k,2Z: shuffle only (V1)
+4641,3,8,0,k,2Z: shuffle only (V1)
+4644,3,8,0,k,2Z: shuffle only (V1)
+4645,0,6,0,k,2Z: shuffle only (V1)
+4646,0,6,0,k,2Z: shuffle only (V1)
+4647,0,6,0,k,2Z: shuffle only (V1)
+4648,0,6,0,k,2Z: shuffle only (V1)
+4650,3,8,0,k,2Z: shuffle only (V1)
+4655,0,6,1,k,2Z: shuffle only (V1)
+4656,3,8,1,k,2Z: shuffle only (V1)
+4658,4,9,0,k,2Z: shuffle only (V1)
+4659,0,6,0,k,2Z: shuffle only (V1)
+4662,3,8,1,k,2Z: shuffle only (V1)
+4663,0,6,1,k,2Z: shuffle only (V1)
+4664,0,6,0,k,2Z: shuffle only (V1)
+4665,0,6,0,k,2Z: shuffle only (V1)
+4666,0,6,0,k,2Z: shuffle only (V1)
+4667,4,9,0,k,2Z: shuffle only (V1)
+4669,0,6,1,k,2Z: shuffle only (V1)
+4675,3,8,0,k,2Z: shuffle only (V1)
+4677,3,8,0,k,2Z: shuffle only (V1)
+4691,4,9,1,k,2Z: shuffle only (V1)
+4711,10,4,0,k,2Z: shuffle only (V1)
+4712,1,2,0,k,2Z: shuffle only (V1)
+4713,5,5,0,k,2Z: shuffle only (V1)
+4714,5,5,0,k,2Z: shuffle only (V1)
+4717,5,5,0,k,2Z: shuffle only (V1)
+4719,5,5,0,k,2Z: shuffle only (V1)
+4720,10,4,0,k,2Z: shuffle only (V1)
+4722,5,5,0,k,2Z: shuffle only (V1)
+4723,1,2,0,k,2Z: shuffle only (V1)
+4724,1,2,0,k,2Z: shuffle only (V1)
+4725,1,2,0,k,2Z: shuffle only (V1)
+4726,1,2,0,k,2Z: shuffle only (V1)
+4727,1,2,0,k,2Z: shuffle only (V1)
+4728,1,2,0,k,2Z: shuffle only (V1)
+4730,5,5,0,k,2Z: shuffle only (V1)
+4731,0,6,0,k,2Z: shuffle only (V1)
+4732,1,2,0,k,2Z: shuffle only (V1)
+4733,1,2,0,k,2Z: shuffle only (V1)
+4734,1,2,0,k,2Z: shuffle only (V1)
+4736,1,2,0,k,2Z: shuffle only (V1)
+4737,5,5,0,k,2Z: shuffle only (V1)
+4742,1,2,0,k,2Z: shuffle only (V1)
+4744,1,2,0,k,2Z: shuffle only (V1)
+4746,1,2,0,k,2Z: shuffle only (V1)
+4747,1,2,0,k,2Z: shuffle only (V1)
+4750,1,2,0,k,2Z: shuffle only (V1)
+4754,1,2,0,k,2Z: shuffle only (V1)
+4760,5,5,0,k,2Z: shuffle only (V1)
+4762,1,2,0,k,2Z: shuffle only (V1)
+4767,5,5,1,k,2Z: shuffle only (V1)
+4772,5,5,1,k,2Z: shuffle only (V1)
+4777,1,2,0,k,2Z: shuffle only (V1)
+4778,1,2,1,k,2Z: shuffle only (V1)
+4779,1,2,1,k,2Z: shuffle only (V1)
+4781,1,2,0,k,2Z: shuffle only (V1)
+4782,5,5,0,k,2Z: shuffle only (V1)
+4785,1,2,0,k,2Z: shuffle only (V1)
+4786,5,5,0,k,2Z: shuffle only (V1)
+4790,5,5,0,k,2Z: shuffle only (V1)
+4791,5,5,0,k,2Z: shuffle only (V1)
+4806,7,3,0,k,2Z: shuffle only (V1)
+4807,7,3,0,k,2Z: shuffle only (V1)
+4808,7,3,0,k,2Z: shuffle only (V1)
+4811,7,3,0,k,2Z: shuffle only (V1)
+4812,7,3,0,k,2Z: shuffle only (V1)
+4814,7,3,0,k,2Z: shuffle only (V1)
+4818,7,3,0,k,2Z: shuffle only (V1)
+4820,7,3,1,k,2Z: shuffle only (V1)
+4822,7,3,0,k,2Z: shuffle only (V1)
+4830,6,1,0,k,2Z: shuffle only (V1)
+4831,6,1,0,k,2Z: shuffle only (V1)
+4832,6,1,0,k,2Z: shuffle only (V1)
+4834,6,1,0,k,2Z: shuffle only (V1)
+4835,6,1,0,k,2Z: shuffle only (V1)
+4836,6,1,0,k,2Z: shuffle only (V1)
+4838,6,1,0,k,2Z: shuffle only (V1)
+4839,6,1,0,k,2Z: shuffle only (V1)
+4840,6,1,0,k,2Z: shuffle only (V1)
+4841,6,1,0,k,2Z: shuffle only (V1)
+4843,6,1,0,k,2Z: shuffle only (V1)
+4845,6,1,0,k,2Z: shuffle only (V1)
+4852,6,1,0,k,2Z: shuffle only (V1)
+4865,6,1,0,k,2Z: shuffle only (V1)
+4866,6,1,0,k,2Z: shuffle only (V1)
+4898,9,10,0,k,2Z: shuffle only (V1)
+4902,9,10,0,k,2Z: shuffle only (V1)
+4922,9,10,0,k,2Z: shuffle only (V1)
+4952,8,12,0,k,2Z: shuffle only (V1)
+4953,8,12,0,k,2Z: shuffle only (V1)
+4954,8,12,0,k,2Z: shuffle only (V1)
+4956,8,12,0,k,2Z: shuffle only (V1)
+4958,8,12,0,k,2Z: shuffle only (V1)
+4960,8,12,0,k,2Z: shuffle only (V1)
+4967,8,12,0,k,2Z: shuffle only (V1)
+4973,8,12,0,k,2Z: shuffle only (V1)
+4974,8,12,0,k,2Z: shuffle only (V1)
+4984,2,11,0,k,2Z: shuffle only (V1)
+4985,2,11,0,k,2Z: shuffle only (V1)
+4986,2,11,0,k,2Z: shuffle only (V1)
+4987,2,11,0,k,2Z: shuffle only (V1)
+4988,2,11,0,k,2Z: shuffle only (V1)
+4989,2,11,0,k,2Z: shuffle only (V1)
+4990,2,11,0,k,2Z: shuffle only (V1)
+4991,2,11,0,k,2Z: shuffle only (V1)
+4992,2,11,0,k,2Z: shuffle only (V1)
+4994,2,11,0,k,2Z: shuffle only (V1)
+4995,2,11,0,k,2Z: shuffle only (V1)
+4996,2,11,0,k,2Z: shuffle only (V1)
+4999,2,11,0,k,2Z: shuffle only (V1)
+5001,2,11,0,k,2Z: shuffle only (V1)
+5003,2,11,0,k,2Z: shuffle only (V1)
+5005,2,11,0,k,2Z: shuffle only (V1)
+5009,2,11,0,k,2Z: shuffle only (V1)
+5010,2,11,0,k,2Z: shuffle only (V1)
+5012,2,11,0,k,2Z: shuffle only (V1)
+5015,2,11,0,k,2Z: shuffle only (V1)
+5016,2,11,0,k,2Z: shuffle only (V1)
+5019,2,11,0,k,2Z: shuffle only (V1)
+11394,6,1,0,k,2Z: shuffle only (V1)
+11397,8,12,1,k,2Z: shuffle only (V1)
+11398,2,11,0,k,2Z: shuffle only (V1)
+11420,2,11,0,k,2Z: shuffle only (V1)
+11706,3,8,0,k,2Z: shuffle only (V1)
+11707,8,12,0,k,2Z: shuffle only (V1)
+11708,5,5,0,k,2Z: shuffle only (V1)
+11715,3,8,0,k,2Z: shuffle only (V1)
+11741,0,6,0,k,2Z: shuffle only (V1)
+12008,2,11,0,k,2Z: shuffle only (V1)
+12023,1,2,0,k,2Z: shuffle only (V1)
+12058,9,10,0,k,2Z: shuffle only (V1)
+16770,2,11,1,k,2Z: shuffle only (V1)
+17607,0,6,1,k,2Z: shuffle only (V1)
+17648,4,9,0,k,2Z: shuffle only (V1)
+17657,2,11,0,k,2Z: shuffle only (V1)
+17660,2,11,1,k,2Z: shuffle only (V1)
+17689,4,9,0,k,2Z: shuffle only (V1)
+17692,4,9,1,k,2Z: shuffle only (V1)
+17693,1,2,0,k,2Z: shuffle only (V1)
+17703,1,2,1,k,2Z: shuffle only (V1)
+17708,1,2,0,k,2Z: shuffle only (V1)
+17733,0,6,0,k,2Z: shuffle only (V1)
+17750,0,6,0,k,2Z: shuffle only (V1)
+17765,4,9,0,k,2Z: shuffle only (V1)
+17779,4,9,1,k,2Z: shuffle only (V1)
+17782,7,3,0,k,2Z: shuffle only (V1)
+17785,1,2,0,k,2Z: shuffle only (V1)
+17812,4,9,1,k,2Z: shuffle only (V1)
+17824,1,2,1,k,2Z: shuffle only (V1)
+17833,1,2,1,k,2Z: shuffle only (V1)
+17840,3,8,0,k,2Z: shuffle only (V1)
+17850,8,12,0,k,2Z: shuffle only (V1)
+17854,0,6,0,k,2Z: shuffle only (V1)
+17855,0,6,1,k,2Z: shuffle only (V1)
+17858,1,2,1,k,2Z: shuffle only (V1)
+17859,3,8,1,k,2Z: shuffle only (V1)
+17860,1,2,0,k,2Z: shuffle only (V1)
+17875,0,6,0,k,2Z: shuffle only (V1)
+17900,0,6,1,k,2Z: shuffle only (V1)
+17912,0,6,1,k,2Z: shuffle only (V1)
+17915,2,11,0,k,2Z: shuffle only (V1)
+18014,7,3,0,k,2Z: shuffle only (V1)
+18015,7,3,0,k,2Z: shuffle only (V1)
+18042,2,11,0,k,2Z: shuffle only (V1)
+18049,1,2,1,k,2Z: shuffle only (V1)
+18065,9,10,0,k,2Z: shuffle only (V1)
+18069,5,5,1,k,2Z: shuffle only (V1)
+18093,9,10,0,k,2Z: shuffle only (V1)
+18094,9,10,0,k,2Z: shuffle only (V1)
+18097,0,6,1,k,2Z: shuffle only (V1)
+18102,3,8,0,k,2Z: shuffle only (V1)
+18111,7,3,0,k,2Z: shuffle only (V1)
+18114,7,3,0,k,2Z: shuffle only (V1)
+18127,7,3,0,k,2Z: shuffle only (V1)
+18149,5,5,0,k,2Z: shuffle only (V1)
+18158,3,8,0,k,2Z: shuffle only (V1)
+18172,1,2,1,k,2Z: shuffle only (V1)
+18181,4,9,0,k,2Z: shuffle only (V1)
+18218,3,8,0,k,2Z: shuffle only (V1)
+18237,3,8,1,k,2Z: shuffle only (V1)
+18247,0,6,1,k,2Z: shuffle only (V1)
+31085,3,8,1,k,2Z: shuffle only (V1)
+31110,3,8,1,k,2Z: shuffle only (V1)
+4627,9,9,1,k,2Z: t-test two-tailed AND shuffle
+4644,0,8,0,k,2Z: t-test two-tailed AND shuffle
+4656,1,8,1,k,2Z: t-test two-tailed AND shuffle
+4662,1,8,1,k,2Z: t-test two-tailed AND shuffle
+4677,0,8,0,k,2Z: t-test two-tailed AND shuffle
+4691,13,9,1,k,2Z: t-test two-tailed AND shuffle
+4760,10,5,0,k,2Z: t-test two-tailed AND shuffle
+4779,7,2,1,k,2Z: t-test two-tailed AND shuffle
+4785,6,2,0,k,2Z: t-test two-tailed AND shuffle
+4790,10,5,0,k,2Z: t-test two-tailed AND shuffle
+4822,5,3,0,k,2Z: t-test two-tailed AND shuffle
+4865,12,1,0,k,2Z: t-test two-tailed AND shuffle
+4866,12,1,0,k,2Z: t-test two-tailed AND shuffle
+4922,14,10,0,k,2Z: t-test two-tailed AND shuffle
+4973,3,12,0,k,2Z: t-test two-tailed AND shuffle
+5005,2,11,0,k,2Z: t-test two-tailed AND shuffle
+5009,8,11,0,k,2Z: t-test two-tailed AND shuffle
+11397,3,12,1,k,2Z: t-test two-tailed AND shuffle
+11707,3,12,0,k,2Z: t-test two-tailed AND shuffle
+12008,11,11,0,k,2Z: t-test two-tailed AND shuffle
+16770,2,11,1,k,2Z: t-test two-tailed AND shuffle
+17607,4,6,1,k,2Z: t-test two-tailed AND shuffle
+17657,11,11,0,k,2Z: t-test two-tailed AND shuffle
+17660,2,11,1,k,2Z: t-test two-tailed AND shuffle
+17708,6,2,0,k,2Z: t-test two-tailed AND shuffle
+17812,13,9,1,k,2Z: t-test two-tailed AND shuffle
+17855,4,6,1,k,2Z: t-test two-tailed AND shuffle
+17858,7,2,1,k,2Z: t-test two-tailed AND shuffle
+17859,1,8,1,k,2Z: t-test two-tailed AND shuffle
+18042,8,11,0,k,2Z: t-test two-tailed AND shuffle
+18094,14,10,0,k,2Z: t-test two-tailed AND shuffle
+18097,4,6,1,k,2Z: t-test two-tailed AND shuffle
+18111,5,3,0,k,2Z: t-test two-tailed AND shuffle
+18114,5,3,0,k,2Z: t-test two-tailed AND shuffle
+18181,9,9,0,k,2Z: t-test two-tailed AND shuffle
+18237,0,8,1,k,2Z: t-test two-tailed AND shuffle
+31085,1,8,1,k,2Z: t-test two-tailed AND shuffle
+31110,0,8,1,k,2Z: t-test two-tailed AND shuffle
+4617,1,8,0,b1,orig: t-test two-tailed
+4644,1,8,0,b1,orig: t-test two-tailed
+4646,2,7,0,b1,orig: t-test two-tailed
+4656,6,8,1,b1,orig: t-test two-tailed
+4662,6,8,1,b1,orig: t-test two-tailed
+4664,2,7,0,b1,orig: t-test two-tailed
+4672,2,7,0,b1,orig: t-test two-tailed
+4677,1,8,0,b1,orig: t-test two-tailed
+4691,8,9,1,b1,orig: t-test two-tailed
+4779,7,4,1,b1,orig: t-test two-tailed
+4785,10,4,0,b1,orig: t-test two-tailed
+4820,4,5,1,b1,orig: t-test two-tailed
+4822,4,5,0,b1,orig: t-test two-tailed
+4865,9,1,0,b1,orig: t-test two-tailed
+4866,9,1,0,b1,orig: t-test two-tailed
+4922,5,9,0,b1,orig: t-test two-tailed
+4973,13,12,0,b1,orig: t-test two-tailed
+5005,0,10,0,b1,orig: t-test two-tailed
+5009,3,10,0,b1,orig: t-test two-tailed
+5012,12,10,0,b1,orig: t-test two-tailed
+5019,3,10,0,b1,orig: t-test two-tailed
+5020,12,10,0,b1,orig: t-test two-tailed
+11397,13,12,1,b1,orig: t-test two-tailed
+16770,0,10,1,b1,orig: t-test two-tailed
+17607,15,7,1,b1,orig: t-test two-tailed
+17635,2,7,0,b1,orig: t-test two-tailed
+17657,0,10,0,b1,orig: t-test two-tailed
+17708,10,4,0,b1,orig: t-test two-tailed
+17765,14,9,0,b1,orig: t-test two-tailed
+17788,0,10,1,b1,orig: t-test two-tailed
+17812,8,9,1,b1,orig: t-test two-tailed
+17854,11,7,0,b1,orig: t-test two-tailed
+17858,7,4,1,b1,orig: t-test two-tailed
+17859,6,8,1,b1,orig: t-test two-tailed
+17875,11,7,0,b1,orig: t-test two-tailed
+17876,0,10,1,b1,orig: t-test two-tailed
+18042,3,10,0,b1,orig: t-test two-tailed
+18093,5,9,0,b1,orig: t-test two-tailed
+18094,5,9,0,b1,orig: t-test two-tailed
+18097,15,7,1,b1,orig: t-test two-tailed
+18114,4,5,0,b1,orig: t-test two-tailed
+18147,16,8,0,b1,orig: t-test two-tailed
+18158,16,8,0,b1,orig: t-test two-tailed
+18181,14,9,0,b1,orig: t-test two-tailed
+18237,1,8,1,b1,orig: t-test two-tailed
+31110,1,8,1,b1,orig: t-test two-tailed
+31130,0,10,0,b1,orig: t-test two-tailed
+4531,0,7,0,b1,orig: shuffle only (V1)
+4548,0,7,0,b1,orig: shuffle only (V1)
+4560,4,9,0,b1,orig: shuffle only (V1)
+4563,0,7,0,b1,orig: shuffle only (V1)
+4564,0,7,0,b1,orig: shuffle only (V1)
+4565,0,7,0,b1,orig: shuffle only (V1)
+4569,0,7,0,b1,orig: shuffle only (V1)
+4571,4,9,0,b1,orig: shuffle only (V1)
+4572,0,7,0,b1,orig: shuffle only (V1)
+4574,0,7,0,b1,orig: shuffle only (V1)
+4575,4,9,0,b1,orig: shuffle only (V1)
+4576,4,9,0,b1,orig: shuffle only (V1)
+4577,0,7,0,b1,orig: shuffle only (V1)
+4578,3,8,0,b1,orig: shuffle only (V1)
+4579,0,7,0,b1,orig: shuffle only (V1)
+4581,0,7,0,b1,orig: shuffle only (V1)
+4582,0,7,0,b1,orig: shuffle only (V1)
+4585,0,7,0,b1,orig: shuffle only (V1)
+4586,4,9,0,b1,orig: shuffle only (V1)
+4588,0,7,0,b1,orig: shuffle only (V1)
+4589,0,7,0,b1,orig: shuffle only (V1)
+4591,4,9,0,b1,orig: shuffle only (V1)
+4592,0,7,0,b1,orig: shuffle only (V1)
+4593,3,8,0,b1,orig: shuffle only (V1)
+4594,3,8,0,b1,orig: shuffle only (V1)
+4595,3,8,0,b1,orig: shuffle only (V1)
+4603,0,7,0,b1,orig: shuffle only (V1)
+4609,0,7,0,b1,orig: shuffle only (V1)
+4611,3,8,0,b1,orig: shuffle only (V1)
+4613,0,7,0,b1,orig: shuffle only (V1)
+4614,0,7,0,b1,orig: shuffle only (V1)
+4615,3,8,0,b1,orig: shuffle only (V1)
+4616,3,8,0,b1,orig: shuffle only (V1)
+4617,3,8,0,b1,orig: shuffle only (V1)
+4622,0,7,0,b1,orig: shuffle only (V1)
+4626,3,8,0,b1,orig: shuffle only (V1)
+4627,4,9,1,b1,orig: shuffle only (V1)
+4628,4,9,0,b1,orig: shuffle only (V1)
+4629,3,8,0,b1,orig: shuffle only (V1)
+4630,0,7,1,b1,orig: shuffle only (V1)
+4631,4,9,0,b1,orig: shuffle only (V1)
+4633,4,9,0,b1,orig: shuffle only (V1)
+4635,0,7,0,b1,orig: shuffle only (V1)
+4636,0,7,1,b1,orig: shuffle only (V1)
+4639,0,7,0,b1,orig: shuffle only (V1)
+4641,3,8,0,b1,orig: shuffle only (V1)
+4644,3,8,0,b1,orig: shuffle only (V1)
+4645,0,7,0,b1,orig: shuffle only (V1)
+4646,0,7,0,b1,orig: shuffle only (V1)
+4647,0,7,0,b1,orig: shuffle only (V1)
+4648,0,7,0,b1,orig: shuffle only (V1)
+4650,3,8,0,b1,orig: shuffle only (V1)
+4655,0,7,1,b1,orig: shuffle only (V1)
+4656,3,8,1,b1,orig: shuffle only (V1)
+4658,4,9,0,b1,orig: shuffle only (V1)
+4659,0,7,0,b1,orig: shuffle only (V1)
+4662,3,8,1,b1,orig: shuffle only (V1)
+4663,0,7,1,b1,orig: shuffle only (V1)
+4664,0,7,0,b1,orig: shuffle only (V1)
+4665,0,7,0,b1,orig: shuffle only (V1)
+4666,0,7,0,b1,orig: shuffle only (V1)
+4667,4,9,0,b1,orig: shuffle only (V1)
+4669,0,7,1,b1,orig: shuffle only (V1)
+4670,0,7,0,b1,orig: shuffle only (V1)
+4672,0,7,0,b1,orig: shuffle only (V1)
+4675,3,8,0,b1,orig: shuffle only (V1)
+4677,3,8,0,b1,orig: shuffle only (V1)
+4691,4,9,1,b1,orig: shuffle only (V1)
+4711,5,4,0,b1,orig: shuffle only (V1)
+4712,5,4,0,b1,orig: shuffle only (V1)
+4713,5,6,0,b1,orig: shuffle only (V1)
+4714,5,6,0,b1,orig: shuffle only (V1)
+4717,5,6,0,b1,orig: shuffle only (V1)
+4719,5,6,0,b1,orig: shuffle only (V1)
+4720,1,4,0,b1,orig: shuffle only (V1)
+4722,5,6,0,b1,orig: shuffle only (V1)
+4723,1,4,0,b1,orig: shuffle only (V1)
+4724,1,4,0,b1,orig: shuffle only (V1)
+4725,1,4,0,b1,orig: shuffle only (V1)
+4726,1,4,0,b1,orig: shuffle only (V1)
+4727,1,4,0,b1,orig: shuffle only (V1)
+4728,1,4,0,b1,orig: shuffle only (V1)
+4730,5,6,0,b1,orig: shuffle only (V1)
+4731,5,6,0,b1,orig: shuffle only (V1)
+4732,1,4,0,b1,orig: shuffle only (V1)
+4733,1,4,0,b1,orig: shuffle only (V1)
+4734,1,4,0,b1,orig: shuffle only (V1)
+4736,1,4,0,b1,orig: shuffle only (V1)
+4737,5,6,0,b1,orig: shuffle only (V1)
+4742,1,4,0,b1,orig: shuffle only (V1)
+4744,1,4,0,b1,orig: shuffle only (V1)
+4746,1,4,0,b1,orig: shuffle only (V1)
+4747,1,4,0,b1,orig: shuffle only (V1)
+4750,1,4,0,b1,orig: shuffle only (V1)
+4754,1,4,0,b1,orig: shuffle only (V1)
+4760,5,6,0,b1,orig: shuffle only (V1)
+4762,1,4,0,b1,orig: shuffle only (V1)
+4767,5,6,1,b1,orig: shuffle only (V1)
+4772,5,6,1,b1,orig: shuffle only (V1)
+4777,1,4,0,b1,orig: shuffle only (V1)
+4778,1,4,1,b1,orig: shuffle only (V1)
+4779,1,4,1,b1,orig: shuffle only (V1)
+4781,1,4,0,b1,orig: shuffle only (V1)
+4782,5,6,0,b1,orig: shuffle only (V1)
+4785,1,4,0,b1,orig: shuffle only (V1)
+4786,5,6,0,b1,orig: shuffle only (V1)
+4790,5,6,0,b1,orig: shuffle only (V1)
+4791,5,6,0,b1,orig: shuffle only (V1)
+4792,1,4,0,b1,orig: shuffle only (V1)
+4806,6,5,0,b1,orig: shuffle only (V1)
+4807,6,5,0,b1,orig: shuffle only (V1)
+4808,6,5,0,b1,orig: shuffle only (V1)
+4810,6,5,0,b1,orig: shuffle only (V1)
+4811,6,5,0,b1,orig: shuffle only (V1)
+4812,6,5,0,b1,orig: shuffle only (V1)
+4813,6,5,0,b1,orig: shuffle only (V1)
+4814,6,5,0,b1,orig: shuffle only (V1)
+4818,6,5,0,b1,orig: shuffle only (V1)
+4820,6,5,1,b1,orig: shuffle only (V1)
+4822,6,5,0,b1,orig: shuffle only (V1)
+4830,7,1,0,b1,orig: shuffle only (V1)
+4831,7,1,0,b1,orig: shuffle only (V1)
+4832,7,1,0,b1,orig: shuffle only (V1)
+4834,7,1,0,b1,orig: shuffle only (V1)
+4835,7,1,0,b1,orig: shuffle only (V1)
+4836,7,1,0,b1,orig: shuffle only (V1)
+4837,10,2,0,b1,orig: shuffle only (V1)
+4838,7,1,0,b1,orig: shuffle only (V1)
+4839,7,1,0,b1,orig: shuffle only (V1)
+4840,7,1,0,b1,orig: shuffle only (V1)
+4841,7,1,0,b1,orig: shuffle only (V1)
+4842,7,1,0,b1,orig: shuffle only (V1)
+4843,7,1,0,b1,orig: shuffle only (V1)
+4845,7,1,0,b1,orig: shuffle only (V1)
+4865,7,1,0,b1,orig: shuffle only (V1)
+4866,7,1,0,b1,orig: shuffle only (V1)
+4867,10,2,0,b1,orig: shuffle only (V1)
+4868,0,7,1,b1,orig: shuffle only (V1)
+4898,9,9,0,b1,orig: shuffle only (V1)
+4922,9,9,0,b1,orig: shuffle only (V1)
+4952,8,12,0,b1,orig: shuffle only (V1)
+4953,8,12,0,b1,orig: shuffle only (V1)
+4954,8,12,0,b1,orig: shuffle only (V1)
+4955,8,12,0,b1,orig: shuffle only (V1)
+4956,8,12,0,b1,orig: shuffle only (V1)
+4958,8,12,0,b1,orig: shuffle only (V1)
+4960,8,12,0,b1,orig: shuffle only (V1)
+4961,8,12,0,b1,orig: shuffle only (V1)
+4967,8,12,0,b1,orig: shuffle only (V1)
+4969,8,12,0,b1,orig: shuffle only (V1)
+4973,8,12,0,b1,orig: shuffle only (V1)
+4974,8,12,0,b1,orig: shuffle only (V1)
+4984,2,10,0,b1,orig: shuffle only (V1)
+4985,2,10,0,b1,orig: shuffle only (V1)
+4986,2,10,0,b1,orig: shuffle only (V1)
+4987,2,10,0,b1,orig: shuffle only (V1)
+4988,2,10,0,b1,orig: shuffle only (V1)
+4989,2,10,0,b1,orig: shuffle only (V1)
+4990,2,10,0,b1,orig: shuffle only (V1)
+4991,2,10,0,b1,orig: shuffle only (V1)
+4992,2,10,0,b1,orig: shuffle only (V1)
+4994,2,10,0,b1,orig: shuffle only (V1)
+4995,2,10,0,b1,orig: shuffle only (V1)
+4996,3,8,0,b1,orig: shuffle only (V1)
+4998,2,10,0,b1,orig: shuffle only (V1)
+4999,2,10,0,b1,orig: shuffle only (V1)
+5001,2,10,0,b1,orig: shuffle only (V1)
+5005,2,10,0,b1,orig: shuffle only (V1)
+5009,2,10,0,b1,orig: shuffle only (V1)
+5010,2,10,0,b1,orig: shuffle only (V1)
+5012,2,10,0,b1,orig: shuffle only (V1)
+5015,2,10,0,b1,orig: shuffle only (V1)
+5016,2,10,0,b1,orig: shuffle only (V1)
+5019,2,10,0,b1,orig: shuffle only (V1)
+5020,2,10,0,b1,orig: shuffle only (V1)
+11394,7,1,0,b1,orig: shuffle only (V1)
+11397,8,12,1,b1,orig: shuffle only (V1)
+11398,2,10,0,b1,orig: shuffle only (V1)
+11414,4,9,0,b1,orig: shuffle only (V1)
+11420,2,10,0,b1,orig: shuffle only (V1)
+11705,3,8,0,b1,orig: shuffle only (V1)
+11706,3,8,0,b1,orig: shuffle only (V1)
+11707,8,12,0,b1,orig: shuffle only (V1)
+11708,5,6,0,b1,orig: shuffle only (V1)
+11709,0,7,0,b1,orig: shuffle only (V1)
+11715,3,8,0,b1,orig: shuffle only (V1)
+11741,0,7,0,b1,orig: shuffle only (V1)
+11743,1,4,0,b1,orig: shuffle only (V1)
+12008,2,10,0,b1,orig: shuffle only (V1)
+12023,1,4,0,b1,orig: shuffle only (V1)
+12058,9,9,0,b1,orig: shuffle only (V1)
+16770,2,10,1,b1,orig: shuffle only (V1)
+17607,0,7,1,b1,orig: shuffle only (V1)
+17635,0,7,0,b1,orig: shuffle only (V1)
+17648,4,9,0,b1,orig: shuffle only (V1)
+17657,2,10,0,b1,orig: shuffle only (V1)
+17660,3,8,1,b1,orig: shuffle only (V1)
+17689,4,9,0,b1,orig: shuffle only (V1)
+17692,4,9,1,b1,orig: shuffle only (V1)
+17693,1,4,0,b1,orig: shuffle only (V1)
+17703,1,4,1,b1,orig: shuffle only (V1)
+17708,1,4,0,b1,orig: shuffle only (V1)
+17709,4,9,0,b1,orig: shuffle only (V1)
+17733,0,7,0,b1,orig: shuffle only (V1)
+17746,4,9,0,b1,orig: shuffle only (V1)
+17750,0,7,0,b1,orig: shuffle only (V1)
+17765,4,9,0,b1,orig: shuffle only (V1)
+17779,4,9,1,b1,orig: shuffle only (V1)
+17782,6,5,0,b1,orig: shuffle only (V1)
+17785,1,4,0,b1,orig: shuffle only (V1)
+17788,2,10,1,b1,orig: shuffle only (V1)
+17812,4,9,1,b1,orig: shuffle only (V1)
+17824,1,4,1,b1,orig: shuffle only (V1)
+17833,1,4,1,b1,orig: shuffle only (V1)
+17840,3,8,0,b1,orig: shuffle only (V1)
+17850,8,12,0,b1,orig: shuffle only (V1)
+17854,0,7,0,b1,orig: shuffle only (V1)
+17855,0,7,1,b1,orig: shuffle only (V1)
+17858,1,4,1,b1,orig: shuffle only (V1)
+17859,3,8,1,b1,orig: shuffle only (V1)
+17860,1,4,0,b1,orig: shuffle only (V1)
+17875,0,7,0,b1,orig: shuffle only (V1)
+17876,2,10,1,b1,orig: shuffle only (V1)
+17900,0,7,1,b1,orig: shuffle only (V1)
+17912,0,7,1,b1,orig: shuffle only (V1)
+17915,2,10,0,b1,orig: shuffle only (V1)
+18014,6,5,0,b1,orig: shuffle only (V1)
+18015,6,5,0,b1,orig: shuffle only (V1)
+18042,2,10,0,b1,orig: shuffle only (V1)
+18049,1,4,1,b1,orig: shuffle only (V1)
+18065,9,9,0,b1,orig: shuffle only (V1)
+18069,5,6,1,b1,orig: shuffle only (V1)
+18093,9,9,0,b1,orig: shuffle only (V1)
+18094,9,9,0,b1,orig: shuffle only (V1)
+18097,0,7,1,b1,orig: shuffle only (V1)
+18102,3,8,0,b1,orig: shuffle only (V1)
+18111,6,5,0,b1,orig: shuffle only (V1)
+18114,6,5,0,b1,orig: shuffle only (V1)
+18126,4,9,0,b1,orig: shuffle only (V1)
+18127,6,5,0,b1,orig: shuffle only (V1)
+18147,3,8,0,b1,orig: shuffle only (V1)
+18149,5,6,0,b1,orig: shuffle only (V1)
+18158,3,8,0,b1,orig: shuffle only (V1)
+18172,1,4,1,b1,orig: shuffle only (V1)
+18181,4,9,0,b1,orig: shuffle only (V1)
+18203,6,5,0,b1,orig: shuffle only (V1)
+18218,3,8,0,b1,orig: shuffle only (V1)
+18223,0,7,0,b1,orig: shuffle only (V1)
+18237,3,8,1,b1,orig: shuffle only (V1)
+18247,0,7,1,b1,orig: shuffle only (V1)
+31085,3,8,1,b1,orig: shuffle only (V1)
+31110,3,8,1,b1,orig: shuffle only (V1)
+31130,2,10,0,b1,orig: shuffle only (V1)
+4617,0,8,0,b1,2Z: t-test two-tailed
+4644,0,8,0,b1,2Z: t-test two-tailed
+4646,2,7,0,b1,2Z: t-test two-tailed
+4656,0,8,1,b1,2Z: t-test two-tailed
+4662,0,8,1,b1,2Z: t-test two-tailed
+4664,2,7,0,b1,2Z: t-test two-tailed
+4672,2,7,0,b1,2Z: t-test two-tailed
+4677,0,8,0,b1,2Z: t-test two-tailed
+4691,9,9,1,b1,2Z: t-test two-tailed
+4779,11,4,1,b1,2Z: t-test two-tailed
+4785,12,4,0,b1,2Z: t-test two-tailed
+4820,4,5,1,b1,2Z: t-test two-tailed
+4822,4,5,0,b1,2Z: t-test two-tailed
+4865,8,1,0,b1,2Z: t-test two-tailed
+4866,8,1,0,b1,2Z: t-test two-tailed
+4922,5,9,0,b1,2Z: t-test two-tailed
+4973,13,12,0,b1,2Z: t-test two-tailed
+5005,1,10,0,b1,2Z: t-test two-tailed
+5009,6,10,0,b1,2Z: t-test two-tailed
+5012,1,10,0,b1,2Z: t-test two-tailed
+5019,6,10,0,b1,2Z: t-test two-tailed
+5020,1,10,0,b1,2Z: t-test two-tailed
+11397,13,12,1,b1,2Z: t-test two-tailed
+12008,1,10,0,b1,2Z: t-test two-tailed
+16770,1,10,1,b1,2Z: t-test two-tailed
+17607,3,7,1,b1,2Z: t-test two-tailed
+17635,2,7,0,b1,2Z: t-test two-tailed
+17657,1,10,0,b1,2Z: t-test two-tailed
+17660,0,8,1,b1,2Z: t-test two-tailed
+17708,12,4,0,b1,2Z: t-test two-tailed
+17765,7,9,0,b1,2Z: t-test two-tailed
+17788,1,10,1,b1,2Z: t-test two-tailed
+17812,9,9,1,b1,2Z: t-test two-tailed
+17854,14,7,0,b1,2Z: t-test two-tailed
+17855,3,7,1,b1,2Z: t-test two-tailed
+17858,11,4,1,b1,2Z: t-test two-tailed
+17859,0,8,1,b1,2Z: t-test two-tailed
+17875,14,7,0,b1,2Z: t-test two-tailed
+17876,1,10,1,b1,2Z: t-test two-tailed
+18042,6,10,0,b1,2Z: t-test two-tailed
+18093,5,9,0,b1,2Z: t-test two-tailed
+18094,5,9,0,b1,2Z: t-test two-tailed
+18097,3,7,1,b1,2Z: t-test two-tailed
+18114,4,5,0,b1,2Z: t-test two-tailed
+18147,10,8,0,b1,2Z: t-test two-tailed
+18158,10,8,0,b1,2Z: t-test two-tailed
+18181,7,9,0,b1,2Z: t-test two-tailed
+18237,0,8,1,b1,2Z: t-test two-tailed
+31085,0,8,1,b1,2Z: t-test two-tailed
+31110,0,8,1,b1,2Z: t-test two-tailed
+31130,1,10,0,b1,2Z: t-test two-tailed
+4617,1,8,0,b1,2Z: t-test one-tailed
+4627,2,9,1,b1,2Z: t-test one-tailed
+4630,11,7,1,b1,2Z: t-test one-tailed
+4635,13,7,0,b1,2Z: t-test one-tailed
+4644,1,8,0,b1,2Z: t-test one-tailed
+4646,10,7,0,b1,2Z: t-test one-tailed
+4656,1,8,1,b1,2Z: t-test one-tailed
+4659,11,7,0,b1,2Z: t-test one-tailed
+4662,1,8,1,b1,2Z: t-test one-tailed
+4663,11,7,1,b1,2Z: t-test one-tailed
+4664,10,7,0,b1,2Z: t-test one-tailed
+4666,13,7,0,b1,2Z: t-test one-tailed
+4669,8,7,1,b1,2Z: t-test one-tailed
+4672,10,7,0,b1,2Z: t-test one-tailed
+4677,1,8,0,b1,2Z: t-test one-tailed
+4691,15,9,1,b1,2Z: t-test one-tailed
+4778,4,4,1,b1,2Z: t-test one-tailed
+4779,16,4,1,b1,2Z: t-test one-tailed
+4785,4,4,0,b1,2Z: t-test one-tailed
+4820,7,5,1,b1,2Z: t-test one-tailed
+4822,7,5,0,b1,2Z: t-test one-tailed
+4830,14,1,0,b1,2Z: t-test one-tailed
+4832,9,1,0,b1,2Z: t-test one-tailed
+4835,9,1,0,b1,2Z: t-test one-tailed
+4865,9,1,0,b1,2Z: t-test one-tailed
+4866,9,1,0,b1,2Z: t-test one-tailed
+4898,5,9,0,b1,2Z: t-test one-tailed
+4922,5,9,0,b1,2Z: t-test one-tailed
+4960,3,12,0,b1,2Z: t-test one-tailed
+4973,3,12,0,b1,2Z: t-test one-tailed
+4989,6,10,0,b1,2Z: t-test one-tailed
+5005,0,10,0,b1,2Z: t-test one-tailed
+5009,6,10,0,b1,2Z: t-test one-tailed
+5010,0,10,0,b1,2Z: t-test one-tailed
+5012,0,10,0,b1,2Z: t-test one-tailed
+5019,6,10,0,b1,2Z: t-test one-tailed
+5020,0,10,0,b1,2Z: t-test one-tailed
+11394,14,1,0,b1,2Z: t-test one-tailed
+11397,3,12,1,b1,2Z: t-test one-tailed
+11707,3,12,0,b1,2Z: t-test one-tailed
+11709,18,7,0,b1,2Z: t-test one-tailed
+12008,0,10,0,b1,2Z: t-test one-tailed
+16770,0,10,1,b1,2Z: t-test one-tailed
+17607,8,7,1,b1,2Z: t-test one-tailed
+17635,10,7,0,b1,2Z: t-test one-tailed
+17657,0,10,0,b1,2Z: t-test one-tailed
+17660,1,8,1,b1,2Z: t-test one-tailed
+17708,4,4,0,b1,2Z: t-test one-tailed
+17765,2,9,0,b1,2Z: t-test one-tailed
+17779,2,9,1,b1,2Z: t-test one-tailed
+17788,0,10,1,b1,2Z: t-test one-tailed
+17812,15,9,1,b1,2Z: t-test one-tailed
+17854,17,7,0,b1,2Z: t-test one-tailed
+17855,8,7,1,b1,2Z: t-test one-tailed
+17858,16,4,1,b1,2Z: t-test one-tailed
+17859,1,8,1,b1,2Z: t-test one-tailed
+17875,17,7,0,b1,2Z: t-test one-tailed
+17876,0,10,1,b1,2Z: t-test one-tailed
+18042,6,10,0,b1,2Z: t-test one-tailed
+18093,5,9,0,b1,2Z: t-test one-tailed
+18094,5,9,0,b1,2Z: t-test one-tailed
+18097,8,7,1,b1,2Z: t-test one-tailed
+18102,12,8,0,b1,2Z: t-test one-tailed
+18111,7,5,0,b1,2Z: t-test one-tailed
+18114,7,5,0,b1,2Z: t-test one-tailed
+18147,12,8,0,b1,2Z: t-test one-tailed
+18158,12,8,0,b1,2Z: t-test one-tailed
+18172,4,4,1,b1,2Z: t-test one-tailed
+18181,2,9,0,b1,2Z: t-test one-tailed
+18223,18,7,0,b1,2Z: t-test one-tailed
+18237,1,8,1,b1,2Z: t-test one-tailed
+31085,1,8,1,b1,2Z: t-test one-tailed
+31110,1,8,1,b1,2Z: t-test one-tailed
+31130,0,10,0,b1,2Z: t-test one-tailed
+4531,0,7,0,b1,2Z: shuffle only (V1)
+4548,0,7,0,b1,2Z: shuffle only (V1)
+4560,4,9,0,b1,2Z: shuffle only (V1)
+4563,0,7,0,b1,2Z: shuffle only (V1)
+4564,0,7,0,b1,2Z: shuffle only (V1)
+4565,0,7,0,b1,2Z: shuffle only (V1)
+4569,0,7,0,b1,2Z: shuffle only (V1)
+4571,4,9,0,b1,2Z: shuffle only (V1)
+4572,0,7,0,b1,2Z: shuffle only (V1)
+4574,0,7,0,b1,2Z: shuffle only (V1)
+4575,4,9,0,b1,2Z: shuffle only (V1)
+4576,4,9,0,b1,2Z: shuffle only (V1)
+4577,0,7,0,b1,2Z: shuffle only (V1)
+4578,3,8,0,b1,2Z: shuffle only (V1)
+4579,0,7,0,b1,2Z: shuffle only (V1)
+4581,0,7,0,b1,2Z: shuffle only (V1)
+4582,0,7,0,b1,2Z: shuffle only (V1)
+4585,0,7,0,b1,2Z: shuffle only (V1)
+4586,4,9,0,b1,2Z: shuffle only (V1)
+4588,0,7,0,b1,2Z: shuffle only (V1)
+4589,0,7,0,b1,2Z: shuffle only (V1)
+4591,4,9,0,b1,2Z: shuffle only (V1)
+4592,0,7,0,b1,2Z: shuffle only (V1)
+4593,3,8,0,b1,2Z: shuffle only (V1)
+4594,3,8,0,b1,2Z: shuffle only (V1)
+4595,3,8,0,b1,2Z: shuffle only (V1)
+4603,0,7,0,b1,2Z: shuffle only (V1)
+4609,0,7,0,b1,2Z: shuffle only (V1)
+4611,3,8,0,b1,2Z: shuffle only (V1)
+4613,0,7,0,b1,2Z: shuffle only (V1)
+4614,0,7,0,b1,2Z: shuffle only (V1)
+4615,3,8,0,b1,2Z: shuffle only (V1)
+4616,3,8,0,b1,2Z: shuffle only (V1)
+4617,3,8,0,b1,2Z: shuffle only (V1)
+4622,0,7,0,b1,2Z: shuffle only (V1)
+4626,3,8,0,b1,2Z: shuffle only (V1)
+4627,4,9,1,b1,2Z: shuffle only (V1)
+4628,4,9,0,b1,2Z: shuffle only (V1)
+4629,3,8,0,b1,2Z: shuffle only (V1)
+4630,0,7,1,b1,2Z: shuffle only (V1)
+4631,4,9,0,b1,2Z: shuffle only (V1)
+4633,4,9,0,b1,2Z: shuffle only (V1)
+4635,0,7,0,b1,2Z: shuffle only (V1)
+4636,0,7,1,b1,2Z: shuffle only (V1)
+4639,0,7,0,b1,2Z: shuffle only (V1)
+4641,3,8,0,b1,2Z: shuffle only (V1)
+4644,3,8,0,b1,2Z: shuffle only (V1)
+4645,0,7,0,b1,2Z: shuffle only (V1)
+4646,0,7,0,b1,2Z: shuffle only (V1)
+4647,0,7,0,b1,2Z: shuffle only (V1)
+4648,0,7,0,b1,2Z: shuffle only (V1)
+4650,3,8,0,b1,2Z: shuffle only (V1)
+4655,0,7,1,b1,2Z: shuffle only (V1)
+4656,3,8,1,b1,2Z: shuffle only (V1)
+4658,4,9,0,b1,2Z: shuffle only (V1)
+4659,0,7,0,b1,2Z: shuffle only (V1)
+4662,3,8,1,b1,2Z: shuffle only (V1)
+4663,0,7,1,b1,2Z: shuffle only (V1)
+4664,0,7,0,b1,2Z: shuffle only (V1)
+4665,0,7,0,b1,2Z: shuffle only (V1)
+4666,0,7,0,b1,2Z: shuffle only (V1)
+4667,4,9,0,b1,2Z: shuffle only (V1)
+4669,0,7,1,b1,2Z: shuffle only (V1)
+4670,0,7,0,b1,2Z: shuffle only (V1)
+4672,0,7,0,b1,2Z: shuffle only (V1)
+4675,3,8,0,b1,2Z: shuffle only (V1)
+4677,3,8,0,b1,2Z: shuffle only (V1)
+4691,4,9,1,b1,2Z: shuffle only (V1)
+4711,1,4,0,b1,2Z: shuffle only (V1)
+4712,1,4,0,b1,2Z: shuffle only (V1)
+4713,6,6,0,b1,2Z: shuffle only (V1)
+4714,6,6,0,b1,2Z: shuffle only (V1)
+4717,6,6,0,b1,2Z: shuffle only (V1)
+4719,6,6,0,b1,2Z: shuffle only (V1)
+4720,1,4,0,b1,2Z: shuffle only (V1)
+4722,6,6,0,b1,2Z: shuffle only (V1)
+4723,1,4,0,b1,2Z: shuffle only (V1)
+4724,1,4,0,b1,2Z: shuffle only (V1)
+4725,1,4,0,b1,2Z: shuffle only (V1)
+4726,1,4,0,b1,2Z: shuffle only (V1)
+4727,1,4,0,b1,2Z: shuffle only (V1)
+4728,1,4,0,b1,2Z: shuffle only (V1)
+4730,6,6,0,b1,2Z: shuffle only (V1)
+4731,6,6,0,b1,2Z: shuffle only (V1)
+4732,1,4,0,b1,2Z: shuffle only (V1)
+4733,1,4,0,b1,2Z: shuffle only (V1)
+4734,1,4,0,b1,2Z: shuffle only (V1)
+4736,1,4,0,b1,2Z: shuffle only (V1)
+4737,6,6,0,b1,2Z: shuffle only (V1)
+4742,1,4,0,b1,2Z: shuffle only (V1)
+4744,1,4,0,b1,2Z: shuffle only (V1)
+4746,1,4,0,b1,2Z: shuffle only (V1)
+4747,1,4,0,b1,2Z: shuffle only (V1)
+4750,1,4,0,b1,2Z: shuffle only (V1)
+4754,1,4,0,b1,2Z: shuffle only (V1)
+4760,6,6,0,b1,2Z: shuffle only (V1)
+4762,1,4,0,b1,2Z: shuffle only (V1)
+4767,6,6,1,b1,2Z: shuffle only (V1)
+4772,6,6,1,b1,2Z: shuffle only (V1)
+4777,1,4,0,b1,2Z: shuffle only (V1)
+4778,1,4,1,b1,2Z: shuffle only (V1)
+4779,1,4,1,b1,2Z: shuffle only (V1)
+4781,1,4,0,b1,2Z: shuffle only (V1)
+4782,6,6,0,b1,2Z: shuffle only (V1)
+4785,1,4,0,b1,2Z: shuffle only (V1)
+4786,6,6,0,b1,2Z: shuffle only (V1)
+4790,6,6,0,b1,2Z: shuffle only (V1)
+4791,6,6,0,b1,2Z: shuffle only (V1)
+4792,1,4,0,b1,2Z: shuffle only (V1)
+4806,5,5,0,b1,2Z: shuffle only (V1)
+4807,5,5,0,b1,2Z: shuffle only (V1)
+4808,5,5,0,b1,2Z: shuffle only (V1)
+4810,5,5,0,b1,2Z: shuffle only (V1)
+4811,5,5,0,b1,2Z: shuffle only (V1)
+4812,5,5,0,b1,2Z: shuffle only (V1)
+4813,5,5,0,b1,2Z: shuffle only (V1)
+4814,5,5,0,b1,2Z: shuffle only (V1)
+4818,5,5,0,b1,2Z: shuffle only (V1)
+4820,5,5,1,b1,2Z: shuffle only (V1)
+4822,5,5,0,b1,2Z: shuffle only (V1)
+4830,7,1,0,b1,2Z: shuffle only (V1)
+4831,7,1,0,b1,2Z: shuffle only (V1)
+4832,7,1,0,b1,2Z: shuffle only (V1)
+4834,7,1,0,b1,2Z: shuffle only (V1)
+4835,7,1,0,b1,2Z: shuffle only (V1)
+4836,7,1,0,b1,2Z: shuffle only (V1)
+4837,10,2,0,b1,2Z: shuffle only (V1)
+4838,7,1,0,b1,2Z: shuffle only (V1)
+4839,7,1,0,b1,2Z: shuffle only (V1)
+4840,7,1,0,b1,2Z: shuffle only (V1)
+4841,7,1,0,b1,2Z: shuffle only (V1)
+4842,7,1,0,b1,2Z: shuffle only (V1)
+4843,7,1,0,b1,2Z: shuffle only (V1)
+4845,7,1,0,b1,2Z: shuffle only (V1)
+4865,7,1,0,b1,2Z: shuffle only (V1)
+4866,7,1,0,b1,2Z: shuffle only (V1)
+4867,10,2,0,b1,2Z: shuffle only (V1)
+4868,0,7,1,b1,2Z: shuffle only (V1)
+4898,9,9,0,b1,2Z: shuffle only (V1)
+4922,9,9,0,b1,2Z: shuffle only (V1)
+4952,8,12,0,b1,2Z: shuffle only (V1)
+4953,8,12,0,b1,2Z: shuffle only (V1)
+4954,8,12,0,b1,2Z: shuffle only (V1)
+4955,8,12,0,b1,2Z: shuffle only (V1)
+4956,8,12,0,b1,2Z: shuffle only (V1)
+4958,8,12,0,b1,2Z: shuffle only (V1)
+4960,8,12,0,b1,2Z: shuffle only (V1)
+4961,8,12,0,b1,2Z: shuffle only (V1)
+4967,8,12,0,b1,2Z: shuffle only (V1)
+4969,8,12,0,b1,2Z: shuffle only (V1)
+4973,8,12,0,b1,2Z: shuffle only (V1)
+4974,8,12,0,b1,2Z: shuffle only (V1)
+4984,2,10,0,b1,2Z: shuffle only (V1)
+4985,2,10,0,b1,2Z: shuffle only (V1)
+4986,2,10,0,b1,2Z: shuffle only (V1)
+4987,2,10,0,b1,2Z: shuffle only (V1)
+4988,2,10,0,b1,2Z: shuffle only (V1)
+4989,2,10,0,b1,2Z: shuffle only (V1)
+4990,2,10,0,b1,2Z: shuffle only (V1)
+4991,2,10,0,b1,2Z: shuffle only (V1)
+4992,2,10,0,b1,2Z: shuffle only (V1)
+4994,2,10,0,b1,2Z: shuffle only (V1)
+4995,2,10,0,b1,2Z: shuffle only (V1)
+4996,3,8,0,b1,2Z: shuffle only (V1)
+4998,2,10,0,b1,2Z: shuffle only (V1)
+4999,2,10,0,b1,2Z: shuffle only (V1)
+5001,2,10,0,b1,2Z: shuffle only (V1)
+5005,2,10,0,b1,2Z: shuffle only (V1)
+5009,2,10,0,b1,2Z: shuffle only (V1)
+5010,2,10,0,b1,2Z: shuffle only (V1)
+5012,2,10,0,b1,2Z: shuffle only (V1)
+5015,2,10,0,b1,2Z: shuffle only (V1)
+5016,2,10,0,b1,2Z: shuffle only (V1)
+5019,2,10,0,b1,2Z: shuffle only (V1)
+5020,2,10,0,b1,2Z: shuffle only (V1)
+11394,7,1,0,b1,2Z: shuffle only (V1)
+11397,8,12,1,b1,2Z: shuffle only (V1)
+11398,2,10,0,b1,2Z: shuffle only (V1)
+11414,4,9,0,b1,2Z: shuffle only (V1)
+11420,2,10,0,b1,2Z: shuffle only (V1)
+11705,3,8,0,b1,2Z: shuffle only (V1)
+11706,3,8,0,b1,2Z: shuffle only (V1)
+11707,8,12,0,b1,2Z: shuffle only (V1)
+11708,6,6,0,b1,2Z: shuffle only (V1)
+11709,0,7,0,b1,2Z: shuffle only (V1)
+11715,3,8,0,b1,2Z: shuffle only (V1)
+11741,0,7,0,b1,2Z: shuffle only (V1)
+11743,1,4,0,b1,2Z: shuffle only (V1)
+12008,2,10,0,b1,2Z: shuffle only (V1)
+12023,1,4,0,b1,2Z: shuffle only (V1)
+12058,9,9,0,b1,2Z: shuffle only (V1)
+16770,2,10,1,b1,2Z: shuffle only (V1)
+17607,0,7,1,b1,2Z: shuffle only (V1)
+17635,0,7,0,b1,2Z: shuffle only (V1)
+17648,4,9,0,b1,2Z: shuffle only (V1)
+17657,2,10,0,b1,2Z: shuffle only (V1)
+17660,3,8,1,b1,2Z: shuffle only (V1)
+17689,4,9,0,b1,2Z: shuffle only (V1)
+17692,4,9,1,b1,2Z: shuffle only (V1)
+17693,1,4,0,b1,2Z: shuffle only (V1)
+17703,1,4,1,b1,2Z: shuffle only (V1)
+17708,1,4,0,b1,2Z: shuffle only (V1)
+17709,4,9,0,b1,2Z: shuffle only (V1)
+17733,0,7,0,b1,2Z: shuffle only (V1)
+17746,4,9,0,b1,2Z: shuffle only (V1)
+17750,0,7,0,b1,2Z: shuffle only (V1)
+17765,4,9,0,b1,2Z: shuffle only (V1)
+17779,4,9,1,b1,2Z: shuffle only (V1)
+17782,5,5,0,b1,2Z: shuffle only (V1)
+17785,1,4,0,b1,2Z: shuffle only (V1)
+17788,2,10,1,b1,2Z: shuffle only (V1)
+17812,4,9,1,b1,2Z: shuffle only (V1)
+17824,1,4,1,b1,2Z: shuffle only (V1)
+17833,1,4,1,b1,2Z: shuffle only (V1)
+17840,3,8,0,b1,2Z: shuffle only (V1)
+17850,8,12,0,b1,2Z: shuffle only (V1)
+17854,0,7,0,b1,2Z: shuffle only (V1)
+17855,0,7,1,b1,2Z: shuffle only (V1)
+17858,1,4,1,b1,2Z: shuffle only (V1)
+17859,3,8,1,b1,2Z: shuffle only (V1)
+17860,1,4,0,b1,2Z: shuffle only (V1)
+17875,0,7,0,b1,2Z: shuffle only (V1)
+17876,2,10,1,b1,2Z: shuffle only (V1)
+17900,0,7,1,b1,2Z: shuffle only (V1)
+17912,0,7,1,b1,2Z: shuffle only (V1)
+17915,2,10,0,b1,2Z: shuffle only (V1)
+18014,5,5,0,b1,2Z: shuffle only (V1)
+18015,5,5,0,b1,2Z: shuffle only (V1)
+18042,2,10,0,b1,2Z: shuffle only (V1)
+18049,1,4,1,b1,2Z: shuffle only (V1)
+18065,9,9,0,b1,2Z: shuffle only (V1)
+18069,6,6,1,b1,2Z: shuffle only (V1)
+18093,9,9,0,b1,2Z: shuffle only (V1)
+18094,9,9,0,b1,2Z: shuffle only (V1)
+18097,0,7,1,b1,2Z: shuffle only (V1)
+18102,3,8,0,b1,2Z: shuffle only (V1)
+18111,5,5,0,b1,2Z: shuffle only (V1)
+18114,5,5,0,b1,2Z: shuffle only (V1)
+18126,4,9,0,b1,2Z: shuffle only (V1)
+18127,5,5,0,b1,2Z: shuffle only (V1)
+18147,3,8,0,b1,2Z: shuffle only (V1)
+18149,6,6,0,b1,2Z: shuffle only (V1)
+18158,3,8,0,b1,2Z: shuffle only (V1)
+18172,1,4,1,b1,2Z: shuffle only (V1)
+18181,4,9,0,b1,2Z: shuffle only (V1)
+18203,5,5,0,b1,2Z: shuffle only (V1)
+18218,3,8,0,b1,2Z: shuffle only (V1)
+18223,0,7,0,b1,2Z: shuffle only (V1)
+18237,3,8,1,b1,2Z: shuffle only (V1)
+18247,0,7,1,b1,2Z: shuffle only (V1)
+31085,3,8,1,b1,2Z: shuffle only (V1)
+31110,3,8,1,b1,2Z: shuffle only (V1)
+31130,2,10,0,b1,2Z: shuffle only (V1)
+4617,0,8,0,b1,2Z: t-test two-tailed AND shuffle
+4644,0,8,0,b1,2Z: t-test two-tailed AND shuffle
+4646,2,7,0,b1,2Z: t-test two-tailed AND shuffle
+4656,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+4662,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+4664,2,7,0,b1,2Z: t-test two-tailed AND shuffle
+4672,2,7,0,b1,2Z: t-test two-tailed AND shuffle
+4677,0,8,0,b1,2Z: t-test two-tailed AND shuffle
+4691,9,9,1,b1,2Z: t-test two-tailed AND shuffle
+4779,11,4,1,b1,2Z: t-test two-tailed AND shuffle
+4785,12,4,0,b1,2Z: t-test two-tailed AND shuffle
+4820,4,5,1,b1,2Z: t-test two-tailed AND shuffle
+4822,4,5,0,b1,2Z: t-test two-tailed AND shuffle
+4865,8,1,0,b1,2Z: t-test two-tailed AND shuffle
+4866,8,1,0,b1,2Z: t-test two-tailed AND shuffle
+4922,5,9,0,b1,2Z: t-test two-tailed AND shuffle
+4973,13,12,0,b1,2Z: t-test two-tailed AND shuffle
+5005,1,10,0,b1,2Z: t-test two-tailed AND shuffle
+5009,6,10,0,b1,2Z: t-test two-tailed AND shuffle
+5012,1,10,0,b1,2Z: t-test two-tailed AND shuffle
+5019,6,10,0,b1,2Z: t-test two-tailed AND shuffle
+5020,1,10,0,b1,2Z: t-test two-tailed AND shuffle
+11397,13,12,1,b1,2Z: t-test two-tailed AND shuffle
+12008,1,10,0,b1,2Z: t-test two-tailed AND shuffle
+16770,1,10,1,b1,2Z: t-test two-tailed AND shuffle
+17607,3,7,1,b1,2Z: t-test two-tailed AND shuffle
+17635,2,7,0,b1,2Z: t-test two-tailed AND shuffle
+17657,1,10,0,b1,2Z: t-test two-tailed AND shuffle
+17660,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+17708,12,4,0,b1,2Z: t-test two-tailed AND shuffle
+17765,7,9,0,b1,2Z: t-test two-tailed AND shuffle
+17788,1,10,1,b1,2Z: t-test two-tailed AND shuffle
+17812,9,9,1,b1,2Z: t-test two-tailed AND shuffle
+17854,14,7,0,b1,2Z: t-test two-tailed AND shuffle
+17855,3,7,1,b1,2Z: t-test two-tailed AND shuffle
+17858,11,4,1,b1,2Z: t-test two-tailed AND shuffle
+17859,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+17875,14,7,0,b1,2Z: t-test two-tailed AND shuffle
+17876,1,10,1,b1,2Z: t-test two-tailed AND shuffle
+18042,6,10,0,b1,2Z: t-test two-tailed AND shuffle
+18093,5,9,0,b1,2Z: t-test two-tailed AND shuffle
+18094,5,9,0,b1,2Z: t-test two-tailed AND shuffle
+18097,3,7,1,b1,2Z: t-test two-tailed AND shuffle
+18114,4,5,0,b1,2Z: t-test two-tailed AND shuffle
+18147,10,8,0,b1,2Z: t-test two-tailed AND shuffle
+18158,10,8,0,b1,2Z: t-test two-tailed AND shuffle
+18181,7,9,0,b1,2Z: t-test two-tailed AND shuffle
+18237,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+31085,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+31110,0,8,1,b1,2Z: t-test two-tailed AND shuffle
+31130,1,10,0,b1,2Z: t-test two-tailed AND shuffle
+4617,1,15,0,b2_6,orig: t-test two-tailed
+4644,1,15,0,b2_6,orig: t-test two-tailed
+4656,2,15,1,b2_6,orig: t-test two-tailed
+4659,10,12,0,b2_6,orig: t-test two-tailed
+4662,2,15,1,b2_6,orig: t-test two-tailed
+4664,10,12,0,b2_6,orig: t-test two-tailed
+4672,11,12,0,b2_6,orig: t-test two-tailed
+4677,1,15,0,b2_6,orig: t-test two-tailed
+4691,7,16,1,b2_6,orig: t-test two-tailed
+4760,12,10,0,b2_6,orig: t-test two-tailed
+4779,5,8,1,b2_6,orig: t-test two-tailed
+4785,8,8,0,b2_6,orig: t-test two-tailed
+4790,12,10,0,b2_6,orig: t-test two-tailed
+4822,3,9,0,b2_6,orig: t-test two-tailed
+4830,6,1,0,b2_6,orig: t-test two-tailed
+4865,6,1,0,b2_6,orig: t-test two-tailed
+4866,6,1,0,b2_6,orig: t-test two-tailed
+4973,4,17,0,b2_6,orig: t-test two-tailed
+5005,0,17,0,b2_6,orig: t-test two-tailed
+11397,4,17,1,b2_6,orig: t-test two-tailed
+11707,4,17,0,b2_6,orig: t-test two-tailed
+12008,0,17,0,b2_6,orig: t-test two-tailed
+16770,0,17,1,b2_6,orig: t-test two-tailed
+17607,9,12,1,b2_6,orig: t-test two-tailed
+17635,11,12,0,b2_6,orig: t-test two-tailed
+17657,0,17,0,b2_6,orig: t-test two-tailed
+17660,1,15,1,b2_6,orig: t-test two-tailed
+17708,8,8,0,b2_6,orig: t-test two-tailed
+17788,0,17,1,b2_6,orig: t-test two-tailed
+17812,7,16,1,b2_6,orig: t-test two-tailed
+17833,5,8,1,b2_6,orig: t-test two-tailed
+17858,5,8,1,b2_6,orig: t-test two-tailed
+17859,2,15,1,b2_6,orig: t-test two-tailed
+17876,0,17,1,b2_6,orig: t-test two-tailed
+18097,9,12,1,b2_6,orig: t-test two-tailed
+18111,3,9,0,b2_6,orig: t-test two-tailed
+18114,3,9,0,b2_6,orig: t-test two-tailed
+18237,1,15,1,b2_6,orig: t-test two-tailed
+31085,2,15,1,b2_6,orig: t-test two-tailed
+31110,1,15,1,b2_6,orig: t-test two-tailed
+31130,0,17,0,b2_6,orig: t-test two-tailed
+4531,0,12,0,b2_6,orig: shuffle only (V1)
+4548,0,12,0,b2_6,orig: shuffle only (V1)
+4560,4,16,0,b2_6,orig: shuffle only (V1)
+4563,0,12,0,b2_6,orig: shuffle only (V1)
+4564,0,12,0,b2_6,orig: shuffle only (V1)
+4565,0,12,0,b2_6,orig: shuffle only (V1)
+4569,0,12,0,b2_6,orig: shuffle only (V1)
+4571,4,16,0,b2_6,orig: shuffle only (V1)
+4572,0,12,0,b2_6,orig: shuffle only (V1)
+4574,0,12,0,b2_6,orig: shuffle only (V1)
+4575,4,16,0,b2_6,orig: shuffle only (V1)
+4576,4,16,0,b2_6,orig: shuffle only (V1)
+4577,0,12,0,b2_6,orig: shuffle only (V1)
+4578,3,15,0,b2_6,orig: shuffle only (V1)
+4579,0,12,0,b2_6,orig: shuffle only (V1)
+4581,0,15,0,b2_6,orig: shuffle only (V1)
+4582,0,12,0,b2_6,orig: shuffle only (V1)
+4585,0,12,0,b2_6,orig: shuffle only (V1)
+4586,4,16,0,b2_6,orig: shuffle only (V1)
+4588,0,12,0,b2_6,orig: shuffle only (V1)
+4589,0,12,0,b2_6,orig: shuffle only (V1)
+4591,4,16,0,b2_6,orig: shuffle only (V1)
+4592,0,12,0,b2_6,orig: shuffle only (V1)
+4594,3,15,0,b2_6,orig: shuffle only (V1)
+4595,3,15,0,b2_6,orig: shuffle only (V1)
+4603,0,12,0,b2_6,orig: shuffle only (V1)
+4611,0,15,0,b2_6,orig: shuffle only (V1)
+4613,0,12,0,b2_6,orig: shuffle only (V1)
+4615,3,15,0,b2_6,orig: shuffle only (V1)
+4616,3,15,0,b2_6,orig: shuffle only (V1)
+4617,3,15,0,b2_6,orig: shuffle only (V1)
+4622,0,12,0,b2_6,orig: shuffle only (V1)
+4626,3,15,0,b2_6,orig: shuffle only (V1)
+4627,4,16,1,b2_6,orig: shuffle only (V1)
+4628,4,16,0,b2_6,orig: shuffle only (V1)
+4629,3,15,0,b2_6,orig: shuffle only (V1)
+4630,0,12,1,b2_6,orig: shuffle only (V1)
+4631,4,16,0,b2_6,orig: shuffle only (V1)
+4633,4,16,0,b2_6,orig: shuffle only (V1)
+4635,0,12,0,b2_6,orig: shuffle only (V1)
+4636,0,12,1,b2_6,orig: shuffle only (V1)
+4639,0,12,0,b2_6,orig: shuffle only (V1)
+4641,3,15,0,b2_6,orig: shuffle only (V1)
+4644,3,15,0,b2_6,orig: shuffle only (V1)
+4645,0,12,0,b2_6,orig: shuffle only (V1)
+4646,0,12,0,b2_6,orig: shuffle only (V1)
+4647,0,12,0,b2_6,orig: shuffle only (V1)
+4648,0,12,0,b2_6,orig: shuffle only (V1)
+4650,3,15,0,b2_6,orig: shuffle only (V1)
+4655,0,12,1,b2_6,orig: shuffle only (V1)
+4656,3,15,1,b2_6,orig: shuffle only (V1)
+4658,4,16,0,b2_6,orig: shuffle only (V1)
+4659,0,12,0,b2_6,orig: shuffle only (V1)
+4662,3,15,1,b2_6,orig: shuffle only (V1)
+4663,0,12,1,b2_6,orig: shuffle only (V1)
+4664,0,12,0,b2_6,orig: shuffle only (V1)
+4665,0,12,0,b2_6,orig: shuffle only (V1)
+4666,0,12,0,b2_6,orig: shuffle only (V1)
+4667,4,16,0,b2_6,orig: shuffle only (V1)
+4669,0,12,1,b2_6,orig: shuffle only (V1)
+4670,0,12,0,b2_6,orig: shuffle only (V1)
+4672,0,12,0,b2_6,orig: shuffle only (V1)
+4675,3,15,0,b2_6,orig: shuffle only (V1)
+4677,3,15,0,b2_6,orig: shuffle only (V1)
+4691,4,16,1,b2_6,orig: shuffle only (V1)
+4711,2,8,0,b2_6,orig: shuffle only (V1)
+4712,2,8,0,b2_6,orig: shuffle only (V1)
+4713,5,10,0,b2_6,orig: shuffle only (V1)
+4714,5,10,0,b2_6,orig: shuffle only (V1)
+4717,5,10,0,b2_6,orig: shuffle only (V1)
+4719,5,10,0,b2_6,orig: shuffle only (V1)
+4722,5,10,0,b2_6,orig: shuffle only (V1)
+4723,2,8,0,b2_6,orig: shuffle only (V1)
+4724,2,8,0,b2_6,orig: shuffle only (V1)
+4725,2,8,0,b2_6,orig: shuffle only (V1)
+4726,2,8,0,b2_6,orig: shuffle only (V1)
+4727,2,8,0,b2_6,orig: shuffle only (V1)
+4728,2,8,0,b2_6,orig: shuffle only (V1)
+4730,5,10,0,b2_6,orig: shuffle only (V1)
+4731,5,10,0,b2_6,orig: shuffle only (V1)
+4732,2,8,0,b2_6,orig: shuffle only (V1)
+4733,2,8,0,b2_6,orig: shuffle only (V1)
+4734,2,8,0,b2_6,orig: shuffle only (V1)
+4736,2,8,0,b2_6,orig: shuffle only (V1)
+4737,5,10,0,b2_6,orig: shuffle only (V1)
+4742,2,8,0,b2_6,orig: shuffle only (V1)
+4746,2,8,0,b2_6,orig: shuffle only (V1)
+4747,2,8,0,b2_6,orig: shuffle only (V1)
+4754,2,8,0,b2_6,orig: shuffle only (V1)
+4760,5,10,0,b2_6,orig: shuffle only (V1)
+4762,2,8,0,b2_6,orig: shuffle only (V1)
+4767,5,10,1,b2_6,orig: shuffle only (V1)
+4772,5,10,1,b2_6,orig: shuffle only (V1)
+4778,2,8,1,b2_6,orig: shuffle only (V1)
+4779,2,8,1,b2_6,orig: shuffle only (V1)
+4781,2,8,0,b2_6,orig: shuffle only (V1)
+4782,5,10,0,b2_6,orig: shuffle only (V1)
+4785,2,8,0,b2_6,orig: shuffle only (V1)
+4786,5,10,0,b2_6,orig: shuffle only (V1)
+4790,5,10,0,b2_6,orig: shuffle only (V1)
+4791,5,10,0,b2_6,orig: shuffle only (V1)
+4792,2,8,0,b2_6,orig: shuffle only (V1)
+4806,6,9,0,b2_6,orig: shuffle only (V1)
+4807,6,9,0,b2_6,orig: shuffle only (V1)
+4808,6,9,0,b2_6,orig: shuffle only (V1)
+4811,6,9,0,b2_6,orig: shuffle only (V1)
+4812,6,9,0,b2_6,orig: shuffle only (V1)
+4813,6,9,0,b2_6,orig: shuffle only (V1)
+4814,6,9,0,b2_6,orig: shuffle only (V1)
+4818,6,9,0,b2_6,orig: shuffle only (V1)
+4820,6,9,1,b2_6,orig: shuffle only (V1)
+4822,6,9,0,b2_6,orig: shuffle only (V1)
+4830,7,1,0,b2_6,orig: shuffle only (V1)
+4831,7,1,0,b2_6,orig: shuffle only (V1)
+4832,7,1,0,b2_6,orig: shuffle only (V1)
+4835,7,1,0,b2_6,orig: shuffle only (V1)
+4838,7,1,0,b2_6,orig: shuffle only (V1)
+4839,7,1,0,b2_6,orig: shuffle only (V1)
+4841,7,1,0,b2_6,orig: shuffle only (V1)
+4842,7,1,0,b2_6,orig: shuffle only (V1)
+4843,7,1,0,b2_6,orig: shuffle only (V1)
+4845,7,1,0,b2_6,orig: shuffle only (V1)
+4852,7,1,0,b2_6,orig: shuffle only (V1)
+4865,7,1,0,b2_6,orig: shuffle only (V1)
+4866,7,1,0,b2_6,orig: shuffle only (V1)
+4868,0,12,1,b2_6,orig: shuffle only (V1)
+4898,9,16,0,b2_6,orig: shuffle only (V1)
+4918,9,16,0,b2_6,orig: shuffle only (V1)
+4922,9,16,0,b2_6,orig: shuffle only (V1)
+4952,10,20,0,b2_6,orig: shuffle only (V1)
+4953,10,20,0,b2_6,orig: shuffle only (V1)
+4954,10,20,0,b2_6,orig: shuffle only (V1)
+4955,10,20,0,b2_6,orig: shuffle only (V1)
+4956,8,17,0,b2_6,orig: shuffle only (V1)
+4958,8,17,0,b2_6,orig: shuffle only (V1)
+4960,8,17,0,b2_6,orig: shuffle only (V1)
+4961,10,20,0,b2_6,orig: shuffle only (V1)
+4973,8,17,0,b2_6,orig: shuffle only (V1)
+4974,8,17,0,b2_6,orig: shuffle only (V1)
+4984,1,17,0,b2_6,orig: shuffle only (V1)
+4985,1,17,0,b2_6,orig: shuffle only (V1)
+4987,1,17,0,b2_6,orig: shuffle only (V1)
+4988,1,17,0,b2_6,orig: shuffle only (V1)
+4989,1,17,0,b2_6,orig: shuffle only (V1)
+4990,1,17,0,b2_6,orig: shuffle only (V1)
+4991,1,17,0,b2_6,orig: shuffle only (V1)
+4992,1,17,0,b2_6,orig: shuffle only (V1)
+4994,1,17,0,b2_6,orig: shuffle only (V1)
+4995,1,17,0,b2_6,orig: shuffle only (V1)
+4996,1,17,0,b2_6,orig: shuffle only (V1)
+4998,1,17,0,b2_6,orig: shuffle only (V1)
+4999,1,17,0,b2_6,orig: shuffle only (V1)
+5001,1,17,0,b2_6,orig: shuffle only (V1)
+5002,1,17,0,b2_6,orig: shuffle only (V1)
+5005,1,17,0,b2_6,orig: shuffle only (V1)
+5009,1,17,0,b2_6,orig: shuffle only (V1)
+5010,1,17,0,b2_6,orig: shuffle only (V1)
+5012,1,17,0,b2_6,orig: shuffle only (V1)
+5015,1,17,0,b2_6,orig: shuffle only (V1)
+5016,1,17,0,b2_6,orig: shuffle only (V1)
+5019,1,17,0,b2_6,orig: shuffle only (V1)
+5020,1,17,0,b2_6,orig: shuffle only (V1)
+11394,7,1,0,b2_6,orig: shuffle only (V1)
+11397,8,17,1,b2_6,orig: shuffle only (V1)
+11398,1,17,0,b2_6,orig: shuffle only (V1)
+11414,4,16,0,b2_6,orig: shuffle only (V1)
+11420,1,17,0,b2_6,orig: shuffle only (V1)
+11705,3,15,0,b2_6,orig: shuffle only (V1)
+11706,3,15,0,b2_6,orig: shuffle only (V1)
+11707,8,17,0,b2_6,orig: shuffle only (V1)
+11708,5,10,0,b2_6,orig: shuffle only (V1)
+11709,0,12,0,b2_6,orig: shuffle only (V1)
+11715,3,15,0,b2_6,orig: shuffle only (V1)
+11741,0,12,0,b2_6,orig: shuffle only (V1)
+12008,1,17,0,b2_6,orig: shuffle only (V1)
+12023,2,8,0,b2_6,orig: shuffle only (V1)
+12058,9,16,0,b2_6,orig: shuffle only (V1)
+16770,1,17,1,b2_6,orig: shuffle only (V1)
+17607,0,12,1,b2_6,orig: shuffle only (V1)
+17635,0,12,0,b2_6,orig: shuffle only (V1)
+17648,4,16,0,b2_6,orig: shuffle only (V1)
+17657,1,17,0,b2_6,orig: shuffle only (V1)
+17660,3,15,1,b2_6,orig: shuffle only (V1)
+17689,4,16,0,b2_6,orig: shuffle only (V1)
+17692,4,16,1,b2_6,orig: shuffle only (V1)
+17693,2,8,0,b2_6,orig: shuffle only (V1)
+17703,2,8,1,b2_6,orig: shuffle only (V1)
+17708,2,8,0,b2_6,orig: shuffle only (V1)
+17733,0,12,0,b2_6,orig: shuffle only (V1)
+17746,4,16,0,b2_6,orig: shuffle only (V1)
+17750,0,12,0,b2_6,orig: shuffle only (V1)
+17765,4,16,0,b2_6,orig: shuffle only (V1)
+17779,4,16,1,b2_6,orig: shuffle only (V1)
+17782,6,9,0,b2_6,orig: shuffle only (V1)
+17785,2,8,0,b2_6,orig: shuffle only (V1)
+17788,1,17,1,b2_6,orig: shuffle only (V1)
+17812,4,16,1,b2_6,orig: shuffle only (V1)
+17824,2,8,1,b2_6,orig: shuffle only (V1)
+17833,2,8,1,b2_6,orig: shuffle only (V1)
+17840,3,15,0,b2_6,orig: shuffle only (V1)
+17850,8,17,0,b2_6,orig: shuffle only (V1)
+17854,0,12,0,b2_6,orig: shuffle only (V1)
+17855,0,12,1,b2_6,orig: shuffle only (V1)
+17858,2,8,1,b2_6,orig: shuffle only (V1)
+17859,3,15,1,b2_6,orig: shuffle only (V1)
+17860,2,8,0,b2_6,orig: shuffle only (V1)
+17875,0,12,0,b2_6,orig: shuffle only (V1)
+17876,1,17,1,b2_6,orig: shuffle only (V1)
+17900,0,12,1,b2_6,orig: shuffle only (V1)
+17912,0,12,1,b2_6,orig: shuffle only (V1)
+17915,1,17,0,b2_6,orig: shuffle only (V1)
+18014,6,9,0,b2_6,orig: shuffle only (V1)
+18015,6,9,0,b2_6,orig: shuffle only (V1)
+18042,1,17,0,b2_6,orig: shuffle only (V1)
+18049,2,8,1,b2_6,orig: shuffle only (V1)
+18065,9,16,0,b2_6,orig: shuffle only (V1)
+18069,5,10,1,b2_6,orig: shuffle only (V1)
+18093,9,16,0,b2_6,orig: shuffle only (V1)
+18094,9,16,0,b2_6,orig: shuffle only (V1)
+18097,0,12,1,b2_6,orig: shuffle only (V1)
+18102,3,15,0,b2_6,orig: shuffle only (V1)
+18111,6,9,0,b2_6,orig: shuffle only (V1)
+18114,6,9,0,b2_6,orig: shuffle only (V1)
+18126,4,16,0,b2_6,orig: shuffle only (V1)
+18127,6,9,0,b2_6,orig: shuffle only (V1)
+18147,3,15,0,b2_6,orig: shuffle only (V1)
+18149,5,10,0,b2_6,orig: shuffle only (V1)
+18158,3,15,0,b2_6,orig: shuffle only (V1)
+18172,2,8,1,b2_6,orig: shuffle only (V1)
+18181,4,16,0,b2_6,orig: shuffle only (V1)
+18218,3,15,0,b2_6,orig: shuffle only (V1)
+18223,0,12,0,b2_6,orig: shuffle only (V1)
+18237,3,15,1,b2_6,orig: shuffle only (V1)
+18247,0,12,1,b2_6,orig: shuffle only (V1)
+31085,3,15,1,b2_6,orig: shuffle only (V1)
+31110,3,15,1,b2_6,orig: shuffle only (V1)
+31130,1,17,0,b2_6,orig: shuffle only (V1)
+4617,0,15,0,b2_6,2Z: t-test two-tailed
+4631,8,16,0,b2_6,2Z: t-test two-tailed
+4644,0,15,0,b2_6,2Z: t-test two-tailed
+4655,1,12,1,b2_6,2Z: t-test two-tailed
+4656,0,15,1,b2_6,2Z: t-test two-tailed
+4659,1,12,0,b2_6,2Z: t-test two-tailed
+4662,0,15,1,b2_6,2Z: t-test two-tailed
+4663,1,12,1,b2_6,2Z: t-test two-tailed
+4664,1,12,0,b2_6,2Z: t-test two-tailed
+4666,1,12,0,b2_6,2Z: t-test two-tailed
+4669,1,12,1,b2_6,2Z: t-test two-tailed
+4672,9,12,0,b2_6,2Z: t-test two-tailed
+4677,0,15,0,b2_6,2Z: t-test two-tailed
+4691,10,16,1,b2_6,2Z: t-test two-tailed
+4760,5,10,0,b2_6,2Z: t-test two-tailed
+4762,2,8,0,b2_6,2Z: t-test two-tailed
+4779,2,8,1,b2_6,2Z: t-test two-tailed
+4782,5,10,0,b2_6,2Z: t-test two-tailed
+4785,2,8,0,b2_6,2Z: t-test two-tailed
+4790,5,10,0,b2_6,2Z: t-test two-tailed
+4822,7,9,0,b2_6,2Z: t-test two-tailed
+4830,6,1,0,b2_6,2Z: t-test two-tailed
+4865,6,1,0,b2_6,2Z: t-test two-tailed
+4866,6,1,0,b2_6,2Z: t-test two-tailed
+4973,4,17,0,b2_6,2Z: t-test two-tailed
+5005,3,17,0,b2_6,2Z: t-test two-tailed
+11397,4,17,1,b2_6,2Z: t-test two-tailed
+11707,4,17,0,b2_6,2Z: t-test two-tailed
+12008,3,17,0,b2_6,2Z: t-test two-tailed
+16770,3,17,1,b2_6,2Z: t-test two-tailed
+17607,1,12,1,b2_6,2Z: t-test two-tailed
+17635,9,12,0,b2_6,2Z: t-test two-tailed
+17657,3,17,0,b2_6,2Z: t-test two-tailed
+17660,0,15,1,b2_6,2Z: t-test two-tailed
+17703,2,8,1,b2_6,2Z: t-test two-tailed
+17708,2,8,0,b2_6,2Z: t-test two-tailed
+17788,3,17,1,b2_6,2Z: t-test two-tailed
+17812,10,16,1,b2_6,2Z: t-test two-tailed
+17833,2,8,1,b2_6,2Z: t-test two-tailed
+17855,1,12,1,b2_6,2Z: t-test two-tailed
+17858,2,8,1,b2_6,2Z: t-test two-tailed
+17859,0,15,1,b2_6,2Z: t-test two-tailed
+17876,3,17,1,b2_6,2Z: t-test two-tailed
+17900,1,12,1,b2_6,2Z: t-test two-tailed
+18097,1,12,1,b2_6,2Z: t-test two-tailed
+18111,7,9,0,b2_6,2Z: t-test two-tailed
+18114,7,9,0,b2_6,2Z: t-test two-tailed
+18181,8,16,0,b2_6,2Z: t-test two-tailed
+18237,0,15,1,b2_6,2Z: t-test two-tailed
+31085,0,15,1,b2_6,2Z: t-test two-tailed
+31110,0,15,1,b2_6,2Z: t-test two-tailed
+31130,3,17,0,b2_6,2Z: t-test two-tailed
+4617,0,15,0,b2_6,2Z: t-test one-tailed
+4627,7,16,1,b2_6,2Z: t-test one-tailed
+4630,4,12,1,b2_6,2Z: t-test one-tailed
+4631,7,16,0,b2_6,2Z: t-test one-tailed
+4644,0,15,0,b2_6,2Z: t-test one-tailed
+4646,3,12,0,b2_6,2Z: t-test one-tailed
+4655,3,12,1,b2_6,2Z: t-test one-tailed
+4656,0,15,1,b2_6,2Z: t-test one-tailed
+4659,4,12,0,b2_6,2Z: t-test one-tailed
+4662,0,15,1,b2_6,2Z: t-test one-tailed
+4663,4,12,1,b2_6,2Z: t-test one-tailed
+4664,4,12,0,b2_6,2Z: t-test one-tailed
+4666,4,12,0,b2_6,2Z: t-test one-tailed
+4667,7,16,0,b2_6,2Z: t-test one-tailed
+4669,3,12,1,b2_6,2Z: t-test one-tailed
+4672,4,12,0,b2_6,2Z: t-test one-tailed
+4677,0,15,0,b2_6,2Z: t-test one-tailed
+4691,11,16,1,b2_6,2Z: t-test one-tailed
+4760,8,10,0,b2_6,2Z: t-test one-tailed
+4762,1,8,0,b2_6,2Z: t-test one-tailed
+4772,10,10,1,b2_6,2Z: t-test one-tailed
+4778,1,8,1,b2_6,2Z: t-test one-tailed
+4779,1,8,1,b2_6,2Z: t-test one-tailed
+4782,8,10,0,b2_6,2Z: t-test one-tailed
+4785,1,8,0,b2_6,2Z: t-test one-tailed
+4790,8,10,0,b2_6,2Z: t-test one-tailed
+4820,5,9,1,b2_6,2Z: t-test one-tailed
+4822,5,9,0,b2_6,2Z: t-test one-tailed
+4830,9,1,0,b2_6,2Z: t-test one-tailed
+4865,9,1,0,b2_6,2Z: t-test one-tailed
+4866,9,1,0,b2_6,2Z: t-test one-tailed
+4922,12,16,0,b2_6,2Z: t-test one-tailed
+4952,13,20,0,b2_6,2Z: t-test one-tailed
+4954,13,20,0,b2_6,2Z: t-test one-tailed
+4973,6,17,0,b2_6,2Z: t-test one-tailed
+5005,2,17,0,b2_6,2Z: t-test one-tailed
+5009,14,17,0,b2_6,2Z: t-test one-tailed
+11397,6,17,1,b2_6,2Z: t-test one-tailed
+11707,6,17,0,b2_6,2Z: t-test one-tailed
+12008,2,17,0,b2_6,2Z: t-test one-tailed
+16770,2,17,1,b2_6,2Z: t-test one-tailed
+17607,3,12,1,b2_6,2Z: t-test one-tailed
+17635,4,12,0,b2_6,2Z: t-test one-tailed
+17657,2,17,0,b2_6,2Z: t-test one-tailed
+17660,0,15,1,b2_6,2Z: t-test one-tailed
+17703,1,8,1,b2_6,2Z: t-test one-tailed
+17708,1,8,0,b2_6,2Z: t-test one-tailed
+17788,2,17,1,b2_6,2Z: t-test one-tailed
+17812,11,16,1,b2_6,2Z: t-test one-tailed
+17833,1,8,1,b2_6,2Z: t-test one-tailed
+17850,6,17,0,b2_6,2Z: t-test one-tailed
+17855,3,12,1,b2_6,2Z: t-test one-tailed
+17858,1,8,1,b2_6,2Z: t-test one-tailed
+17859,0,15,1,b2_6,2Z: t-test one-tailed
+17876,2,17,1,b2_6,2Z: t-test one-tailed
+17900,3,12,1,b2_6,2Z: t-test one-tailed
+18042,14,17,0,b2_6,2Z: t-test one-tailed
+18049,1,8,1,b2_6,2Z: t-test one-tailed
+18069,10,10,1,b2_6,2Z: t-test one-tailed
+18094,12,16,0,b2_6,2Z: t-test one-tailed
+18097,3,12,1,b2_6,2Z: t-test one-tailed
+18111,5,9,0,b2_6,2Z: t-test one-tailed
+18114,5,9,0,b2_6,2Z: t-test one-tailed
+18127,5,9,0,b2_6,2Z: t-test one-tailed
+18181,7,16,0,b2_6,2Z: t-test one-tailed
+18237,0,15,1,b2_6,2Z: t-test one-tailed
+31085,0,15,1,b2_6,2Z: t-test one-tailed
+31110,0,15,1,b2_6,2Z: t-test one-tailed
+31130,2,17,0,b2_6,2Z: t-test one-tailed
+4531,0,12,0,b2_6,2Z: shuffle only (V1)
+4548,0,12,0,b2_6,2Z: shuffle only (V1)
+4560,4,16,0,b2_6,2Z: shuffle only (V1)
+4563,0,12,0,b2_6,2Z: shuffle only (V1)
+4564,0,12,0,b2_6,2Z: shuffle only (V1)
+4565,0,12,0,b2_6,2Z: shuffle only (V1)
+4569,0,12,0,b2_6,2Z: shuffle only (V1)
+4571,4,16,0,b2_6,2Z: shuffle only (V1)
+4572,0,12,0,b2_6,2Z: shuffle only (V1)
+4574,0,12,0,b2_6,2Z: shuffle only (V1)
+4575,4,16,0,b2_6,2Z: shuffle only (V1)
+4576,4,16,0,b2_6,2Z: shuffle only (V1)
+4577,0,12,0,b2_6,2Z: shuffle only (V1)
+4578,3,15,0,b2_6,2Z: shuffle only (V1)
+4579,0,12,0,b2_6,2Z: shuffle only (V1)
+4581,0,15,0,b2_6,2Z: shuffle only (V1)
+4582,0,12,0,b2_6,2Z: shuffle only (V1)
+4585,0,12,0,b2_6,2Z: shuffle only (V1)
+4586,4,16,0,b2_6,2Z: shuffle only (V1)
+4588,0,12,0,b2_6,2Z: shuffle only (V1)
+4589,0,12,0,b2_6,2Z: shuffle only (V1)
+4591,4,16,0,b2_6,2Z: shuffle only (V1)
+4592,0,12,0,b2_6,2Z: shuffle only (V1)
+4594,3,15,0,b2_6,2Z: shuffle only (V1)
+4595,3,15,0,b2_6,2Z: shuffle only (V1)
+4603,0,12,0,b2_6,2Z: shuffle only (V1)
+4611,3,15,0,b2_6,2Z: shuffle only (V1)
+4613,0,12,0,b2_6,2Z: shuffle only (V1)
+4615,3,15,0,b2_6,2Z: shuffle only (V1)
+4616,3,15,0,b2_6,2Z: shuffle only (V1)
+4617,3,15,0,b2_6,2Z: shuffle only (V1)
+4622,0,12,0,b2_6,2Z: shuffle only (V1)
+4626,3,15,0,b2_6,2Z: shuffle only (V1)
+4627,4,16,1,b2_6,2Z: shuffle only (V1)
+4628,4,16,0,b2_6,2Z: shuffle only (V1)
+4629,3,15,0,b2_6,2Z: shuffle only (V1)
+4630,0,12,1,b2_6,2Z: shuffle only (V1)
+4631,4,16,0,b2_6,2Z: shuffle only (V1)
+4633,4,16,0,b2_6,2Z: shuffle only (V1)
+4635,0,12,0,b2_6,2Z: shuffle only (V1)
+4636,0,12,1,b2_6,2Z: shuffle only (V1)
+4639,0,12,0,b2_6,2Z: shuffle only (V1)
+4641,3,15,0,b2_6,2Z: shuffle only (V1)
+4644,3,15,0,b2_6,2Z: shuffle only (V1)
+4645,0,12,0,b2_6,2Z: shuffle only (V1)
+4646,0,12,0,b2_6,2Z: shuffle only (V1)
+4647,0,12,0,b2_6,2Z: shuffle only (V1)
+4648,0,12,0,b2_6,2Z: shuffle only (V1)
+4650,3,15,0,b2_6,2Z: shuffle only (V1)
+4655,0,12,1,b2_6,2Z: shuffle only (V1)
+4656,3,15,1,b2_6,2Z: shuffle only (V1)
+4658,4,16,0,b2_6,2Z: shuffle only (V1)
+4659,0,12,0,b2_6,2Z: shuffle only (V1)
+4662,3,15,1,b2_6,2Z: shuffle only (V1)
+4663,0,12,1,b2_6,2Z: shuffle only (V1)
+4664,0,12,0,b2_6,2Z: shuffle only (V1)
+4665,0,12,0,b2_6,2Z: shuffle only (V1)
+4666,0,12,0,b2_6,2Z: shuffle only (V1)
+4667,4,16,0,b2_6,2Z: shuffle only (V1)
+4669,0,12,1,b2_6,2Z: shuffle only (V1)
+4670,0,12,0,b2_6,2Z: shuffle only (V1)
+4672,0,12,0,b2_6,2Z: shuffle only (V1)
+4675,3,15,0,b2_6,2Z: shuffle only (V1)
+4677,3,15,0,b2_6,2Z: shuffle only (V1)
+4691,4,16,1,b2_6,2Z: shuffle only (V1)
+4711,2,8,0,b2_6,2Z: shuffle only (V1)
+4712,2,8,0,b2_6,2Z: shuffle only (V1)
+4713,5,10,0,b2_6,2Z: shuffle only (V1)
+4714,5,10,0,b2_6,2Z: shuffle only (V1)
+4717,5,10,0,b2_6,2Z: shuffle only (V1)
+4719,5,10,0,b2_6,2Z: shuffle only (V1)
+4722,5,10,0,b2_6,2Z: shuffle only (V1)
+4723,2,8,0,b2_6,2Z: shuffle only (V1)
+4724,2,8,0,b2_6,2Z: shuffle only (V1)
+4725,2,8,0,b2_6,2Z: shuffle only (V1)
+4726,2,8,0,b2_6,2Z: shuffle only (V1)
+4727,2,8,0,b2_6,2Z: shuffle only (V1)
+4728,2,8,0,b2_6,2Z: shuffle only (V1)
+4730,5,10,0,b2_6,2Z: shuffle only (V1)
+4731,5,10,0,b2_6,2Z: shuffle only (V1)
+4732,2,8,0,b2_6,2Z: shuffle only (V1)
+4733,2,8,0,b2_6,2Z: shuffle only (V1)
+4734,2,8,0,b2_6,2Z: shuffle only (V1)
+4736,2,8,0,b2_6,2Z: shuffle only (V1)
+4737,5,10,0,b2_6,2Z: shuffle only (V1)
+4742,2,8,0,b2_6,2Z: shuffle only (V1)
+4746,2,8,0,b2_6,2Z: shuffle only (V1)
+4747,2,8,0,b2_6,2Z: shuffle only (V1)
+4754,2,8,0,b2_6,2Z: shuffle only (V1)
+4760,5,10,0,b2_6,2Z: shuffle only (V1)
+4762,2,8,0,b2_6,2Z: shuffle only (V1)
+4767,5,10,1,b2_6,2Z: shuffle only (V1)
+4772,5,10,1,b2_6,2Z: shuffle only (V1)
+4778,2,8,1,b2_6,2Z: shuffle only (V1)
+4779,2,8,1,b2_6,2Z: shuffle only (V1)
+4781,2,8,0,b2_6,2Z: shuffle only (V1)
+4782,5,10,0,b2_6,2Z: shuffle only (V1)
+4785,2,8,0,b2_6,2Z: shuffle only (V1)
+4786,5,10,0,b2_6,2Z: shuffle only (V1)
+4790,5,10,0,b2_6,2Z: shuffle only (V1)
+4791,5,10,0,b2_6,2Z: shuffle only (V1)
+4792,2,8,0,b2_6,2Z: shuffle only (V1)
+4806,6,9,0,b2_6,2Z: shuffle only (V1)
+4807,6,9,0,b2_6,2Z: shuffle only (V1)
+4808,6,9,0,b2_6,2Z: shuffle only (V1)
+4811,6,9,0,b2_6,2Z: shuffle only (V1)
+4812,6,9,0,b2_6,2Z: shuffle only (V1)
+4813,6,9,0,b2_6,2Z: shuffle only (V1)
+4814,6,9,0,b2_6,2Z: shuffle only (V1)
+4818,6,9,0,b2_6,2Z: shuffle only (V1)
+4820,6,9,1,b2_6,2Z: shuffle only (V1)
+4822,6,9,0,b2_6,2Z: shuffle only (V1)
+4830,7,1,0,b2_6,2Z: shuffle only (V1)
+4831,7,1,0,b2_6,2Z: shuffle only (V1)
+4832,7,1,0,b2_6,2Z: shuffle only (V1)
+4835,7,1,0,b2_6,2Z: shuffle only (V1)
+4838,7,1,0,b2_6,2Z: shuffle only (V1)
+4839,7,1,0,b2_6,2Z: shuffle only (V1)
+4841,7,1,0,b2_6,2Z: shuffle only (V1)
+4842,7,1,0,b2_6,2Z: shuffle only (V1)
+4843,7,1,0,b2_6,2Z: shuffle only (V1)
+4845,7,1,0,b2_6,2Z: shuffle only (V1)
+4852,7,1,0,b2_6,2Z: shuffle only (V1)
+4865,7,1,0,b2_6,2Z: shuffle only (V1)
+4866,7,1,0,b2_6,2Z: shuffle only (V1)
+4868,0,12,1,b2_6,2Z: shuffle only (V1)
+4898,9,16,0,b2_6,2Z: shuffle only (V1)
+4918,9,16,0,b2_6,2Z: shuffle only (V1)
+4922,9,16,0,b2_6,2Z: shuffle only (V1)
+4952,10,20,0,b2_6,2Z: shuffle only (V1)
+4953,10,20,0,b2_6,2Z: shuffle only (V1)
+4954,10,20,0,b2_6,2Z: shuffle only (V1)
+4955,10,20,0,b2_6,2Z: shuffle only (V1)
+4956,8,17,0,b2_6,2Z: shuffle only (V1)
+4958,8,17,0,b2_6,2Z: shuffle only (V1)
+4960,8,17,0,b2_6,2Z: shuffle only (V1)
+4961,10,20,0,b2_6,2Z: shuffle only (V1)
+4973,8,17,0,b2_6,2Z: shuffle only (V1)
+4974,8,17,0,b2_6,2Z: shuffle only (V1)
+4984,1,17,0,b2_6,2Z: shuffle only (V1)
+4985,1,17,0,b2_6,2Z: shuffle only (V1)
+4987,1,17,0,b2_6,2Z: shuffle only (V1)
+4988,1,17,0,b2_6,2Z: shuffle only (V1)
+4989,1,17,0,b2_6,2Z: shuffle only (V1)
+4990,1,17,0,b2_6,2Z: shuffle only (V1)
+4991,1,17,0,b2_6,2Z: shuffle only (V1)
+4992,1,17,0,b2_6,2Z: shuffle only (V1)
+4994,1,17,0,b2_6,2Z: shuffle only (V1)
+4995,1,17,0,b2_6,2Z: shuffle only (V1)
+4996,1,17,0,b2_6,2Z: shuffle only (V1)
+4998,1,17,0,b2_6,2Z: shuffle only (V1)
+4999,1,17,0,b2_6,2Z: shuffle only (V1)
+5001,1,17,0,b2_6,2Z: shuffle only (V1)
+5002,1,17,0,b2_6,2Z: shuffle only (V1)
+5005,1,17,0,b2_6,2Z: shuffle only (V1)
+5009,1,17,0,b2_6,2Z: shuffle only (V1)
+5010,1,17,0,b2_6,2Z: shuffle only (V1)
+5012,1,17,0,b2_6,2Z: shuffle only (V1)
+5015,1,17,0,b2_6,2Z: shuffle only (V1)
+5016,1,17,0,b2_6,2Z: shuffle only (V1)
+5019,1,17,0,b2_6,2Z: shuffle only (V1)
+5020,1,17,0,b2_6,2Z: shuffle only (V1)
+11394,7,1,0,b2_6,2Z: shuffle only (V1)
+11397,8,17,1,b2_6,2Z: shuffle only (V1)
+11398,1,17,0,b2_6,2Z: shuffle only (V1)
+11414,4,16,0,b2_6,2Z: shuffle only (V1)
+11420,1,17,0,b2_6,2Z: shuffle only (V1)
+11705,3,15,0,b2_6,2Z: shuffle only (V1)
+11706,3,15,0,b2_6,2Z: shuffle only (V1)
+11707,8,17,0,b2_6,2Z: shuffle only (V1)
+11708,5,10,0,b2_6,2Z: shuffle only (V1)
+11709,0,12,0,b2_6,2Z: shuffle only (V1)
+11715,3,15,0,b2_6,2Z: shuffle only (V1)
+11741,0,12,0,b2_6,2Z: shuffle only (V1)
+12008,1,17,0,b2_6,2Z: shuffle only (V1)
+12023,2,8,0,b2_6,2Z: shuffle only (V1)
+12058,9,16,0,b2_6,2Z: shuffle only (V1)
+16770,1,17,1,b2_6,2Z: shuffle only (V1)
+17607,0,12,1,b2_6,2Z: shuffle only (V1)
+17635,0,12,0,b2_6,2Z: shuffle only (V1)
+17648,4,16,0,b2_6,2Z: shuffle only (V1)
+17657,1,17,0,b2_6,2Z: shuffle only (V1)
+17660,3,15,1,b2_6,2Z: shuffle only (V1)
+17689,4,16,0,b2_6,2Z: shuffle only (V1)
+17692,4,16,1,b2_6,2Z: shuffle only (V1)
+17693,2,8,0,b2_6,2Z: shuffle only (V1)
+17703,2,8,1,b2_6,2Z: shuffle only (V1)
+17708,2,8,0,b2_6,2Z: shuffle only (V1)
+17733,0,12,0,b2_6,2Z: shuffle only (V1)
+17746,4,16,0,b2_6,2Z: shuffle only (V1)
+17750,0,12,0,b2_6,2Z: shuffle only (V1)
+17765,4,16,0,b2_6,2Z: shuffle only (V1)
+17779,4,16,1,b2_6,2Z: shuffle only (V1)
+17782,6,9,0,b2_6,2Z: shuffle only (V1)
+17785,2,8,0,b2_6,2Z: shuffle only (V1)
+17788,1,17,1,b2_6,2Z: shuffle only (V1)
+17812,4,16,1,b2_6,2Z: shuffle only (V1)
+17824,2,8,1,b2_6,2Z: shuffle only (V1)
+17833,2,8,1,b2_6,2Z: shuffle only (V1)
+17840,3,15,0,b2_6,2Z: shuffle only (V1)
+17850,8,17,0,b2_6,2Z: shuffle only (V1)
+17854,0,12,0,b2_6,2Z: shuffle only (V1)
+17855,0,12,1,b2_6,2Z: shuffle only (V1)
+17858,2,8,1,b2_6,2Z: shuffle only (V1)
+17859,3,15,1,b2_6,2Z: shuffle only (V1)
+17860,2,8,0,b2_6,2Z: shuffle only (V1)
+17875,0,12,0,b2_6,2Z: shuffle only (V1)
+17876,1,17,1,b2_6,2Z: shuffle only (V1)
+17900,0,12,1,b2_6,2Z: shuffle only (V1)
+17912,0,12,1,b2_6,2Z: shuffle only (V1)
+17915,1,17,0,b2_6,2Z: shuffle only (V1)
+18014,6,9,0,b2_6,2Z: shuffle only (V1)
+18015,6,9,0,b2_6,2Z: shuffle only (V1)
+18042,1,17,0,b2_6,2Z: shuffle only (V1)
+18049,2,8,1,b2_6,2Z: shuffle only (V1)
+18065,9,16,0,b2_6,2Z: shuffle only (V1)
+18069,5,10,1,b2_6,2Z: shuffle only (V1)
+18093,9,16,0,b2_6,2Z: shuffle only (V1)
+18094,9,16,0,b2_6,2Z: shuffle only (V1)
+18097,0,12,1,b2_6,2Z: shuffle only (V1)
+18102,3,15,0,b2_6,2Z: shuffle only (V1)
+18111,6,9,0,b2_6,2Z: shuffle only (V1)
+18114,6,9,0,b2_6,2Z: shuffle only (V1)
+18126,4,16,0,b2_6,2Z: shuffle only (V1)
+18127,6,9,0,b2_6,2Z: shuffle only (V1)
+18147,3,15,0,b2_6,2Z: shuffle only (V1)
+18149,5,10,0,b2_6,2Z: shuffle only (V1)
+18158,3,15,0,b2_6,2Z: shuffle only (V1)
+18172,2,8,1,b2_6,2Z: shuffle only (V1)
+18181,4,16,0,b2_6,2Z: shuffle only (V1)
+18218,3,15,0,b2_6,2Z: shuffle only (V1)
+18223,0,12,0,b2_6,2Z: shuffle only (V1)
+18237,3,15,1,b2_6,2Z: shuffle only (V1)
+18247,0,12,1,b2_6,2Z: shuffle only (V1)
+31085,3,15,1,b2_6,2Z: shuffle only (V1)
+31110,3,15,1,b2_6,2Z: shuffle only (V1)
+31130,1,17,0,b2_6,2Z: shuffle only (V1)
+4617,0,15,0,b2_6,2Z: t-test two-tailed AND shuffle
+4631,8,16,0,b2_6,2Z: t-test two-tailed AND shuffle
+4644,0,15,0,b2_6,2Z: t-test two-tailed AND shuffle
+4655,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+4656,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+4659,1,12,0,b2_6,2Z: t-test two-tailed AND shuffle
+4662,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+4663,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+4664,1,12,0,b2_6,2Z: t-test two-tailed AND shuffle
+4666,1,12,0,b2_6,2Z: t-test two-tailed AND shuffle
+4669,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+4672,9,12,0,b2_6,2Z: t-test two-tailed AND shuffle
+4677,0,15,0,b2_6,2Z: t-test two-tailed AND shuffle
+4691,10,16,1,b2_6,2Z: t-test two-tailed AND shuffle
+4760,5,10,0,b2_6,2Z: t-test two-tailed AND shuffle
+4762,2,8,0,b2_6,2Z: t-test two-tailed AND shuffle
+4779,2,8,1,b2_6,2Z: t-test two-tailed AND shuffle
+4782,5,10,0,b2_6,2Z: t-test two-tailed AND shuffle
+4785,2,8,0,b2_6,2Z: t-test two-tailed AND shuffle
+4790,5,10,0,b2_6,2Z: t-test two-tailed AND shuffle
+4822,7,9,0,b2_6,2Z: t-test two-tailed AND shuffle
+4830,6,1,0,b2_6,2Z: t-test two-tailed AND shuffle
+4865,6,1,0,b2_6,2Z: t-test two-tailed AND shuffle
+4866,6,1,0,b2_6,2Z: t-test two-tailed AND shuffle
+4973,4,17,0,b2_6,2Z: t-test two-tailed AND shuffle
+5005,3,17,0,b2_6,2Z: t-test two-tailed AND shuffle
+11397,4,17,1,b2_6,2Z: t-test two-tailed AND shuffle
+11707,4,17,0,b2_6,2Z: t-test two-tailed AND shuffle
+12008,3,17,0,b2_6,2Z: t-test two-tailed AND shuffle
+16770,3,17,1,b2_6,2Z: t-test two-tailed AND shuffle
+17607,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+17635,9,12,0,b2_6,2Z: t-test two-tailed AND shuffle
+17657,3,17,0,b2_6,2Z: t-test two-tailed AND shuffle
+17660,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+17703,2,8,1,b2_6,2Z: t-test two-tailed AND shuffle
+17708,2,8,0,b2_6,2Z: t-test two-tailed AND shuffle
+17788,3,17,1,b2_6,2Z: t-test two-tailed AND shuffle
+17812,10,16,1,b2_6,2Z: t-test two-tailed AND shuffle
+17833,2,8,1,b2_6,2Z: t-test two-tailed AND shuffle
+17855,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+17858,2,8,1,b2_6,2Z: t-test two-tailed AND shuffle
+17859,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+17876,3,17,1,b2_6,2Z: t-test two-tailed AND shuffle
+17900,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+18097,1,12,1,b2_6,2Z: t-test two-tailed AND shuffle
+18111,7,9,0,b2_6,2Z: t-test two-tailed AND shuffle
+18114,7,9,0,b2_6,2Z: t-test two-tailed AND shuffle
+18181,8,16,0,b2_6,2Z: t-test two-tailed AND shuffle
+18237,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+31085,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+31110,0,15,1,b2_6,2Z: t-test two-tailed AND shuffle
+31130,3,17,0,b2_6,2Z: t-test two-tailed AND shuffle
+4617,0,10,0,b7_8,orig: t-test two-tailed
+4627,4,11,1,b7_8,orig: t-test two-tailed
+4644,0,10,0,b7_8,orig: t-test two-tailed
+4656,2,10,1,b7_8,orig: t-test two-tailed
+4662,2,10,1,b7_8,orig: t-test two-tailed
+4677,0,10,0,b7_8,orig: t-test two-tailed
+4691,9,11,1,b7_8,orig: t-test two-tailed
+4779,10,4,1,b7_8,orig: t-test two-tailed
+4785,7,4,0,b7_8,orig: t-test two-tailed
+4822,3,6,0,b7_8,orig: t-test two-tailed
+4830,6,2,0,b7_8,orig: t-test two-tailed
+4865,6,2,0,b7_8,orig: t-test two-tailed
+4973,5,12,0,b7_8,orig: t-test two-tailed
+11397,5,12,1,b7_8,orig: t-test two-tailed
+17657,1,12,0,b7_8,orig: t-test two-tailed
+17708,7,4,0,b7_8,orig: t-test two-tailed
+17788,1,12,1,b7_8,orig: t-test two-tailed
+17812,9,11,1,b7_8,orig: t-test two-tailed
+17850,5,12,0,b7_8,orig: t-test two-tailed
+17855,8,6,1,b7_8,orig: t-test two-tailed
+17858,10,4,1,b7_8,orig: t-test two-tailed
+17859,2,10,1,b7_8,orig: t-test two-tailed
+17876,1,12,1,b7_8,orig: t-test two-tailed
+18066,4,11,1,b7_8,orig: t-test two-tailed
+18097,8,6,1,b7_8,orig: t-test two-tailed
+18111,3,6,0,b7_8,orig: t-test two-tailed
+18114,3,6,0,b7_8,orig: t-test two-tailed
+18181,4,11,0,b7_8,orig: t-test two-tailed
+18237,0,10,1,b7_8,orig: t-test two-tailed
+31085,2,10,1,b7_8,orig: t-test two-tailed
+31103,1,12,0,b7_8,orig: t-test two-tailed
+31110,0,10,1,b7_8,orig: t-test two-tailed
+31130,1,12,0,b7_8,orig: t-test two-tailed
+4531,0,6,0,b7_8,orig: shuffle only (V1)
+4548,0,6,0,b7_8,orig: shuffle only (V1)
+4555,0,6,0,b7_8,orig: shuffle only (V1)
+4560,4,11,0,b7_8,orig: shuffle only (V1)
+4561,0,6,0,b7_8,orig: shuffle only (V1)
+4563,0,6,0,b7_8,orig: shuffle only (V1)
+4564,0,6,0,b7_8,orig: shuffle only (V1)
+4565,0,6,0,b7_8,orig: shuffle only (V1)
+4569,0,6,0,b7_8,orig: shuffle only (V1)
+4571,4,11,0,b7_8,orig: shuffle only (V1)
+4572,0,6,0,b7_8,orig: shuffle only (V1)
+4574,0,6,0,b7_8,orig: shuffle only (V1)
+4575,4,11,0,b7_8,orig: shuffle only (V1)
+4577,0,6,0,b7_8,orig: shuffle only (V1)
+4578,2,10,0,b7_8,orig: shuffle only (V1)
+4579,0,6,0,b7_8,orig: shuffle only (V1)
+4581,0,6,0,b7_8,orig: shuffle only (V1)
+4585,0,6,0,b7_8,orig: shuffle only (V1)
+4586,4,11,0,b7_8,orig: shuffle only (V1)
+4588,0,6,0,b7_8,orig: shuffle only (V1)
+4591,4,11,0,b7_8,orig: shuffle only (V1)
+4592,0,6,0,b7_8,orig: shuffle only (V1)
+4594,2,10,0,b7_8,orig: shuffle only (V1)
+4595,2,10,0,b7_8,orig: shuffle only (V1)
+4603,0,6,0,b7_8,orig: shuffle only (V1)
+4611,2,10,0,b7_8,orig: shuffle only (V1)
+4615,2,10,0,b7_8,orig: shuffle only (V1)
+4616,2,10,0,b7_8,orig: shuffle only (V1)
+4617,2,10,0,b7_8,orig: shuffle only (V1)
+4626,2,10,0,b7_8,orig: shuffle only (V1)
+4627,4,11,1,b7_8,orig: shuffle only (V1)
+4628,4,11,0,b7_8,orig: shuffle only (V1)
+4629,2,10,0,b7_8,orig: shuffle only (V1)
+4630,0,6,1,b7_8,orig: shuffle only (V1)
+4631,4,11,0,b7_8,orig: shuffle only (V1)
+4633,4,11,0,b7_8,orig: shuffle only (V1)
+4635,0,6,0,b7_8,orig: shuffle only (V1)
+4636,0,6,1,b7_8,orig: shuffle only (V1)
+4641,2,10,0,b7_8,orig: shuffle only (V1)
+4644,2,10,0,b7_8,orig: shuffle only (V1)
+4645,0,6,0,b7_8,orig: shuffle only (V1)
+4646,0,6,0,b7_8,orig: shuffle only (V1)
+4647,0,6,0,b7_8,orig: shuffle only (V1)
+4650,2,10,0,b7_8,orig: shuffle only (V1)
+4655,0,6,1,b7_8,orig: shuffle only (V1)
+4656,2,10,1,b7_8,orig: shuffle only (V1)
+4658,4,11,0,b7_8,orig: shuffle only (V1)
+4659,0,6,0,b7_8,orig: shuffle only (V1)
+4662,2,10,1,b7_8,orig: shuffle only (V1)
+4663,0,6,1,b7_8,orig: shuffle only (V1)
+4664,0,6,0,b7_8,orig: shuffle only (V1)
+4665,0,6,0,b7_8,orig: shuffle only (V1)
+4666,0,6,0,b7_8,orig: shuffle only (V1)
+4667,4,11,0,b7_8,orig: shuffle only (V1)
+4669,0,6,1,b7_8,orig: shuffle only (V1)
+4670,0,6,0,b7_8,orig: shuffle only (V1)
+4672,0,6,0,b7_8,orig: shuffle only (V1)
+4675,2,10,0,b7_8,orig: shuffle only (V1)
+4677,2,10,0,b7_8,orig: shuffle only (V1)
+4691,4,11,1,b7_8,orig: shuffle only (V1)
+4712,3,4,0,b7_8,orig: shuffle only (V1)
+4713,6,4,0,b7_8,orig: shuffle only (V1)
+4714,6,4,0,b7_8,orig: shuffle only (V1)
+4717,6,4,0,b7_8,orig: shuffle only (V1)
+4724,3,4,0,b7_8,orig: shuffle only (V1)
+4725,3,4,0,b7_8,orig: shuffle only (V1)
+4726,3,4,0,b7_8,orig: shuffle only (V1)
+4728,3,4,0,b7_8,orig: shuffle only (V1)
+4730,6,4,0,b7_8,orig: shuffle only (V1)
+4731,6,4,0,b7_8,orig: shuffle only (V1)
+4732,3,4,0,b7_8,orig: shuffle only (V1)
+4733,3,4,0,b7_8,orig: shuffle only (V1)
+4736,3,4,0,b7_8,orig: shuffle only (V1)
+4737,6,4,0,b7_8,orig: shuffle only (V1)
+4760,6,4,0,b7_8,orig: shuffle only (V1)
+4762,3,4,0,b7_8,orig: shuffle only (V1)
+4767,6,4,1,b7_8,orig: shuffle only (V1)
+4772,6,4,1,b7_8,orig: shuffle only (V1)
+4778,3,4,1,b7_8,orig: shuffle only (V1)
+4779,3,4,1,b7_8,orig: shuffle only (V1)
+4781,3,4,0,b7_8,orig: shuffle only (V1)
+4782,6,4,0,b7_8,orig: shuffle only (V1)
+4785,3,4,0,b7_8,orig: shuffle only (V1)
+4786,6,4,0,b7_8,orig: shuffle only (V1)
+4790,6,4,0,b7_8,orig: shuffle only (V1)
+4792,3,4,0,b7_8,orig: shuffle only (V1)
+4806,7,6,0,b7_8,orig: shuffle only (V1)
+4807,7,6,0,b7_8,orig: shuffle only (V1)
+4808,7,6,0,b7_8,orig: shuffle only (V1)
+4810,7,6,0,b7_8,orig: shuffle only (V1)
+4818,7,6,0,b7_8,orig: shuffle only (V1)
+4820,7,6,1,b7_8,orig: shuffle only (V1)
+4822,7,6,0,b7_8,orig: shuffle only (V1)
+4830,5,2,0,b7_8,orig: shuffle only (V1)
+4831,5,2,0,b7_8,orig: shuffle only (V1)
+4832,5,2,0,b7_8,orig: shuffle only (V1)
+4834,5,2,0,b7_8,orig: shuffle only (V1)
+4835,5,2,0,b7_8,orig: shuffle only (V1)
+4836,5,2,0,b7_8,orig: shuffle only (V1)
+4837,5,2,0,b7_8,orig: shuffle only (V1)
+4838,5,2,0,b7_8,orig: shuffle only (V1)
+4840,5,2,0,b7_8,orig: shuffle only (V1)
+4842,5,2,0,b7_8,orig: shuffle only (V1)
+4843,5,2,0,b7_8,orig: shuffle only (V1)
+4844,5,2,0,b7_8,orig: shuffle only (V1)
+4848,5,2,0,b7_8,orig: shuffle only (V1)
+4865,5,2,0,b7_8,orig: shuffle only (V1)
+4866,5,2,0,b7_8,orig: shuffle only (V1)
+4867,5,2,0,b7_8,orig: shuffle only (V1)
+4868,0,6,1,b7_8,orig: shuffle only (V1)
+4898,9,11,0,b7_8,orig: shuffle only (V1)
+4908,9,11,0,b7_8,orig: shuffle only (V1)
+4922,9,11,0,b7_8,orig: shuffle only (V1)
+4952,8,12,0,b7_8,orig: shuffle only (V1)
+4958,8,12,0,b7_8,orig: shuffle only (V1)
+4960,8,12,0,b7_8,orig: shuffle only (V1)
+4969,8,12,0,b7_8,orig: shuffle only (V1)
+4973,8,12,0,b7_8,orig: shuffle only (V1)
+4982,1,12,0,b7_8,orig: shuffle only (V1)
+4983,1,12,0,b7_8,orig: shuffle only (V1)
+4984,1,12,0,b7_8,orig: shuffle only (V1)
+4987,1,12,0,b7_8,orig: shuffle only (V1)
+4988,1,12,0,b7_8,orig: shuffle only (V1)
+4989,1,12,0,b7_8,orig: shuffle only (V1)
+4990,1,12,0,b7_8,orig: shuffle only (V1)
+4992,1,12,0,b7_8,orig: shuffle only (V1)
+4994,1,12,0,b7_8,orig: shuffle only (V1)
+5001,1,12,0,b7_8,orig: shuffle only (V1)
+5002,1,12,0,b7_8,orig: shuffle only (V1)
+5009,1,12,0,b7_8,orig: shuffle only (V1)
+5010,1,12,0,b7_8,orig: shuffle only (V1)
+5012,1,12,0,b7_8,orig: shuffle only (V1)
+5015,1,12,0,b7_8,orig: shuffle only (V1)
+5016,1,12,0,b7_8,orig: shuffle only (V1)
+5019,1,12,0,b7_8,orig: shuffle only (V1)
+5020,1,12,0,b7_8,orig: shuffle only (V1)
+11394,5,2,0,b7_8,orig: shuffle only (V1)
+11397,8,12,1,b7_8,orig: shuffle only (V1)
+11414,4,11,0,b7_8,orig: shuffle only (V1)
+11420,1,12,0,b7_8,orig: shuffle only (V1)
+11705,2,10,0,b7_8,orig: shuffle only (V1)
+11706,2,10,0,b7_8,orig: shuffle only (V1)
+11707,8,12,0,b7_8,orig: shuffle only (V1)
+11708,6,4,0,b7_8,orig: shuffle only (V1)
+11709,0,6,0,b7_8,orig: shuffle only (V1)
+11715,2,10,0,b7_8,orig: shuffle only (V1)
+11741,0,6,0,b7_8,orig: shuffle only (V1)
+12008,1,12,0,b7_8,orig: shuffle only (V1)
+12058,9,11,0,b7_8,orig: shuffle only (V1)
+16770,1,12,1,b7_8,orig: shuffle only (V1)
+17607,0,6,1,b7_8,orig: shuffle only (V1)
+17635,0,6,0,b7_8,orig: shuffle only (V1)
+17657,1,12,0,b7_8,orig: shuffle only (V1)
+17660,1,12,1,b7_8,orig: shuffle only (V1)
+17692,4,11,1,b7_8,orig: shuffle only (V1)
+17703,3,4,1,b7_8,orig: shuffle only (V1)
+17708,3,4,0,b7_8,orig: shuffle only (V1)
+17733,0,6,0,b7_8,orig: shuffle only (V1)
+17746,4,11,0,b7_8,orig: shuffle only (V1)
+17750,0,6,0,b7_8,orig: shuffle only (V1)
+17765,4,11,0,b7_8,orig: shuffle only (V1)
+17779,4,11,1,b7_8,orig: shuffle only (V1)
+17788,1,12,1,b7_8,orig: shuffle only (V1)
+17812,4,11,1,b7_8,orig: shuffle only (V1)
+17833,3,4,1,b7_8,orig: shuffle only (V1)
+17840,2,10,0,b7_8,orig: shuffle only (V1)
+17850,8,12,0,b7_8,orig: shuffle only (V1)
+17854,0,6,0,b7_8,orig: shuffle only (V1)
+17855,0,6,1,b7_8,orig: shuffle only (V1)
+17858,3,4,1,b7_8,orig: shuffle only (V1)
+17859,2,10,1,b7_8,orig: shuffle only (V1)
+17860,3,4,0,b7_8,orig: shuffle only (V1)
+17876,1,12,1,b7_8,orig: shuffle only (V1)
+17900,0,6,1,b7_8,orig: shuffle only (V1)
+17912,0,6,1,b7_8,orig: shuffle only (V1)
+17915,1,12,0,b7_8,orig: shuffle only (V1)
+18014,7,6,0,b7_8,orig: shuffle only (V1)
+18042,1,12,0,b7_8,orig: shuffle only (V1)
+18049,3,4,1,b7_8,orig: shuffle only (V1)
+18065,9,11,0,b7_8,orig: shuffle only (V1)
+18066,4,11,1,b7_8,orig: shuffle only (V1)
+18069,6,4,1,b7_8,orig: shuffle only (V1)
+18093,9,11,0,b7_8,orig: shuffle only (V1)
+18094,9,11,0,b7_8,orig: shuffle only (V1)
+18097,0,6,1,b7_8,orig: shuffle only (V1)
+18111,7,6,0,b7_8,orig: shuffle only (V1)
+18114,7,6,0,b7_8,orig: shuffle only (V1)
+18126,4,11,0,b7_8,orig: shuffle only (V1)
+18127,7,6,0,b7_8,orig: shuffle only (V1)
+18147,2,10,0,b7_8,orig: shuffle only (V1)
+18149,6,4,0,b7_8,orig: shuffle only (V1)
+18172,3,4,1,b7_8,orig: shuffle only (V1)
+18181,4,11,0,b7_8,orig: shuffle only (V1)
+18218,2,10,0,b7_8,orig: shuffle only (V1)
+18223,0,6,0,b7_8,orig: shuffle only (V1)
+18237,2,10,1,b7_8,orig: shuffle only (V1)
+18247,0,6,1,b7_8,orig: shuffle only (V1)
+31085,2,10,1,b7_8,orig: shuffle only (V1)
+31103,1,12,0,b7_8,orig: shuffle only (V1)
+31110,2,10,1,b7_8,orig: shuffle only (V1)
+31130,1,12,0,b7_8,orig: shuffle only (V1)
+4564,3,6,0,b7_8,2Z: t-test two-tailed
+4617,0,10,0,b7_8,2Z: t-test two-tailed
+4627,7,11,1,b7_8,2Z: t-test two-tailed
+4630,3,6,1,b7_8,2Z: t-test two-tailed
+4644,0,10,0,b7_8,2Z: t-test two-tailed
+4656,0,10,1,b7_8,2Z: t-test two-tailed
+4659,3,6,0,b7_8,2Z: t-test two-tailed
+4662,0,10,1,b7_8,2Z: t-test two-tailed
+4663,3,6,1,b7_8,2Z: t-test two-tailed
+4664,3,6,0,b7_8,2Z: t-test two-tailed
+4669,4,6,1,b7_8,2Z: t-test two-tailed
+4677,0,10,0,b7_8,2Z: t-test two-tailed
+4691,8,11,1,b7_8,2Z: t-test two-tailed
+4779,1,4,1,b7_8,2Z: t-test two-tailed
+4785,1,4,0,b7_8,2Z: t-test two-tailed
+4822,6,6,0,b7_8,2Z: t-test two-tailed
+4830,9,2,0,b7_8,2Z: t-test two-tailed
+4865,9,2,0,b7_8,2Z: t-test two-tailed
+4973,5,12,0,b7_8,2Z: t-test two-tailed
+11397,5,12,1,b7_8,2Z: t-test two-tailed
+17607,4,6,1,b7_8,2Z: t-test two-tailed
+17657,2,12,0,b7_8,2Z: t-test two-tailed
+17708,1,4,0,b7_8,2Z: t-test two-tailed
+17788,2,12,1,b7_8,2Z: t-test two-tailed
+17812,8,11,1,b7_8,2Z: t-test two-tailed
+17833,1,4,1,b7_8,2Z: t-test two-tailed
+17850,5,12,0,b7_8,2Z: t-test two-tailed
+17855,4,6,1,b7_8,2Z: t-test two-tailed
+17858,1,4,1,b7_8,2Z: t-test two-tailed
+17859,0,10,1,b7_8,2Z: t-test two-tailed
+17876,2,12,1,b7_8,2Z: t-test two-tailed
+18066,7,11,1,b7_8,2Z: t-test two-tailed
+18097,4,6,1,b7_8,2Z: t-test two-tailed
+18111,6,6,0,b7_8,2Z: t-test two-tailed
+18114,6,6,0,b7_8,2Z: t-test two-tailed
+18181,7,11,0,b7_8,2Z: t-test two-tailed
+18237,0,10,1,b7_8,2Z: t-test two-tailed
+31085,0,10,1,b7_8,2Z: t-test two-tailed
+31103,2,12,0,b7_8,2Z: t-test two-tailed
+31110,0,10,1,b7_8,2Z: t-test two-tailed
+31130,2,12,0,b7_8,2Z: t-test two-tailed
+4564,3,6,0,b7_8,2Z: t-test one-tailed
+4617,0,10,0,b7_8,2Z: t-test one-tailed
+4627,4,11,1,b7_8,2Z: t-test one-tailed
+4630,3,6,1,b7_8,2Z: t-test one-tailed
+4644,0,10,0,b7_8,2Z: t-test one-tailed
+4655,12,6,1,b7_8,2Z: t-test one-tailed
+4656,0,10,1,b7_8,2Z: t-test one-tailed
+4659,3,6,0,b7_8,2Z: t-test one-tailed
+4662,0,10,1,b7_8,2Z: t-test one-tailed
+4663,3,6,1,b7_8,2Z: t-test one-tailed
+4664,3,6,0,b7_8,2Z: t-test one-tailed
+4669,5,6,1,b7_8,2Z: t-test one-tailed
+4672,9,6,0,b7_8,2Z: t-test one-tailed
+4677,0,10,0,b7_8,2Z: t-test one-tailed
+4691,14,11,1,b7_8,2Z: t-test one-tailed
+4760,13,4,0,b7_8,2Z: t-test one-tailed
+4778,2,4,1,b7_8,2Z: t-test one-tailed
+4779,2,4,1,b7_8,2Z: t-test one-tailed
+4785,2,4,0,b7_8,2Z: t-test one-tailed
+4790,13,4,0,b7_8,2Z: t-test one-tailed
+4822,8,6,0,b7_8,2Z: t-test one-tailed
+4830,10,2,0,b7_8,2Z: t-test one-tailed
+4865,10,2,0,b7_8,2Z: t-test one-tailed
+4922,6,11,0,b7_8,2Z: t-test one-tailed
+4973,7,12,0,b7_8,2Z: t-test one-tailed
+4982,1,12,0,b7_8,2Z: t-test one-tailed
+4984,1,12,0,b7_8,2Z: t-test one-tailed
+11397,7,12,1,b7_8,2Z: t-test one-tailed
+17607,5,6,1,b7_8,2Z: t-test one-tailed
+17635,9,6,0,b7_8,2Z: t-test one-tailed
+17657,1,12,0,b7_8,2Z: t-test one-tailed
+17660,1,12,1,b7_8,2Z: t-test one-tailed
+17703,2,4,1,b7_8,2Z: t-test one-tailed
+17708,2,4,0,b7_8,2Z: t-test one-tailed
+17765,4,11,0,b7_8,2Z: t-test one-tailed
+17788,1,12,1,b7_8,2Z: t-test one-tailed
+17812,14,11,1,b7_8,2Z: t-test one-tailed
+17833,2,4,1,b7_8,2Z: t-test one-tailed
+17850,7,12,0,b7_8,2Z: t-test one-tailed
+17854,11,6,0,b7_8,2Z: t-test one-tailed
+17855,5,6,1,b7_8,2Z: t-test one-tailed
+17858,2,4,1,b7_8,2Z: t-test one-tailed
+17859,0,10,1,b7_8,2Z: t-test one-tailed
+17876,1,12,1,b7_8,2Z: t-test one-tailed
+17900,12,6,1,b7_8,2Z: t-test one-tailed
+17912,11,6,1,b7_8,2Z: t-test one-tailed
+18066,4,11,1,b7_8,2Z: t-test one-tailed
+18093,6,11,0,b7_8,2Z: t-test one-tailed
+18094,6,11,0,b7_8,2Z: t-test one-tailed
+18097,5,6,1,b7_8,2Z: t-test one-tailed
+18111,8,6,0,b7_8,2Z: t-test one-tailed
+18114,8,6,0,b7_8,2Z: t-test one-tailed
+18172,2,4,1,b7_8,2Z: t-test one-tailed
+18181,4,11,0,b7_8,2Z: t-test one-tailed
+18237,0,10,1,b7_8,2Z: t-test one-tailed
+31085,0,10,1,b7_8,2Z: t-test one-tailed
+31103,1,12,0,b7_8,2Z: t-test one-tailed
+31110,0,10,1,b7_8,2Z: t-test one-tailed
+31130,1,12,0,b7_8,2Z: t-test one-tailed
+4531,0,6,0,b7_8,2Z: shuffle only (V1)
+4548,0,6,0,b7_8,2Z: shuffle only (V1)
+4555,0,6,0,b7_8,2Z: shuffle only (V1)
+4560,4,11,0,b7_8,2Z: shuffle only (V1)
+4561,0,6,0,b7_8,2Z: shuffle only (V1)
+4563,0,6,0,b7_8,2Z: shuffle only (V1)
+4564,0,6,0,b7_8,2Z: shuffle only (V1)
+4565,0,6,0,b7_8,2Z: shuffle only (V1)
+4569,0,6,0,b7_8,2Z: shuffle only (V1)
+4571,4,11,0,b7_8,2Z: shuffle only (V1)
+4572,0,6,0,b7_8,2Z: shuffle only (V1)
+4574,0,6,0,b7_8,2Z: shuffle only (V1)
+4575,4,11,0,b7_8,2Z: shuffle only (V1)
+4577,0,6,0,b7_8,2Z: shuffle only (V1)
+4578,2,10,0,b7_8,2Z: shuffle only (V1)
+4579,0,6,0,b7_8,2Z: shuffle only (V1)
+4581,0,6,0,b7_8,2Z: shuffle only (V1)
+4585,0,6,0,b7_8,2Z: shuffle only (V1)
+4586,4,11,0,b7_8,2Z: shuffle only (V1)
+4588,0,6,0,b7_8,2Z: shuffle only (V1)
+4591,4,11,0,b7_8,2Z: shuffle only (V1)
+4592,0,6,0,b7_8,2Z: shuffle only (V1)
+4594,2,10,0,b7_8,2Z: shuffle only (V1)
+4595,2,10,0,b7_8,2Z: shuffle only (V1)
+4603,0,6,0,b7_8,2Z: shuffle only (V1)
+4611,2,10,0,b7_8,2Z: shuffle only (V1)
+4615,2,10,0,b7_8,2Z: shuffle only (V1)
+4616,2,10,0,b7_8,2Z: shuffle only (V1)
+4617,2,10,0,b7_8,2Z: shuffle only (V1)
+4626,2,10,0,b7_8,2Z: shuffle only (V1)
+4627,4,11,1,b7_8,2Z: shuffle only (V1)
+4628,4,11,0,b7_8,2Z: shuffle only (V1)
+4629,2,10,0,b7_8,2Z: shuffle only (V1)
+4630,0,6,1,b7_8,2Z: shuffle only (V1)
+4631,4,11,0,b7_8,2Z: shuffle only (V1)
+4633,4,11,0,b7_8,2Z: shuffle only (V1)
+4635,0,6,0,b7_8,2Z: shuffle only (V1)
+4636,0,6,1,b7_8,2Z: shuffle only (V1)
+4641,2,10,0,b7_8,2Z: shuffle only (V1)
+4644,2,10,0,b7_8,2Z: shuffle only (V1)
+4645,0,6,0,b7_8,2Z: shuffle only (V1)
+4646,0,6,0,b7_8,2Z: shuffle only (V1)
+4647,0,6,0,b7_8,2Z: shuffle only (V1)
+4650,2,10,0,b7_8,2Z: shuffle only (V1)
+4655,0,6,1,b7_8,2Z: shuffle only (V1)
+4656,2,10,1,b7_8,2Z: shuffle only (V1)
+4658,4,11,0,b7_8,2Z: shuffle only (V1)
+4659,0,6,0,b7_8,2Z: shuffle only (V1)
+4662,2,10,1,b7_8,2Z: shuffle only (V1)
+4663,0,6,1,b7_8,2Z: shuffle only (V1)
+4664,0,6,0,b7_8,2Z: shuffle only (V1)
+4665,0,6,0,b7_8,2Z: shuffle only (V1)
+4666,0,6,0,b7_8,2Z: shuffle only (V1)
+4667,4,11,0,b7_8,2Z: shuffle only (V1)
+4669,0,6,1,b7_8,2Z: shuffle only (V1)
+4670,0,6,0,b7_8,2Z: shuffle only (V1)
+4672,0,6,0,b7_8,2Z: shuffle only (V1)
+4675,2,10,0,b7_8,2Z: shuffle only (V1)
+4677,2,10,0,b7_8,2Z: shuffle only (V1)
+4691,4,11,1,b7_8,2Z: shuffle only (V1)
+4712,3,4,0,b7_8,2Z: shuffle only (V1)
+4713,6,4,0,b7_8,2Z: shuffle only (V1)
+4714,6,4,0,b7_8,2Z: shuffle only (V1)
+4717,6,4,0,b7_8,2Z: shuffle only (V1)
+4724,3,4,0,b7_8,2Z: shuffle only (V1)
+4725,3,4,0,b7_8,2Z: shuffle only (V1)
+4726,3,4,0,b7_8,2Z: shuffle only (V1)
+4728,3,4,0,b7_8,2Z: shuffle only (V1)
+4730,6,4,0,b7_8,2Z: shuffle only (V1)
+4731,6,4,0,b7_8,2Z: shuffle only (V1)
+4732,3,4,0,b7_8,2Z: shuffle only (V1)
+4733,3,4,0,b7_8,2Z: shuffle only (V1)
+4736,3,4,0,b7_8,2Z: shuffle only (V1)
+4737,6,4,0,b7_8,2Z: shuffle only (V1)
+4760,6,4,0,b7_8,2Z: shuffle only (V1)
+4762,3,4,0,b7_8,2Z: shuffle only (V1)
+4767,6,4,1,b7_8,2Z: shuffle only (V1)
+4772,6,4,1,b7_8,2Z: shuffle only (V1)
+4778,3,4,1,b7_8,2Z: shuffle only (V1)
+4779,3,4,1,b7_8,2Z: shuffle only (V1)
+4781,3,4,0,b7_8,2Z: shuffle only (V1)
+4782,6,4,0,b7_8,2Z: shuffle only (V1)
+4785,3,4,0,b7_8,2Z: shuffle only (V1)
+4786,6,4,0,b7_8,2Z: shuffle only (V1)
+4790,6,4,0,b7_8,2Z: shuffle only (V1)
+4792,3,4,0,b7_8,2Z: shuffle only (V1)
+4806,7,6,0,b7_8,2Z: shuffle only (V1)
+4807,7,6,0,b7_8,2Z: shuffle only (V1)
+4808,7,6,0,b7_8,2Z: shuffle only (V1)
+4810,7,6,0,b7_8,2Z: shuffle only (V1)
+4818,7,6,0,b7_8,2Z: shuffle only (V1)
+4820,7,6,1,b7_8,2Z: shuffle only (V1)
+4822,7,6,0,b7_8,2Z: shuffle only (V1)
+4830,5,2,0,b7_8,2Z: shuffle only (V1)
+4831,5,2,0,b7_8,2Z: shuffle only (V1)
+4832,5,2,0,b7_8,2Z: shuffle only (V1)
+4834,5,2,0,b7_8,2Z: shuffle only (V1)
+4835,5,2,0,b7_8,2Z: shuffle only (V1)
+4836,5,2,0,b7_8,2Z: shuffle only (V1)
+4837,5,2,0,b7_8,2Z: shuffle only (V1)
+4838,5,2,0,b7_8,2Z: shuffle only (V1)
+4840,5,2,0,b7_8,2Z: shuffle only (V1)
+4842,5,2,0,b7_8,2Z: shuffle only (V1)
+4843,5,2,0,b7_8,2Z: shuffle only (V1)
+4844,5,2,0,b7_8,2Z: shuffle only (V1)
+4848,5,2,0,b7_8,2Z: shuffle only (V1)
+4865,5,2,0,b7_8,2Z: shuffle only (V1)
+4866,5,2,0,b7_8,2Z: shuffle only (V1)
+4867,5,2,0,b7_8,2Z: shuffle only (V1)
+4868,0,6,1,b7_8,2Z: shuffle only (V1)
+4898,9,11,0,b7_8,2Z: shuffle only (V1)
+4908,9,11,0,b7_8,2Z: shuffle only (V1)
+4922,9,11,0,b7_8,2Z: shuffle only (V1)
+4952,8,12,0,b7_8,2Z: shuffle only (V1)
+4958,8,12,0,b7_8,2Z: shuffle only (V1)
+4960,8,12,0,b7_8,2Z: shuffle only (V1)
+4969,8,12,0,b7_8,2Z: shuffle only (V1)
+4973,8,12,0,b7_8,2Z: shuffle only (V1)
+4982,1,12,0,b7_8,2Z: shuffle only (V1)
+4983,1,12,0,b7_8,2Z: shuffle only (V1)
+4984,1,12,0,b7_8,2Z: shuffle only (V1)
+4987,1,12,0,b7_8,2Z: shuffle only (V1)
+4988,1,12,0,b7_8,2Z: shuffle only (V1)
+4989,1,12,0,b7_8,2Z: shuffle only (V1)
+4990,1,12,0,b7_8,2Z: shuffle only (V1)
+4992,1,12,0,b7_8,2Z: shuffle only (V1)
+4994,1,12,0,b7_8,2Z: shuffle only (V1)
+5001,1,12,0,b7_8,2Z: shuffle only (V1)
+5002,1,12,0,b7_8,2Z: shuffle only (V1)
+5009,1,12,0,b7_8,2Z: shuffle only (V1)
+5010,1,12,0,b7_8,2Z: shuffle only (V1)
+5012,1,12,0,b7_8,2Z: shuffle only (V1)
+5015,1,12,0,b7_8,2Z: shuffle only (V1)
+5016,1,12,0,b7_8,2Z: shuffle only (V1)
+5019,1,12,0,b7_8,2Z: shuffle only (V1)
+5020,1,12,0,b7_8,2Z: shuffle only (V1)
+11394,5,2,0,b7_8,2Z: shuffle only (V1)
+11397,8,12,1,b7_8,2Z: shuffle only (V1)
+11414,4,11,0,b7_8,2Z: shuffle only (V1)
+11420,1,12,0,b7_8,2Z: shuffle only (V1)
+11705,2,10,0,b7_8,2Z: shuffle only (V1)
+11706,2,10,0,b7_8,2Z: shuffle only (V1)
+11707,8,12,0,b7_8,2Z: shuffle only (V1)
+11708,6,4,0,b7_8,2Z: shuffle only (V1)
+11709,0,6,0,b7_8,2Z: shuffle only (V1)
+11715,2,10,0,b7_8,2Z: shuffle only (V1)
+11741,0,6,0,b7_8,2Z: shuffle only (V1)
+12008,1,12,0,b7_8,2Z: shuffle only (V1)
+12058,9,11,0,b7_8,2Z: shuffle only (V1)
+16770,1,12,1,b7_8,2Z: shuffle only (V1)
+17607,0,6,1,b7_8,2Z: shuffle only (V1)
+17635,0,6,0,b7_8,2Z: shuffle only (V1)
+17657,1,12,0,b7_8,2Z: shuffle only (V1)
+17660,1,12,1,b7_8,2Z: shuffle only (V1)
+17692,4,11,1,b7_8,2Z: shuffle only (V1)
+17703,3,4,1,b7_8,2Z: shuffle only (V1)
+17708,3,4,0,b7_8,2Z: shuffle only (V1)
+17733,0,6,0,b7_8,2Z: shuffle only (V1)
+17746,4,11,0,b7_8,2Z: shuffle only (V1)
+17750,0,6,0,b7_8,2Z: shuffle only (V1)
+17765,4,11,0,b7_8,2Z: shuffle only (V1)
+17779,4,11,1,b7_8,2Z: shuffle only (V1)
+17788,1,12,1,b7_8,2Z: shuffle only (V1)
+17812,4,11,1,b7_8,2Z: shuffle only (V1)
+17833,3,4,1,b7_8,2Z: shuffle only (V1)
+17840,2,10,0,b7_8,2Z: shuffle only (V1)
+17850,8,12,0,b7_8,2Z: shuffle only (V1)
+17854,0,6,0,b7_8,2Z: shuffle only (V1)
+17855,0,6,1,b7_8,2Z: shuffle only (V1)
+17858,3,4,1,b7_8,2Z: shuffle only (V1)
+17859,2,10,1,b7_8,2Z: shuffle only (V1)
+17860,3,4,0,b7_8,2Z: shuffle only (V1)
+17876,1,12,1,b7_8,2Z: shuffle only (V1)
+17900,0,6,1,b7_8,2Z: shuffle only (V1)
+17912,0,6,1,b7_8,2Z: shuffle only (V1)
+17915,1,12,0,b7_8,2Z: shuffle only (V1)
+18014,7,6,0,b7_8,2Z: shuffle only (V1)
+18042,1,12,0,b7_8,2Z: shuffle only (V1)
+18049,3,4,1,b7_8,2Z: shuffle only (V1)
+18065,9,11,0,b7_8,2Z: shuffle only (V1)
+18066,4,11,1,b7_8,2Z: shuffle only (V1)
+18069,6,4,1,b7_8,2Z: shuffle only (V1)
+18093,9,11,0,b7_8,2Z: shuffle only (V1)
+18094,9,11,0,b7_8,2Z: shuffle only (V1)
+18097,0,6,1,b7_8,2Z: shuffle only (V1)
+18111,7,6,0,b7_8,2Z: shuffle only (V1)
+18114,7,6,0,b7_8,2Z: shuffle only (V1)
+18126,4,11,0,b7_8,2Z: shuffle only (V1)
+18127,7,6,0,b7_8,2Z: shuffle only (V1)
+18147,2,10,0,b7_8,2Z: shuffle only (V1)
+18149,6,4,0,b7_8,2Z: shuffle only (V1)
+18172,3,4,1,b7_8,2Z: shuffle only (V1)
+18181,4,11,0,b7_8,2Z: shuffle only (V1)
+18218,2,10,0,b7_8,2Z: shuffle only (V1)
+18223,0,6,0,b7_8,2Z: shuffle only (V1)
+18237,2,10,1,b7_8,2Z: shuffle only (V1)
+18247,0,6,1,b7_8,2Z: shuffle only (V1)
+31085,2,10,1,b7_8,2Z: shuffle only (V1)
+31103,1,12,0,b7_8,2Z: shuffle only (V1)
+31110,2,10,1,b7_8,2Z: shuffle only (V1)
+31130,1,12,0,b7_8,2Z: shuffle only (V1)
+4564,3,6,0,b7_8,2Z: t-test two-tailed AND shuffle
+4617,0,10,0,b7_8,2Z: t-test two-tailed AND shuffle
+4627,7,11,1,b7_8,2Z: t-test two-tailed AND shuffle
+4630,3,6,1,b7_8,2Z: t-test two-tailed AND shuffle
+4644,0,10,0,b7_8,2Z: t-test two-tailed AND shuffle
+4656,0,10,1,b7_8,2Z: t-test two-tailed AND shuffle
+4659,3,6,0,b7_8,2Z: t-test two-tailed AND shuffle
+4662,0,10,1,b7_8,2Z: t-test two-tailed AND shuffle
+4663,3,6,1,b7_8,2Z: t-test two-tailed AND shuffle
+4664,3,6,0,b7_8,2Z: t-test two-tailed AND shuffle
+4669,4,6,1,b7_8,2Z: t-test two-tailed AND shuffle
+4677,0,10,0,b7_8,2Z: t-test two-tailed AND shuffle
+4691,8,11,1,b7_8,2Z: t-test two-tailed AND shuffle
+4779,1,4,1,b7_8,2Z: t-test two-tailed AND shuffle
+4785,1,4,0,b7_8,2Z: t-test two-tailed AND shuffle
+4822,6,6,0,b7_8,2Z: t-test two-tailed AND shuffle
+4830,9,2,0,b7_8,2Z: t-test two-tailed AND shuffle
+4865,9,2,0,b7_8,2Z: t-test two-tailed AND shuffle
+4973,5,12,0,b7_8,2Z: t-test two-tailed AND shuffle
+11397,5,12,1,b7_8,2Z: t-test two-tailed AND shuffle
+17607,4,6,1,b7_8,2Z: t-test two-tailed AND shuffle
+17657,2,12,0,b7_8,2Z: t-test two-tailed AND shuffle
+17708,1,4,0,b7_8,2Z: t-test two-tailed AND shuffle
+17788,2,12,1,b7_8,2Z: t-test two-tailed AND shuffle
+17812,8,11,1,b7_8,2Z: t-test two-tailed AND shuffle
+17833,1,4,1,b7_8,2Z: t-test two-tailed AND shuffle
+17850,5,12,0,b7_8,2Z: t-test two-tailed AND shuffle
+17855,4,6,1,b7_8,2Z: t-test two-tailed AND shuffle
+17858,1,4,1,b7_8,2Z: t-test two-tailed AND shuffle
+17859,0,10,1,b7_8,2Z: t-test two-tailed AND shuffle
+17876,2,12,1,b7_8,2Z: t-test two-tailed AND shuffle
+18066,7,11,1,b7_8,2Z: t-test two-tailed AND shuffle
+18097,4,6,1,b7_8,2Z: t-test two-tailed AND shuffle
+18111,6,6,0,b7_8,2Z: t-test two-tailed AND shuffle
+18114,6,6,0,b7_8,2Z: t-test two-tailed AND shuffle
+18181,7,11,0,b7_8,2Z: t-test two-tailed AND shuffle
+18237,0,10,1,b7_8,2Z: t-test two-tailed AND shuffle
+31085,0,10,1,b7_8,2Z: t-test two-tailed AND shuffle
+31103,2,12,0,b7_8,2Z: t-test two-tailed AND shuffle
+31110,0,10,1,b7_8,2Z: t-test two-tailed AND shuffle
+31130,2,12,0,b7_8,2Z: t-test two-tailed AND shuffle
+4533,14,3,0,medio1,orig: t-test two-tailed
+4534,9,3,0,medio1,orig: t-test two-tailed
+4535,9,3,0,medio1,orig: t-test two-tailed
+4536,14,3,0,medio1,orig: t-test two-tailed
+4562,1,4,0,medio1,orig: t-test two-tailed
+4617,1,4,0,medio1,orig: t-test two-tailed
+4631,2,5,0,medio1,orig: t-test two-tailed
+4644,1,4,0,medio1,orig: t-test two-tailed
+4655,10,3,1,medio1,orig: t-test two-tailed
+4656,1,4,1,medio1,orig: t-test two-tailed
+4659,13,3,0,medio1,orig: t-test two-tailed
+4662,1,4,1,medio1,orig: t-test two-tailed
+4664,13,3,0,medio1,orig: t-test two-tailed
+4667,2,5,0,medio1,orig: t-test two-tailed
+4669,10,3,1,medio1,orig: t-test two-tailed
+4672,12,3,0,medio1,orig: t-test two-tailed
+4677,1,4,0,medio1,orig: t-test two-tailed
+4691,2,5,1,medio1,orig: t-test two-tailed
+4700,5,2,0,medio1,orig: t-test two-tailed
+4702,7,2,0,medio1,orig: t-test two-tailed
+4703,7,2,0,medio1,orig: t-test two-tailed
+4706,5,2,0,medio1,orig: t-test two-tailed
+4707,7,2,0,medio1,orig: t-test two-tailed
+4708,7,2,0,medio1,orig: t-test two-tailed
+4709,7,2,0,medio1,orig: t-test two-tailed
+4715,5,2,0,medio1,orig: t-test two-tailed
+4717,5,2,0,medio1,orig: t-test two-tailed
+4760,5,2,0,medio1,orig: t-test two-tailed
+4762,3,2,0,medio1,orig: t-test two-tailed
+4778,3,2,1,medio1,orig: t-test two-tailed
+4779,3,2,1,medio1,orig: t-test two-tailed
+4782,5,2,0,medio1,orig: t-test two-tailed
+4785,3,2,0,medio1,orig: t-test two-tailed
+4790,5,2,0,medio1,orig: t-test two-tailed
+4805,8,3,0,medio1,orig: t-test two-tailed
+4822,8,3,0,medio1,orig: t-test two-tailed
+4824,6,1,0,medio1,orig: t-test two-tailed
+4825,6,1,0,medio1,orig: t-test two-tailed
+4829,6,1,0,medio1,orig: t-test two-tailed
+4830,6,1,0,medio1,orig: t-test two-tailed
+4865,6,1,0,medio1,orig: t-test two-tailed
+4897,2,5,0,medio1,orig: t-test two-tailed
+4922,2,5,0,medio1,orig: t-test two-tailed
+4948,4,7,0,medio1,orig: t-test two-tailed
+4949,4,7,0,medio1,orig: t-test two-tailed
+4951,4,7,0,medio1,orig: t-test two-tailed
+4952,4,7,0,medio1,orig: t-test two-tailed
+4958,4,7,0,medio1,orig: t-test two-tailed
+4973,4,7,0,medio1,orig: t-test two-tailed
+4975,0,6,0,medio1,orig: t-test two-tailed
+4977,0,6,0,medio1,orig: t-test two-tailed
+4982,0,6,0,medio1,orig: t-test two-tailed
+4983,0,6,0,medio1,orig: t-test two-tailed
+4984,0,6,0,medio1,orig: t-test two-tailed
+11397,4,7,1,medio1,orig: t-test two-tailed
+11706,1,4,0,medio1,orig: t-test two-tailed
+12033,0,6,0,medio1,orig: t-test two-tailed
+12062,1,4,0,medio1,orig: t-test two-tailed
+17607,11,3,1,medio1,orig: t-test two-tailed
+17635,12,3,0,medio1,orig: t-test two-tailed
+17657,0,6,0,medio1,orig: t-test two-tailed
+17660,0,6,1,medio1,orig: t-test two-tailed
+17703,3,2,1,medio1,orig: t-test two-tailed
+17708,3,2,0,medio1,orig: t-test two-tailed
+17750,9,3,0,medio1,orig: t-test two-tailed
+17765,2,5,0,medio1,orig: t-test two-tailed
+17779,2,5,1,medio1,orig: t-test two-tailed
+17782,8,3,0,medio1,orig: t-test two-tailed
+17788,0,6,1,medio1,orig: t-test two-tailed
+17812,2,5,1,medio1,orig: t-test two-tailed
+17818,0,6,0,medio1,orig: t-test two-tailed
+17833,3,2,1,medio1,orig: t-test two-tailed
+17843,2,5,1,medio1,orig: t-test two-tailed
+17850,4,7,0,medio1,orig: t-test two-tailed
+17855,11,3,1,medio1,orig: t-test two-tailed
+17857,2,5,1,medio1,orig: t-test two-tailed
+17858,3,2,1,medio1,orig: t-test two-tailed
+17859,1,4,1,medio1,orig: t-test two-tailed
+17876,0,6,1,medio1,orig: t-test two-tailed
+17885,6,1,0,medio1,orig: t-test two-tailed
+17900,10,3,1,medio1,orig: t-test two-tailed
+18066,2,5,1,medio1,orig: t-test two-tailed
+18097,11,3,1,medio1,orig: t-test two-tailed
+18114,8,3,0,medio1,orig: t-test two-tailed
+18172,3,2,1,medio1,orig: t-test two-tailed
+18181,2,5,0,medio1,orig: t-test two-tailed
+18218,1,4,0,medio1,orig: t-test two-tailed
+18237,1,4,1,medio1,orig: t-test two-tailed
+31085,1,4,1,medio1,orig: t-test two-tailed
+31103,0,6,0,medio1,orig: t-test two-tailed
+31110,1,4,1,medio1,orig: t-test two-tailed
+31130,0,6,0,medio1,orig: t-test two-tailed
+41658,0,6,0,medio1,orig: t-test two-tailed
+4531,0,3,0,medio1,orig: shuffle only (V1)
+4533,0,3,0,medio1,orig: shuffle only (V1)
+4534,0,3,0,medio1,orig: shuffle only (V1)
+4535,0,3,0,medio1,orig: shuffle only (V1)
+4536,0,3,0,medio1,orig: shuffle only (V1)
+4553,0,3,0,medio1,orig: shuffle only (V1)
+4555,0,3,0,medio1,orig: shuffle only (V1)
+4557,0,3,0,medio1,orig: shuffle only (V1)
+4559,0,3,0,medio1,orig: shuffle only (V1)
+4560,1,5,0,medio1,orig: shuffle only (V1)
+4561,0,3,0,medio1,orig: shuffle only (V1)
+4562,4,4,0,medio1,orig: shuffle only (V1)
+4563,0,3,0,medio1,orig: shuffle only (V1)
+4564,0,3,0,medio1,orig: shuffle only (V1)
+4565,0,3,0,medio1,orig: shuffle only (V1)
+4571,1,5,0,medio1,orig: shuffle only (V1)
+4572,0,3,0,medio1,orig: shuffle only (V1)
+4574,0,3,0,medio1,orig: shuffle only (V1)
+4575,1,5,0,medio1,orig: shuffle only (V1)
+4577,0,3,0,medio1,orig: shuffle only (V1)
+4585,0,3,0,medio1,orig: shuffle only (V1)
+4588,0,3,0,medio1,orig: shuffle only (V1)
+4589,0,3,0,medio1,orig: shuffle only (V1)
+4591,1,5,0,medio1,orig: shuffle only (V1)
+4616,4,4,0,medio1,orig: shuffle only (V1)
+4617,4,4,0,medio1,orig: shuffle only (V1)
+4630,0,3,1,medio1,orig: shuffle only (V1)
+4631,1,5,0,medio1,orig: shuffle only (V1)
+4636,0,3,1,medio1,orig: shuffle only (V1)
+4644,4,4,0,medio1,orig: shuffle only (V1)
+4646,0,3,0,medio1,orig: shuffle only (V1)
+4655,0,3,1,medio1,orig: shuffle only (V1)
+4656,4,4,1,medio1,orig: shuffle only (V1)
+4659,0,3,0,medio1,orig: shuffle only (V1)
+4662,4,4,1,medio1,orig: shuffle only (V1)
+4663,0,3,1,medio1,orig: shuffle only (V1)
+4664,0,3,0,medio1,orig: shuffle only (V1)
+4666,0,3,0,medio1,orig: shuffle only (V1)
+4667,1,5,0,medio1,orig: shuffle only (V1)
+4669,0,3,1,medio1,orig: shuffle only (V1)
+4672,0,3,0,medio1,orig: shuffle only (V1)
+4677,4,4,0,medio1,orig: shuffle only (V1)
+4691,1,5,1,medio1,orig: shuffle only (V1)
+4700,6,2,0,medio1,orig: shuffle only (V1)
+4702,2,2,0,medio1,orig: shuffle only (V1)
+4703,2,2,0,medio1,orig: shuffle only (V1)
+4706,6,2,0,medio1,orig: shuffle only (V1)
+4707,2,2,0,medio1,orig: shuffle only (V1)
+4708,2,2,0,medio1,orig: shuffle only (V1)
+4709,2,2,0,medio1,orig: shuffle only (V1)
+4712,2,2,0,medio1,orig: shuffle only (V1)
+4715,6,2,0,medio1,orig: shuffle only (V1)
+4717,6,2,0,medio1,orig: shuffle only (V1)
+4733,2,2,0,medio1,orig: shuffle only (V1)
+4760,6,2,0,medio1,orig: shuffle only (V1)
+4762,2,2,0,medio1,orig: shuffle only (V1)
+4778,2,2,1,medio1,orig: shuffle only (V1)
+4779,2,2,1,medio1,orig: shuffle only (V1)
+4782,6,2,0,medio1,orig: shuffle only (V1)
+4785,2,2,0,medio1,orig: shuffle only (V1)
+4790,6,2,0,medio1,orig: shuffle only (V1)
+4805,8,3,0,medio1,orig: shuffle only (V1)
+4822,8,3,0,medio1,orig: shuffle only (V1)
+4824,7,1,0,medio1,orig: shuffle only (V1)
+4825,7,1,0,medio1,orig: shuffle only (V1)
+4829,7,1,0,medio1,orig: shuffle only (V1)
+4830,7,1,0,medio1,orig: shuffle only (V1)
+4865,7,1,0,medio1,orig: shuffle only (V1)
+4868,0,3,1,medio1,orig: shuffle only (V1)
+4897,1,5,0,medio1,orig: shuffle only (V1)
+4922,1,5,0,medio1,orig: shuffle only (V1)
+4948,5,7,0,medio1,orig: shuffle only (V1)
+4949,5,7,0,medio1,orig: shuffle only (V1)
+4951,5,7,0,medio1,orig: shuffle only (V1)
+4952,5,7,0,medio1,orig: shuffle only (V1)
+4958,5,7,0,medio1,orig: shuffle only (V1)
+4969,5,7,0,medio1,orig: shuffle only (V1)
+4973,5,7,0,medio1,orig: shuffle only (V1)
+4975,3,6,0,medio1,orig: shuffle only (V1)
+4977,3,6,0,medio1,orig: shuffle only (V1)
+4982,3,6,0,medio1,orig: shuffle only (V1)
+4983,3,6,0,medio1,orig: shuffle only (V1)
+4984,3,6,0,medio1,orig: shuffle only (V1)
+5002,0,6,0,medio1,orig: shuffle only (V1)
+11397,5,7,1,medio1,orig: shuffle only (V1)
+11706,4,4,0,medio1,orig: shuffle only (V1)
+11709,0,3,0,medio1,orig: shuffle only (V1)
+12033,3,6,0,medio1,orig: shuffle only (V1)
+12062,4,4,0,medio1,orig: shuffle only (V1)
+16793,0,3,0,medio1,orig: shuffle only (V1)
+17607,0,3,1,medio1,orig: shuffle only (V1)
+17635,0,3,0,medio1,orig: shuffle only (V1)
+17657,3,6,0,medio1,orig: shuffle only (V1)
+17660,3,6,1,medio1,orig: shuffle only (V1)
+17703,2,2,1,medio1,orig: shuffle only (V1)
+17708,2,2,0,medio1,orig: shuffle only (V1)
+17746,1,5,0,medio1,orig: shuffle only (V1)
+17750,0,3,0,medio1,orig: shuffle only (V1)
+17765,1,5,0,medio1,orig: shuffle only (V1)
+17779,1,5,1,medio1,orig: shuffle only (V1)
+17782,8,3,0,medio1,orig: shuffle only (V1)
+17788,3,6,1,medio1,orig: shuffle only (V1)
+17812,1,5,1,medio1,orig: shuffle only (V1)
+17818,3,6,0,medio1,orig: shuffle only (V1)
+17833,2,2,1,medio1,orig: shuffle only (V1)
+17843,1,5,1,medio1,orig: shuffle only (V1)
+17850,5,7,0,medio1,orig: shuffle only (V1)
+17854,0,3,0,medio1,orig: shuffle only (V1)
+17855,0,3,1,medio1,orig: shuffle only (V1)
+17857,1,5,1,medio1,orig: shuffle only (V1)
+17858,2,2,1,medio1,orig: shuffle only (V1)
+17859,4,4,1,medio1,orig: shuffle only (V1)
+17860,2,2,0,medio1,orig: shuffle only (V1)
+17876,3,6,1,medio1,orig: shuffle only (V1)
+17885,7,1,0,medio1,orig: shuffle only (V1)
+17900,0,3,1,medio1,orig: shuffle only (V1)
+17912,0,3,1,medio1,orig: shuffle only (V1)
+17915,3,6,0,medio1,orig: shuffle only (V1)
+18049,2,2,1,medio1,orig: shuffle only (V1)
+18066,1,5,1,medio1,orig: shuffle only (V1)
+18097,0,3,1,medio1,orig: shuffle only (V1)
+18114,8,3,0,medio1,orig: shuffle only (V1)
+18126,1,5,0,medio1,orig: shuffle only (V1)
+18149,6,2,0,medio1,orig: shuffle only (V1)
+18172,2,2,1,medio1,orig: shuffle only (V1)
+18181,1,5,0,medio1,orig: shuffle only (V1)
+18218,4,4,0,medio1,orig: shuffle only (V1)
+18237,4,4,1,medio1,orig: shuffle only (V1)
+31085,4,4,1,medio1,orig: shuffle only (V1)
+31103,3,6,0,medio1,orig: shuffle only (V1)
+31110,4,4,1,medio1,orig: shuffle only (V1)
+31130,3,6,0,medio1,orig: shuffle only (V1)
+41658,3,6,0,medio1,orig: shuffle only (V1)
+4533,8,3,0,medio1,2Z: t-test two-tailed
+4534,8,3,0,medio1,2Z: t-test two-tailed
+4535,8,3,0,medio1,2Z: t-test two-tailed
+4536,8,3,0,medio1,2Z: t-test two-tailed
+4557,8,3,0,medio1,2Z: t-test two-tailed
+4562,2,4,0,medio1,2Z: t-test two-tailed
+4564,0,3,0,medio1,2Z: t-test two-tailed
+4574,0,3,0,medio1,2Z: t-test two-tailed
+4617,2,4,0,medio1,2Z: t-test two-tailed
+4630,0,3,1,medio1,2Z: t-test two-tailed
+4631,3,5,0,medio1,2Z: t-test two-tailed
+4644,2,4,0,medio1,2Z: t-test two-tailed
+4655,0,3,1,medio1,2Z: t-test two-tailed
+4656,2,4,1,medio1,2Z: t-test two-tailed
+4659,0,3,0,medio1,2Z: t-test two-tailed
+4662,2,4,1,medio1,2Z: t-test two-tailed
+4663,0,3,1,medio1,2Z: t-test two-tailed
+4664,0,3,0,medio1,2Z: t-test two-tailed
+4667,3,5,0,medio1,2Z: t-test two-tailed
+4669,0,3,1,medio1,2Z: t-test two-tailed
+4672,11,3,0,medio1,2Z: t-test two-tailed
+4677,2,4,0,medio1,2Z: t-test two-tailed
+4691,3,5,1,medio1,2Z: t-test two-tailed
+4700,6,2,0,medio1,2Z: t-test two-tailed
+4702,7,2,0,medio1,2Z: t-test two-tailed
+4703,7,2,0,medio1,2Z: t-test two-tailed
+4706,6,2,0,medio1,2Z: t-test two-tailed
+4707,7,2,0,medio1,2Z: t-test two-tailed
+4708,7,2,0,medio1,2Z: t-test two-tailed
+4709,7,2,0,medio1,2Z: t-test two-tailed
+4715,6,2,0,medio1,2Z: t-test two-tailed
+4717,6,2,0,medio1,2Z: t-test two-tailed
+4760,6,2,0,medio1,2Z: t-test two-tailed
+4762,4,2,0,medio1,2Z: t-test two-tailed
+4778,4,2,1,medio1,2Z: t-test two-tailed
+4779,4,2,1,medio1,2Z: t-test two-tailed
+4782,6,2,0,medio1,2Z: t-test two-tailed
+4785,4,2,0,medio1,2Z: t-test two-tailed
+4790,6,2,0,medio1,2Z: t-test two-tailed
+4805,10,3,0,medio1,2Z: t-test two-tailed
+4822,10,3,0,medio1,2Z: t-test two-tailed
+4824,9,1,0,medio1,2Z: t-test two-tailed
+4825,9,1,0,medio1,2Z: t-test two-tailed
+4829,9,1,0,medio1,2Z: t-test two-tailed
+4830,9,1,0,medio1,2Z: t-test two-tailed
+4865,9,1,0,medio1,2Z: t-test two-tailed
+4897,3,5,0,medio1,2Z: t-test two-tailed
+4922,3,5,0,medio1,2Z: t-test two-tailed
+4948,5,7,0,medio1,2Z: t-test two-tailed
+4949,5,7,0,medio1,2Z: t-test two-tailed
+4951,5,7,0,medio1,2Z: t-test two-tailed
+4952,5,7,0,medio1,2Z: t-test two-tailed
+4958,5,7,0,medio1,2Z: t-test two-tailed
+4973,5,7,0,medio1,2Z: t-test two-tailed
+4975,1,6,0,medio1,2Z: t-test two-tailed
+4977,1,6,0,medio1,2Z: t-test two-tailed
+4982,1,6,0,medio1,2Z: t-test two-tailed
+4983,1,6,0,medio1,2Z: t-test two-tailed
+4984,1,6,0,medio1,2Z: t-test two-tailed
+11397,5,7,1,medio1,2Z: t-test two-tailed
+11706,2,4,0,medio1,2Z: t-test two-tailed
+12033,1,6,0,medio1,2Z: t-test two-tailed
+12062,2,4,0,medio1,2Z: t-test two-tailed
+17607,0,3,1,medio1,2Z: t-test two-tailed
+17635,11,3,0,medio1,2Z: t-test two-tailed
+17657,1,6,0,medio1,2Z: t-test two-tailed
+17660,1,6,1,medio1,2Z: t-test two-tailed
+17703,4,2,1,medio1,2Z: t-test two-tailed
+17708,4,2,0,medio1,2Z: t-test two-tailed
+17750,8,3,0,medio1,2Z: t-test two-tailed
+17765,3,5,0,medio1,2Z: t-test two-tailed
+17779,3,5,1,medio1,2Z: t-test two-tailed
+17782,10,3,0,medio1,2Z: t-test two-tailed
+17788,1,6,1,medio1,2Z: t-test two-tailed
+17812,3,5,1,medio1,2Z: t-test two-tailed
+17818,1,6,0,medio1,2Z: t-test two-tailed
+17833,4,2,1,medio1,2Z: t-test two-tailed
+17843,3,5,1,medio1,2Z: t-test two-tailed
+17850,5,7,0,medio1,2Z: t-test two-tailed
+17854,0,3,0,medio1,2Z: t-test two-tailed
+17855,0,3,1,medio1,2Z: t-test two-tailed
+17857,3,5,1,medio1,2Z: t-test two-tailed
+17858,4,2,1,medio1,2Z: t-test two-tailed
+17859,2,4,1,medio1,2Z: t-test two-tailed
+17860,7,2,0,medio1,2Z: t-test two-tailed
+17876,1,6,1,medio1,2Z: t-test two-tailed
+17885,9,1,0,medio1,2Z: t-test two-tailed
+17900,0,3,1,medio1,2Z: t-test two-tailed
+17912,0,3,1,medio1,2Z: t-test two-tailed
+18049,4,2,1,medio1,2Z: t-test two-tailed
+18066,3,5,1,medio1,2Z: t-test two-tailed
+18097,0,3,1,medio1,2Z: t-test two-tailed
+18114,10,3,0,medio1,2Z: t-test two-tailed
+18172,4,2,1,medio1,2Z: t-test two-tailed
+18181,3,5,0,medio1,2Z: t-test two-tailed
+18218,2,4,0,medio1,2Z: t-test two-tailed
+18237,2,4,1,medio1,2Z: t-test two-tailed
+31085,2,4,1,medio1,2Z: t-test two-tailed
+31103,1,6,0,medio1,2Z: t-test two-tailed
+31110,2,4,1,medio1,2Z: t-test two-tailed
+31130,1,6,0,medio1,2Z: t-test two-tailed
+41658,1,6,0,medio1,2Z: t-test two-tailed
+4531,0,3,0,medio1,2Z: t-test one-tailed
+4533,5,3,0,medio1,2Z: t-test one-tailed
+4534,5,3,0,medio1,2Z: t-test one-tailed
+4535,5,3,0,medio1,2Z: t-test one-tailed
+4536,5,3,0,medio1,2Z: t-test one-tailed
+4555,5,3,0,medio1,2Z: t-test one-tailed
+4557,5,3,0,medio1,2Z: t-test one-tailed
+4562,2,4,0,medio1,2Z: t-test one-tailed
+4564,5,3,0,medio1,2Z: t-test one-tailed
+4574,5,3,0,medio1,2Z: t-test one-tailed
+4616,2,4,0,medio1,2Z: t-test one-tailed
+4617,2,4,0,medio1,2Z: t-test one-tailed
+4630,0,3,1,medio1,2Z: t-test one-tailed
+4631,3,5,0,medio1,2Z: t-test one-tailed
+4644,2,4,0,medio1,2Z: t-test one-tailed
+4646,0,3,0,medio1,2Z: t-test one-tailed
+4655,0,3,1,medio1,2Z: t-test one-tailed
+4656,2,4,1,medio1,2Z: t-test one-tailed
+4659,0,3,0,medio1,2Z: t-test one-tailed
+4662,2,4,1,medio1,2Z: t-test one-tailed
+4663,0,3,1,medio1,2Z: t-test one-tailed
+4664,0,3,0,medio1,2Z: t-test one-tailed
+4666,0,3,0,medio1,2Z: t-test one-tailed
+4667,3,5,0,medio1,2Z: t-test one-tailed
+4669,0,3,1,medio1,2Z: t-test one-tailed
+4672,0,3,0,medio1,2Z: t-test one-tailed
+4677,2,4,0,medio1,2Z: t-test one-tailed
+4691,3,5,1,medio1,2Z: t-test one-tailed
+4700,6,2,0,medio1,2Z: t-test one-tailed
+4702,8,2,0,medio1,2Z: t-test one-tailed
+4703,8,2,0,medio1,2Z: t-test one-tailed
+4706,6,2,0,medio1,2Z: t-test one-tailed
+4707,8,2,0,medio1,2Z: t-test one-tailed
+4708,8,2,0,medio1,2Z: t-test one-tailed
+4709,8,2,0,medio1,2Z: t-test one-tailed
+4715,6,2,0,medio1,2Z: t-test one-tailed
+4717,6,2,0,medio1,2Z: t-test one-tailed
+4733,8,2,0,medio1,2Z: t-test one-tailed
+4760,6,2,0,medio1,2Z: t-test one-tailed
+4762,4,2,0,medio1,2Z: t-test one-tailed
+4778,4,2,1,medio1,2Z: t-test one-tailed
+4779,4,2,1,medio1,2Z: t-test one-tailed
+4782,6,2,0,medio1,2Z: t-test one-tailed
+4785,4,2,0,medio1,2Z: t-test one-tailed
+4790,6,2,0,medio1,2Z: t-test one-tailed
+4805,10,3,0,medio1,2Z: t-test one-tailed
+4822,10,3,0,medio1,2Z: t-test one-tailed
+4824,9,1,0,medio1,2Z: t-test one-tailed
+4825,9,1,0,medio1,2Z: t-test one-tailed
+4829,9,1,0,medio1,2Z: t-test one-tailed
+4830,9,1,0,medio1,2Z: t-test one-tailed
+4865,9,1,0,medio1,2Z: t-test one-tailed
+4868,0,3,1,medio1,2Z: t-test one-tailed
+4897,3,5,0,medio1,2Z: t-test one-tailed
+4922,3,5,0,medio1,2Z: t-test one-tailed
+4948,7,7,0,medio1,2Z: t-test one-tailed
+4949,7,7,0,medio1,2Z: t-test one-tailed
+4951,7,7,0,medio1,2Z: t-test one-tailed
+4952,7,7,0,medio1,2Z: t-test one-tailed
+4958,7,7,0,medio1,2Z: t-test one-tailed
+4973,7,7,0,medio1,2Z: t-test one-tailed
+4975,1,6,0,medio1,2Z: t-test one-tailed
+4977,1,6,0,medio1,2Z: t-test one-tailed
+4982,1,6,0,medio1,2Z: t-test one-tailed
+4983,1,6,0,medio1,2Z: t-test one-tailed
+4984,1,6,0,medio1,2Z: t-test one-tailed
+11397,7,7,1,medio1,2Z: t-test one-tailed
+11706,2,4,0,medio1,2Z: t-test one-tailed
+12033,1,6,0,medio1,2Z: t-test one-tailed
+12062,2,4,0,medio1,2Z: t-test one-tailed
+17607,0,3,1,medio1,2Z: t-test one-tailed
+17635,0,3,0,medio1,2Z: t-test one-tailed
+17657,1,6,0,medio1,2Z: t-test one-tailed
+17660,1,6,1,medio1,2Z: t-test one-tailed
+17703,4,2,1,medio1,2Z: t-test one-tailed
+17708,4,2,0,medio1,2Z: t-test one-tailed
+17750,5,3,0,medio1,2Z: t-test one-tailed
+17765,3,5,0,medio1,2Z: t-test one-tailed
+17779,3,5,1,medio1,2Z: t-test one-tailed
+17782,10,3,0,medio1,2Z: t-test one-tailed
+17788,1,6,1,medio1,2Z: t-test one-tailed
+17812,3,5,1,medio1,2Z: t-test one-tailed
+17818,1,6,0,medio1,2Z: t-test one-tailed
+17833,4,2,1,medio1,2Z: t-test one-tailed
+17843,3,5,1,medio1,2Z: t-test one-tailed
+17850,7,7,0,medio1,2Z: t-test one-tailed
+17854,0,3,0,medio1,2Z: t-test one-tailed
+17855,0,3,1,medio1,2Z: t-test one-tailed
+17857,3,5,1,medio1,2Z: t-test one-tailed
+17858,4,2,1,medio1,2Z: t-test one-tailed
+17859,2,4,1,medio1,2Z: t-test one-tailed
+17860,8,2,0,medio1,2Z: t-test one-tailed
+17876,1,6,1,medio1,2Z: t-test one-tailed
+17885,9,1,0,medio1,2Z: t-test one-tailed
+17900,0,3,1,medio1,2Z: t-test one-tailed
+17912,0,3,1,medio1,2Z: t-test one-tailed
+17915,1,6,0,medio1,2Z: t-test one-tailed
+18049,4,2,1,medio1,2Z: t-test one-tailed
+18066,3,5,1,medio1,2Z: t-test one-tailed
+18097,0,3,1,medio1,2Z: t-test one-tailed
+18114,10,3,0,medio1,2Z: t-test one-tailed
+18149,6,2,0,medio1,2Z: t-test one-tailed
+18172,4,2,1,medio1,2Z: t-test one-tailed
+18181,3,5,0,medio1,2Z: t-test one-tailed
+18218,2,4,0,medio1,2Z: t-test one-tailed
+18237,2,4,1,medio1,2Z: t-test one-tailed
+31085,2,4,1,medio1,2Z: t-test one-tailed
+31103,1,6,0,medio1,2Z: t-test one-tailed
+31110,2,4,1,medio1,2Z: t-test one-tailed
+31130,1,6,0,medio1,2Z: t-test one-tailed
+41658,1,6,0,medio1,2Z: t-test one-tailed
+4531,0,3,0,medio1,2Z: shuffle only (V1)
+4533,0,3,0,medio1,2Z: shuffle only (V1)
+4534,0,3,0,medio1,2Z: shuffle only (V1)
+4535,0,3,0,medio1,2Z: shuffle only (V1)
+4536,0,3,0,medio1,2Z: shuffle only (V1)
+4553,0,3,0,medio1,2Z: shuffle only (V1)
+4555,0,3,0,medio1,2Z: shuffle only (V1)
+4557,0,3,0,medio1,2Z: shuffle only (V1)
+4559,0,3,0,medio1,2Z: shuffle only (V1)
+4560,1,5,0,medio1,2Z: shuffle only (V1)
+4561,0,3,0,medio1,2Z: shuffle only (V1)
+4562,4,4,0,medio1,2Z: shuffle only (V1)
+4563,0,3,0,medio1,2Z: shuffle only (V1)
+4564,0,3,0,medio1,2Z: shuffle only (V1)
+4565,0,3,0,medio1,2Z: shuffle only (V1)
+4571,1,5,0,medio1,2Z: shuffle only (V1)
+4572,0,3,0,medio1,2Z: shuffle only (V1)
+4574,0,3,0,medio1,2Z: shuffle only (V1)
+4575,1,5,0,medio1,2Z: shuffle only (V1)
+4577,0,3,0,medio1,2Z: shuffle only (V1)
+4585,0,3,0,medio1,2Z: shuffle only (V1)
+4588,0,3,0,medio1,2Z: shuffle only (V1)
+4589,0,3,0,medio1,2Z: shuffle only (V1)
+4591,1,5,0,medio1,2Z: shuffle only (V1)
+4616,4,4,0,medio1,2Z: shuffle only (V1)
+4617,4,4,0,medio1,2Z: shuffle only (V1)
+4630,0,3,1,medio1,2Z: shuffle only (V1)
+4631,1,5,0,medio1,2Z: shuffle only (V1)
+4636,0,3,1,medio1,2Z: shuffle only (V1)
+4644,4,4,0,medio1,2Z: shuffle only (V1)
+4646,0,3,0,medio1,2Z: shuffle only (V1)
+4655,0,3,1,medio1,2Z: shuffle only (V1)
+4656,4,4,1,medio1,2Z: shuffle only (V1)
+4659,0,3,0,medio1,2Z: shuffle only (V1)
+4662,4,4,1,medio1,2Z: shuffle only (V1)
+4663,0,3,1,medio1,2Z: shuffle only (V1)
+4664,0,3,0,medio1,2Z: shuffle only (V1)
+4666,0,3,0,medio1,2Z: shuffle only (V1)
+4667,1,5,0,medio1,2Z: shuffle only (V1)
+4669,0,3,1,medio1,2Z: shuffle only (V1)
+4672,0,3,0,medio1,2Z: shuffle only (V1)
+4677,4,4,0,medio1,2Z: shuffle only (V1)
+4691,1,5,1,medio1,2Z: shuffle only (V1)
+4700,6,2,0,medio1,2Z: shuffle only (V1)
+4702,2,2,0,medio1,2Z: shuffle only (V1)
+4703,2,2,0,medio1,2Z: shuffle only (V1)
+4706,6,2,0,medio1,2Z: shuffle only (V1)
+4707,2,2,0,medio1,2Z: shuffle only (V1)
+4708,2,2,0,medio1,2Z: shuffle only (V1)
+4709,2,2,0,medio1,2Z: shuffle only (V1)
+4712,2,2,0,medio1,2Z: shuffle only (V1)
+4715,6,2,0,medio1,2Z: shuffle only (V1)
+4717,6,2,0,medio1,2Z: shuffle only (V1)
+4733,2,2,0,medio1,2Z: shuffle only (V1)
+4760,6,2,0,medio1,2Z: shuffle only (V1)
+4762,2,2,0,medio1,2Z: shuffle only (V1)
+4778,2,2,1,medio1,2Z: shuffle only (V1)
+4779,2,2,1,medio1,2Z: shuffle only (V1)
+4782,6,2,0,medio1,2Z: shuffle only (V1)
+4785,2,2,0,medio1,2Z: shuffle only (V1)
+4790,6,2,0,medio1,2Z: shuffle only (V1)
+4805,8,3,0,medio1,2Z: shuffle only (V1)
+4822,8,3,0,medio1,2Z: shuffle only (V1)
+4824,7,1,0,medio1,2Z: shuffle only (V1)
+4825,7,1,0,medio1,2Z: shuffle only (V1)
+4829,7,1,0,medio1,2Z: shuffle only (V1)
+4830,7,1,0,medio1,2Z: shuffle only (V1)
+4865,7,1,0,medio1,2Z: shuffle only (V1)
+4868,0,3,1,medio1,2Z: shuffle only (V1)
+4897,1,5,0,medio1,2Z: shuffle only (V1)
+4922,1,5,0,medio1,2Z: shuffle only (V1)
+4948,5,7,0,medio1,2Z: shuffle only (V1)
+4949,5,7,0,medio1,2Z: shuffle only (V1)
+4951,5,7,0,medio1,2Z: shuffle only (V1)
+4952,5,7,0,medio1,2Z: shuffle only (V1)
+4958,5,7,0,medio1,2Z: shuffle only (V1)
+4969,5,7,0,medio1,2Z: shuffle only (V1)
+4973,5,7,0,medio1,2Z: shuffle only (V1)
+4975,3,6,0,medio1,2Z: shuffle only (V1)
+4977,3,6,0,medio1,2Z: shuffle only (V1)
+4982,3,6,0,medio1,2Z: shuffle only (V1)
+4983,3,6,0,medio1,2Z: shuffle only (V1)
+4984,3,6,0,medio1,2Z: shuffle only (V1)
+5002,0,6,0,medio1,2Z: shuffle only (V1)
+11397,5,7,1,medio1,2Z: shuffle only (V1)
+11706,4,4,0,medio1,2Z: shuffle only (V1)
+11709,0,3,0,medio1,2Z: shuffle only (V1)
+12033,3,6,0,medio1,2Z: shuffle only (V1)
+12062,4,4,0,medio1,2Z: shuffle only (V1)
+16793,0,3,0,medio1,2Z: shuffle only (V1)
+17607,0,3,1,medio1,2Z: shuffle only (V1)
+17635,0,3,0,medio1,2Z: shuffle only (V1)
+17657,3,6,0,medio1,2Z: shuffle only (V1)
+17660,3,6,1,medio1,2Z: shuffle only (V1)
+17703,2,2,1,medio1,2Z: shuffle only (V1)
+17708,2,2,0,medio1,2Z: shuffle only (V1)
+17746,1,5,0,medio1,2Z: shuffle only (V1)
+17750,0,3,0,medio1,2Z: shuffle only (V1)
+17765,1,5,0,medio1,2Z: shuffle only (V1)
+17779,1,5,1,medio1,2Z: shuffle only (V1)
+17782,8,3,0,medio1,2Z: shuffle only (V1)
+17788,3,6,1,medio1,2Z: shuffle only (V1)
+17812,1,5,1,medio1,2Z: shuffle only (V1)
+17818,3,6,0,medio1,2Z: shuffle only (V1)
+17833,2,2,1,medio1,2Z: shuffle only (V1)
+17843,1,5,1,medio1,2Z: shuffle only (V1)
+17850,5,7,0,medio1,2Z: shuffle only (V1)
+17854,0,3,0,medio1,2Z: shuffle only (V1)
+17855,0,3,1,medio1,2Z: shuffle only (V1)
+17857,1,5,1,medio1,2Z: shuffle only (V1)
+17858,2,2,1,medio1,2Z: shuffle only (V1)
+17859,4,4,1,medio1,2Z: shuffle only (V1)
+17860,2,2,0,medio1,2Z: shuffle only (V1)
+17876,3,6,1,medio1,2Z: shuffle only (V1)
+17885,7,1,0,medio1,2Z: shuffle only (V1)
+17900,0,3,1,medio1,2Z: shuffle only (V1)
+17912,0,3,1,medio1,2Z: shuffle only (V1)
+17915,3,6,0,medio1,2Z: shuffle only (V1)
+18049,2,2,1,medio1,2Z: shuffle only (V1)
+18066,1,5,1,medio1,2Z: shuffle only (V1)
+18097,0,3,1,medio1,2Z: shuffle only (V1)
+18114,8,3,0,medio1,2Z: shuffle only (V1)
+18126,1,5,0,medio1,2Z: shuffle only (V1)
+18149,6,2,0,medio1,2Z: shuffle only (V1)
+18172,2,2,1,medio1,2Z: shuffle only (V1)
+18181,1,5,0,medio1,2Z: shuffle only (V1)
+18218,4,4,0,medio1,2Z: shuffle only (V1)
+18237,4,4,1,medio1,2Z: shuffle only (V1)
+31085,4,4,1,medio1,2Z: shuffle only (V1)
+31103,3,6,0,medio1,2Z: shuffle only (V1)
+31110,4,4,1,medio1,2Z: shuffle only (V1)
+31130,3,6,0,medio1,2Z: shuffle only (V1)
+41658,3,6,0,medio1,2Z: shuffle only (V1)
+4533,8,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4534,8,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4535,8,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4536,8,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4557,8,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4562,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+4564,0,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4574,0,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4617,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+4630,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+4631,3,5,0,medio1,2Z: t-test two-tailed AND shuffle
+4644,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+4655,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+4656,2,4,1,medio1,2Z: t-test two-tailed AND shuffle
+4659,0,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4662,2,4,1,medio1,2Z: t-test two-tailed AND shuffle
+4663,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+4664,0,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4667,3,5,0,medio1,2Z: t-test two-tailed AND shuffle
+4669,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+4672,11,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4677,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+4691,3,5,1,medio1,2Z: t-test two-tailed AND shuffle
+4700,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4702,7,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4703,7,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4706,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4707,7,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4708,7,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4709,7,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4715,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4717,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4760,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4762,4,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4778,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+4779,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+4782,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4785,4,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4790,6,2,0,medio1,2Z: t-test two-tailed AND shuffle
+4805,10,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4822,10,3,0,medio1,2Z: t-test two-tailed AND shuffle
+4824,9,1,0,medio1,2Z: t-test two-tailed AND shuffle
+4825,9,1,0,medio1,2Z: t-test two-tailed AND shuffle
+4829,9,1,0,medio1,2Z: t-test two-tailed AND shuffle
+4830,9,1,0,medio1,2Z: t-test two-tailed AND shuffle
+4865,9,1,0,medio1,2Z: t-test two-tailed AND shuffle
+4897,3,5,0,medio1,2Z: t-test two-tailed AND shuffle
+4922,3,5,0,medio1,2Z: t-test two-tailed AND shuffle
+4948,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+4949,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+4951,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+4952,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+4958,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+4973,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+4975,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+4977,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+4982,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+4983,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+4984,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+11397,5,7,1,medio1,2Z: t-test two-tailed AND shuffle
+11706,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+12033,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+12062,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+17607,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+17635,11,3,0,medio1,2Z: t-test two-tailed AND shuffle
+17657,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+17660,1,6,1,medio1,2Z: t-test two-tailed AND shuffle
+17703,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+17708,4,2,0,medio1,2Z: t-test two-tailed AND shuffle
+17750,8,3,0,medio1,2Z: t-test two-tailed AND shuffle
+17765,3,5,0,medio1,2Z: t-test two-tailed AND shuffle
+17779,3,5,1,medio1,2Z: t-test two-tailed AND shuffle
+17782,10,3,0,medio1,2Z: t-test two-tailed AND shuffle
+17788,1,6,1,medio1,2Z: t-test two-tailed AND shuffle
+17812,3,5,1,medio1,2Z: t-test two-tailed AND shuffle
+17818,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+17833,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+17843,3,5,1,medio1,2Z: t-test two-tailed AND shuffle
+17850,5,7,0,medio1,2Z: t-test two-tailed AND shuffle
+17854,0,3,0,medio1,2Z: t-test two-tailed AND shuffle
+17855,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+17857,3,5,1,medio1,2Z: t-test two-tailed AND shuffle
+17858,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+17859,2,4,1,medio1,2Z: t-test two-tailed AND shuffle
+17860,7,2,0,medio1,2Z: t-test two-tailed AND shuffle
+17876,1,6,1,medio1,2Z: t-test two-tailed AND shuffle
+17885,9,1,0,medio1,2Z: t-test two-tailed AND shuffle
+17900,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+17912,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+18049,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+18066,3,5,1,medio1,2Z: t-test two-tailed AND shuffle
+18097,0,3,1,medio1,2Z: t-test two-tailed AND shuffle
+18114,10,3,0,medio1,2Z: t-test two-tailed AND shuffle
+18172,4,2,1,medio1,2Z: t-test two-tailed AND shuffle
+18181,3,5,0,medio1,2Z: t-test two-tailed AND shuffle
+18218,2,4,0,medio1,2Z: t-test two-tailed AND shuffle
+18237,2,4,1,medio1,2Z: t-test two-tailed AND shuffle
+31085,2,4,1,medio1,2Z: t-test two-tailed AND shuffle
+31103,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+31110,2,4,1,medio1,2Z: t-test two-tailed AND shuffle
+31130,1,6,0,medio1,2Z: t-test two-tailed AND shuffle
+41658,1,6,0,medio1,2Z: t-test two-tailed AND shuffle

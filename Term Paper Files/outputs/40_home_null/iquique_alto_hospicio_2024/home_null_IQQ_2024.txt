@@ -1,0 +1,743 @@
+[prek] Iquique + Alto Hospicio (1101, 1107), SAE 2024, cod_nivel [-1]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  1,877 families, 88 list one city school (left out of the null, as in steps 14-15); null families 1,789, 43 schools; 5,322 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,099 (61.4%)
+  calidad_georef: 1: 1104, 2: 383, 4: 172, 5: 130  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 172 (9.6%) of 1,789 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 14 (0.9% of the kept families); km to the nearest school: 5-10 km 4, 10-20 km 1, 20-50 km 1, > 50 km 8
+    nearest school of the 5-20 km homes, by comuna: IQUIQUE 5
+  copay schools: 2 of 43; schools by comuna (copay): IQUIQUE 22 (2); ALTO HOSPICIO 21 (0)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (43 of 43 schools, 5,838 co-listings; converged=True, lbfgs=114, max row err 7.8e-11, n_on_bound=1); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1276; communities per seed {5: 100}; stability ARI 0.960
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.19 km apart (the grade's median pair distance): 1 copay-copay, 46 copay-free, 405 free-free (of 1, 82, 820 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,617 families (calidad_georef 4 dropped from observed and null; 5,838 of 6,815 co-listings remain) ==
+  distance bins: 20 equal-count bins of 67,914 candidate (family, school) pairs; inner edges 0.67, 1.00, 1.30, 1.60, 1.91, 2.25, 2.62, 3.02, 3.43, 3.93, 4.45, 5.03, 5.57, 6.09, 6.63, 7.09, 7.61, 8.31, 9.24 km
+  [home0] fit: 36 L-BFGS + 0 polish iterations, largest relative margin error 6.0e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.99 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.26 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.018, largest E 59.2; sum E 5838.0 (= observed total weight 5838)
+  home0 communities: best off-diagonal Q_spa 0.5024; communities per seed {3: 34, 4: 66}; stability ARI 0.945
+  home0 (E from seed 2): best off-diagonal Q_spa 0.5024; communities per seed {3: 37, 4: 63}; stability ARI 0.943
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.415
+    home0: 4 communities; most copay in C1: 2 of 2 copay schools (by comuna: IQUIQUE 2); C1 has 21 schools in 1 comuna(s), 19 free (by comuna: IQUIQUE 19)
+    home0            far>=4.2km copay-copay    1 pairs: observed   33, expected     9.3, obs/exp  3.53, null 95% 4-16, p 0.0010, pairs with p<=0.05: 1
+    home0            far>=4.2km free-free    405 pairs: observed   95, expected  2257.7, obs/exp  0.04, null 95% 2178-2343, p 1.0000, pairs with p<=0.05: 1
+    home0            far>=4.2km copay-free    46 pairs: observed  119, expected   538.4, obs/exp  0.22, null 95% 482-597, p 1.0000, pairs with p<=0.05: 4
+    check vs stage 20 shuffle mean on 445 observed edges: correlation 0.9974, max |diff| 6.69, median ratio 0.856
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 53 L-BFGS + 0 polish iterations, largest relative margin error 7.5e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 13 (0.74% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.97 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.94 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.916, largest E 94.9; sum E 5838.0 (= observed total weight 5838)
+  home1 communities: best off-diagonal Q_spa 0.2250; communities per seed {6: 100}; stability ARI 1.000
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2248; communities per seed {6: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.472
+    home1: 6 communities; most copay in C2: 2 of 2 copay schools (by comuna: IQUIQUE 2); C2 has 8 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home1            far>=4.2km copay-copay    1 pairs: observed   33, expected     3.6, obs/exp  9.13, null 95% 1-8, p 0.0010, pairs with p<=0.05: 1
+    home1            far>=4.2km free-free    405 pairs: observed   95, expected   521.9, obs/exp  0.18, null 95% 456-588, p 1.0000, pairs with p<=0.05: 6
+    home1            far>=4.2km copay-free    46 pairs: observed  119, expected   167.3, obs/exp  0.71, null 95% 131-205, p 0.9970, pairs with p<=0.05: 6
+  [home_ses] fit: 67 L-BFGS + 0 polish iterations, largest relative margin error 3.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 4 (0.59% of listings), prio1 9 (0.83% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.93 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.02 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.970, largest E 94.8; sum E 5838.0 (= observed total weight 5838)
+  home_ses communities: best off-diagonal Q_spa 0.2242; communities per seed {6: 100}; stability ARI 1.000
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2239; communities per seed {6: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.472
+    home_ses: 6 communities; most copay in C2: 2 of 2 copay schools (by comuna: IQUIQUE 2); C2 has 8 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home_ses         far>=4.2km copay-copay    1 pairs: observed   33, expected     3.6, obs/exp  9.14, null 95% 0-8, p 0.0010, pairs with p<=0.05: 1
+    home_ses         far>=4.2km free-free    405 pairs: observed   95, expected   521.5, obs/exp  0.18, null 95% 457-591, p 1.0000, pairs with p<=0.05: 5
+    home_ses         far>=4.2km copay-free    46 pairs: observed  119, expected   164.6, obs/exp  0.72, null 95% 128-203, p 0.9930, pairs with p<=0.05: 6
+
+== descriptive (not part of any null): families listing a far pair (>= 4.19 km, the median school-pair distance) ==
+  all null families in this network: 1,617 families, prioritario 61.7%
+  at least one far copay-copay pair: 33 families, prioritario 36.4%
+  at least one far free-free pair: 54 families, prioritario 59.3%
+  at least one far copay-free pair: 69 families, prioritario 43.5%
+
+== home null, drop5km: 1,603 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 5,803 of 6,815 co-listings remain) ==
+  distance bins: 20 equal-count bins of 67,326 candidate (family, school) pairs; inner edges 0.67, 0.99, 1.29, 1.59, 1.90, 2.23, 2.60, 3.00, 3.39, 3.88, 4.39, 4.96, 5.51, 6.03, 6.56, 7.03, 7.52, 8.18, 9.08 km
+  [home1] fit: 52 L-BFGS + 0 polish iterations, largest relative margin error 1.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.661, largest E 94.4; sum E 5803.0 (= observed total weight 5803)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2234; communities per seed {6: 100}; stability ARI 1.000
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2234; communities per seed {6: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.472
+    home1_drop5km: 6 communities; most copay in C2: 2 of 2 copay schools (by comuna: IQUIQUE 2); C2 has 8 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home1_drop5km    far>=4.2km copay-copay    1 pairs: observed   32, expected     3.4, obs/exp  9.52, null 95% 0-7, p 0.0010, pairs with p<=0.05: 1
+    home1_drop5km    far>=4.2km free-free    405 pairs: observed   93, expected   506.9, obs/exp  0.18, null 95% 440-577, p 1.0000, pairs with p<=0.05: 6
+    home1_drop5km    far>=4.2km copay-free    46 pairs: observed  117, expected   162.8, obs/exp  0.72, null 95% 125-204, p 0.9940, pairs with p<=0.05: 6
+  [home_ses] fit: 62 L-BFGS + 0 polish iterations, largest relative margin error 3.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.68 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.79 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.701, largest E 94.4; sum E 5803.0 (= observed total weight 5803)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2224; communities per seed {6: 100}; stability ARI 1.000
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2224; communities per seed {6: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.472
+    home_ses_drop5km: 6 communities; most copay in C2: 2 of 2 copay schools (by comuna: IQUIQUE 2); C2 has 8 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home_ses_drop5km far>=4.2km copay-copay    1 pairs: observed   32, expected     3.4, obs/exp  9.30, null 95% 0-7, p 0.0010, pairs with p<=0.05: 1
+    home_ses_drop5km far>=4.2km free-free    405 pairs: observed   93, expected   505.0, obs/exp  0.18, null 95% 439-575, p 1.0000, pairs with p<=0.05: 6
+    home_ses_drop5km far>=4.2km copay-free    46 pairs: observed  117, expected   162.1, obs/exp  0.72, null 95% 125-201, p 0.9940, pairs with p<=0.05: 6
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.445      1.000           1.000           1.000
+1          0.841      0.504           0.458           0.535
+2          1.150      0.285           0.283           0.287
+3          1.447      0.208           0.220           0.200
+4          1.754      0.159           0.186           0.144
+5          2.080      0.109           0.140           0.091
+6          2.437      0.071           0.068           0.072
+7          2.821      0.064           0.055           0.070
+8          3.220      0.045           0.053           0.040
+9          3.672      0.028           0.024           0.030
+10         4.181      0.020           0.022           0.018
+11         4.730      0.012           0.012           0.012
+12         5.304      0.015           0.022           0.011
+13         5.825      0.007           0.011           0.004
+14         6.360      0.008           0.010           0.006
+15         6.859      0.008           0.016           0.004
+16         7.332      0.007           0.009           0.006
+17         7.927      0.004           0.004           0.003
+18         8.753      0.005           0.005           0.004
+19         9.779      0.002           0.002           0.001
+  home1:all: g at bin 10 (median 4.2 km) = 0.020 of bin 0; last bin 0.0016
+  home_ses:prio0: g at bin 10 (median 4.2 km) = 0.022 of bin 0; last bin 0.0019
+  home_ses:prio1: g at bin 10 (median 4.2 km) = 0.018 of bin 0; last bin 0.0015
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.415  0.472     0.472          0.472             0.472
+home0                            0.415  1.000  0.562     0.562          0.562             0.562
+home1                            0.472  0.562  1.000     1.000          1.000             1.000
+home_ses                         0.472  0.562  1.000     1.000          1.000             1.000
+home1_drop5km                    0.472  0.562  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.472  0.562  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 5, home0 4, home1 6, home_ses 6, home1_drop5km 6, home_ses_drop5km 6
+
+[k] Iquique + Alto Hospicio (1101, 1107), SAE 2024, cod_nivel [0]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  817 families, 102 list one city school (left out of the null, as in steps 14-15); null families 715, 48 schools; 2,107 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 395 (55.2%)
+  calidad_georef: 1: 440, 2: 159, 4: 53, 5: 63  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 53 (7.4%) of 715 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 3 (0.5% of the kept families); km to the nearest school: 5-10 km 1, 10-20 km 1, 20-50 km 0, > 50 km 1
+    nearest school of the 5-20 km homes, by comuna: IQUIQUE 2
+  copay schools: 5 of 48; schools by comuna (copay): IQUIQUE 25 (5); ALTO HOSPICIO 23 (0)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (48 of 48 schools, 2,387 co-listings; converged=True, lbfgs=91, max row err 6.9e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2630; communities per seed {4: 38, 5: 61, 6: 1}; stability ARI 0.846
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.875
+  far pairs: school pairs >= 4.15 km apart (the grade's median pair distance): 6 copay-copay, 115 copay-free, 443 free-free (of 10, 215, 903 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 662 families (calidad_georef 4 dropped from observed and null; 2,387 of 2,665 co-listings remain) ==
+  distance bins: 20 equal-count bins of 31,114 candidate (family, school) pairs; inner edges 0.73, 1.13, 1.49, 1.88, 2.27, 2.64, 2.96, 3.26, 3.58, 3.95, 4.35, 4.80, 5.31, 5.83, 6.40, 6.96, 7.60, 8.54, 9.76 km
+  [home0] fit: 47 L-BFGS + 0 polish iterations, largest relative margin error 1.3e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.48 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.467, largest E 55.5; sum E 2387.0 (= observed total weight 2387)
+  home0 communities: best off-diagonal Q_spa 0.4910; communities per seed {4: 100}; stability ARI 0.909
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4912; communities per seed {4: 100}; stability ARI 0.916
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.647
+    home0: 4 communities; most copay in C4: 5 of 5 copay schools (by comuna: IQUIQUE 5); C4 has 11 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home0            far>=4.1km copay-copay    6 pairs: observed  191, expected    93.8, obs/exp  2.04, null 95% 75-114, p 0.0010, pairs with p<=0.05: 4
+    home0            far>=4.1km free-free    443 pairs: observed   86, expected   480.7, obs/exp  0.18, null 95% 427-528, p 1.0000, pairs with p<=0.05: 4
+    home0            far>=4.1km copay-free   115 pairs: observed   81, expected   546.7, obs/exp  0.15, null 95% 504-590, p 1.0000, pairs with p<=0.05: 1
+    check vs stage 20 shuffle mean on 466 observed edges: correlation 0.9966, max |diff| 2.39, median ratio 0.872
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 62 L-BFGS + 0 polish iterations, largest relative margin error 3.5e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 2 (0.21% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.41 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.35 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.460, largest E 64.4; sum E 2387.0 (= observed total weight 2387)
+  home1 communities: best off-diagonal Q_spa 0.3304; communities per seed {4: 50, 5: 50}; stability ARI 0.948
+  home1 (E from seed 2): best off-diagonal Q_spa 0.3315; communities per seed {4: 38, 5: 47, 6: 15}; stability ARI 0.899
+      partition from E seed 1 vs seed 2: ARI 0.849; vs spatial reference (no code 4): ARI 0.647
+    home1: 4 communities; most copay in C4: 5 of 5 copay schools (by comuna: IQUIQUE 5); C4 has 11 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home1            far>=4.1km copay-copay    6 pairs: observed  191, expected    68.5, obs/exp  2.79, null 95% 53-86, p 0.0010, pairs with p<=0.05: 6
+    home1            far>=4.1km free-free    443 pairs: observed   86, expected   168.1, obs/exp  0.51, null 95% 133-207, p 1.0000, pairs with p<=0.05: 6
+    home1            far>=4.1km copay-free   115 pairs: observed   81, expected   290.3, obs/exp  0.28, null 95% 253-329, p 1.0000, pairs with p<=0.05: 4
+  [home_ses] fit: 62 L-BFGS + 1 polish iterations, largest relative margin error 2.4e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 2 (0.39% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.49 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.29 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.480, largest E 64.7; sum E 2387.0 (= observed total weight 2387)
+  home_ses communities: best off-diagonal Q_spa 0.3300; communities per seed {4: 39, 5: 43, 6: 18}; stability ARI 0.885
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.3310; communities per seed {4: 67, 5: 33}; stability ARI 0.933
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.747
+    home_ses: 5 communities; most copay in C5: 5 of 5 copay schools (by comuna: IQUIQUE 5); C5 has 11 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home_ses         far>=4.1km copay-copay    6 pairs: observed  191, expected    68.8, obs/exp  2.78, null 95% 53-87, p 0.0010, pairs with p<=0.05: 6
+    home_ses         far>=4.1km free-free    443 pairs: observed   86, expected   167.9, obs/exp  0.51, null 95% 135-204, p 1.0000, pairs with p<=0.05: 4
+    home_ses         far>=4.1km copay-free   115 pairs: observed   81, expected   289.9, obs/exp  0.28, null 95% 254-327, p 1.0000, pairs with p<=0.05: 4
+
+== descriptive (not part of any null): families listing a far pair (>= 4.15 km, the median school-pair distance) ==
+  all null families in this network: 662 families, prioritario 54.2%
+  at least one far copay-copay pair: 125 families, prioritario 31.2%
+  at least one far free-free pair: 20 families, prioritario 50.0%
+  at least one far copay-free pair: 45 families, prioritario 40.0%
+
+== home null, drop5km: 659 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 2,379 of 2,665 co-listings remain) ==
+  distance bins: 20 equal-count bins of 30,973 candidate (family, school) pairs; inner edges 0.73, 1.13, 1.49, 1.87, 2.26, 2.63, 2.95, 3.24, 3.57, 3.94, 4.33, 4.77, 5.29, 5.80, 6.36, 6.92, 7.54, 8.46, 9.65 km
+  [home1] fit: 63 L-BFGS + 0 polish iterations, largest relative margin error 5.5e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.48 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.59 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.344, largest E 63.7; sum E 2379.0 (= observed total weight 2379)
+  home1_drop5km communities: best off-diagonal Q_spa 0.3293; communities per seed {4: 40, 5: 42, 6: 18}; stability ARI 0.889
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.3289; communities per seed {4: 39, 5: 42, 6: 19}; stability ARI 0.855
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.747
+    home1_drop5km: 5 communities; most copay in C5: 5 of 5 copay schools (by comuna: IQUIQUE 5); C5 has 11 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home1_drop5km    far>=4.1km copay-copay    6 pairs: observed  191, expected    68.3, obs/exp  2.80, null 95% 52-86, p 0.0010, pairs with p<=0.05: 6
+    home1_drop5km    far>=4.1km free-free    443 pairs: observed   86, expected   166.4, obs/exp  0.52, null 95% 131-204, p 1.0000, pairs with p<=0.05: 5
+    home1_drop5km    far>=4.1km copay-free   115 pairs: observed   81, expected   288.8, obs/exp  0.28, null 95% 251-325, p 1.0000, pairs with p<=0.05: 4
+  [home_ses] fit: 65 L-BFGS + 0 polish iterations, largest relative margin error 3.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.47 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.59 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.309, largest E 63.9; sum E 2379.0 (= observed total weight 2379)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.3282; communities per seed {4: 62, 5: 38}; stability ARI 0.910
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.3277; communities per seed {4: 25, 5: 75}; stability ARI 0.795
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.747
+    home_ses_drop5km: 5 communities; most copay in C5: 5 of 5 copay schools (by comuna: IQUIQUE 5); C5 has 11 schools in 1 comuna(s), 6 free (by comuna: IQUIQUE 6)
+    home_ses_drop5km far>=4.1km copay-copay    6 pairs: observed  191, expected    68.9, obs/exp  2.77, null 95% 52-85, p 0.0010, pairs with p<=0.05: 6
+    home_ses_drop5km far>=4.1km free-free    443 pairs: observed   86, expected   165.9, obs/exp  0.52, null 95% 133-203, p 1.0000, pairs with p<=0.05: 5
+    home_ses_drop5km far>=4.1km copay-free   115 pairs: observed   81, expected   288.0, obs/exp  0.28, null 95% 251-325, p 1.0000, pairs with p<=0.05: 4
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.477      1.000           1.000           1.000
+1          0.944      0.442           0.415           0.462
+2          1.313      0.287           0.266           0.299
+3          1.684      0.194           0.267           0.150
+4          2.074      0.120           0.153           0.100
+5          2.458      0.096           0.098           0.096
+6          2.805      0.066           0.065           0.069
+7          3.102      0.042           0.041           0.045
+8          3.416      0.046           0.047           0.046
+9          3.764      0.042           0.043           0.042
+10         4.148      0.042           0.042           0.044
+11         4.561      0.036           0.039           0.034
+12         5.065      0.029           0.038           0.021
+13         5.582      0.014           0.020           0.010
+14         6.119      0.012           0.015           0.008
+15         6.679      0.009           0.015           0.005
+16         7.253      0.012           0.016           0.008
+17         8.053      0.016           0.017           0.015
+18         9.123      0.004           0.004           0.004
+19        11.661      0.003           0.005           0.001
+  home1:all: g at bin 10 (median 4.1 km) = 0.042 of bin 0; last bin 0.0028
+  home_ses:prio0: g at bin 10 (median 4.1 km) = 0.042 of bin 0; last bin 0.0047
+  home_ses:prio1: g at bin 10 (median 4.1 km) = 0.044 of bin 0; last bin 0.0014
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.647  0.647     0.747          0.747             0.747
+home0                            0.647  1.000  1.000     0.849          0.849             0.849
+home1                            0.647  1.000  1.000     0.849          0.849             0.849
+home_ses                         0.747  0.849  0.849     1.000          1.000             1.000
+home1_drop5km                    0.747  0.849  0.849     1.000          1.000             1.000
+home_ses_drop5km                 0.747  0.849  0.849     1.000          1.000             1.000
+  communities: spatial_double_no4 6, home0 4, home1 4, home_ses 5, home1_drop5km 5, home_ses_drop5km 5
+
+[b1] Iquique + Alto Hospicio (1101, 1107), SAE 2024, cod_nivel [1]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  1,927 families, 106 list one city school (left out of the null, as in steps 14-15); null families 1,821, 75 schools; 6,239 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,043 (57.3%)
+  calidad_georef: 1: 1085, 2: 409, 4: 185, 5: 142  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 185 (10.2%) of 1,821 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 6 (0.4% of the kept families); km to the nearest school: 5-10 km 2, 10-20 km 3, 20-50 km 0, > 50 km 1
+    nearest school of the 5-20 km homes, by comuna: IQUIQUE 5
+  copay schools: 14 of 75; schools by comuna (copay): IQUIQUE 47 (14); ALTO HOSPICIO 28 (0)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (74 of 75 schools, 8,503 co-listings; converged=True, lbfgs=161, max row err 5.6e-11, n_on_bound=1); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2234; communities per seed {5: 1, 6: 99}; stability ARI 0.998
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.907
+  far pairs: school pairs >= 4.25 km apart (the grade's median pair distance): 24 copay-copay, 449 copay-free, 915 free-free (of 91, 854, 1830 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,636 families (calidad_georef 4 dropped from observed and null; 8,503 of 9,609 co-listings remain) ==
+  distance bins: 20 equal-count bins of 122,700 candidate (family, school) pairs; inner edges 0.68, 1.04, 1.35, 1.67, 2.02, 2.40, 2.82, 3.23, 3.67, 4.16, 4.69, 5.31, 5.86, 6.44, 6.95, 7.52, 8.24, 9.01, 9.91 km
+  [home0] fit: 53 L-BFGS + 0 polish iterations, largest relative margin error 6.7e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.70 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.03 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.629, largest E 44.1; sum E 8503.0 (= observed total weight 8503)
+  home0 communities: best off-diagonal Q_spa 0.5117; communities per seed {5: 100}; stability ARI 0.993
+  home0 (E from seed 2): best off-diagonal Q_spa 0.5118; communities per seed {5: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.471
+    home0: 5 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 20 schools in 1 comuna(s), 8 free (by comuna: IQUIQUE 8)
+    home0            far>=4.2km copay-copay   24 pairs: observed  265, expected    97.9, obs/exp  2.71, null 95% 74-125, p 0.0010, pairs with p<=0.05: 10
+    home0            far>=4.2km free-free    915 pairs: observed  151, expected  2034.3, obs/exp  0.07, null 95% 1932-2140, p 1.0000, pairs with p<=0.05: 3
+    home0            far>=4.2km copay-free   449 pairs: observed  180, expected  1951.4, obs/exp  0.09, null 95% 1850-2046, p 1.0000, pairs with p<=0.05: 3
+    check vs stage 20 shuffle mean on 1129 observed edges: correlation 0.9886, max |diff| 11.59, median ratio 0.927
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 74 L-BFGS + 0 polish iterations, largest relative margin error 1.6e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 4 (0.16% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.79 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.99 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.564, largest E 64.0; sum E 8503.0 (= observed total weight 8503)
+  home1 communities: best off-diagonal Q_spa 0.2925; communities per seed {6: 15, 7: 85}; stability ARI 0.903
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2926; communities per seed {6: 17, 7: 83}; stability ARI 0.902
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.545
+    home1: 7 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 19 schools in 1 comuna(s), 7 free (by comuna: IQUIQUE 7)
+    home1            far>=4.2km copay-copay   24 pairs: observed  265, expected    44.9, obs/exp  5.90, null 95% 30-62, p 0.0010, pairs with p<=0.05: 14
+    home1            far>=4.2km free-free    915 pairs: observed  151, expected   516.0, obs/exp  0.29, null 95% 451-585, p 1.0000, pairs with p<=0.05: 12
+    home1            far>=4.2km copay-free   449 pairs: observed  180, expected   627.4, obs/exp  0.29, null 95% 558-696, p 1.0000, pairs with p<=0.05: 10
+  [home_ses] fit: 84 L-BFGS + 0 polish iterations, largest relative margin error 5.7e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 4 (0.29% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.80 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.12 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.654, largest E 64.5; sum E 8503.0 (= observed total weight 8503)
+  home_ses communities: best off-diagonal Q_spa 0.2915; communities per seed {6: 14, 7: 86}; stability ARI 0.900
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2917; communities per seed {6: 15, 7: 85}; stability ARI 0.922
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.545
+    home_ses: 7 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 19 schools in 1 comuna(s), 7 free (by comuna: IQUIQUE 7)
+    home_ses         far>=4.2km copay-copay   24 pairs: observed  265, expected    45.9, obs/exp  5.77, null 95% 31-63, p 0.0010, pairs with p<=0.05: 14
+    home_ses         far>=4.2km free-free    915 pairs: observed  151, expected   516.1, obs/exp  0.29, null 95% 450-584, p 1.0000, pairs with p<=0.05: 12
+    home_ses         far>=4.2km copay-free   449 pairs: observed  180, expected   627.2, obs/exp  0.29, null 95% 560-695, p 1.0000, pairs with p<=0.05: 9
+
+== descriptive (not part of any null): families listing a far pair (>= 4.25 km, the median school-pair distance) ==
+  all null families in this network: 1,636 families, prioritario 56.6%
+  at least one far copay-copay pair: 106 families, prioritario 30.2%
+  at least one far free-free pair: 63 families, prioritario 57.1%
+  at least one far copay-free pair: 83 families, prioritario 54.2%
+
+== home null, drop5km: 1,630 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 8,495 of 9,609 co-listings remain) ==
+  distance bins: 20 equal-count bins of 122,250 candidate (family, school) pairs; inner edges 0.68, 1.03, 1.35, 1.66, 2.01, 2.39, 2.81, 3.21, 3.65, 4.13, 4.67, 5.28, 5.84, 6.41, 6.92, 7.48, 8.19, 8.96, 9.83 km
+  [home1] fit: 70 L-BFGS + 0 polish iterations, largest relative margin error 1.8e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.84 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.73 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.577, largest E 63.8; sum E 8495.0 (= observed total weight 8495)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2923; communities per seed {6: 37, 7: 63}; stability ARI 0.861
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2923; communities per seed {6: 55, 7: 45}; stability ARI 0.883
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.655
+    home1_drop5km: 6 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 17 schools in 1 comuna(s), 5 free (by comuna: IQUIQUE 5)
+    home1_drop5km    far>=4.2km copay-copay   24 pairs: observed  264, expected    44.7, obs/exp  5.91, null 95% 31-61, p 0.0010, pairs with p<=0.05: 14
+    home1_drop5km    far>=4.2km free-free    915 pairs: observed  151, expected   515.7, obs/exp  0.29, null 95% 443-586, p 1.0000, pairs with p<=0.05: 11
+    home1_drop5km    far>=4.2km copay-free   449 pairs: observed  180, expected   626.7, obs/exp  0.29, null 95% 556-707, p 1.0000, pairs with p<=0.05: 10
+  [home_ses] fit: 82 L-BFGS + 0 polish iterations, largest relative margin error 3.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.92 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.66 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.564, largest E 64.3; sum E 8495.0 (= observed total weight 8495)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2913; communities per seed {6: 39, 7: 61}; stability ARI 0.858
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2913; communities per seed {6: 37, 7: 63}; stability ARI 0.863
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.655
+    home_ses_drop5km: 6 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 17 schools in 1 comuna(s), 5 free (by comuna: IQUIQUE 5)
+    home_ses_drop5km far>=4.2km copay-copay   24 pairs: observed  264, expected    45.6, obs/exp  5.79, null 95% 31-62, p 0.0010, pairs with p<=0.05: 14
+    home_ses_drop5km far>=4.2km free-free    915 pairs: observed  151, expected   514.6, obs/exp  0.29, null 95% 443-584, p 1.0000, pairs with p<=0.05: 12
+    home_ses_drop5km far>=4.2km copay-free   449 pairs: observed  180, expected   626.4, obs/exp  0.29, null 95% 560-703, p 1.0000, pairs with p<=0.05: 10
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.470      1.000           1.000           1.000
+1          0.866      0.470           0.483           0.460
+2          1.196      0.311           0.296           0.324
+3          1.502      0.227           0.254           0.208
+4          1.838      0.179           0.199           0.164
+5          2.203      0.113           0.120           0.108
+6          2.606      0.083           0.093           0.076
+7          3.023      0.060           0.071           0.052
+8          3.446      0.042           0.055           0.034
+9          3.908      0.034           0.041           0.029
+10         4.414      0.032           0.042           0.025
+11         4.999      0.021           0.025           0.018
+12         5.582      0.019           0.025           0.015
+13         6.155      0.012           0.022           0.006
+14         6.700      0.009           0.016           0.004
+15         7.216      0.007           0.011           0.005
+16         7.868      0.013           0.013           0.013
+17         8.640      0.006           0.009           0.003
+18         9.403      0.004           0.004           0.004
+19        48.207      0.002           0.004           0.001
+  home1:all: g at bin 10 (median 4.4 km) = 0.032 of bin 0; last bin 0.0018
+  home_ses:prio0: g at bin 10 (median 4.4 km) = 0.042 of bin 0; last bin 0.0043
+  home_ses:prio1: g at bin 10 (median 4.4 km) = 0.025 of bin 0; last bin 0.0006
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.471  0.545     0.545          0.655             0.655
+home0                            0.471  1.000  0.776     0.776          0.739             0.739
+home1                            0.545  0.776  1.000     1.000          0.842             0.842
+home_ses                         0.545  0.776  1.000     1.000          0.842             0.842
+home1_drop5km                    0.655  0.739  0.842     0.842          1.000             1.000
+home_ses_drop5km                 0.655  0.739  0.842     0.842          1.000             1.000
+  communities: spatial_double_no4 7, home0 5, home1 7, home_ses 7, home1_drop5km 6, home_ses_drop5km 6
+
+[b2_6] Iquique + Alto Hospicio (1101, 1107), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  3,030 families, 699 list one city school (left out of the null, as in steps 14-15); null families 2,331, 76 schools; 8,274 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,374 (58.9%)
+  calidad_georef: 1: 1328, 2: 606, 4: 240, 5: 157  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 240 (10.3%) of 2,331 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 19 (0.9% of the kept families); km to the nearest school: 5-10 km 1, 10-20 km 0, 20-50 km 4, > 50 km 14
+    nearest school of the 5-20 km homes, by comuna: ALTO HOSPICIO 1
+  copay schools: 14 of 76; schools by comuna (copay): IQUIQUE 48 (14); ALTO HOSPICIO 28 (0)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (76 of 76 schools, 13,305 co-listings; converged=True, lbfgs=274, max row err 6.2e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1831; communities per seed {4: 3, 5: 97}; stability ARI 0.945
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.973
+  far pairs: school pairs >= 4.22 km apart (the grade's median pair distance): 24 copay-copay, 459 copay-free, 942 free-free (of 91, 868, 1891 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,091 families (calidad_georef 4 dropped from observed and null; 13,305 of 14,521 co-listings remain) ==
+  distance bins: 20 equal-count bins of 150,258 candidate (family, school) pairs; inner edges 0.72, 1.10, 1.45, 1.81, 2.18, 2.56, 2.95, 3.33, 3.74, 4.19, 4.69, 5.27, 5.82, 6.37, 6.85, 7.36, 8.02, 8.88, 9.81 km
+  [home0] fit: 96 L-BFGS + 1 polish iterations, largest relative margin error 4.1e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.82 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.85 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.660, largest E 78.4; sum E 13305.0 (= observed total weight 13305)
+  home0 communities: best off-diagonal Q_spa 0.4826; communities per seed {5: 100}; stability ARI 0.914
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4827; communities per seed {5: 100}; stability ARI 0.912
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.426
+    home0: 5 communities; most copay in C1: 14 of 14 copay schools (by comuna: IQUIQUE 14); C1 has 38 schools in 1 comuna(s), 24 free (by comuna: IQUIQUE 24)
+    home0            far>=4.2km copay-copay   24 pairs: observed  468, expected   168.5, obs/exp  2.78, null 95% 139-202, p 0.0010, pairs with p<=0.05: 10
+    home0            far>=4.2km free-free    942 pairs: observed  253, expected  2751.4, obs/exp  0.09, null 95% 2611-2894, p 1.0000, pairs with p<=0.05: 8
+    home0            far>=4.2km copay-free   459 pairs: observed  330, expected  2945.3, obs/exp  0.11, null 95% 2809-3092, p 1.0000, pairs with p<=0.05: 2
+    check vs stage 20 shuffle mean on 1182 observed edges: correlation 0.9952, max |diff| 13.15, median ratio 0.951
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 230 L-BFGS + 0 polish iterations, largest relative margin error 6.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 20 (0.91% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.83 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.84 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.838, largest E 131.6; sum E 13305.0 (= observed total weight 13305)
+  home1 communities: best off-diagonal Q_spa 0.2720; communities per seed {7: 36, 8: 64}; stability ARI 0.957
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2723; communities per seed {7: 38, 8: 62}; stability ARI 0.956
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.547
+    home1: 8 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 21 schools in 1 comuna(s), 9 free (by comuna: IQUIQUE 9)
+    home1            far>=4.2km copay-copay   24 pairs: observed  468, expected    94.2, obs/exp  4.97, null 95% 70-118, p 0.0010, pairs with p<=0.05: 14
+    home1            far>=4.2km free-free    942 pairs: observed  253, expected   850.9, obs/exp  0.30, null 95% 745-953, p 1.0000, pairs with p<=0.05: 18
+    home1            far>=4.2km copay-free   459 pairs: observed  330, expected  1145.6, obs/exp  0.29, null 95% 1039-1256, p 1.0000, pairs with p<=0.05: 13
+  [home_ses] fit: 199 L-BFGS + 1 polish iterations, largest relative margin error 1.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 6 (0.62% of listings), prio1 14 (1.11% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.06 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.83 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.990, largest E 132.3; sum E 13305.0 (= observed total weight 13305)
+  home_ses communities: best off-diagonal Q_spa 0.2716; communities per seed {7: 42, 8: 58}; stability ARI 0.955
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2718; communities per seed {7: 32, 8: 68}; stability ARI 0.959
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.547
+    home_ses: 8 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 21 schools in 1 comuna(s), 9 free (by comuna: IQUIQUE 9)
+    home_ses         far>=4.2km copay-copay   24 pairs: observed  468, expected    96.5, obs/exp  4.85, null 95% 73-121, p 0.0010, pairs with p<=0.05: 14
+    home_ses         far>=4.2km free-free    942 pairs: observed  253, expected   853.7, obs/exp  0.30, null 95% 751-947, p 1.0000, pairs with p<=0.05: 16
+    home_ses         far>=4.2km copay-free   459 pairs: observed  330, expected  1147.1, obs/exp  0.29, null 95% 1042-1254, p 1.0000, pairs with p<=0.05: 12
+
+== descriptive (not part of any null): families listing a far pair (>= 4.22 km, the median school-pair distance) ==
+  all null families in this network: 2,091 families, prioritario 59.0%
+  at least one far copay-copay pair: 200 families, prioritario 34.5%
+  at least one far free-free pair: 121 families, prioritario 59.5%
+  at least one far copay-free pair: 142 families, prioritario 51.4%
+
+== home null, drop5km: 2,072 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 13,205 of 14,521 co-listings remain) ==
+  distance bins: 20 equal-count bins of 148,890 candidate (family, school) pairs; inner edges 0.72, 1.09, 1.44, 1.80, 2.17, 2.54, 2.93, 3.30, 3.71, 4.15, 4.64, 5.21, 5.75, 6.30, 6.79, 7.28, 7.91, 8.74, 9.64 km
+  [home1] fit: 227 L-BFGS + 1 polish iterations, largest relative margin error 2.6e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 2 (0.07% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.12 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.801, largest E 130.8; sum E 13205.0 (= observed total weight 13205)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2715; communities per seed {7: 31, 8: 69}; stability ARI 0.960
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2717; communities per seed {7: 34, 8: 66}; stability ARI 0.958
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.547
+    home1_drop5km: 8 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 21 schools in 1 comuna(s), 9 free (by comuna: IQUIQUE 9)
+    home1_drop5km    far>=4.2km copay-copay   24 pairs: observed  461, expected    90.6, obs/exp  5.09, null 95% 68-116, p 0.0010, pairs with p<=0.05: 14
+    home1_drop5km    far>=4.2km free-free    942 pairs: observed  253, expected   828.8, obs/exp  0.31, null 95% 723-940, p 1.0000, pairs with p<=0.05: 19
+    home1_drop5km    far>=4.2km copay-free   459 pairs: observed  330, expected  1121.9, obs/exp  0.29, null 95% 1023-1220, p 1.0000, pairs with p<=0.05: 14
+  [home_ses] fit: 200 L-BFGS + 1 polish iterations, largest relative margin error 1.5e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 2 (0.11% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.02 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.805, largest E 131.7; sum E 13205.0 (= observed total weight 13205)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2710; communities per seed {7: 31, 8: 69}; stability ARI 0.960
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2711; communities per seed {7: 38, 8: 62}; stability ARI 0.956
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.547
+    home_ses_drop5km: 8 communities; most copay in C2: 12 of 14 copay schools (by comuna: IQUIQUE 12); C2 has 21 schools in 1 comuna(s), 9 free (by comuna: IQUIQUE 9)
+    home_ses_drop5km far>=4.2km copay-copay   24 pairs: observed  461, expected    92.6, obs/exp  4.98, null 95% 69-119, p 0.0010, pairs with p<=0.05: 14
+    home_ses_drop5km far>=4.2km free-free    942 pairs: observed  253, expected   834.2, obs/exp  0.30, null 95% 734-939, p 1.0000, pairs with p<=0.05: 20
+    home_ses_drop5km far>=4.2km copay-free   459 pairs: observed  330, expected  1122.8, obs/exp  0.29, null 95% 1023-1224, p 1.0000, pairs with p<=0.05: 15
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.493      1.000           1.000           1.000
+1          0.913      0.490           0.460           0.510
+2          1.270      0.343           0.322           0.355
+3          1.626      0.243           0.261           0.231
+4          1.997      0.137           0.165           0.121
+5          2.371      0.115           0.119           0.111
+6          2.758      0.090           0.109           0.077
+7          3.140      0.058           0.054           0.060
+8          3.531      0.043           0.054           0.037
+9          3.956      0.040           0.048           0.034
+10         4.428      0.036           0.041           0.032
+11         4.977      0.034           0.048           0.025
+12         5.547      0.017           0.024           0.012
+13         6.102      0.010           0.015           0.007
+14         6.618      0.009           0.015           0.005
+15         7.093      0.009           0.015           0.005
+16         7.676      0.011           0.015           0.008
+17         8.439      0.008           0.011           0.006
+18         9.325      0.004           0.009           0.002
+19        10.473      0.002           0.003           0.002
+  home1:all: g at bin 10 (median 4.4 km) = 0.036 of bin 0; last bin 0.0023
+  home_ses:prio0: g at bin 10 (median 4.4 km) = 0.041 of bin 0; last bin 0.0031
+  home_ses:prio1: g at bin 10 (median 4.4 km) = 0.032 of bin 0; last bin 0.0018
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.426  0.547     0.547          0.547             0.547
+home0                            0.426  1.000  0.499     0.499          0.499             0.499
+home1                            0.547  0.499  1.000     1.000          1.000             1.000
+home_ses                         0.547  0.499  1.000     1.000          1.000             1.000
+home1_drop5km                    0.547  0.499  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.547  0.499  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 5, home0 5, home1 8, home_ses 8, home1_drop5km 8, home_ses_drop5km 8
+
+[b7_8] Iquique + Alto Hospicio (1101, 1107), SAE 2024, cod_nivel [7, 8]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  2,010 families, 486 list one city school (left out of the null, as in steps 14-15); null families 1,524, 71 schools; 5,420 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 928 (60.9%)
+  calidad_georef: 1: 925, 2: 355, 4: 135, 5: 109  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 135 (8.9%) of 1,524 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 12 (0.9% of the kept families); km to the nearest school: 5-10 km 1, 10-20 km 0, 20-50 km 1, > 50 km 10
+    nearest school of the 5-20 km homes, by comuna: IQUIQUE 1
+  copay schools: 14 of 71; schools by comuna (copay): IQUIQUE 46 (14); ALTO HOSPICIO 25 (0)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (71 of 71 schools, 8,557 co-listings; converged=True, lbfgs=158, max row err 8.9e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1815; communities per seed {4: 100}; stability ARI 1.000
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.20 km apart (the grade's median pair distance): 24 copay-copay, 422 copay-free, 797 free-free (of 91, 798, 1596 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,389 families (calidad_georef 4 dropped from observed and null; 8,557 of 9,396 co-listings remain) ==
+  distance bins: 20 equal-count bins of 98,120 candidate (family, school) pairs; inner edges 0.73, 1.09, 1.42, 1.76, 2.12, 2.53, 2.94, 3.38, 3.85, 4.40, 5.04, 5.68, 6.25, 6.74, 7.18, 7.65, 8.20, 8.88, 9.72 km
+  [home0] fit: 99 L-BFGS + 0 polish iterations, largest relative margin error 6.0e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.94 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.81 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.028, largest E 170.0; sum E 8557.0 (= observed total weight 8557)
+  home0 communities: best off-diagonal Q_spa 0.4210; communities per seed {3: 100}; stability ARI 1.000
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4208; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.585
+    home0: 3 communities; most copay in C1: 14 of 14 copay schools (by comuna: IQUIQUE 14); C1 has 45 schools in 1 comuna(s), 31 free (by comuna: IQUIQUE 31)
+    home0            far>=4.2km copay-copay   24 pairs: observed  261, expected    74.4, obs/exp  3.51, null 95% 53-96, p 0.0010, pairs with p<=0.05: 12
+    home0            far>=4.2km free-free    797 pairs: observed  366, expected  1804.7, obs/exp  0.20, null 95% 1687-1926, p 1.0000, pairs with p<=0.05: 21
+    home0            far>=4.2km copay-free   422 pairs: observed  327, expected  1734.4, obs/exp  0.19, null 95% 1625-1845, p 1.0000, pairs with p<=0.05: 3
+    check vs stage 20 shuffle mean on 1164 observed edges: correlation 0.9987, max |diff| 17.56, median ratio 0.937
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 153 L-BFGS + 1 polish iterations, largest relative margin error 6.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 11 (0.75% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.61 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.031, largest E 221.3; sum E 8557.0 (= observed total weight 8557)
+  home1 communities: best off-diagonal Q_spa 0.2215; communities per seed {3: 1, 4: 19, 5: 80}; stability ARI 0.833
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2208; communities per seed {4: 19, 5: 81}; stability ARI 0.799
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.769
+    home1: 5 communities; most copay in C2: 11 of 14 copay schools (by comuna: IQUIQUE 11); C2 has 11 schools in 1 comuna(s), 0 free (by comuna: none)
+    home1            far>=4.2km copay-copay   24 pairs: observed  261, expected    45.3, obs/exp  5.76, null 95% 30-63, p 0.0010, pairs with p<=0.05: 15
+    home1            far>=4.2km free-free    797 pairs: observed  366, expected   665.0, obs/exp  0.55, null 95% 583-755, p 1.0000, pairs with p<=0.05: 39
+    home1            far>=4.2km copay-free   422 pairs: observed  327, expected   770.1, obs/exp  0.42, null 95% 683-848, p 1.0000, pairs with p<=0.05: 19
+  [home_ses] fit: 137 L-BFGS + 0 polish iterations, largest relative margin error 8.7e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 7 (1.38% of listings), prio1 4 (0.34% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.53 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.82 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.926, largest E 221.3; sum E 8557.0 (= observed total weight 8557)
+  home_ses communities: best off-diagonal Q_spa 0.2207; communities per seed {4: 21, 5: 79}; stability ARI 0.838
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2201; communities per seed {4: 22, 5: 78}; stability ARI 0.802
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.769
+    home_ses: 5 communities; most copay in C2: 11 of 14 copay schools (by comuna: IQUIQUE 11); C2 has 11 schools in 1 comuna(s), 0 free (by comuna: none)
+    home_ses         far>=4.2km copay-copay   24 pairs: observed  261, expected    45.7, obs/exp  5.72, null 95% 30-64, p 0.0010, pairs with p<=0.05: 15
+    home_ses         far>=4.2km free-free    797 pairs: observed  366, expected   661.9, obs/exp  0.55, null 95% 579-750, p 1.0000, pairs with p<=0.05: 39
+    home_ses         far>=4.2km copay-free   422 pairs: observed  327, expected   764.9, obs/exp  0.43, null 95% 686-845, p 1.0000, pairs with p<=0.05: 17
+
+== descriptive (not part of any null): families listing a far pair (>= 4.20 km, the median school-pair distance) ==
+  all null families in this network: 1,389 families, prioritario 60.8%
+  at least one far copay-copay pair: 112 families, prioritario 33.0%
+  at least one far free-free pair: 87 families, prioritario 59.8%
+  at least one far copay-free pair: 98 families, prioritario 44.9%
+
+== home null, drop5km: 1,377 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 8,497 of 9,396 co-listings remain) ==
+  distance bins: 20 equal-count bins of 97,273 candidate (family, school) pairs; inner edges 0.72, 1.08, 1.41, 1.74, 2.10, 2.50, 2.92, 3.35, 3.81, 4.34, 4.97, 5.61, 6.18, 6.69, 7.12, 7.58, 8.11, 8.77, 9.57 km
+  [home1] fit: 159 L-BFGS + 1 polish iterations, largest relative margin error 3.8e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.98 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.08 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.392, largest E 221.4; sum E 8497.0 (= observed total weight 8497)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2193; communities per seed {4: 21, 5: 79}; stability ARI 0.818
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2196; communities per seed {4: 25, 5: 75}; stability ARI 0.787
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.769
+    home1_drop5km: 5 communities; most copay in C2: 11 of 14 copay schools (by comuna: IQUIQUE 11); C2 has 11 schools in 1 comuna(s), 0 free (by comuna: none)
+    home1_drop5km    far>=4.2km copay-copay   24 pairs: observed  258, expected    44.5, obs/exp  5.80, null 95% 29-61, p 0.0010, pairs with p<=0.05: 15
+    home1_drop5km    far>=4.2km free-free    797 pairs: observed  365, expected   655.4, obs/exp  0.56, null 95% 573-744, p 1.0000, pairs with p<=0.05: 41
+    home1_drop5km    far>=4.2km copay-free   422 pairs: observed  322, expected   752.4, obs/exp  0.43, null 95% 677-831, p 1.0000, pairs with p<=0.05: 16
+  [home_ses] fit: 145 L-BFGS + 0 polish iterations, largest relative margin error 7.0e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.81 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.15 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.351, largest E 221.7; sum E 8497.0 (= observed total weight 8497)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2184; communities per seed {4: 17, 5: 83}; stability ARI 0.796
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2187; communities per seed {4: 21, 5: 79}; stability ARI 0.798
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.769
+    home_ses_drop5km: 5 communities; most copay in C2: 11 of 14 copay schools (by comuna: IQUIQUE 11); C2 has 11 schools in 1 comuna(s), 0 free (by comuna: none)
+    home_ses_drop5km far>=4.2km copay-copay   24 pairs: observed  258, expected    45.0, obs/exp  5.73, null 95% 29-63, p 0.0010, pairs with p<=0.05: 15
+    home_ses_drop5km far>=4.2km free-free    797 pairs: observed  365, expected   651.9, obs/exp  0.56, null 95% 562-746, p 1.0000, pairs with p<=0.05: 40
+    home_ses_drop5km far>=4.2km copay-free   422 pairs: observed  322, expected   747.6, obs/exp  0.43, null 95% 671-827, p 1.0000, pairs with p<=0.05: 14
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.508      1.000           1.000           1.000
+1          0.918      0.557           0.544           0.563
+2          1.251      0.403           0.383           0.416
+3          1.578      0.300           0.265           0.321
+4          1.937      0.197           0.196           0.196
+5          2.321      0.131           0.126           0.133
+6          2.731      0.111           0.118           0.106
+7          3.156      0.068           0.075           0.063
+8          3.605      0.052           0.052           0.052
+9          4.111      0.047           0.065           0.035
+10         4.698      0.038           0.057           0.026
+11         5.372      0.021           0.033           0.014
+12         5.969      0.021           0.028           0.016
+13         6.508      0.012           0.015           0.009
+14         6.960      0.012           0.020           0.006
+15         7.408      0.011           0.019           0.006
+16         7.906      0.012           0.020           0.006
+17         8.524      0.013           0.017           0.010
+18         9.270      0.010           0.016           0.006
+19        10.341      0.007           0.010           0.005
+  home1:all: g at bin 10 (median 4.7 km) = 0.038 of bin 0; last bin 0.0069
+  home_ses:prio0: g at bin 10 (median 4.7 km) = 0.057 of bin 0; last bin 0.0095
+  home_ses:prio1: g at bin 10 (median 4.7 km) = 0.026 of bin 0; last bin 0.0051
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.585  0.769     0.769          0.769             0.769
+home0                            0.585  1.000  0.526     0.526          0.526             0.526
+home1                            0.769  0.526  1.000     1.000          1.000             1.000
+home_ses                         0.769  0.526  1.000     1.000          1.000             1.000
+home1_drop5km                    0.769  0.526  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.769  0.526  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 4, home0 3, home1 5, home_ses 5, home1_drop5km 5, home_ses_drop5km 5
+
+[medio1] Iquique + Alto Hospicio (1101, 1107), SAE 2024, cod_nivel [9]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  2,237 families, 207 list one city school (left out of the null, as in steps 14-15); null families 2,030, 49 schools; 8,312 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,247 (61.4%)
+  calidad_georef: 1: 1277, 2: 434, 4: 180, 5: 139  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 180 (8.9%) of 2,030 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 46 (2.5% of the kept families); km to the nearest school: 5-10 km 0, 10-20 km 4, 20-50 km 20, > 50 km 22
+    nearest school of the 5-20 km homes, by comuna: IQUIQUE 4
+  copay schools: 12 of 49; schools by comuna (copay): IQUIQUE 32 (12); ALTO HOSPICIO 17 (0)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (49 of 49 schools, 16,211 co-listings; converged=True, lbfgs=61, max row err 5.2e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2635; communities per seed {3: 100}; stability ARI 1.000
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.32 km apart (the grade's median pair distance): 20 copay-copay, 237 copay-free, 331 free-free (of 66, 444, 666 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,850 families (calidad_georef 4 dropped from observed and null; 16,211 of 17,515 co-listings remain) ==
+  distance bins: 20 equal-count bins of 90,650 candidate (family, school) pairs; inner edges 0.75, 1.10, 1.42, 1.74, 2.07, 2.44, 2.84, 3.26, 3.71, 4.17, 4.68, 5.30, 5.89, 6.42, 6.92, 7.46, 8.10, 8.87, 9.83 km
+  [home0] fit: 34 L-BFGS + 0 polish iterations, largest relative margin error 9.4e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.84 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.35 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.950, largest E 119.3; sum E 16211.0 (= observed total weight 16211)
+  home0 communities: best off-diagonal Q_spa 0.5035; communities per seed {3: 100}; stability ARI 0.946
+  home0 (E from seed 2): best off-diagonal Q_spa 0.5036; communities per seed {3: 100}; stability ARI 0.946
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 1.000
+    home0: 3 communities; most copay in C2: 12 of 12 copay schools (by comuna: IQUIQUE 12); C2 has 23 schools in 1 comuna(s), 11 free (by comuna: IQUIQUE 11)
+    home0            far>=4.3km copay-copay   20 pairs: observed  630, expected   189.1, obs/exp  3.33, null 95% 157-225, p 0.0010, pairs with p<=0.05: 13
+    home0            far>=4.3km free-free    331 pairs: observed 1172, expected  5136.4, obs/exp  0.23, null 95% 4979-5295, p 1.0000, pairs with p<=0.05: 18
+    home0            far>=4.3km copay-free   237 pairs: observed  601, expected  2757.0, obs/exp  0.22, null 95% 2637-2896, p 1.0000, pairs with p<=0.05: 10
+    check vs stage 20 shuffle mean on 867 observed edges: correlation 0.9971, max |diff| 11.79, median ratio 0.959
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 49 L-BFGS + 0 polish iterations, largest relative margin error 5.3e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 46 (1.90% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.92 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.91 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.026, largest E 141.2; sum E 16211.0 (= observed total weight 16211)
+  home1 communities: best off-diagonal Q_spa 0.3574; communities per seed {3: 100}; stability ARI 1.000
+  home1 (E from seed 2): best off-diagonal Q_spa 0.3571; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 1.000
+    home1: 3 communities; most copay in C2: 12 of 12 copay schools (by comuna: IQUIQUE 12); C2 has 23 schools in 1 comuna(s), 11 free (by comuna: IQUIQUE 11)
+    home1            far>=4.3km copay-copay   20 pairs: observed  630, expected   118.5, obs/exp  5.32, null 95% 92-145, p 0.0010, pairs with p<=0.05: 17
+    home1            far>=4.3km free-free    331 pairs: observed 1172, expected  2557.9, obs/exp  0.46, null 95% 2397-2717, p 1.0000, pairs with p<=0.05: 30
+    home1            far>=4.3km copay-free   237 pairs: observed  601, expected  1428.0, obs/exp  0.42, null 95% 1320-1542, p 1.0000, pairs with p<=0.05: 24
+  [home_ses] fit: 56 L-BFGS + 0 polish iterations, largest relative margin error 2.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 17 (1.69% of listings), prio1 29 (2.04% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.47 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.072, largest E 141.7; sum E 16211.0 (= observed total weight 16211)
+  home_ses communities: best off-diagonal Q_spa 0.3561; communities per seed {3: 100}; stability ARI 1.000
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.3559; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 1.000
+    home_ses: 3 communities; most copay in C2: 12 of 12 copay schools (by comuna: IQUIQUE 12); C2 has 23 schools in 1 comuna(s), 11 free (by comuna: IQUIQUE 11)
+    home_ses         far>=4.3km copay-copay   20 pairs: observed  630, expected   119.4, obs/exp  5.28, null 95% 92-146, p 0.0010, pairs with p<=0.05: 17
+    home_ses         far>=4.3km free-free    331 pairs: observed 1172, expected  2550.9, obs/exp  0.46, null 95% 2397-2722, p 1.0000, pairs with p<=0.05: 28
+    home_ses         far>=4.3km copay-free   237 pairs: observed  601, expected  1426.9, obs/exp  0.42, null 95% 1330-1539, p 1.0000, pairs with p<=0.05: 25
+
+== descriptive (not part of any null): families listing a far pair (>= 4.32 km, the median school-pair distance) ==
+  all null families in this network: 1,850 families, prioritario 61.1%
+  at least one far copay-copay pair: 216 families, prioritario 35.2%
+  at least one far free-free pair: 344 families, prioritario 66.9%
+  at least one far copay-free pair: 213 families, prioritario 58.2%
+
+== home null, drop5km: 1,804 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 16,034 of 17,515 co-listings remain) ==
+  distance bins: 20 equal-count bins of 88,396 candidate (family, school) pairs; inner edges 0.73, 1.09, 1.39, 1.71, 2.03, 2.38, 2.77, 3.18, 3.60, 4.05, 4.54, 5.10, 5.71, 6.24, 6.73, 7.23, 7.83, 8.51, 9.32 km
+  [home1] fit: 47 L-BFGS + 0 polish iterations, largest relative margin error 5.0e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.70 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.850, largest E 137.6; sum E 16034.0 (= observed total weight 16034)
+  home1_drop5km communities: best off-diagonal Q_spa 0.3565; communities per seed {3: 100}; stability ARI 1.000
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.3563; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 1.000
+    home1_drop5km: 3 communities; most copay in C2: 12 of 12 copay schools (by comuna: IQUIQUE 12); C2 has 23 schools in 1 comuna(s), 11 free (by comuna: IQUIQUE 11)
+    home1_drop5km    far>=4.3km copay-copay   20 pairs: observed  619, expected   116.9, obs/exp  5.30, null 95% 92-144, p 0.0010, pairs with p<=0.05: 17
+    home1_drop5km    far>=4.3km free-free    331 pairs: observed 1130, expected  2491.2, obs/exp  0.45, null 95% 2330-2662, p 1.0000, pairs with p<=0.05: 28
+    home1_drop5km    far>=4.3km copay-free   237 pairs: observed  589, expected  1397.5, obs/exp  0.42, null 95% 1287-1518, p 1.0000, pairs with p<=0.05: 26
+  [home_ses] fit: 49 L-BFGS + 0 polish iterations, largest relative margin error 5.2e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.74 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.08 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.800, largest E 137.9; sum E 16034.0 (= observed total weight 16034)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.3554; communities per seed {3: 100}; stability ARI 1.000
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.3552; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 1.000
+    home_ses_drop5km: 3 communities; most copay in C2: 12 of 12 copay schools (by comuna: IQUIQUE 12); C2 has 23 schools in 1 comuna(s), 11 free (by comuna: IQUIQUE 11)
+    home_ses_drop5km far>=4.3km copay-copay   20 pairs: observed  619, expected   117.9, obs/exp  5.25, null 95% 93-145, p 0.0010, pairs with p<=0.05: 17
+    home_ses_drop5km far>=4.3km free-free    331 pairs: observed 1130, expected  2482.0, obs/exp  0.46, null 95% 2316-2648, p 1.0000, pairs with p<=0.05: 27
+    home_ses_drop5km far>=4.3km copay-free   237 pairs: observed  589, expected  1399.2, obs/exp  0.42, null 95% 1293-1516, p 1.0000, pairs with p<=0.05: 25
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.517      1.000           1.000           1.000
+1          0.937      0.616           0.646           0.594
+2          1.265      0.481           0.525           0.451
+3          1.573      0.429           0.486           0.394
+4          1.907      0.308           0.361           0.276
+5          2.245      0.239           0.280           0.215
+6          2.633      0.174           0.196           0.161
+7          3.052      0.121           0.147           0.107
+8          3.480      0.104           0.114           0.098
+9          3.932      0.089           0.116           0.074
+10         4.420      0.065           0.080           0.056
+11         4.975      0.052           0.079           0.038
+12         5.606      0.026           0.040           0.019
+13         6.161      0.032           0.047           0.025
+14         6.666      0.017           0.026           0.012
+15         7.178      0.021           0.034           0.015
+16         7.773      0.028           0.041           0.022
+17         8.470      0.033           0.042           0.027
+18         9.292      0.023           0.033           0.018
+19        10.227      0.013           0.019           0.010
+  home1:all: g at bin 10 (median 4.4 km) = 0.065 of bin 0; last bin 0.0131
+  home_ses:prio0: g at bin 10 (median 4.4 km) = 0.080 of bin 0; last bin 0.0195
+  home_ses:prio1: g at bin 10 (median 4.4 km) = 0.056 of bin 0; last bin 0.0099
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4                 1.0    1.0    1.0       1.0            1.0               1.0
+home0                              1.0    1.0    1.0       1.0            1.0               1.0
+home1                              1.0    1.0    1.0       1.0            1.0               1.0
+home_ses                           1.0    1.0    1.0       1.0            1.0               1.0
+home1_drop5km                      1.0    1.0    1.0       1.0            1.0               1.0
+home_ses_drop5km                   1.0    1.0    1.0       1.0            1.0               1.0
+  communities: spatial_double_no4 3, home0 3, home1 3, home_ses 3, home1_drop5km 3, home_ses_drop5km 3

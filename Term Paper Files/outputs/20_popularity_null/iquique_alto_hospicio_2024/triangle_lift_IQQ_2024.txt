@@ -1,0 +1,13 @@
+Iquique + Alto Hospicio (IQQ_2024), SAE 2024: triangle_lift
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Triangle lift. T = sum_i sum_(j != h) w_ij w_ih w_jh / sum_i sum_(j != h) w_ij w_ih, the wedge-weighted mean weight of the closing edge. lift = T_obs / mean T_null; lift_null_lo/hi = null 2.5/97.5% of T divided by its mean. The null keeps list lengths, so the C(k,3) triangles each list adds are in both.
+
+
+  spec  T_obs  T_null_mean  T_null_sd  T_null_lo  T_null_hi  lift  lift_null_lo  lift_null_hi  p_upper  p_lower  n_null
+  prek  37.33         16.2     0.2868      15.65      16.76 2.304        0.9659         1.035 0.000999        1    1000
+     k  14.95        8.332     0.2733        7.8      8.874 1.795        0.9361         1.065 0.000999        1    1000
+    b1     29        10.32     0.1845      9.984      10.69 2.811        0.9675         1.036 0.000999        1    1000
+  b2_6  53.49        21.22     0.3613      20.53      21.98  2.52        0.9673         1.035 0.000999        1    1000
+  b7_8  63.73        27.74     0.5207      26.78      28.73 2.298        0.9654         1.036 0.000999        1    1000
+medio1  64.58        33.56     0.4036      32.79      34.36 1.924        0.9771         1.024 0.000999        1    1000

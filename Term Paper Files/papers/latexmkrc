@@ -1,0 +1,6 @@
+# latexmk config for papers/cnet505x/*.tex: pdflatex + biber.
+# Usage from a paper folder:  latexmk -r ../latexmkrc Kumar_5051.tex
+$pdf_mode = 1;
+$pdflatex = 'pdflatex -interaction=nonstopmode -halt-on-error -file-line-error %O %S';
+$bibtex_use = 2;   # run biber when the .bcf changes; clean .bbl with -c
+@generated_exts = (@generated_exts, 'run.xml', 'bcf');

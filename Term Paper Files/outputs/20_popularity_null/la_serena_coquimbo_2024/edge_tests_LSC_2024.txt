@@ -1,0 +1,77 @@
+[prek] Pre-K: La Serena + Coquimbo, SAE 2024, cod_nivel [-1]; continuity rows dropped
+  2,450 families, 101 schools; 125 list one city school; mean city-list length 2.94
+  1,337 edges of 5,050 possible; median weight 2, max 133
+  families shuffled (>= 2 schools), by grade: -1: 2,325
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 834 of 1337; t-test (two-tailed): 51; one-tailed: 66
+  shuffle test (φ > 0, p <= 0.05): seed 1 511, seed 2 517; changing status 18; with BH 422
+  shuffle on raw counts (V3): 438
+  BOTH (Candia's full recipe): 51; t-test edges failing the shuffle: 0
+  null φ: mean 0.0002, median sd 0.0069; null mean weight / (Mi Mj / 2Z): median 0.99 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[k] Kinder: La Serena + Coquimbo, SAE 2024, cod_nivel [0]; continuity rows dropped
+  825 families, 99 schools; 63 list one city school; mean city-list length 3.11
+  949 edges of 4,851 possible; median weight 2, max 54
+  families shuffled (>= 2 schools), by grade: 0: 762
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 728 of 949; t-test (two-tailed): 8; one-tailed: 21
+  shuffle test (φ > 0, p <= 0.05): seed 1 376, seed 2 382; changing status 20; with BH 267
+  shuffle on raw counts (V3): 302
+  BOTH (Candia's full recipe): 8; t-test edges failing the shuffle: 0
+  null φ: mean 0.0003, median sd 0.0109; null mean weight / (Mi Mj / 2Z): median 0.97 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b1] 1° básico: La Serena + Coquimbo, SAE 2024, cod_nivel [1]; continuity rows dropped
+  1,816 families, 134 schools; 183 list one city school; mean city-list length 3.43
+  2,003 edges of 8,911 possible; median weight 2, max 135
+  families shuffled (>= 2 schools), by grade: 1: 1,633
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 1485 of 2003; t-test (two-tailed): 34; one-tailed: 58
+  shuffle test (φ > 0, p <= 0.05): seed 1 849, seed 2 846; changing status 29; with BH 686
+  shuffle on raw counts (V3): 699
+  BOTH (Candia's full recipe): 34; t-test edges failing the shuffle: 0
+  null φ: mean 0.0001, median sd 0.0065; null mean weight / (Mi Mj / 2Z): median 1.01 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b2_6] 2°–6° básico: La Serena + Coquimbo, SAE 2024, cod_nivel [2, 3, 4, 5, 6]; continuity rows dropped
+  3,459 families, 130 schools; 870 list one city school; mean city-list length 3.15
+  2,227 edges of 8,385 possible; median weight 3, max 333
+  families shuffled (>= 2 schools), by grade: 2: 306, 3: 449, 4: 512, 5: 649, 6: 673
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, stratified by grade) ==
+  φ > 0: 1424 of 2227; t-test (two-tailed): 57; one-tailed: 83
+  shuffle test (φ > 0, p <= 0.05): seed 1 910, seed 2 917; changing status 29; with BH 742
+  shuffle on raw counts (V3): 725
+  BOTH (Candia's full recipe): 57; t-test edges failing the shuffle: 0
+  null φ: mean 0.0002, median sd 0.0045; null mean weight / (Mi Mj / 2Z): median 1.12 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b7_8] 7°–8° básico: La Serena + Coquimbo, SAE 2024, cod_nivel [7, 8]; continuity rows dropped
+  2,421 families, 128 schools; 593 list one city school; mean city-list length 3.21
+  1,938 edges of 8,128 possible; median weight 3, max 222
+  families shuffled (>= 2 schools), by grade: 7: 1,044, 8: 784
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, stratified by grade) ==
+  φ > 0: 1282 of 1938; t-test (two-tailed): 32; one-tailed: 54
+  shuffle test (φ > 0, p <= 0.05): seed 1 777, seed 2 777; changing status 24; with BH 597
+  shuffle on raw counts (V3): 656
+  BOTH (Candia's full recipe): 32; t-test edges failing the shuffle: 0
+  null φ: mean 0.0002, median sd 0.0055; null mean weight / (Mi Mj / 2Z): median 1.00 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[medio1] 1° medio: La Serena + Coquimbo, SAE 2024, cod_nivel [9]; continuity rows dropped
+  3,070 families, 81 schools; 242 list one city school; mean city-list length 4.36
+  2,371 edges of 3,240 possible; median weight 6, max 256
+  families shuffled (>= 2 schools), by grade: 9: 2,828
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 1025 of 2371; t-test (two-tailed): 65; one-tailed: 93
+  shuffle test (φ > 0, p <= 0.05): seed 1 687, seed 2 679; changing status 10; with BH 603
+  shuffle on raw counts (V3): 721
+  BOTH (Candia's full recipe): 65; t-test edges failing the shuffle: 0
+  null φ: mean 0.0002, median sd 0.0036; null mean weight / (Mi Mj / 2Z): median 0.93 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)

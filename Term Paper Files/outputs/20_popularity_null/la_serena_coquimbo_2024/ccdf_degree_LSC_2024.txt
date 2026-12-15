@@ -1,0 +1,13 @@
+La Serena + Coquimbo (LSC_2024), SAE 2024: ccdf_degree
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Binary degree CCDF vs the curveball null (degree = schools co-listed at least once with i). Same format as ccdf_strength; rows: every integer degree 0..n. Saturates on dense networks (ANF density 0.65-0.99).
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_degree_obs  mean_degree_null  max_degree_obs  max_degree_null_mean
+  prek    0.4741        0.05859        0.07896 0.000999            26.48             49.38              60                 90.23
+     k    0.3529        0.06001        0.09259 0.000999            19.17              31.9              47                 74.67
+    b1    0.5348        0.04765        0.06284 0.000999             29.9             59.43              80                 115.1
+  b2_6    0.4371        0.05313        0.07795 0.000999            34.26             60.41              76                 117.7
+  b7_8    0.3827        0.04958         0.0678 0.000999            30.28             48.19              73                 104.8
+medio1    0.8348        0.09272         0.1864 0.000999            58.54             77.41              80                    80

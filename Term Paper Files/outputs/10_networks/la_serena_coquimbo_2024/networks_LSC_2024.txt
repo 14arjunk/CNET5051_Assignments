@@ -1,0 +1,57 @@
+La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024
+
+[pooled] all grades: 15,606 families, 155 schools
+  families listing only 1 city school (add no edges): 2,462 (15.8%); mean city-list length 3.43
+  edges 4,515 of 11,935 possible (density 0.38); w=1 23.4%, median w 5, max w 1071
+  coords for 155/155 schools; prioritario share of listings 56.5% (families with missing flag: 0)
+  heaviest edge: 579 -- 583, weight 1071
+  listings outside the city by its 15,606 families: 697 of 54,281 (1.3%), by 318 families; top comunas: VICUÑA 163, OVALLE 102, ANTOFAGASTA 63
+
+[pooled_cortes] all grades, system-added rows kept (as Cortés 2026): 15,828 families, 156 schools
+  families listing only 1 city school (add no edges): 736 (4.6%); mean city-list length 3.80
+  edges 5,510 of 12,090 possible (density 0.46); w=1 22.9%, median w 5, max w 1079
+  coords for 156/156 schools; prioritario share of listings 57.2% (families with missing flag: 0)
+  heaviest edge: 579 -- 583, weight 1079
+  listings outside the city by its 15,828 families: 2,242 of 62,347 (3.6%), by 1,216 families; top comunas: ANTOFAGASTA 260, VICUÑA 237, OVALLE 182
+
+[prek] Pre-K: 2,450 families, 101 schools
+  families listing only 1 city school (add no edges): 125 (5.1%); mean city-list length 2.94
+  edges 1,337 of 5,050 possible (density 0.26); w=1 37.0%, median w 2, max w 133
+  coords for 101/101 schools; prioritario share of listings 53.8% (families with missing flag: 0)
+  heaviest edge: 567 -- 13565, weight 133
+  listings outside the city by its 2,450 families: 48 of 7,251 (0.7%), by 29 families; top comunas: VICUÑA 12, OVALLE 8, QUILICURA 4
+
+[k] Kinder: 825 families, 99 schools
+  families listing only 1 city school (add no edges): 63 (7.6%); mean city-list length 3.11
+  edges 949 of 4,851 possible (density 0.20); w=1 48.3%, median w 2, max w 54
+  coords for 99/99 schools; prioritario share of listings 45.6% (families with missing flag: 0)
+  heaviest edge: 13446 -- 13535, weight 54
+  listings outside the city by its 825 families: 6 of 2,568 (0.2%), by 3 families; top comunas: VALLENAR 3, SANTIAGO 2, MAIPÚ 1
+
+[b1] 1° básico: 1,816 families, 134 schools
+  families listing only 1 city school (add no edges): 183 (10.1%); mean city-list length 3.43
+  edges 2,003 of 8,911 possible (density 0.22); w=1 39.2%, median w 2, max w 135
+  coords for 134/134 schools; prioritario share of listings 55.8% (families with missing flag: 0)
+  heaviest edge: 579 -- 583, weight 135
+  listings outside the city by its 1,816 families: 59 of 6,294 (0.9%), by 47 families; top comunas: VICUÑA 36, ANDACOLLO 5, OVALLE 4
+
+[b2_6] 2°–6° básico: 3,459 families, 130 schools
+  families listing only 1 city school (add no edges): 870 (25.2%); mean city-list length 3.15
+  edges 2,227 of 8,385 possible (density 0.27); w=1 32.8%, median w 3, max w 333
+  coords for 130/130 schools; prioritario share of listings 52.9% (families with missing flag: 0)
+  heaviest edge: 579 -- 583, weight 333
+  listings outside the city by its 3,459 families: 76 of 10,975 (0.7%), by 32 families; top comunas: ANTOFAGASTA 14, OVALLE 8, ARICA 7
+
+[b7_8] 7°–8° básico: 2,421 families, 128 schools
+  families listing only 1 city school (add no edges): 593 (24.5%); mean city-list length 3.21
+  edges 1,938 of 8,128 possible (density 0.24); w=1 34.3%, median w 3, max w 222
+  coords for 128/128 schools; prioritario share of listings 57.2% (families with missing flag: 0)
+  heaviest edge: 579 -- 583, weight 222
+  listings outside the city by its 2,421 families: 79 of 7,862 (1.0%), by 32 families; top comunas: VICUÑA 16, IQUIQUE 10, ANDACOLLO 9
+
+[medio1] 1° medio: 3,070 families, 81 schools
+  families listing only 1 city school (add no edges): 242 (7.9%); mean city-list length 4.36
+  edges 2,371 of 3,240 possible (density 0.73); w=1 18.3%, median w 6, max w 256
+  coords for 81/81 schools; prioritario share of listings 62.7% (families with missing flag: 0)
+  heaviest edge: 579 -- 583, weight 256
+  listings outside the city by its 3,070 families: 330 of 13,716 (2.4%), by 137 families; top comunas: VICUÑA 92, OVALLE 70, ANDACOLLO 36

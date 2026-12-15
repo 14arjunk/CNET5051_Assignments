@@ -1,0 +1,59 @@
+Antofagasta, SAE 2024: Stage 30 Step 1c diagnostics (double spatial null)
+  Balancing factors a_i = x_i / k_i (double null) and 100-seed Leiden ensemble stability.
+  K_eff = exp(-sum_c p_c ln p_c) (Hill-1, weighted by school listing count `popularity`;
+  matches docs/statistics_review.md §3(e)). No consensus partition is constructed.
+
+[prek] Pre-K (41 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.57e-11; a_i p10=0.76, med=1.00, p90=1.33 (max/min 28.8x); Spearman(a_i, mean_dist) = -0.169
+  highest a_i / med: 318 (ANTOFAGASTA, 20.65x, d̄=21.4km), 329 (ANTOFAGASTA, 2.61x, d̄=8.9km), 31340 (ANTOFAGASTA, 2.11x, d̄=7.6km)
+  lowest  a_i / med: 297 (ANTOFAGASTA, 0.72x, d̄=5.3km), 12800 (ANTOFAGASTA, 0.72x, d̄=5.3km), 298 (ANTOFAGASTA, 0.72x, d̄=5.3km)
+  off-diagonal Q_spa: best 0.2649 (min 0.2649, med 0.2649, 100/100 within 1% of best)
+  communities K: best 3, range 3–3, mode 3 (100%), counts {3: 100}
+  K_eff (listings): best 2.81, med 2.81 [p10 2.81, p90 2.81, range 2.81–2.81] (schools-weighted: best 2.93, med 2.93)
+  co-assignment: mean ARI vs best 1.000 (min 1.000); pairs always same 33.4%, always diff 66.6%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.000 bits
+
+[k] Kinder (47 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.81e-11; a_i p10=0.86, med=1.00, p90=1.26 (max/min 11.6x); Spearman(a_i, mean_dist) = -0.185
+  highest a_i / med: 318 (ANTOFAGASTA, 9.37x, d̄=21.6km), 329 (ANTOFAGASTA, 2.40x, d̄=8.6km), 31340 (ANTOFAGASTA, 1.71x, d̄=7.8km)
+  lowest  a_i / med: 305 (ANTOFAGASTA, 0.81x, d̄=5.0km), 317 (ANTOFAGASTA, 0.82x, d̄=5.1km), 12962 (ANTOFAGASTA, 0.85x, d̄=5.2km)
+  off-diagonal Q_spa: best 0.2601 (min 0.2601, med 0.2601, 100/100 within 1% of best)
+  communities K: best 3, range 3–3, mode 3 (100%), counts {3: 100}
+  K_eff (listings): best 2.85, med 2.85 [p10 2.85, p90 2.85, range 2.85–2.85] (schools-weighted: best 2.40, med 2.40)
+  co-assignment: mean ARI vs best 1.000 (min 1.000); pairs always same 47.3%, always diff 52.7%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.000 bits
+
+[b1] 1° básico (60 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.95e-11; a_i p10=0.86, med=1.00, p90=1.31 (max/min 27.8x); Spearman(a_i, mean_dist) = -0.176
+  highest a_i / med: 318 (ANTOFAGASTA, 22.31x, d̄=21.3km), 329 (ANTOFAGASTA, 2.95x, d̄=8.7km), 304 (ANTOFAGASTA, 1.96x, d̄=6.9km)
+  lowest  a_i / med: 305 (ANTOFAGASTA, 0.80x, d̄=4.6km), 12878 (ANTOFAGASTA, 0.82x, d̄=4.6km), 12945 (ANTOFAGASTA, 0.85x, d̄=4.7km)
+  off-diagonal Q_spa: best 0.2054 (min 0.1964, med 0.2050, 69/100 within 1% of best)
+  communities K: best 4, range 3–4, mode 4 (81%), counts {3: 19, 4: 81}
+  K_eff (listings): best 3.49, med 3.46 [p10 2.77, p90 3.63, range 2.50–3.70] (schools-weighted: best 3.43, med 3.67)
+  co-assignment: mean ARI vs best 0.658 (min 0.376); pairs always same 12.7%, always diff 43.1%, ambiguous [0.1,0.9] 26.5%, mean entropy 0.249 bits
+
+[b2_6] 2°–6° básico (60 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 6.17e-11; a_i p10=0.85, med=1.00, p90=1.32 (max/min 49.8x); Spearman(a_i, mean_dist) = -0.250
+  highest a_i / med: 318 (ANTOFAGASTA, 40.34x, d̄=21.3km), 329 (ANTOFAGASTA, 2.86x, d̄=8.7km), 304 (ANTOFAGASTA, 1.85x, d̄=6.9km)
+  lowest  a_i / med: 12878 (ANTOFAGASTA, 0.81x, d̄=4.6km), 305 (ANTOFAGASTA, 0.82x, d̄=4.6km), 12945 (ANTOFAGASTA, 0.84x, d̄=4.7km)
+  off-diagonal Q_spa: best 0.2267 (min 0.2205, med 0.2262, 93/100 within 1% of best)
+  communities K: best 3, range 3–4, mode 3 (98%), counts {3: 98, 4: 2}
+  K_eff (listings): best 2.98, med 2.97 [p10 2.97, p90 2.97, range 2.58–3.17] (schools-weighted: best 2.58, med 2.43)
+  co-assignment: mean ARI vs best 0.841 (min 0.703); pairs always same 38.6%, always diff 44.7%, ambiguous [0.1,0.9] 0.1%, mean entropy 0.052 bits
+
+[b7_8] 7°–8° básico (60 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.01e-11; a_i p10=0.92, med=1.00, p90=1.15 (max/min 13.6x); Spearman(a_i, mean_dist) = -0.030
+  highest a_i / med: 318 (ANTOFAGASTA, 11.91x, d̄=21.3km), 329 (ANTOFAGASTA, 2.07x, d̄=8.7km), 304 (ANTOFAGASTA, 1.62x, d̄=6.9km)
+  lowest  a_i / med: 305 (ANTOFAGASTA, 0.87x, d̄=4.7km), 12945 (ANTOFAGASTA, 0.88x, d̄=4.8km), 317 (ANTOFAGASTA, 0.89x, d̄=4.8km)
+  off-diagonal Q_spa: best 0.2103 (min 0.2103, med 0.2103, 100/100 within 1% of best)
+  communities K: best 3, range 3–3, mode 3 (100%), counts {3: 100}
+  K_eff (listings): best 2.82, med 2.82 [p10 2.82, p90 2.82, range 2.82–2.82] (schools-weighted: best 2.59, med 2.59)
+  co-assignment: mean ARI vs best 1.000 (min 1.000); pairs always same 43.1%, always diff 56.9%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.000 bits
+
+[medio1] 1° medio (37 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.94e-11; a_i p10=0.93, med=1.00, p90=1.21 (max/min 1.7x); Spearman(a_i, mean_dist) = +0.874
+  highest a_i / med: 329 (ANTOFAGASTA, 1.49x, d̄=8.3km), 31340 (ANTOFAGASTA, 1.32x, d̄=7.5km), 304 (ANTOFAGASTA, 1.28x, d̄=6.5km)
+  lowest  a_i / med: 284 (ANTOFAGASTA, 0.88x, d̄=4.2km), 285 (ANTOFAGASTA, 0.90x, d̄=4.1km), 12958 (ANTOFAGASTA, 0.91x, d̄=4.0km)
+  off-diagonal Q_spa: best 0.2468 (min 0.2468, med 0.2468, 100/100 within 1% of best)
+  communities K: best 2, range 2–2, mode 2 (100%), counts {2: 100}
+  K_eff (listings): best 1.99, med 1.99 [p10 1.99, p90 1.99, range 1.99–1.99] (schools-weighted: best 1.94, med 1.94)
+  co-assignment: mean ARI vs best 1.000 (min 1.000); pairs always same 51.7%, always diff 48.3%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.000 bits
+

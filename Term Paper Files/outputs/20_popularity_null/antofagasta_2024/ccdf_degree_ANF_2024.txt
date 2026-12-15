@@ -1,0 +1,13 @@
+Antofagasta (ANF_2024), SAE 2024: ccdf_degree
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Binary degree CCDF vs the curveball null (degree = schools co-listed at least once with i). Same format as ccdf_strength; rows: every integer degree 0..n. Saturates on dense networks (ANF density 0.65-0.99).
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_degree_obs  mean_degree_null  max_degree_obs  max_degree_null_mean
+  prek     0.642         0.1298         0.2244 0.000999            35.17             39.15              40                    40
+     k    0.4212         0.1175         0.1746 0.000999             33.7             39.37              45                    46
+    b1    0.5623          0.114         0.1694 0.000999             41.8              52.3              58                    59
+  b2_6     0.541        0.08746         0.1174 0.000999            38.07             50.15              53                    59
+  b7_8    0.1848         0.1255         0.2412 0.003996             44.1             46.03              58                 58.66
+medio1    0.1605       0.001649        0.07943 0.000999            35.78                36              36                    36

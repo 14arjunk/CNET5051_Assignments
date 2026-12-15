@@ -1,0 +1,113 @@
+[prek] Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024, cod_nivel [-1]: 236 schools, 3,031 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 12275.0000 12275.0000   0.0000       NaN   1.0000   1.0000
+            density     0.1093     0.2628   0.0016  -95.1794   1.0000   0.0010
+  clustering_barrat     0.6551     0.6017   0.0058    9.1594   0.0010   1.0000
+      strength_gini     0.4859     0.4867   0.0032   -0.2605   0.5984   0.4026
+     mean_disparity     0.1024     0.0359   0.0021   31.8621   0.0010   1.0000
+  assort_popularity     0.1229    -0.0210   0.0075   19.2563   0.0010   1.0000
+         assort_ive     0.3386    -0.0106   0.0084   41.4782   0.0010   1.0000
+       assort_copay     0.2173    -0.0122   0.0084   27.3953   0.0010   1.0000
+  assort_dependency     0.2891    -0.0054   0.0094   31.3802   0.0010   1.0000
+  mean_colisting_km     2.1699    11.0034   0.0569 -155.1282   1.0000   0.0010
+share_weight_lt_2km     0.6337     0.0814   0.0025  224.5711   0.0010   1.0000
+       modularity_q     0.6832     0.0801   0.0019  319.3569   0.0010   1.0000
+      n_communities     6.0000     5.8280   0.6135    0.2803   0.7213   0.8911
+          assort_tp    -0.0211    -0.0064   0.0084   -1.7551   0.9770   0.0250
+
+[k] Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024, cod_nivel [0]: 251 schools, 1,707 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic  observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 4454.0000  4454.0000   0.0000      NaN   1.0000   1.0000
+            density    0.0544     0.1050   0.0008 -59.7890   1.0000   0.0010
+  clustering_barrat    0.5990     0.5223   0.0109   7.0357   0.0010   1.0000
+      strength_gini    0.5904     0.5687   0.0045   4.7965   0.0010   1.0000
+     mean_disparity    0.1810     0.1189   0.0058  10.6324   0.0010   1.0000
+  assort_popularity    0.1948    -0.0261   0.0126  17.5798   0.0010   1.0000
+         assort_ive    0.3157    -0.0106   0.0143  22.8276   0.0010   1.0000
+       assort_copay    0.2132    -0.0110   0.0145  15.4236   0.0010   1.0000
+  assort_dependency    0.2689    -0.0036   0.0147  18.5683   0.0010   1.0000
+  mean_colisting_km    2.1801    10.9743   0.0960 -91.5595   1.0000   0.0010
+share_weight_lt_2km    0.6567     0.0918   0.0042 133.4667   0.0010   1.0000
+       modularity_q    0.6850     0.1477   0.0036 149.9436   0.0010   1.0000
+      n_communities    7.0000     6.5360   0.7132   0.6506   0.5065   0.9231
+          assort_tp   -0.0191    -0.0068   0.0134  -0.9192   0.7982   0.2048
+
+[b1] Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024, cod_nivel [1]: 282 schools, 3,474 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 10233.0000 10233.0000   0.0000       NaN   1.0000   1.0000
+            density     0.0877     0.1832   0.0012  -82.3280   1.0000   0.0010
+  clustering_barrat     0.6220     0.5246   0.0061   16.0074   0.0010   1.0000
+      strength_gini     0.5014     0.4947   0.0040    1.6862   0.0450   0.9560
+     mean_disparity     0.0954     0.0476   0.0023   20.5474   0.0010   1.0000
+  assort_popularity     0.2426    -0.0087   0.0096   26.0644   0.0010   1.0000
+         assort_ive     0.3332    -0.0077   0.0098   34.7956   0.0010   1.0000
+       assort_copay     0.2843    -0.0073   0.0093   31.3215   0.0010   1.0000
+  assort_dependency     0.1988    -0.0034   0.0101   20.0060   0.0010   1.0000
+  mean_colisting_km     2.1811    10.4845   0.0656 -126.5596   1.0000   0.0010
+share_weight_lt_2km     0.6317     0.0865   0.0029  190.6398   0.0010   1.0000
+       modularity_q     0.6656     0.1107   0.0034  162.3528   0.0010   1.0000
+      n_communities     8.0000     7.0540   0.6427    1.4719   0.2208   0.9930
+          assort_tp    -0.0213    -0.0076   0.0085   -1.6100   0.9491   0.0519
+
+[b2_6] Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: 281 schools, 3,634 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 12997.0000 12997.0000   0.0000       NaN   1.0000   1.0000
+            density     0.0924     0.1803   0.0015  -57.7456   1.0000   0.0010
+  clustering_barrat     0.6539     0.6712   0.0074   -2.3241   0.9890   0.0120
+      strength_gini     0.6050     0.6033   0.0036    0.4843   0.2997   0.7013
+     mean_disparity     0.1179     0.0658   0.0036   14.5330   0.0010   1.0000
+  assort_popularity     0.1993    -0.0141   0.0083   25.6492   0.0010   1.0000
+         assort_ive     0.3246    -0.0062   0.0091   36.3396   0.0010   1.0000
+       assort_copay     0.2418    -0.0060   0.0087   28.4632   0.0010   1.0000
+  assort_dependency     0.2374     0.0045   0.0102   22.7410   0.0010   1.0000
+  mean_colisting_km     2.6360    11.2240   0.0646 -132.9081   1.0000   0.0010
+share_weight_lt_2km     0.5789     0.0859   0.0025  198.9013   0.0010   1.0000
+       modularity_q     0.6476     0.0875   0.0034  166.4148   0.0010   1.0000
+      n_communities     6.0000     6.6250   0.6184   -1.0107   0.9910   0.4306
+          assort_tp    -0.0099    -0.0067   0.0080   -0.3978   0.6454   0.3566
+
+[b7_8] Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024, cod_nivel [7, 8]: 258 schools, 2,534 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic  observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 7846.0000  7846.0000   0.0000       NaN   1.0000   1.0000
+            density    0.0764     0.1373   0.0013  -45.3928   1.0000   0.0010
+  clustering_barrat    0.6817     0.6800   0.0119    0.1408   0.4446   0.5564
+      strength_gini    0.6377     0.6398   0.0036   -0.5797   0.7173   0.2837
+     mean_disparity    0.1779     0.1407   0.0086    4.3087   0.0010   1.0000
+  assort_popularity    0.1085    -0.0176   0.0100   12.6564   0.0010   1.0000
+         assort_ive    0.2734    -0.0109   0.0103   27.5980   0.0010   1.0000
+       assort_copay    0.2323    -0.0110   0.0107   22.7572   0.0010   1.0000
+  assort_dependency    0.2039    -0.0043   0.0106   19.5573   0.0010   1.0000
+  mean_colisting_km    2.9440    11.0513   0.0748 -108.4062   1.0000   0.0010
+share_weight_lt_2km    0.5339     0.0907   0.0032  139.3251   0.0010   1.0000
+       modularity_q    0.6053     0.1003   0.0030  169.3079   0.0010   1.0000
+      n_communities   11.0000    10.7960   0.6888    0.2962   0.6723   0.8781
+          assort_tp    0.0140    -0.0095   0.0098    2.4056   0.0140   0.9870
+
+[medio1] Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024, cod_nivel [9]: 155 schools, 4,192 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 39470.0000 39470.0000   0.0000       NaN    1.000   1.0000
+            density     0.3512     0.6917   0.0037  -92.2299    1.000   0.0010
+  clustering_barrat     0.8113     0.8992   0.0018  -47.8291    1.000   0.0010
+      strength_gini     0.4506     0.4690   0.0021   -8.5700    1.000   0.0010
+     mean_disparity     0.0521     0.0175   0.0003  132.8569    0.001   1.0000
+  assort_popularity     0.2664    -0.0175   0.0046   62.2236    0.001   1.0000
+         assort_ive     0.2755    -0.0116   0.0046   62.6295    0.001   1.0000
+       assort_copay     0.2835    -0.0128   0.0045   65.9296    0.001   1.0000
+  assort_dependency     0.3406    -0.0140   0.0048   73.7611    0.001   1.0000
+  mean_colisting_km     2.9844     9.7782   0.0356 -190.6711    1.000   0.0010
+share_weight_lt_2km     0.4701     0.1143   0.0016  225.3494    0.001   1.0000
+       modularity_q     0.5702     0.0269   0.0010  540.3013    0.001   1.0000
+      n_communities     4.0000     4.3020   0.5008   -0.6030    0.986   0.6903
+          assort_tp     0.3141    -0.0144   0.0047   69.1794    0.001   1.0000

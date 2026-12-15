@@ -1,0 +1,113 @@
+[prek] Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024, cod_nivel [-1]: 237 schools, 2,642 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 19280.0000 19280.0000   0.0000       NaN   1.0000   1.0000
+            density     0.0945     0.2824   0.0018 -106.2805   1.0000   0.0010
+  clustering_barrat     0.7412     0.7398   0.0058    0.2497   0.4186   0.5824
+      strength_gini     0.6139     0.5891   0.0022   11.5347   0.0010   1.0000
+     mean_disparity     0.1349     0.0439   0.0027   33.9751   0.0010   1.0000
+  assort_popularity     0.4233    -0.0145   0.0066   66.1686   0.0010   1.0000
+         assort_ive     0.4725    -0.0146   0.0067   73.2512   0.0010   1.0000
+       assort_copay     0.3820    -0.0134   0.0067   58.5878   0.0010   1.0000
+  assort_dependency     0.3162    -0.0052   0.0069   46.7422   0.0010   1.0000
+  mean_colisting_km     2.9426    15.5285   0.0764 -164.7901   1.0000   0.0010
+share_weight_lt_2km     0.5444     0.0579   0.0017  278.0234   0.0010   1.0000
+       modularity_q     0.7084     0.0540   0.0014  455.9564   0.0010   1.0000
+      n_communities    13.0000     8.3670   0.5919    7.8277   0.0010   1.0000
+          assort_tp     0.0142    -0.0060   0.0064    3.1893   0.0010   1.0000
+
+[k] Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024, cod_nivel [0]: 225 schools, 1,692 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic  observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 6027.0000  6027.0000   0.0000      NaN   1.0000   1.0000
+            density    0.0671     0.1452   0.0013 -61.3921   1.0000   0.0010
+  clustering_barrat    0.6901     0.6417   0.0127   3.7957   0.0010   1.0000
+      strength_gini    0.6253     0.6113   0.0035   3.9898   0.0010   1.0000
+     mean_disparity    0.2037     0.1235   0.0074  10.8294   0.0010   1.0000
+  assort_popularity    0.3239    -0.0137   0.0123  27.4928   0.0010   1.0000
+         assort_ive    0.4240    -0.0147   0.0123  35.5504   0.0010   1.0000
+       assort_copay    0.3191    -0.0121   0.0125  26.4657   0.0010   1.0000
+  assort_dependency    0.2099    -0.0047   0.0125  17.2051   0.0010   1.0000
+  mean_colisting_km    3.0547    14.6118   0.1220 -94.7673   1.0000   0.0010
+share_weight_lt_2km    0.5250     0.0589   0.0030 156.8301   0.0010   1.0000
+       modularity_q    0.6844     0.1064   0.0029 198.2118   0.0010   1.0000
+      n_communities   12.0000     6.8200   0.6882   7.5270   0.0010   1.0000
+          assort_tp   -0.0082    -0.0060   0.0104  -0.2103   0.5514   0.4585
+
+[b1] Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024, cod_nivel [1]: 256 schools, 2,615 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 12570.0000 12570.0000   0.0000       NaN    1.000    1.000
+            density     0.0801     0.2058   0.0015  -85.9705    1.000    0.001
+  clustering_barrat     0.7052     0.6669   0.0084    4.5705    0.001    1.000
+      strength_gini     0.6149     0.5844   0.0029   10.6389    0.001    1.000
+     mean_disparity     0.1524     0.0692   0.0047   17.7065    0.001    1.000
+  assort_popularity     0.3986    -0.0182   0.0081   51.3649    0.001    1.000
+         assort_ive     0.4125    -0.0100   0.0084   50.5601    0.001    1.000
+       assort_copay     0.2489    -0.0116   0.0086   30.3180    0.001    1.000
+  assort_dependency     0.1959    -0.0043   0.0086   23.1952    0.001    1.000
+  mean_colisting_km     2.9887    14.9976   0.0888 -135.2937    1.000    0.001
+share_weight_lt_2km     0.5211     0.0641   0.0021  218.7485    0.001    1.000
+       modularity_q     0.7014     0.0768   0.0020  308.8260    0.001    1.000
+      n_communities    13.0000     8.7100   0.6180    6.9420    0.001    1.000
+          assort_tp     0.1269    -0.0131   0.0076   18.4810    0.001    1.000
+
+[b2_6] Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: 248 schools, 2,459 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 16019.0000 16019.0000   0.0000       NaN    1.000    1.000
+            density     0.0803     0.1772   0.0015  -64.1082    1.000    0.001
+  clustering_barrat     0.6996     0.7582   0.0088   -6.6350    1.000    0.001
+      strength_gini     0.7301     0.7063   0.0020   11.6358    0.001    1.000
+     mean_disparity     0.1662     0.0947   0.0062   11.4540    0.001    1.000
+  assort_popularity     0.3183    -0.0185   0.0072   47.0520    0.001    1.000
+         assort_ive     0.3589    -0.0162   0.0075   50.3233    0.001    1.000
+       assort_copay     0.2572    -0.0153   0.0076   35.9902    0.001    1.000
+  assort_dependency     0.1795    -0.0042   0.0078   23.4886    0.001    1.000
+  mean_colisting_km     3.4955    12.5530   0.0706 -128.3688    1.000    0.001
+share_weight_lt_2km     0.4790     0.0878   0.0021  183.0302    0.001    1.000
+       modularity_q     0.5892     0.0511   0.0017  316.0637    0.001    1.000
+      n_communities    20.0000    15.9920   0.5899    6.7948    0.001    1.000
+          assort_tp     0.0593    -0.0104   0.0069   10.1571    0.001    1.000
+
+[b7_8] Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024, cod_nivel [7, 8]: 209 schools, 2,233 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 14025.0000 14025.0000   0.0000       NaN    1.000    1.000
+            density     0.1027     0.1865   0.0020  -41.4065    1.000    0.001
+  clustering_barrat     0.7665     0.8018   0.0101   -3.4980    1.000    0.001
+      strength_gini     0.7322     0.7217   0.0023    4.5646    0.001    1.000
+     mean_disparity     0.1547     0.1112   0.0077    5.6211    0.001    1.000
+  assort_popularity     0.3905    -0.0387   0.0065   66.3146    0.001    1.000
+         assort_ive     0.2720    -0.0102   0.0075   37.6619    0.001    1.000
+       assort_copay     0.1819    -0.0178   0.0073   27.2936    0.001    1.000
+  assort_dependency     0.0820    -0.0244   0.0074   14.4598    0.001    1.000
+  mean_colisting_km     3.8091    13.4503   0.0853 -113.0014    1.000    0.001
+share_weight_lt_2km     0.4915     0.1075   0.0024  160.2967    0.001    1.000
+       modularity_q     0.5707     0.0454   0.0020  263.4831    0.001    1.000
+      n_communities    14.0000    12.4950   0.5814    2.5888    0.038    1.000
+          assort_tp     0.0561    -0.0101   0.0074    8.9589    0.001    1.000
+
+[medio1] Gran Concepción (comunas [8101, 8102, 8103, 8105, 8106, 8107, 8108, 8110, 8111, 8112]), SAE 2024, cod_nivel [9]: 133 schools, 3,605 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 58110.0000 58110.0000   0.0000       NaN    1.000    1.000
+            density     0.4107     0.8467   0.0031 -139.1477    1.000    0.001
+  clustering_barrat     0.8115     0.9589   0.0012 -125.8138    1.000    0.001
+      strength_gini     0.3964     0.3776   0.0017   10.8134    0.001    1.000
+     mean_disparity     0.0734     0.0148   0.0005  107.2081    0.001    1.000
+  assort_popularity     0.2988    -0.0163   0.0037   85.1477    0.001    1.000
+         assort_ive     0.3300    -0.0093   0.0039   86.6693    0.001    1.000
+       assort_copay     0.2322    -0.0120   0.0040   61.0666    0.001    1.000
+  assort_dependency     0.2621    -0.0111   0.0039   70.8632    0.001    1.000
+  mean_colisting_km     3.9978    16.6796   0.0505 -251.1029    1.000    0.001
+share_weight_lt_2km     0.4529     0.0785   0.0010  359.6078    0.001    1.000
+       modularity_q     0.5951     0.0196   0.0008  756.1686    0.001    1.000
+      n_communities     7.0000     4.0870   0.4706    6.1904    0.001    1.000
+          assort_tp     0.2294    -0.0108   0.0039   62.0386    0.001    1.000

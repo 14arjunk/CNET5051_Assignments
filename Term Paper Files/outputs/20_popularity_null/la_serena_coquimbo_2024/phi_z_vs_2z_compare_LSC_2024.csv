@@ -1,0 +1,37 @@
+network,variant,edges,schools_kept,schools_total,components,communities,communities_ge3,cross_raw,schools_in_cross_raw,mix_copay_free,schools_in_mix,tp_only_communities
+prek,orig: t-test two-tailed,32,35,101,8,9,4,0,0,1,4,0
+prek,orig: shuffle only (V1),485,101,101,1,9,9,2,17,3,44,0
+prek,2Z: t-test two-tailed,51,42,101,7,8,5,0,0,2,14,0
+prek,2Z: t-test one-tailed,66,53,101,7,8,6,0,0,2,17,0
+prek,2Z: shuffle only (V1),511,101,101,1,8,8,2,29,2,44,0
+prek,2Z: t-test two-tailed AND shuffle,51,42,101,7,8,5,0,0,2,14,0
+k,orig: t-test two-tailed,4,8,99,4,4,0,0,0,0,0,0
+k,orig: shuffle only (V1),359,99,99,2,9,8,2,31,3,47,0
+k,2Z: t-test two-tailed,8,15,99,7,7,1,0,0,1,2,0
+k,2Z: t-test one-tailed,21,28,99,9,9,7,0,0,2,7,0
+k,2Z: shuffle only (V1),376,99,99,2,8,7,2,29,3,47,0
+k,2Z: t-test two-tailed AND shuffle,8,15,99,7,7,1,0,0,1,2,0
+b1,orig: t-test two-tailed,19,26,134,8,8,4,0,0,2,5,0
+b1,orig: shuffle only (V1),820,132,134,1,9,9,1,23,6,109,0
+b1,2Z: t-test two-tailed,34,37,134,9,10,7,0,0,2,6,0
+b1,2Z: t-test one-tailed,58,51,134,11,12,8,0,0,4,19,0
+b1,2Z: shuffle only (V1),849,132,134,2,7,7,2,48,4,106,0
+b1,2Z: t-test two-tailed AND shuffle,34,37,134,9,10,7,0,0,2,6,0
+b2_6,orig: t-test two-tailed,33,33,130,7,8,6,0,0,2,6,0
+b2_6,orig: shuffle only (V1),840,130,130,1,8,8,1,31,5,88,0
+b2_6,2Z: t-test two-tailed,57,42,130,7,8,6,0,0,3,16,0
+b2_6,2Z: t-test one-tailed,83,55,130,9,9,7,0,0,5,32,0
+b2_6,2Z: shuffle only (V1),910,130,130,1,7,7,1,20,5,110,0
+b2_6,2Z: t-test two-tailed AND shuffle,57,42,130,7,8,6,0,0,3,16,0
+b7_8,orig: t-test two-tailed,20,25,128,7,8,5,0,0,3,8,0
+b7_8,orig: shuffle only (V1),698,127,128,1,8,8,2,37,7,124,0
+b7_8,2Z: t-test two-tailed,32,34,128,9,9,7,0,0,3,12,0
+b7_8,2Z: t-test one-tailed,54,44,128,8,9,7,0,0,5,29,1
+b7_8,2Z: shuffle only (V1),777,127,128,1,6,6,4,91,5,124,0
+b7_8,2Z: t-test two-tailed AND shuffle,32,34,128,9,9,7,0,0,3,12,0
+medio1,orig: t-test two-tailed,34,35,81,8,9,7,0,0,1,6,2
+medio1,orig: shuffle only (V1),534,81,81,1,7,7,1,17,5,67,0
+medio1,2Z: t-test two-tailed,65,47,81,8,9,8,0,0,3,18,1
+medio1,2Z: t-test one-tailed,93,57,81,7,10,8,0,0,4,24,1
+medio1,2Z: shuffle only (V1),687,81,81,1,4,4,1,18,4,81,0
+medio1,2Z: t-test two-tailed AND shuffle,65,47,81,8,9,8,0,0,3,18,1

@@ -1,0 +1,57 @@
+Iquique + Alto Hospicio (comunas [1101, 1107]), SAE 2024
+
+[pooled] all grades: 13,699 families, 84 schools
+  families listing only 1 city school (add no edges): 2,150 (15.7%); mean city-list length 3.11
+  edges 2,065 of 3,486 possible (density 0.59); w=1 17.5%, median w 7, max w 1149
+  coords for 84/84 schools; prioritario share of listings 60.3% (families with missing flag: 0)
+  heaviest edge: 12534 -- 12652, weight 1149
+  listings outside the city by its 13,699 families: 263 of 42,851 (0.6%), by 130 families; top comunas: PICA 52, POZO ALMONTE 37, LA SERENA 26
+
+[pooled_cortes] all grades, system-added rows kept (as Cortés 2026): 14,006 families, 84 schools
+  families listing only 1 city school (add no edges): 563 (4.0%); mean city-list length 3.50
+  edges 2,506 of 3,486 possible (density 0.72); w=1 14.5%, median w 7, max w 1194
+  coords for 84/84 schools; prioritario share of listings 60.9% (families with missing flag: 0)
+  heaviest edge: 12534 -- 12652, weight 1194
+  listings outside the city by its 14,006 families: 1,744 of 50,706 (3.4%), by 768 families; top comunas: ANTOFAGASTA 166, LA SERENA 124, VIÑA DEL MAR 121
+
+[prek] Pre-K: 1,877 families, 43 schools
+  families listing only 1 city school (add no edges): 88 (4.7%); mean city-list length 2.88
+  edges 445 of 903 possible (density 0.49); w=1 15.7%, median w 7, max w 157
+  coords for 43/43 schools; prioritario share of listings 61.0% (families with missing flag: 0)
+  heaviest edge: 12534 -- 12652, weight 157
+  listings outside the city by its 1,877 families: 25 of 5,435 (0.5%), by 12 families; top comunas: TOCOPILLA 5, PICA 4, POZO ALMONTE 3
+
+[k] Kinder: 817 families, 48 schools
+  families listing only 1 city school (add no edges): 102 (12.5%); mean city-list length 2.70
+  edges 466 of 1,128 possible (density 0.41); w=1 33.9%, median w 2, max w 119
+  coords for 48/48 schools; prioritario share of listings 55.2% (families with missing flag: 0)
+  heaviest edge: 12631 -- 12667, weight 119
+  listings outside the city by its 817 families: 8 of 2,217 (0.4%), by 4 families; top comunas: SANTA CRUZ 3, CORONEL 2, ARICA 1
+
+[b1] 1° básico: 1,927 families, 75 schools
+  families listing only 1 city school (add no edges): 106 (5.5%); mean city-list length 3.29
+  edges 1,129 of 2,775 possible (density 0.41); w=1 28.1%, median w 3, max w 166
+  coords for 75/75 schools; prioritario share of listings 57.2% (families with missing flag: 0)
+  heaviest edge: 12534 -- 12652, weight 166
+  listings outside the city by its 1,927 families: 13 of 6,358 (0.2%), by 9 families; top comunas: COQUIMBO 3, INDEPENDENCIA 2, POZO ALMONTE 2
+
+[b2_6] 2°–6° básico: 3,030 families, 76 schools
+  families listing only 1 city school (add no edges): 699 (23.1%); mean city-list length 2.96
+  edges 1,182 of 2,850 possible (density 0.41); w=1 27.2%, median w 4, max w 271
+  coords for 76/76 schools; prioritario share of listings 59.5% (families with missing flag: 0)
+  heaviest edge: 12534 -- 12652, weight 271
+  listings outside the city by its 3,030 families: 37 of 9,010 (0.4%), by 19 families; top comunas: VALPARAÍSO 12, CALAMA 6, PICA 5
+
+[b7_8] 7°–8° básico: 2,010 families, 71 schools
+  families listing only 1 city school (add no edges): 486 (24.2%); mean city-list length 2.94
+  edges 1,164 of 2,485 possible (density 0.47); w=1 33.7%, median w 2, max w 308
+  coords for 71/71 schools; prioritario share of listings 61.0% (families with missing flag: 0)
+  heaviest edge: 10917 -- 12652, weight 308
+  listings outside the city by its 2,010 families: 53 of 5,959 (0.9%), by 14 families; top comunas: LA SERENA 15, COPIAPÓ 6, PICA 5
+
+[medio1] 1° medio: 2,237 families, 49 schools
+  families listing only 1 city school (add no edges): 207 (9.3%); mean city-list length 3.81
+  edges 867 of 1,176 possible (density 0.74); w=1 13.5%, median w 8, max w 305
+  coords for 49/49 schools; prioritario share of listings 61.6% (families with missing flag: 0)
+  heaviest edge: 108 -- 124, weight 305
+  listings outside the city by its 2,237 families: 81 of 8,600 (0.9%), by 52 families; top comunas: PICA 28, POZO ALMONTE 27, CAMIÑA 6

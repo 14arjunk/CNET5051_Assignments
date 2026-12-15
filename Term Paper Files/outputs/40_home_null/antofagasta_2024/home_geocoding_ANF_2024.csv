@@ -1,0 +1,7 @@
+city,spec,families,null_families,georef_1,georef_2,georef_3,georef_4,georef_5,dropped_georef4,dropped_share,far_5km,far_share_of_kept,far_5_10km,far_10_20km,far_20_50km,far_gt50km,far_5_20km_nearest_school_comuna
+ANF,prek,2596,2568,2025,353,0,57,133,57,0.0222,15,0.006,4,5,0,6,ANTOFAGASTA 9
+ANF,k,1099,1004,764,168,0,26,46,26,0.0259,6,0.0061,0,1,0,5,ANTOFAGASTA 1
+ANF,b1,1848,1715,1318,263,0,45,89,45,0.0262,12,0.0072,1,0,2,9,ANTOFAGASTA 1
+ANF,b2_6,2937,2307,1749,402,0,48,108,48,0.0208,20,0.0089,5,1,0,14,ANTOFAGASTA 6
+ANF,b7_8,1523,1092,862,163,0,22,45,22,0.0201,16,0.015,0,0,3,13,none
+ANF,medio1,3097,2990,2233,506,0,81,170,81,0.0271,69,0.0237,1,17,2,49,ANTOFAGASTA 18

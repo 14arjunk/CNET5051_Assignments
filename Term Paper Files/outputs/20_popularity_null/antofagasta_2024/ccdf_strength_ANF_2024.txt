@@ -1,0 +1,13 @@
+Antofagasta (ANF_2024), SAE 2024: ccdf_strength
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Strength CCDF vs the curveball null. strength s_i = sum_j M_ij (families co-listing i with any other city school, counted once per partner). ccdf = share of schools with s >= strength. Null: mean and 2.5-97.5% band of the CCDF over 1000 seed-1 draws. Monte Carlo KS: D_obs = max |CCDF_obs - mean null CCDF| on every integer strength; ks_p = (1 + #{D_null >= D_obs}) / (N + 1). Rows: observed strength values plus 101 quantiles of the pooled null strengths. The null fixes popularity and list lengths, not strength.
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_strength_obs  mean_strength_null  max_strength_obs  max_strength_null_mean
+  prek   0.07098        0.07151         0.1019  0.05395              730.8               730.8              2093                    2034
+     k   0.07779        0.07828         0.1095  0.05495              305.2               305.2               960                   893.6
+    b1    0.1136        0.06408        0.08515 0.000999              487.2               487.2              1422                    1307
+  b2_6    0.1128         0.0583        0.07587 0.000999              534.7               534.7              1797                    1752
+  b7_8   0.06777        0.07963         0.1016   0.1778              359.3               359.3              1250                    1225
+medio1    0.2059        0.08024         0.1106 0.000999               1789                1789              3874                    4719

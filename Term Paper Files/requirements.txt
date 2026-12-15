@@ -1,0 +1,12 @@
+# Python 3.11 or later.
+pandas==3.0.6
+numpy==2.4.6
+pyarrow==25.0.1
+openpyxl==3.1.5
+igraph==1.0.0
+leidenalg==0.12.0
+scipy==1.17.1
+matplotlib==3.11.2
+requests==2.34.2
+geopandas==1.2.0        # map figures
+contextily==1.7.1       # map figures (requires internet for Esri basemap tiles)

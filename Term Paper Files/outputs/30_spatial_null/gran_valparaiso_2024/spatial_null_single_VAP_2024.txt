@@ -1,0 +1,353 @@
+Gran Valparaíso, SAE 2024: singly constrained spatial null (Expert et al. 2011; P_ij = k_i k_j f(d_ij), replication baseline, n_iterations=-1), per grade network; off-diagonal Q_spa (S1)
+
+[prek] Pre-K: 236 schools, 3,031 edges; raw Leiden (stage 10): 6 communities
+  f(d) nearest bin / farthest bin = 1434.4x
+  check, constant f (Newman): best off-diagonal Q_spa 0.6918; communities per seed {5: 1, 6: 87, 7: 12}; stability ARI 0.963
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.3115; communities per seed {12: 5, 13: 20, 14: 48, 15: 18, 16: 9}; stability ARI 0.676
+    vs raw Leiden: ARI 0.326
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5  6
+spa                      
+1    0  23   0   0   0  0
+2    0  30   0   0   0  0
+3    8   5   0  20   3  0
+4    0   0  14   0   0  0
+5    0  11   0   0   6  0
+6    0   0  13   0   0  0
+7    0   0   0   0   2  0
+8    0   0   7   0   0  0
+9    0   0   8   0   0  0
+10   0   0  12  30   0  0
+11   0   0   1   0   0  0
+12   0   0   0   0  21  0
+13   0   0   4   0   0  0
+14   0   0   7   0   0  0
+15   0   0   4   0   0  7
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1        23      1295   -33.003     0.822       0.522     23            0.870
+2        30       669   -33.020     0.829       0.565     30            0.133
+3        36      2744   -33.021     0.691       0.406     36            0.889
+4        14       623   -33.038     0.888       0.713     14            0.429
+5        17       670   -33.043     0.866       0.657     17            0.529
+6        13       443   -33.043     0.850       0.603     13            0.077
+7         2       214   -33.044     0.690       0.542      2            1.000
+8         7       230   -33.045     0.923       0.652      7            0.714
+9         8       150   -33.045     0.866       0.780      8            0.500
+10       42       944   -33.047     0.871       0.586     42            0.500
+11        1       126   -33.051     0.906       0.627      1            1.000
+12       21       570   -33.055     0.859       0.577     21            0.429
+13        4       101   -33.055     0.899       0.673      4            0.750
+14        7       231   -33.061     0.912       0.654      7            0.429
+15       11      1063   -33.094     0.768       0.475     11            0.818
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1        23         20            4              0        19             4            0          1
+    2        30          4            1              0        29             1            0          1
+    3        36         32           17              0        15            21            0          1
+    4        14          6            1              0        13             1            0          1
+    5        17          9            0              0        14             3            0          1
+    6        13          1            0              0        13             0            0          3
+    7         2          2            2              0         0             2            0          0
+    8         7          5            0              0         7             0            0          0
+    9         8          4            0              0         8             0            0          0
+    10       42         21            1              0        40             2            0          2
+    11        1          1            0              0         1             0            0          0
+    12       21          9            2              0        19             2            0          0
+    13        4          3            0              0         4             0            0          0
+    14        7          3            0              0         7             0            0          0
+    15       11          9            4              0         7             4            0          1
+    median within-community distance (km): C1 2.5, C2 4.0, C3 9.4, C4 1.4, C5 3.6, C6 2.6, C7 1.7, C8 2.0, C9 1.7, C10 5.7, C12 2.2, C13 0.5, C14 0.7, C15 6.2
+
+[k] Kinder: 251 schools, 1,707 edges; raw Leiden (stage 10): 7 communities
+  f(d) nearest bin / farthest bin = n/a (farthest bin f = 0)
+  check, constant f (Newman): best off-diagonal Q_spa 0.6962; communities per seed {6: 23, 7: 77}; stability ARI 0.976
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.3240; communities per seed {12: 13, 13: 45, 14: 30, 15: 12}; stability ARI 0.820
+    vs raw Leiden: ARI 0.294
+    crosstab (rows = spatial, cols = raw):
+raw  1   2  3   4   5   6   7
+spa                          
+1    9  35  0   0   0   4   0
+2    0   5  0   0   0   0   0
+3    0  24  0   0   1   0   0
+4    0   0  0  11   3   0   1
+5    0   0  0  14   2   0   0
+6    0   5  0   0   0  23   0
+7    0   0  0   0   7   0   0
+8    0   0  0   0   3   0   0
+9    0   0  0   0   7   0   0
+10   0   0  0   0   2   0   0
+11   0   0  0   0   3   0   0
+12   0   0  0   0   3   0   0
+13   0   0  0   0   0  22   0
+14   0   0  0   1  12   0   0
+15   0   0  8   1   5  30  10
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1        48       892   -32.995     0.785       0.485     48            0.688
+2         5        21   -33.018     0.877       0.571      5            0.000
+3        25       253   -33.032     0.837       0.597     25            0.400
+4        15        84   -33.044     0.868       0.548     15            0.467
+5        16       202   -33.045     0.899       0.683     16            0.625
+6        28       149   -33.045     0.840       0.537     28            0.429
+7         7       105   -33.046     0.891       0.686      7            0.857
+8         3         8   -33.047     0.853       0.750      3            0.333
+9         7       113   -33.048     0.884       0.637      7            0.714
+10        2        54   -33.049     0.862       0.593      2            0.500
+11        3        46   -33.049     0.884       0.674      3            0.333
+12        3        19   -33.050     0.835       0.526      3            0.333
+13       22       257   -33.051     0.862       0.642     22            0.682
+14       13       131   -33.052     0.863       0.557     13            0.308
+15       54      1304   -33.059     0.764       0.456     54            0.778
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1        48         33           13              0        35            13            0          2
+    2         5          0            0              0         5             0            0          0
+    3        25         10            2              0        23             2            0          1
+    4        15          7            1              0        14             1            0          2
+    5        16         10            2              0        14             2            0          0
+    6        28         12            0              0        28             0            0          1
+    7         7          6            1              0         6             1            0          0
+    8         3          1            0              0         3             0            0          0
+    9         7          5            0              0         7             0            0          0
+    10        2          1            1              0         1             1            0          0
+    11        3          1            1              0         2             1            0          1
+    12        3          1            0              0         3             0            0          2
+    13       22         15            5              0        16             6            0          0
+    14       13          4            0              0        13             0            0          0
+    15       54         42           23              0        30            24            0          2
+    median within-community distance (km): C1 5.6, C2 1.2, C3 2.4, C4 1.9, C5 2.2, C6 4.0, C7 2.7, C8 2.5, C9 2.8, C10 0.4, C11 1.4, C12 1.2, C13 1.9, C14 2.0, C15 9.6
+
+[b1] 1° básico: 282 schools, 3,474 edges; raw Leiden (stage 10): 8 communities
+  f(d) nearest bin / farthest bin = 1483.4x
+  check, constant f (Newman): best off-diagonal Q_spa 0.6726; communities per seed {7: 57, 8: 43}; stability ARI 0.935
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2979; communities per seed {14: 5, 15: 17, 16: 36, 17: 30, 18: 10, 19: 2}; stability ARI 0.680
+    vs raw Leiden: ARI 0.305
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6  7  8
+spa                             
+1    0  14   0   0   0   0  0  0
+2    9   0  12   0   9   2  0  0
+3    0   4   1   0   0   0  0  0
+4    0  29   0   0   0   0  0  0
+5    0   0  13   6   0   0  0  0
+6    0   0  14   0   0   0  0  0
+7    0   0   0   0   7   0  0  0
+8    0   0   0   0   3   6  0  0
+9    0   0   0   0   0   3  0  0
+10   0   0   0   0   0   5  0  0
+11   0   0   0   0   0   1  0  0
+12   0   0   0   0   1   1  0  0
+13   0   0   0  38  28   1  0  0
+14   0   0   0   0   0   5  0  0
+15   0   0   0  36   7  17  0  9
+16   0   0   0   0   0   0  1  0
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1        14       293   -32.998     0.847       0.597     14            0.714
+2        32      1680   -33.007     0.671       0.442     32            0.875
+3         5       105   -33.012     0.786       0.619      5            0.800
+4        29       964   -33.012     0.839       0.615     29            0.517
+5        19       270   -33.036     0.830       0.652     19            0.158
+6        14       432   -33.037     0.898       0.757     14            0.500
+7         7       151   -33.041     0.877       0.616      7            0.714
+8         9       191   -33.043     0.797       0.534      9            0.889
+9         3       137   -33.043     0.867       0.584      3            1.000
+10        5       213   -33.044     0.788       0.568      5            0.800
+11        1        81   -33.045     0.736       0.568      1            1.000
+12        2        73   -33.049     0.770       0.575      2            1.000
+13       67      1066   -33.050     0.861       0.675     67            0.612
+14        5       227   -33.055     0.879       0.674      5            0.800
+15       69      1537   -33.055     0.844       0.612     69            0.580
+16        1         1   -33.101     0.956       1.000      1            0.000
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1        14         10            0              0        14             0            0          0
+    2        32         28           24              0         8            24            0          1
+    3         5          4            2              0         3             2            0          0
+    4        29         15            4              0        25             4            0          1
+    5        19          3            0              0        19             0            0          1
+    6        14          7            0              0        14             0            0          1
+    7         7          5            1              0         6             1            0          0
+    8         9          8            4              0         5             4            0          0
+    9         3          3            0              0         3             0            0          0
+    10        5          4            3              0         2             3            0          0
+    11        1          1            1              0         0             1            0          0
+    12        2          2            2              0         0             2            0          0
+    13       67         41            3              0        64             3            0          5
+    14        5          4            1              0         4             1            0          0
+    15       69         40           14              0        56            13            0          3
+    16        1          0            0              0         1             0            0          0
+    median within-community distance (km): C1 1.1, C2 11.2, C3 0.6, C4 2.4, C5 2.2, C6 1.4, C7 0.7, C8 3.8, C9 0.7, C10 1.7, C12 1.0, C13 7.6, C14 1.8, C15 11.5
+
+[b2_6] 2°–6° básico: 281 schools, 3,634 edges; raw Leiden (stage 10): 6 communities
+  f(d) nearest bin / farthest bin = 346.3x
+  check, constant f (Newman): best off-diagonal Q_spa 0.6571; communities per seed {6: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2861; communities per seed {12: 13, 13: 52, 14: 34, 15: 1}; stability ARI 0.849
+    vs raw Leiden: ARI 0.299
+    crosstab (rows = spatial, cols = raw):
+raw  1   2  3   4   5   6
+spa                      
+1    9  15  0   1  17   0
+2    0  24  0   0   0   0
+3    0  41  0   0  31   0
+4    0   0  0  13   0   0
+5    0   0  1   0   0   0
+6    0   5  0   5   0   0
+7    0   0  0  32   0   0
+8    0   1  0  15   0   0
+9    0   0  0   2   0   0
+10   0   0  0   0  47   0
+11   0   0  0   1   0   0
+12   0   0  0   3   0   0
+13   0   0  0   8   0  10
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1        42      3164   -33.013     0.675       0.422     42            0.857
+2        24       419   -33.025     0.848       0.654     24            0.375
+3        72      2113   -33.029     0.854       0.576     72            0.611
+4        13       504   -33.040     0.874       0.643     13            0.615
+5         1         1   -33.043     0.938       1.000      1            0.000
+6        10       206   -33.043     0.834       0.607     10            0.400
+7        32       324   -33.047     0.894       0.642     32            0.250
+8        16       238   -33.047     0.895       0.748     16            0.688
+9         2       152   -33.049     0.879       0.691      2            1.000
+10       47       914   -33.049     0.852       0.556     47            0.681
+11        1        58   -33.050     0.826       0.621      1            1.000
+12        3       150   -33.050     0.854       0.713      3            0.667
+13       18      1734   -33.084     0.774       0.543     18            0.889
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1        42         36           32              0        10            32            0          1
+    2        24          9            1              0        23             1            0          1
+    3        72         44            9              0        63             9            0          2
+    4        13          8            2              0        11             2            0          0
+    5         1          0            0              0         1             0            0          0
+    6        10          4            2              0         8             2            0          0
+    7        32          8            0              0        32             0            0          4
+    8        16         11            0              0        16             0            0          0
+    9         2          2            0              0         2             0            0          0
+    10       47         32            3              0        44             3            0          3
+    11        1          1            1              0         0             1            0          1
+    12        3          2            0              0         3             0            0          0
+    13       18         16            9              0        10             8            0          1
+    median within-community distance (km): C1 11.3, C2 2.5, C3 10.3, C4 1.3, C6 3.4, C7 2.6, C8 3.0, C9 0.4, C10 3.1, C12 2.8, C13 6.3
+
+[b7_8] 7°–8° básico: 258 schools, 2,534 edges; raw Leiden (stage 10): 11 communities
+  f(d) nearest bin / farthest bin = 407.1x
+  check, constant f (Newman): best off-diagonal Q_spa 0.6160; communities per seed {10: 53, 11: 47}; stability ARI 0.984
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2611; communities per seed {15: 3, 16: 16, 17: 36, 18: 19, 19: 25, 20: 1}; stability ARI 0.720
+    vs raw Leiden: ARI 0.259
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6   7   8   9   10  11
+spa                                            
+1     0   1   0   0   0   0   0   0   0   0   0
+2     0   0   2   0   0   0   0   0   0   0   0
+3     9   0   0   0   0  12   0   0   6   0   0
+4     0   0   0   1   0   0   0   0   0   0   0
+5     0   0   0   0   1   0   0   0   0   0   0
+6     0   0   0   0   0  31   0   0   2   1   0
+7     0   0   0   0   0  19   0   0   0   1   0
+8     0   0   0   0   0   0   1   0   0   0   0
+9     0   0   0   0   0   0   0   0   2   0   0
+10    0   0   0   0   0   0   0   0   2   0   0
+11    0   0   0   0   0   0   0   0   0   3   0
+12    0   0   0   0   0   5   0   0  20   0   0
+13    0   0   0   0   0   0   0   0   1   0   0
+14    0   0   0   0   0   0   0   0   0  11   0
+15    0   0   0   0   0   0   0   6  23  29   0
+16    0   0   0   0   0   2   0   0  33   0   0
+17    0   0   0   0   0   0   0   0   0   6   0
+18    0   0   0   0   0   0   0   0   0   0   1
+19    0   0   0   0   0   0   0   0   0  27   0
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         1         1   -32.994     0.867       1.000      1            1.000
+2         2         3   -32.996     0.772       0.000      2            0.500
+3        27      1043   -32.998     0.709       0.443     27            0.852
+4         1         1   -33.007     0.865       1.000      1            0.000
+5         1         1   -33.010     0.914       1.000      1            0.000
+6        34       920   -33.015     0.833       0.566     34            0.676
+7        20       173   -33.034     0.847       0.694     20            0.300
+8         1         1   -33.037     0.625       1.000      1            1.000
+9         2         3   -33.039     0.802       1.000      2            1.000
+10        2        54   -33.042     0.826       0.667      2            0.500
+11        3         7   -33.044     0.900       0.714      3            0.333
+12       25       780   -33.045     0.713       0.503     25            0.760
+13        1        74   -33.045     0.736       0.689      1            1.000
+14       11       172   -33.046     0.909       0.727     11            0.818
+15       58       649   -33.047     0.880       0.667     58            0.500
+16       35       407   -33.049     0.851       0.636     35            0.657
+17        6        29   -33.050     0.939       0.897      6            0.000
+18        1         1   -33.065     0.852       1.000      1            0.000
+19       27      1088   -33.067     0.785       0.562     27            0.926
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         1          1            0              0         1             0            0          0
+    2         2          1            0              0         2             0            0          0
+    3        27         23           19              0         8            19            0          1
+    4         1          0            0              0         1             0            0          0
+    5         1          0            0              0         1             0            0          0
+    6        34         23            7              0        27             7            0          4
+    7        20          6            0              0        20             0            0          1
+    8         1          1            1              0         0             1            0          0
+    9         2          2            0              0         2             0            0          0
+    10        2          1            1              0         1             1            0          0
+    11        3          1            0              0         3             0            0          0
+    12       25         19           14              0        11            14            0          1
+    13        1          1            1              0         0             1            0          0
+    14       11          9            0              0        11             0            0          0
+    15       58         29            0              0        58             0            0          2
+    16       35         23            2              0        33             2            0          4
+    17        6          0            0              0         6             0            0          1
+    18        1          0            0              0         1             0            0          0
+    19       27         25           12              0        15            12            0          1
+    median within-community distance (km): C2 1.4, C3 11.0, C6 3.6, C7 2.7, C9 1.6, C10 1.3, C11 0.9, C12 6.2, C14 2.1, C15 10.2, C16 3.2, C17 2.5, C19 4.9
+
+[medio1] 1° medio: 155 schools, 4,192 edges; raw Leiden (stage 10): 4 communities
+  f(d) nearest bin / farthest bin = 367.8x
+  check, constant f (Newman): best off-diagonal Q_spa 0.5819; communities per seed {4: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2557; communities per seed {6: 4, 7: 88, 8: 8}; stability ARI 0.775
+    vs raw Leiden: ARI 0.658
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4
+spa               
+1    7  10   0   0
+2    0  25   0   0
+3    0   5   0   0
+4    0   0  65  12
+5    0   0   0   2
+6    0   0   0   2
+7    0   0   0  27
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       17      2161   -32.988     0.697       0.523     17            0.941
+2       25      3723   -33.013     0.824       0.684     25            0.680
+3        5      1832   -33.028     0.859       0.635      5            1.000
+4       77      7854   -33.046     0.821       0.727     77            0.675
+5        2       871   -33.047     0.828       0.749      2            0.000
+6        2       140   -33.047     0.837       0.679      2            0.500
+7       27      3010   -33.051     0.817       0.622     27            0.963
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       17         16           13              0         4            13            0          2
+    2       25         17            5              0        20             5            0          8
+    3        5          5            3              0         2             3            0          0
+    4       77         52           21              0        56            21            0         19
+    5        2          0            0              0         2             0            0          0
+    6        2          1            0              0         2             0            0          0
+    7       27         26           10              0        17            10            0          1
+    median within-community distance (km): C1 9.1, C2 3.6, C3 1.9, C4 4.9, C5 0.9, C6 3.3, C7 2.9
+

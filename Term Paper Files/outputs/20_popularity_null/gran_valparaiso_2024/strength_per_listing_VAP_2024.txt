@@ -1,0 +1,14 @@
+Gran Valparaíso (VAP_2024), SAE 2024: strength per listing
+Script: src/20_popularity_null/27_strength_per_listing.py.
+
+Strength per listing s_i / p_i against the rung-1 curveball null. s_i = sum_j M_ij (M = B^T B, zero diagonal). p_i = all families listing school i, including one-school lists, which the null leaves in place, so p_i is fixed. s_i / p_i is the listing-weighted mean number of other city schools on the lists that include school i (a one-school list counts as 0). Schools with p_i = 0 would be dropped (n_dropped_p0). Robustness columns *_ge2 repeat the test with p_i = families listing i among at least two city schools (also fixed by the null; schools with no such family dropped, n_dropped_ge2). Null: 1000 seed-1 draws from step 26 (<spec>_netstats_null.npz). For median, mean and sd of s/p across schools: observed, null mean and 2.5-97.5% band over draws. sd_p_upper and sd_p_lower are one-sided empirical p values (1 + count) / (N + 1). Monte Carlo KS: D0 = max |CCDF_obs - mean null CCDF| on a grid of every observed value plus 1,001 pooled-null quantiles, D_b likewise per draw, ks_p = (1 + #{D_b >= D0}) / (N + 1); the floor is 1/(N + 1).
+
+Summary: 5 of 6 grades have KS p <= 0.05. In 3 of 6 grades the observed spread of s/p (sd) is above the null's 97.5th percentile. Robustness (popularity_ge2 denominator): 5 of 6 grades have KS p <= 0.05.
+
+  spec  n_schools  n_dropped_p0  median_obs  median_null_mean  median_null_lo  median_null_hi  sd_obs  sd_null_mean  sd_null_lo  sd_null_hi   ks_D0  ks_D_null_max     ks_p
+  prek        236             0       2.481             2.428           2.399            2.46  0.7434         0.436      0.3699      0.6112  0.1133        0.09689 0.000999
+     k        251             0       2.333             2.407           2.333           2.468  0.8432        0.7934      0.6836       0.943  0.1288         0.0966 0.000999
+    b1        282             0       2.629             2.695           2.653           2.745   1.081        0.7591      0.6157       1.072  0.1141        0.08938 0.000999
+  b2_6        281             0         2.5             2.565             2.5            2.63   1.624         1.166      0.8571       1.855  0.1107        0.08771 0.000999
+  b7_8        258             0       2.919             2.855            2.76           2.959   1.733         1.444       1.143       1.831 0.06361        0.09843  0.08492
+medio1        155             0       4.313             4.048           4.009           4.086   0.882        0.4285      0.3489      0.5299  0.3218         0.1309 0.000999

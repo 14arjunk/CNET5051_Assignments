@@ -1,0 +1,43 @@
+Ladder checks, SAE 2024. Script: src/40_home_null/47_table_ladder_checks.py
+
+Rung-2 strength solver check (|z| > 1.96 among schools with s_i > 0):
+               null  n_cases  n_abs_z_gt_1_96  share_abs_z_gt_1_96
+            spatial     4073              211             0.051805
+       spatial_beta     3768              195             0.051752
+all rung-2 variants     7841              406             0.051779
+
+Antofagasta weighted median co-listing distance (km), null minus observed:
+city   spec        grade      null     network  obs_median_km  null_median_km  gap_km  gap_share_of_obs
+ ANF   prek        Pre-K curveball  all-family          1.806           4.552   2.746             1.521
+ ANF   prek        Pre-K   spatial  all-family          1.806           1.824   0.019             0.010
+ ANF   prek        Pre-K     home0 code-4-free          1.806           4.567   2.761             1.529
+ ANF   prek        Pre-K     home1 code-4-free          1.806           2.288   0.483             0.267
+ ANF   prek        Pre-K  home_ses code-4-free          1.806           2.287   0.482             0.267
+ ANF      k       Kinder curveball  all-family          1.845           4.271   2.426             1.315
+ ANF      k       Kinder   spatial  all-family          1.845           1.876   0.031             0.017
+ ANF      k       Kinder     home0 code-4-free          1.845           4.306   2.461             1.333
+ ANF      k       Kinder     home1 code-4-free          1.845           2.281   0.436             0.236
+ ANF      k       Kinder  home_ses code-4-free          1.845           2.282   0.437             0.237
+ ANF     b1    1° básico curveball  all-family          1.571           4.059   2.488             1.584
+ ANF     b1    1° básico   spatial  all-family          1.571           1.589   0.018             0.011
+ ANF     b1    1° básico     home0 code-4-free          1.571           4.084   2.513             1.600
+ ANF     b1    1° básico     home1 code-4-free          1.571           1.993   0.422             0.269
+ ANF     b1    1° básico  home_ses code-4-free          1.571           1.993   0.422             0.269
+ ANF   b2_6 2°–6° básico curveball  all-family          1.574           4.253   2.679             1.701
+ ANF   b2_6 2°–6° básico   spatial  all-family          1.574           1.606   0.031             0.020
+ ANF   b2_6 2°–6° básico     home0 code-4-free          1.572           4.266   2.695             1.714
+ ANF   b2_6 2°–6° básico     home1 code-4-free          1.572           1.989   0.417             0.266
+ ANF   b2_6 2°–6° básico  home_ses code-4-free          1.572           1.988   0.416             0.265
+ ANF   b7_8 7°–8° básico curveball  all-family          2.068           4.258   2.189             1.058
+ ANF   b7_8 7°–8° básico   spatial  all-family          2.068           2.049  -0.019            -0.009
+ ANF   b7_8 7°–8° básico     home0 code-4-free          2.068           4.280   2.211             1.069
+ ANF   b7_8 7°–8° básico     home1 code-4-free          2.068           2.463   0.394             0.191
+ ANF   b7_8 7°–8° básico  home_ses code-4-free          2.068           2.462   0.394             0.190
+ ANF medio1     1° medio curveball  all-family          2.719           4.311   1.592             0.585
+ ANF medio1     1° medio   spatial  all-family          2.719           2.732   0.013             0.005
+ ANF medio1     1° medio     home0 code-4-free          2.719           4.313   1.594             0.586
+ ANF medio1     1° medio     home1 code-4-free          2.719           3.185   0.465             0.171
+ ANF medio1     1° medio  home_ses code-4-free          2.719           3.184   0.465             0.171
+ANF curveball: null median 4.06-4.55 km; gap 1.59-2.75 km (59%-170%); max |gap| 2.746 km
+ANF spatial: null median 1.59-2.73 km; gap -0.02-0.03 km (-1%-2%); max |gap| 0.031 km
+ANF home_ses: null median 1.99-3.18 km; gap 0.39-0.48 km (17%-27%); max |gap| 0.482 km

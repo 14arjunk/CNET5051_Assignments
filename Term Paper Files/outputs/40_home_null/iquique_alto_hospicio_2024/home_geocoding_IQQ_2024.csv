@@ -1,0 +1,7 @@
+city,spec,families,null_families,georef_1,georef_2,georef_3,georef_4,georef_5,dropped_georef4,dropped_share,far_5km,far_share_of_kept,far_5_10km,far_10_20km,far_20_50km,far_gt50km,far_5_20km_nearest_school_comuna
+IQQ,prek,1877,1789,1104,383,0,172,130,172,0.0961,14,0.0087,4,1,1,8,IQUIQUE 5
+IQQ,k,817,715,440,159,0,53,63,53,0.0741,3,0.0045,1,1,0,1,IQUIQUE 2
+IQQ,b1,1927,1821,1085,409,0,185,142,185,0.1016,6,0.0037,2,3,0,1,IQUIQUE 5
+IQQ,b2_6,3030,2331,1328,606,0,240,157,240,0.103,19,0.0091,1,0,4,14,ALTO HOSPICIO 1
+IQQ,b7_8,2010,1524,925,355,0,135,109,135,0.0886,12,0.0086,1,0,1,10,IQUIQUE 1
+IQQ,medio1,2237,2030,1277,434,0,180,139,180,0.0887,46,0.0249,0,4,20,22,IQUIQUE 4

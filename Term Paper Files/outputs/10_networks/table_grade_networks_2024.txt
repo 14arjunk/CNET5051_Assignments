@@ -1,0 +1,49 @@
+Grade networks by area, SAE 2024
+Script: src/10_networks/14_table_grade_networks.py (reads basic_descriptives_<year>.csv)
+
+| Area | Schools per grade | Families per grade | Mean list length | One-school lists | Binary density |
+|---|---|---|---|---|---|
+| ANF | 37–60 | 1,099–3,097 | 3.15–4.43 | 1.1–28.3% | 0.65–0.99 |
+| IQQ | 43–76 | 817–3,030 | 2.70–3.81 | 4.7–24.2% | 0.41–0.74 |
+| LSC | 81–134 | 825–3,459 | 2.94–4.36 | 5.1–25.2% | 0.20–0.73 |
+| VAP | 155–282 | 1,303–5,061 | 2.50–3.87 | 1.0–31.7% | 0.05–0.35 |
+| CCP | 133–256 | 1,576–6,797 | 2.64–4.10 | 2.2–30.8% | 0.07–0.41 |
+| All | 37–282 | 817–6,797 | 2.50–4.43 | 1.0–31.7% | 0.05–0.99 |
+
+Ranges over the six grade networks (Pre-K, Kinder, 1° básico, 2°–6°, 7°–8°, 1° medio). List length counts schools inside the area. One-school lists add popularity but no edge.
+
+density: min 0.0544 (VAP k), max 0.9940 (ANF medio1)
+mean_list_len: min 2.5036 (VAP b2_6), max 4.4269 (ANF medio1)
+share_singletons: min 0.0103 (VAP prek), max 0.3167 (VAP b2_6)
+
+code   spec        grade  schools  families  mean_list_len  share_singletons  density
+ ANF   prek        Pre-K       41      2596         3.4788            0.0108   0.8793
+ ANF      k       Kinder       47      1099         3.4450            0.0864   0.7327
+ ANF     b1    1° básico       60      1848         3.8009            0.0720   0.7085
+ ANF   b2_6 2°–6° básico       60      2937         3.1498            0.2145   0.6452
+ ANF   b7_8 7°–8° básico       60      1523         3.2626            0.2830   0.7475
+ ANF medio1     1° medio       37      3097         4.4269            0.0345   0.9940
+ IQQ   prek        Pre-K       43      1877         2.8823            0.0469   0.4928
+ IQQ      k       Kinder       48       817         2.7038            0.1248   0.4131
+ IQQ     b1    1° básico       75      1927         3.2927            0.0550   0.4068
+ IQQ   b2_6 2°–6° básico       76      3030         2.9614            0.2307   0.4147
+ IQQ   b7_8 7°–8° básico       71      2010         2.9383            0.2418   0.4684
+ IQQ medio1     1° medio       49      2237         3.8082            0.0925   0.7372
+ LSC   prek        Pre-K      101      2450         2.9400            0.0510   0.2648
+ LSC      k       Kinder       99       825         3.1054            0.0764   0.1956
+ LSC     b1    1° básico      134      1816         3.4334            0.1008   0.2248
+ LSC   b2_6 2°–6° básico      130      3459         3.1509            0.2515   0.2656
+ LSC   b7_8 7°–8° básico      128      2421         3.2148            0.2449   0.2384
+ LSC medio1     1° medio       81      3070         4.3603            0.0788   0.7318
+ VAP   prek        Pre-K      236      3501         2.8772            0.0103   0.1093
+ VAP      k       Kinder      251      1303         2.7920            0.0975   0.0544
+ VAP     b1    1° básico      282      2497         2.9720            0.0853   0.0877
+ VAP   b2_6 2°–6° básico      281      3985         2.5036            0.3167   0.0924
+ VAP   b7_8 7°–8° básico      258      2035         2.6570            0.3057   0.0764
+ VAP medio1     1° medio      155      5061         3.8710            0.0709   0.3512
+ CCP   prek        Pre-K      237      4874         3.0103            0.0215   0.0945
+ CCP      k       Kinder      225      1576         2.9150            0.0888   0.0671
+ CCP     b1    1° básico      256      2828         3.0675            0.0902   0.0801
+ CCP   b2_6 2°–6° básico      248      4335         2.6378            0.3080   0.0803
+ CCP   b7_8 7°–8° básico      209      2747         2.9924            0.2661   0.1027
+ CCP medio1     1° medio      133      6797         4.0965            0.0340   0.4107

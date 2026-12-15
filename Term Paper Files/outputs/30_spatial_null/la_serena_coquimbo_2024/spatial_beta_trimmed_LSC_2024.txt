@@ -1,0 +1,20 @@
+La Serena + Coquimbo (LSC_2024), SAE 2024: trimmed [d_ov_p05, d_ov_p95] border exp(beta)
+Script: src/30_spatial_null/35_gravity_diagnostics.py (outline_5050.md item 11)
+
+Definitions:
+  - Trimmed support: pairs with d_ov_p05 <= d_ij <= d_ov_p95, where
+    d_ov_p05 = max(q05 within, q05 cross) and d_ov_p95 = min(q95 within, q95 cross)
+    (identical to shared.spatial.overlap_support and spatial_beta_<CODE>_<year>.csv).
+  - Model: doubly constrained monotone_spline + comuna border beta, refitted on the
+    trimmed pair mask with interior knots recomputed on trimmed pair distances.
+  - Uncertainty: B = 400 household-cluster bootstrap (F1 sibling
+    clusters, matching stage 30 S13); 95% percentile CI [ci_lo, ci_hi].
+
+== Side-by-side comparison: full vs common-support (ov) vs trimmed [p05, p95] ==
+  spec  d_ov_p05_km  d_ov_p95_km  n_pairs_trimmed  n_pairs_active  weight_share_trimmed  exp_beta_full  exp_beta_ov  exp_beta_trimmed  ci_lo  ci_hi  boot_n_valid  converged  underidentified
+  prek        4.716       27.633             3384            2404                 0.106          0.549        0.594             0.693  0.424  0.940           400       True            False
+     k        4.046       27.077             3370            2309                 0.189          0.447        0.451             0.625  0.356  1.271           398       True            False
+    b1        4.670       33.279             6118            4805                 0.091          0.308        0.333             0.383  0.262  0.537           400       True            False
+  b2_6        4.551       29.298             5621            4685                 0.130          0.390        0.413             0.474  0.326  0.647           400       True            False
+  b7_8        4.692       27.060             5112            3328                 0.113          0.585        0.588             0.498  0.368  0.674           400       True            False
+medio1        3.605       13.932             1987            1987                 0.239          0.622        0.626             0.698  0.574  0.851           400       True            False

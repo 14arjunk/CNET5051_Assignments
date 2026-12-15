@@ -1,0 +1,13 @@
+Gran Valparaíso (VAP_2024), SAE 2024: ccdf_degree
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Binary degree CCDF vs the curveball null (degree = schools co-listed at least once with i). Same format as ccdf_strength; rows: every integer degree 0..n. Saturates on dense networks (ANF density 0.65-0.99).
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_degree_obs  mean_degree_null  max_degree_obs  max_degree_null_mean
+  prek    0.4931        0.03866        0.06354 0.000999            25.69             61.77              82                 194.9
+     k    0.2505        0.04054        0.05741 0.000999             13.6             26.24              65                 142.7
+    b1    0.3663        0.03734        0.05216 0.000999            24.64             51.47              75                 163.6
+  b2_6    0.2786        0.03936        0.05506 0.000999            25.86             50.48              80                 189.4
+  b7_8    0.2568        0.03872        0.05028 0.000999            19.64             35.28              75                 142.7
+medio1    0.7353        0.04875        0.06602 0.000999            54.09             106.5             111                 151.7

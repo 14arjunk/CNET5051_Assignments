@@ -1,0 +1,83 @@
+φ normalization and t-test diagnostics, SAE 2024, 5 areas x 6 grades (30 networks)
+Written by src/20_popularity_null/25_phi_normalization_summary.py; one row per network in phi_normalization_summary_2024.csv. Column definitions are in the script's docstring.
+
+Ranges by area (min to max over the six grades):
+  pairs crossing p = 0.05, Z vs 2Z (n_cross_p05):
+    ANF: 14 to 43
+    IQQ: 12 to 41
+    LSC: 9 to 67
+    VAP: 8 to 61
+    CCP: 7 to 65
+    all 30: 7 to 67
+  same, shuffle-pass rule with φ > 0 (n_cross_p05_pos):
+    ANF: 36 to 138
+    IQQ: 17 to 93
+    LSC: 21 to 161
+    VAP: 8 to 130
+    CCP: 9 to 139
+    all 30: 8 to 161
+  mean null φ under Z (null_phi_mean_z):
+    ANF: -0.0260 to -0.0144
+    IQQ: -0.0240 to -0.0132
+    LSC: -0.0130 to -0.0090
+    VAP: -0.0070 to -0.0044
+    CCP: -0.0082 to -0.0056
+    all 30: -0.0260 to -0.0044
+  mean null φ under 2Z (null_phi_mean_2z):
+    ANF: +0.0004 to +0.0007
+    IQQ: +0.0003 to +0.0007
+    LSC: +0.0001 to +0.0003
+    VAP: +0.0000 to +0.0002
+    CCP: +0.0001 to +0.0003
+    all 30: +0.0000 to +0.0007
+  median t-test SE / shuffle SD (se_ratio_median):
+    ANF: 6.4 to 7.9
+    IQQ: 6.1 to 8.4
+    LSC: 7.4 to 8.8
+    VAP: 10.3 to 12.7
+    CCP: 8.5 to 11.1
+    all 30: 6.1 to 12.7
+  median null SDs for a one-tailed pass (sds_to_pass_1tail_median):
+    ANF: 10.5 to 13.0
+    IQQ: 10.1 to 13.8
+    LSC: 12.1 to 14.5
+    VAP: 16.9 to 20.8
+    CCP: 13.9 to 18.2
+    all 30: 10.1 to 20.8
+  one-tailed t-test edges failing the shuffle (ttest1_fail_shuffle):
+    ANF: 0 to 0
+    IQQ: 0 to 0
+    LSC: 0 to 0
+    VAP: 0 to 0
+    CCP: 0 to 0
+    all 30: 0 to 0
+  two-tailed t-test edges failing the shuffle (ttest2_fail_shuffle):
+    ANF: 0 to 0
+    IQQ: 0 to 0
+    LSC: 0 to 0
+    VAP: 0 to 0
+    CCP: 0 to 0
+    all 30: 0 to 0
+  edges changing status between seeds (seed_change):
+    ANF: 5 to 10
+    IQQ: 4 to 16
+    LSC: 10 to 29
+    VAP: 40 to 106
+    CCP: 12 to 40
+    all 30: 4 to 106
+  BH share of seed-1 shuffle edges (bh_share):
+    ANF: 0.718 to 0.892
+    IQQ: 0.740 to 0.907
+    LSC: 0.710 to 0.878
+    VAP: 0.783 to 0.866
+    CCP: 0.853 to 0.911
+    all 30: 0.710 to 0.911
+  median E_curveball[M_ij] / (M_i M_j / 2Z) (median_wnull_ratio):
+    ANF: 0.88 to 1.19
+    IQQ: 0.86 to 1.18
+    LSC: 0.93 to 1.12
+    VAP: 0.93 to 1.00
+    CCP: 0.87 to 1.01
+    all 30: 0.86 to 1.19
+
+Networks with mean null φ < 0 under Z: 30 of 30.

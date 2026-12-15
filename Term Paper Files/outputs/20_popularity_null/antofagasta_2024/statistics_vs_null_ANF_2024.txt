@@ -1,0 +1,109 @@
+[prek] Antofagasta (comunas [2101]), SAE 2024, cod_nivel [-1]: 41 schools, 721 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 14981.0000 14981.0000   0.0000      NaN    1.000    1.000
+            density     0.8793     0.9787   0.0041 -24.3790    1.000    0.001
+  clustering_barrat     0.9265     0.9939   0.0012 -55.6440    1.000    0.001
+      strength_gini     0.3962     0.3709   0.0030   8.5217    0.001    1.000
+     mean_disparity     0.0844     0.0398   0.0004 122.9328    0.001    1.000
+  assort_popularity     0.3604    -0.0415   0.0071  56.7319    0.001    1.000
+         assort_ive     0.5308    -0.0434   0.0067  85.6462    0.001    1.000
+       assort_copay     0.5182    -0.0375   0.0070  79.1594    0.001    1.000
+  assort_dependency     0.4803    -0.0329   0.0073  70.6422    0.001    1.000
+  mean_colisting_km     2.8655     5.1197   0.0261 -86.2338    1.000    0.001
+share_weight_lt_2km     0.5400     0.2477   0.0029  99.1421    0.001    1.000
+       modularity_q     0.3763     0.0055   0.0014 272.8724    0.001    1.000
+      n_communities     4.0000     2.2810   0.4626   3.7156    0.007    1.000
+
+[k] Antofagasta (comunas [2101]), SAE 2024, cod_nivel [0]: 47 schools, 792 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic  observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 7172.0000  7172.0000   0.0000      NaN   1.0000    1.000
+            density    0.7327     0.8559   0.0117 -10.5640   1.0000    0.001
+  clustering_barrat    0.8636     0.9574   0.0033 -28.0575   1.0000    0.001
+      strength_gini    0.4558     0.4288   0.0052   5.2076   0.0010    1.000
+     mean_disparity    0.0680     0.0413   0.0009  31.1588   0.0010    1.000
+  assort_popularity    0.3447    -0.0245   0.0106  34.8480   0.0010    1.000
+         assort_ive    0.4689    -0.0393   0.0102  49.7105   0.0010    1.000
+       assort_copay    0.4818    -0.0284   0.0104  49.0043   0.0010    1.000
+  assort_dependency    0.4989    -0.0216   0.0108  48.0354   0.0010    1.000
+  mean_colisting_km    3.0276     4.8867   0.0414 -44.9473   1.0000    0.001
+share_weight_lt_2km    0.5438     0.3025   0.0048  50.1081   0.0010    1.000
+       modularity_q    0.3066     0.0175   0.0024 121.2651   0.0010    1.000
+      n_communities    3.0000     2.8170   0.4642   0.3942   0.7842    0.967
+
+[b1] Antofagasta (comunas [2101]), SAE 2024, cod_nivel [1]: 60 schools, 1,254 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 14616.0000 14616.0000   0.0000      NaN    1.000    1.000
+            density     0.7085     0.8864   0.0090 -19.7489    1.000    0.001
+  clustering_barrat     0.8835     0.9687   0.0023 -37.7766    1.000    0.001
+      strength_gini     0.4513     0.4033   0.0037  13.0650    0.001    1.000
+     mean_disparity     0.0613     0.0299   0.0006  53.8584    0.001    1.000
+  assort_popularity     0.2457    -0.0170   0.0077  33.9915    0.001    1.000
+         assort_ive     0.4555    -0.0280   0.0072  67.5960    0.001    1.000
+       assort_copay     0.4111    -0.0223   0.0075  57.8799    0.001    1.000
+  assort_dependency     0.3693    -0.0162   0.0075  51.2260    0.001    1.000
+  mean_colisting_km     2.5934     4.6591   0.0268 -77.0798    1.000    0.001
+share_weight_lt_2km     0.5922     0.3021   0.0034  84.1480    0.001    1.000
+       modularity_q     0.3376     0.0160   0.0016 205.0599    0.001    1.000
+      n_communities     4.0000     2.9610   0.3570   2.9100    0.046    1.000
+
+[b2_6] Antofagasta (comunas [2101]), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: 60 schools, 1,142 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 16040.0000 16040.0000   0.0000      NaN    1.000    1.000
+            density     0.6452     0.8500   0.0072 -28.4362    1.000    0.001
+  clustering_barrat     0.8257     0.9621   0.0021 -65.6965    1.000    0.001
+      strength_gini     0.5054     0.4682   0.0030  12.5476    0.001    1.000
+     mean_disparity     0.0693     0.0347   0.0006  62.5011    0.001    1.000
+  assort_popularity     0.3165    -0.0316   0.0068  51.1484    0.001    1.000
+         assort_ive     0.5042    -0.0304   0.0066  81.2354    0.001    1.000
+       assort_copay     0.4957    -0.0199   0.0072  72.0344    0.001    1.000
+  assort_dependency     0.4457    -0.0174   0.0074  62.6012    0.001    1.000
+  mean_colisting_km     2.5976     4.9163   0.0257 -90.2183    1.000    0.001
+share_weight_lt_2km     0.5928     0.3064   0.0033  86.5459    0.001    1.000
+       modularity_q     0.3687     0.0116   0.0015 238.3772    0.001    1.000
+      n_communities     4.0000     2.8210   0.4806   2.4533    0.043    1.000
+
+[b7_8] Antofagasta (comunas [2101]), SAE 2024, cod_nivel [7, 8]: 60 schools, 1,323 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 10780.0000 10780.0000   0.0000      NaN   1.0000   1.0000
+            density     0.7475     0.7802   0.0161  -2.0319   0.9870   0.0140
+  clustering_barrat     0.8954     0.9550   0.0050 -11.8749   1.0000   0.0010
+      strength_gini     0.5210     0.5147   0.0045   1.3963   0.0839   0.9171
+     mean_disparity     0.0505     0.0422   0.0043   1.9471   0.0879   0.9131
+  assort_popularity     0.3030     0.0060   0.0092  32.1800   0.0010   1.0000
+         assort_ive     0.3894    -0.0213   0.0082  49.9365   0.0010   1.0000
+       assort_copay     0.4212     0.0109   0.0106  38.6825   0.0010   1.0000
+  assort_dependency     0.4084     0.0219   0.0122  31.5635   0.0010   1.0000
+  mean_colisting_km     3.2489     4.9433   0.0317 -53.5171   1.0000   0.0010
+share_weight_lt_2km     0.4925     0.2977   0.0039  50.2325   0.0010   1.0000
+       modularity_q     0.2779     0.0247   0.0036  70.4909   0.0010   1.0000
+      n_communities     3.0000     2.5110   0.5098   0.9592   0.5065   0.9950
+          assort_tp    -0.0353    -0.0510   0.0018   8.4838   0.0010   1.0000
+
+[medio1] Antofagasta (comunas [2101]), SAE 2024, cod_nivel [9]: 37 schools, 662 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 33103.0000 33103.0000   0.0000      NaN    1.000    1.000
+            density     0.9940     1.0000   0.0003 -22.1739    1.000    0.001
+  clustering_barrat     0.9962     1.0000   0.0001 -42.7345    1.000    0.001
+      strength_gini     0.2312     0.3059   0.0025 -30.4467    1.000    0.001
+     mean_disparity     0.0525     0.0387   0.0002  62.2982    0.001    1.000
+  assort_popularity     0.2841    -0.0454   0.0041  80.7598    0.001    1.000
+         assort_ive     0.3931    -0.0331   0.0045  95.6354    0.001    1.000
+       assort_copay     0.4156    -0.0357   0.0044 102.1862    0.001    1.000
+  assort_dependency     0.4308    -0.0368   0.0045 104.2703    0.001    1.000
+  mean_colisting_km     3.7293     4.7006   0.0151 -64.3332    1.000    0.001
+share_weight_lt_2km     0.3826     0.2612   0.0021  59.0650    0.001    1.000
+       modularity_q     0.2475     0.0003   0.0004 573.4463    0.001    1.000
+      n_communities     3.0000     1.6670   0.4713   2.8284    0.001    1.000
+          assort_tp     0.3290    -0.0402   0.0044  84.2266    0.001    1.000

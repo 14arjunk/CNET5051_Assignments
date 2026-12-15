@@ -1,0 +1,37 @@
+La Serena + Coquimbo (LSC_2024), SAE 2024: distance_stats
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Co-listing distance vs the curveball null (great-circle km between school coordinates; each pair counted M_ij times). share_below_null_median = share of co-listing weight at distance < d*, with d* (d_star_null_km) the weighted median distance of the pooled null ensemble, so the null mean is about 0.5. median_km, p90_km = lower weighted quantiles; mean_km and share_lt_2km as in stage 22 (checked equal per draw). ratio_obs_null = observed / null mean (compression ratio for the distances).
+
+
+  spec               statistic  observed  null_mean  null_sd  null_lo  null_hi  ratio_obs_null  p_upper  p_lower  n_null  d_star_null_km
+  prek share_below_null_median    0.9572     0.4998 0.005047   0.4901   0.5095           1.915 0.000999        1    1000           7.452
+  prek               median_km      1.76      7.438  0.09231    7.247     7.59          0.2367        1 0.000999    1000           7.452
+  prek                  p90_km     4.944       13.9  0.08812    13.75    14.08          0.3556        1 0.000999    1000           7.452
+  prek                 mean_km     2.433       7.77  0.06284    7.658    7.901          0.3132        1 0.000999    1000           7.452
+  prek            share_lt_2km    0.5718     0.1227 0.003106   0.1164   0.1288            4.66 0.000999        1    1000           7.452
+     k share_below_null_median    0.9413     0.4999  0.00802   0.4835    0.516           1.883 0.000999        1    1000           6.351
+     k               median_km     2.184      6.322   0.1158    6.133    6.537          0.3454        1 0.000999    1000           6.351
+     k                  p90_km     5.049      13.52   0.1305    13.28    13.76          0.3735        1 0.000999    1000           6.351
+     k                 mean_km     2.642      7.248  0.09215     7.07    7.422          0.3645        1 0.000999    1000           6.351
+     k            share_lt_2km    0.4636     0.1091 0.004713      0.1   0.1181           4.249 0.000999        1    1000           6.351
+    b1 share_below_null_median    0.9664     0.4997 0.004809   0.4893   0.5093           1.934 0.000999        1    1000           7.412
+    b1               median_km     1.734      7.408   0.1009    7.213     7.59          0.2341        1 0.000999    1000           7.412
+    b1                  p90_km     4.555      14.15  0.07342    13.98    14.28          0.3219        1 0.000999    1000           7.412
+    b1                 mean_km     2.271      8.056  0.06586    7.926    8.186          0.2819        1 0.000999    1000           7.412
+    b1            share_lt_2km    0.5739     0.1272 0.002995   0.1213   0.1329           4.511 0.000999        1    1000           7.412
+  b2_6 share_below_null_median    0.9324     0.4995 0.003779    0.492    0.507           1.867 0.000999        1    1000           5.894
+  b2_6               median_km     2.027        5.9  0.08677     5.73    6.108          0.3435        1 0.000999    1000           5.894
+  b2_6                  p90_km     4.858      13.17   0.0575    13.06    13.28          0.3689        1 0.000999    1000           5.894
+  b2_6                 mean_km     2.612      7.045  0.05498    6.945    7.153          0.3708        1 0.000999    1000           5.894
+  b2_6            share_lt_2km    0.4947     0.1379 0.002335   0.1333   0.1427           3.588 0.000999        1    1000           5.894
+  b7_8 share_below_null_median    0.9417     0.4995 0.004227    0.492   0.5083           1.885 0.000999        1    1000             6.3
+  b7_8               median_km     2.077      6.314  0.07711    6.141    6.427           0.329        1 0.000999    1000             6.3
+  b7_8                  p90_km      4.81      13.24  0.05407    13.13    13.36          0.3634        1 0.000999    1000             6.3
+  b7_8                 mean_km     2.548      7.109  0.04779    7.013    7.198          0.3584        1 0.000999    1000             6.3
+  b7_8            share_lt_2km    0.4838     0.1457  0.00274   0.1406   0.1515           3.321 0.000999        1    1000             6.3
+medio1 share_below_null_median    0.9104     0.4997 0.002935    0.494   0.5057           1.822 0.000999        1    1000           6.693
+medio1               median_km     2.185      6.704  0.05043    6.618      6.8          0.3259        1 0.000999    1000           6.693
+medio1                  p90_km      6.26      13.23  0.03793    13.15    13.29          0.4733        1 0.000999    1000           6.693
+medio1                 mean_km     3.004      7.177  0.03823    7.109    7.257          0.4185        1 0.000999    1000           6.693
+medio1            share_lt_2km    0.4576     0.1568 0.001939   0.1531   0.1607           2.918 0.000999        1    1000           6.693

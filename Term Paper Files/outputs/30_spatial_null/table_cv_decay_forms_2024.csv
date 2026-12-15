@@ -1,0 +1,7 @@
+form,label,monotone,n_finite,zero_pred_hits,total_cv_deviance,median_pct_vs_monotone_spline,max_pct_vs_monotone_spline,min_pct_vs_monotone_spline,wins_among_monotone,wins_among_smooth
+exp,Exponential,True,30,0,611748.2720655235,1.7837420241069515,9.65877111946372,0.2033413005574717,0.0,0.0
+power,Power,True,30,0,603883.3988211014,0.3072323004429346,4.410916618708998,-0.16177738329564836,2.0,2.0
+exp_power,Exponential × power,True,30,0,603767.7332103228,0.3051173172539615,4.410916624378238,-0.14639172185549382,2.0,2.0
+monotone_spline,Monotone I-spline (primary),True,30,0,599963.5755047337,0.0,0.0,0.0,26.0,19.0
+spline_free,Unconstrained spline,False,30,0,599956.6092985914,0.0009441731195257911,0.19271601160146268,-0.3217283334483498,,7.0
+binned_20,20 distance bins,False,19,43,inf,-0.5844752954838225,2.4058947163392044,-3.0724146131576715,,

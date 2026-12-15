@@ -1,0 +1,22 @@
+Iquique + Alto Hospicio (comunas [1101, 1107]), SAE 2024: CCDFs vs. 1,000 within-grade curveball shuffles (seed 1, 10 trades per family)
+spec                        prek       k      b1    b2_6    b7_8  medio1
+pairs                        903    1128    2775    2850    2485    1176
+share_lift_ge1_obs        0.3223  0.2872  0.2832  0.2958  0.3292  0.3963
+share_lift_ge1_null_mean  0.4762  0.3982  0.4273  0.4156  0.3835  0.5152
+share_lift_ge1_null_p025   0.454  0.3803  0.4166  0.4042  0.3706  0.4966
+share_lift_ge1_null_p975  0.4961  0.4167  0.4382  0.4267   0.396  0.5323
+share_lift_ge2_obs        0.1883  0.1809  0.1849  0.2074   0.231  0.2338
+share_lift_ge2_null_mean  0.0394   0.112  0.0956  0.0875  0.1167   0.022
+share_lift_ge2_null_p975  0.0498  0.1259  0.1034  0.0961  0.1264  0.0306
+ks_lift_D_obs             0.4362  0.2474  0.3456  0.3252  0.1963  0.4303
+ks_lift_D_null_max        0.0472  0.0365  0.0233  0.0309  0.0278  0.0344
+ks_lift_p                  0.001   0.001   0.001   0.001   0.001   0.001
+ks_dist_D_obs             0.5048  0.4399  0.4815  0.4396  0.3497  0.3853
+ks_dist_D_null_max        0.0187  0.0352  0.0184  0.0159  0.0177  0.0132
+ks_dist_p                  0.001   0.001   0.001   0.001   0.001   0.001
+families                    1877     817    1927    3030    2010    2237
+list_len_mean             2.8823  2.7038  3.2927  2.9614  2.9383  3.8082
+list_len_median              3.0     2.0     3.0     3.0     3.0     3.0
+list_len_max                  14      12      16      20      20      17
+share_len1                0.0469  0.1248   0.055  0.2307  0.2418  0.0925
+share_len_ge5             0.1018  0.0894  0.1905  0.1601  0.1577  0.2803

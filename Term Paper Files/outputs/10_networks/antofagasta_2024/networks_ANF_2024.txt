@@ -1,0 +1,57 @@
+Antofagasta (comunas [2101]), SAE 2024
+
+[pooled] all grades: 14,696 families, 71 schools
+  families listing only 1 city school (add no edges): 1,776 (12.1%); mean city-list length 3.63
+  edges 2,103 of 2,485 possible (density 0.85); w=1 8.0%, median w 12, max w 1553
+  coords for 71/71 schools; prioritario share of listings 45.7% (families with missing flag: 0)
+  heaviest edge: 12885 -- 31340, weight 1553
+  listings outside the city by its 14,696 families: 216 of 53,520 (0.4%), by 107 families; top comunas: LA SERENA 39, MEJILLONES 35, CALAMA 25
+
+[pooled_cortes] all grades, system-added rows kept (as Cortés 2026): 14,944 families, 71 schools
+  families listing only 1 city school (add no edges): 384 (2.6%); mean city-list length 3.93
+  edges 2,158 of 2,485 possible (density 0.87); w=1 3.5%, median w 16, max w 1580
+  coords for 71/71 schools; prioritario share of listings 46.1% (families with missing flag: 0)
+  heaviest edge: 12885 -- 31340, weight 1580
+  listings outside the city by its 14,944 families: 1,554 of 60,306 (2.6%), by 687 families; top comunas: LA SERENA 242, COQUIMBO 149, CALAMA 117
+
+[prek] Pre-K: 2,596 families, 41 schools
+  families listing only 1 city school (add no edges): 28 (1.1%); mean city-list length 3.48
+  edges 721 of 820 possible (density 0.88); w=1 12.9%, median w 6, max w 433
+  coords for 41/41 schools; prioritario share of listings 41.0% (families with missing flag: 0)
+  heaviest edge: 12885 -- 31340, weight 433
+  listings outside the city by its 2,596 families: 19 of 9,050 (0.2%), by 7 families; top comunas: CONCHALÍ 8, OVALLE 3, MARIQUINA 3
+
+[k] Kinder: 1,099 families, 47 schools
+  families listing only 1 city school (add no edges): 95 (8.6%); mean city-list length 3.44
+  edges 792 of 1,081 possible (density 0.73); w=1 28.7%, median w 3, max w 151
+  coords for 47/47 schools; prioritario share of listings 41.2% (families with missing flag: 0)
+  heaviest edge: 12885 -- 12963, weight 151
+  listings outside the city by its 1,099 families: 11 of 3,797 (0.3%), by 6 families; top comunas: FRUTILLAR 3, SANTIAGO 3, VIÑA DEL MAR 2
+
+[b1] 1° básico: 1,848 families, 60 schools
+  families listing only 1 city school (add no edges): 133 (7.2%); mean city-list length 3.80
+  edges 1,254 of 1,770 possible (density 0.71); w=1 23.6%, median w 4, max w 165
+  coords for 60/60 schools; prioritario share of listings 44.8% (families with missing flag: 0)
+  heaviest edge: 12885 -- 12963, weight 165
+  listings outside the city by its 1,848 families: 9 of 7,033 (0.1%), by 4 families; top comunas: CALAMA 6, MEJILLONES 3
+
+[b2_6] 2°–6° básico: 2,937 families, 60 schools
+  families listing only 1 city school (add no edges): 630 (21.5%); mean city-list length 3.15
+  edges 1,142 of 1,770 possible (density 0.65); w=1 22.8%, median w 4, max w 326
+  coords for 60/60 schools; prioritario share of listings 44.6% (families with missing flag: 0)
+  heaviest edge: 12885 -- 31340, weight 326
+  listings outside the city by its 2,937 families: 50 of 9,301 (0.5%), by 28 families; top comunas: LA SERENA 11, CALAMA 7, COPIAPÓ 6
+
+[b7_8] 7°–8° básico: 1,523 families, 60 schools
+  families listing only 1 city school (add no edges): 431 (28.3%); mean city-list length 3.26
+  edges 1,323 of 1,770 possible (density 0.75); w=1 40.1%, median w 2, max w 180
+  coords for 60/60 schools; prioritario share of listings 43.4% (families with missing flag: 0)
+  heaviest edge: 12885 -- 31340, weight 180
+  listings outside the city by its 1,523 families: 8 of 4,977 (0.2%), by 5 families; top comunas: LA SERENA 3, COQUIMBO 2, MEJILLONES 1
+
+[medio1] 1° medio: 3,097 families, 37 schools
+  families listing only 1 city school (add no edges): 107 (3.5%); mean city-list length 4.43
+  edges 662 of 666 possible (density 0.99); w=1 1.2%, median w 34, max w 468
+  coords for 37/37 schools; prioritario share of listings 52.3% (families with missing flag: 0)
+  heaviest edge: 279 -- 283, weight 468
+  listings outside the city by its 3,097 families: 74 of 13,784 (0.5%), by 45 families; top comunas: MEJILLONES 28, LA SERENA 16, CALAMA 12

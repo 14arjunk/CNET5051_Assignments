@@ -1,0 +1,113 @@
+[prek] La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024, cod_nivel [-1]: 101 schools, 1,337 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic  observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 9467.0000  9467.0000   0.0000      NaN    1.000    1.000
+            density    0.2648     0.4938   0.0056 -41.1689    1.000    0.001
+  clustering_barrat    0.7353     0.8542   0.0068 -17.5789    1.000    0.001
+      strength_gini    0.5481     0.5342   0.0035   3.9919    0.001    1.000
+     mean_disparity    0.1308     0.0445   0.0035  24.5021    0.001    1.000
+  assort_popularity    0.2624    -0.0208   0.0097  29.2125    0.001    1.000
+         assort_ive    0.4460    -0.0216   0.0094  49.6398    0.001    1.000
+       assort_copay    0.3713    -0.0250   0.0092  42.9165    0.001    1.000
+  assort_dependency    0.2716    -0.0080   0.0100  28.0522    0.001    1.000
+  mean_colisting_km    2.4334     7.7699   0.0628 -84.9158    1.000    0.001
+share_weight_lt_2km    0.5718     0.1227   0.0031 144.5749    0.001    1.000
+       modularity_q    0.5477     0.0415   0.0022 230.9058    0.001    1.000
+      n_communities    6.0000     3.9780   0.4935   4.0975    0.002    1.000
+          assort_tp    0.0521    -0.0181   0.0093   7.5694    0.001    1.000
+
+[k] La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024, cod_nivel [0]: 99 schools, 949 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic  observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 3818.0000  3818.0000   0.0000      NaN    1.000    1.000
+            density    0.1956     0.3255   0.0049 -26.2704    1.000    0.001
+  clustering_barrat    0.6696     0.7821   0.0146  -7.7210    1.000    0.001
+      strength_gini    0.5643     0.5544   0.0053   1.8752    0.028    0.973
+     mean_disparity    0.1946     0.0930   0.0089  11.3719    0.001    1.000
+  assort_popularity    0.3874    -0.0256   0.0158  26.2041    0.001    1.000
+         assort_ive    0.5561    -0.0251   0.0148  39.2889    0.001    1.000
+       assort_copay    0.3741    -0.0229   0.0147  27.0250    0.001    1.000
+  assort_dependency    0.2941    -0.0059   0.0156  19.1751    0.001    1.000
+  mean_colisting_km    2.6416     7.2480   0.0922 -49.9863    1.000    0.001
+share_weight_lt_2km    0.4636     0.1091   0.0047  75.2190    0.001    1.000
+       modularity_q    0.4857     0.0750   0.0037 111.7890    0.001    1.000
+      n_communities    6.0000     4.3040   0.5600   3.0286    0.017    0.998
+          assort_tp    0.0530    -0.0119   0.0137   4.7378    0.001    1.000
+
+[b1] La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024, cod_nivel [1]: 134 schools, 2,003 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 10978.0000 10978.0000   0.0000      NaN   1.0000    1.000
+            density     0.2248     0.4468   0.0039 -57.1186   1.0000    0.001
+  clustering_barrat     0.7125     0.7999   0.0066 -13.3245   1.0000    0.001
+      strength_gini     0.5229     0.4994   0.0034   6.8927   0.0010    1.000
+     mean_disparity     0.1090     0.0410   0.0041  16.7563   0.0010    1.000
+  assort_popularity     0.1548    -0.0199   0.0085  20.6224   0.0010    1.000
+         assort_ive     0.5514    -0.0151   0.0087  65.0013   0.0010    1.000
+       assort_copay     0.4099    -0.0158   0.0087  49.0932   0.0010    1.000
+  assort_dependency     0.1351    -0.0053   0.0093  15.1302   0.0010    1.000
+  mean_colisting_km     2.2710     8.0557   0.0659 -87.8328   1.0000    0.001
+share_weight_lt_2km     0.5739     0.1272   0.0030 149.1520   0.0010    1.000
+       modularity_q     0.5648     0.0539   0.0020 256.6703   0.0010    1.000
+      n_communities     7.0000     6.5560   0.5682   0.7814   0.5325    0.969
+          assort_tp     0.0667    -0.0134   0.0084   9.5086   0.0010    1.000
+
+[b2_6] La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: 130 schools, 2,227 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 20622.0000 20622.0000   0.0000      NaN    1.000    1.000
+            density     0.2656     0.4683   0.0053 -38.2178    1.000    0.001
+  clustering_barrat     0.7812     0.8919   0.0049 -22.3606    1.000    0.001
+      strength_gini     0.6260     0.5940   0.0028  11.6289    0.001    1.000
+     mean_disparity     0.0977     0.0421   0.0033  17.0893    0.001    1.000
+  assort_popularity     0.2102    -0.0243   0.0061  38.3766    0.001    1.000
+         assort_ive     0.4859    -0.0162   0.0060  83.7373    0.001    1.000
+       assort_copay     0.3419    -0.0152   0.0063  56.5635    0.001    1.000
+  assort_dependency     0.1427    -0.0051   0.0066  22.5561    0.001    1.000
+  mean_colisting_km     2.6118     7.0447   0.0550 -80.6217    1.000    0.001
+share_weight_lt_2km     0.4947     0.1379   0.0023 152.8142    0.001    1.000
+       modularity_q     0.4292     0.0274   0.0015 269.5071    0.001    1.000
+      n_communities     5.0000     3.7760   0.5156   2.3740    0.045    0.999
+          assort_tp     0.0504    -0.0115   0.0056  10.9771    0.001    1.000
+
+[b7_8] La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024, cod_nivel [7, 8]: 128 schools, 1,938 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd        z  p_upper  p_lower
+       total_weight 14571.0000 14571.0000   0.0000      NaN   1.0000    1.000
+            density     0.2384     0.3794   0.0040 -34.8534   1.0000    0.001
+  clustering_barrat     0.7873     0.8780   0.0090 -10.0491   1.0000    0.001
+      strength_gini     0.6151     0.6086   0.0026   2.5091   0.0060    0.995
+     mean_disparity     0.1147     0.0739   0.0074   5.5078   0.0010    1.000
+  assort_popularity     0.1339    -0.0360   0.0065  26.0903   0.0010    1.000
+         assort_ive     0.5013    -0.0173   0.0073  71.0675   0.0010    1.000
+       assort_copay     0.2798    -0.0186   0.0075  39.6051   0.0010    1.000
+  assort_dependency     0.1060    -0.0154   0.0073  16.6177   0.0010    1.000
+  mean_colisting_km     2.5476     7.1092   0.0478 -95.4527   1.0000    0.001
+share_weight_lt_2km     0.4838     0.1457   0.0027 123.3790   0.0010    1.000
+       modularity_q     0.4382     0.0334   0.0017 235.3528   0.0010    1.000
+      n_communities     6.0000     4.9260   0.5220   2.0573   0.1029    1.000
+          assort_tp     0.1670    -0.0153   0.0073  24.8356   0.0010    1.000
+
+[medio1] La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024, cod_nivel [9]: 81 schools, 2,371 edges
+
+== statistics vs 1,000 shuffles (within-grade curveball, seed 1, 10 trades per family; Leiden best of 10 seeds on the observed and on every null network) ==
+          statistic   observed  null_mean  null_sd         z  p_upper  p_lower
+       total_weight 33079.0000 33079.0000   0.0000       NaN   1.0000    1.000
+            density     0.7318     0.9676   0.0036  -66.1019   1.0000    0.001
+  clustering_barrat     0.8807     0.9875   0.0013  -84.4821   1.0000    0.001
+      strength_gini     0.2935     0.3185   0.0029   -8.6913   1.0000    0.001
+     mean_disparity     0.0467     0.0182   0.0001  231.5062   0.0010    1.000
+  assort_popularity     0.1063    -0.0164   0.0051   24.0196   0.0010    1.000
+         assort_ive     0.4598    -0.0153   0.0049   97.1888   0.0010    1.000
+       assort_copay     0.3007    -0.0162   0.0048   66.5155   0.0010    1.000
+  assort_dependency     0.1750    -0.0188   0.0047   41.0178   0.0010    1.000
+  mean_colisting_km     3.0036     7.1769   0.0382 -109.1628   1.0000    0.001
+share_weight_lt_2km     0.4576     0.1568   0.0019  155.1542   0.0010    1.000
+       modularity_q     0.4291     0.0163   0.0011  372.2102   0.0010    1.000
+      n_communities     4.0000     3.2920   0.4612    1.5350   0.2937    0.999
+          assort_tp     0.2661    -0.0176   0.0048   58.8730   0.0010    1.000

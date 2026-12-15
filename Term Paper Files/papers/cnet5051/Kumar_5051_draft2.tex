@@ -1,0 +1,508 @@
+% CNET 5051 final project report (Draft 2).
+% Compile from this folder: pdflatex -> biber -> pdflatex x2
+% (or: latexmk -r ../latexmkrc Kumar_5051_draft2.tex).
+% Figures resolve from ../../outputs/ first, then figures/ (see ../preamble.tex).
+% Cross-references: use \cref{} / \Cref{} throughout.
+\documentclass[10pt]{article}
+\input{../preamble_draft2.tex}
+\addbibresource{../refs_draft2.bib}
+% Float placement: let figures share pages with text more readily.
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.5}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.7}
+
+\title{\textit{Project Report:}\\Null Model Constraints and Inference in Chilean School Co-Application Networks}
+\author{Arjun G. Kumar\\ \small Network Science Institute, Northeastern University\\ \small CNET 5051}
+\date{December 2026}
+
+\begin{document}
+\setlength{\emergencystretch}{1.5em}
+\maketitle
+
+\begin{abstract}
+A school co-application network projects a bipartite family-to-school graph onto schools. In this projection, popularity (families listing a school) differs from co-listing strength (total school overlaps) because longer lists generate quadratically more pairs, so a null preserving one margin need not preserve the other. Using 30 grade networks from Chile's 2024 centralized admissions, I build a three-rung null ladder combining a curveball bipartite configuration model, a doubly constrained spatial gravity model, and a conditional-Poisson home-location model. Exact strength plus school-to-school geographical distance reproduces co-listing distance in 17 of 30 networks (16 of 24 with an administrative border term), while declared home plocations with socioeconomic spatial decay reduce the gap yet still predict longer distances everywhere. Pair lift departs from every null in all 30 networks, with real families co-listing fewer pairs than the null mean in 173 of 174 network-null comparisons. Tracking distant fee-charging (``copay'') school pairs shows why claims must name their null. In Antofagasta, CL, omitting distance makes far copay pairs look depleted, while adding distance reverses that into excess, and using declared home locations retains an excess across all six grades, though diagnostic strength rescaling moves two grades to about one. The home control erases apparent copay excess in five of six grades in Gran Valparaíso and all six in La Serena--Coquimbo. I also re-center Candia et al.'s (2019) $\phi$ over $2Z$ ordered pairs to align its zero with the configuration expectation, and show that its $t$-test backbone discards up to 78\%--88\% of schools in sparse cities where a Benjamini--Hochberg (1995) shuffle filter keeps 96\%--100\%.
+\end{abstract}
+
+% ====================================================================
+\section{Introduction}\label{sec:intro}
+
+Rank-ordered school applications reveal consideration sets before assignment and enrollment occur. Following Candia, Encarnação, and Pinheiro,\footcite{candia2019higher} linking two schools whenever an applicant lists both yields a weighted co-application network. Bipartite projections, however, carry mechanical structure by construction. A list of $k$ schools creates $\binom{k}{2}$ pairs, popular schools appear on more lists, and heterogeneity in list length shifts co-listing strength even at fixed popularity across schools. Therefore, carefully controlling which margins a null model encodes is essential. 
+
+Here, I use null modelling as a three-rung ladder of substantive questions across 30 grade networks in five Chilean urban areas, moving from bipartite degree randomization to strength-matched spatial gravity and finally to declared home locations with socioeconomic travel decay. This preliminaryanalysis yields three main findings.
+
+First, backbone preprocessing reshapes the inferred network across city densities. Re-centering Candia et al.'s $\phi$ from $Z$ unordered pairs to $2Z$ ordered pairs aligns its zero with the configuration expectation.\footcite{newman2001random} Across all 30 networks, the analytic $t$-test standard error is a median 6.1--12.7 times the empirical shuffle standard deviation, discarding up to 78\%--88\% of schools in sparse metropolitan areas (Gran Valparaíso and Gran Concepción) and up to 72\% in intermediate cities, whereas Benjamini--Hochberg shuffle filtering keeps 96\%--100\% of schools everywhere.\footcite{benjamini1995controlling}
+
+Then, null margins explain spatial placement, not pair overap. Exact projected strength plus school-to-school distance reproduces co-listing distance in 17 of 30 networks (16 of 24 with an adjusted border term). Yet no tested null, not even declared home locations with socioeconomic decay, reproduces observed pair lift. Real families co-list fewer distinct school pairs than the null mean in 173 of 174 network-null comparisons.
+
+Finally, apparent socioeconomic school markets reverse across rungs and vary across cities. Far copay pairs in Antofagasta appear depleted without distance, rise into excess under school-to-school distance, and remain elevated under declared homes, whereas home controls erase apparent copay excess in five of six grades in Gran Valparaíso and all six in La Serena--Coquimbo. Because copay applicants submit longer lists, a diagnostic strength rescaling shows that part of Antofagasta's remaining excess stems from list-length inequality.
+
+The closest prior work using this data is Cortés,\footcite{cortes2026school} who studies school co-selection in Antofagasta from the same Sistema de Admisión Escolar (SAE) records. She projects the incidence matrix $B$ onto families ($A^*=BB^\mathsf{T}$) descriptively without a null model, whereas I project onto schools ($M=B^\mathsf{T}B$) and test explicit null models across five areas. XXX I do not claim those contraints to be novel. The spatial rung builds on spatial modularity nulls,\footcites{newman2004finding}{cazabet2017enhancing} gravity models from trade and emissions networks,\footcites{mastrandrea2025optimal}{flori2025carbon} and spatial maximum-entropy ensembles.\footcites{halu2014emergence}{arthur2026community} Rather than introducing a new null model in isolation, this report is the first step towards a single school-choice ladder,here by pairing cross-validated monotone gravity and household-level inference with a direct margin comparison against a home-location null.
+
+% ====================================================================
+\section{The network and its data-generating process}\label{sec:data}
+
+\subsection{Nodes, edges, and attributes}\label{sec:nodes}
+
+The source data consists of public MINEDUC records from Chile's 2024 SAE releases, joined to official school-directory, SEP priority-student, and JUNAEB pupil-vulnerability (IVE) attributes.\footcites{mineduc2024sae}{mineduc2024directorio}{mineduc2024sep}{junaeb2025ive} Under Chile's Inclusion Law, SAE assigns seats through deferred acceptance with unrestricted strict preference lists, a 15\% disadvantaged-student reserve, and no walk-zone priority.\footcite{correa2022school} Within each area and grade, the binary incidence matrix $B$ has $B_{fs}=1$ when family $f$ lists school $s$ inside the urban area. System-added continuity rows for an applicant's current school are removed so edges reflect active choices (retaining them and pooling grades matches Cortés's Antofagasta sample, see \cref{app:notes}). The weighted undirected school projection is
+\[
+M=B^\mathsf{T}B,\qquad M_{ii}=0,
+\]
+where $M_{ij}$ counts families listing both schools. Schools carry location, municipality (comuna), administrative dependency, copay status (shared family fees), and IVE attributes. Family list length is $k_f=\sum_s B_{fs}$, popularity is $p_s=\sum_f B_{fs}$ over all families (including one-school applicants), and projected strength and strength per listing are
+\[
+s_i=\sum_{j\ne i}M_{ij}=\sum_f B_{fi}(k_f-1),\qquad \frac{s_i}{p_i}=\frac{\sum_f B_{fi}(k_f-1)}{\sum_f B_{fi}}.
+\]
+Strength per listing is the listing-weighted mean number of other schools appearing with school $i$. Equal popularity therefore produces unequal strength whenever applicants submit lists of different lengths.
+
+I analyze six disjoint grade networks (Pre-K, Kinder, 1° básico, 2°--6°, 7°--8°, and 1° medio) in five urban areas (\cref{tab:areas}). Antofagasta (ANF) anchors the methods as a single dense comuna with the clearest copay pattern, while Iquique--Alto Hospicio (IQQ), La Serena--Coquimbo (LSC), Gran Valparaíso (VAP), and Gran Concepción (CCP)\footnote{IATA codes are used as abbreviations for metro areas.} supply multi-comuna borders and sparse-network contrasting topologies. Out-of-area leakage is 0.4\%--1.4\% of pooled listings, and binary density ranges from 0.05 in VAP Kinder to 0.994 in ANF 1° medio.
+
+\begin{table}[tbp]
+    \centering
+    \caption{Study areas, all grades pooled, SAE 2024.}
+    \label{tab:areas}
+    \begin{tabular}{@{}lrrl@{}}
+    \toprule
+    Area & Pooled families & Pooled schools & Grade-network character \\
+    \midrule
+    ANF & 14,696 & 71 & Dense, one comuna \\
+    IQQ & 13,699 & 84 & Strong two-comuna border \\
+    LSC & 15,606 & 155 & Two comunas, intermediate density \\
+    VAP & 20,230 & 314 & Sparse primary networks, five comunas \\
+    CCP & 24,902 & 311 & Sparse primary networks, ten comunas \\
+    \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{What the collection process omits}\label{sec:omits}
+
+Each network is a census of SAE regular-stage applications in its area-grade cell, yet remains an partial view of true school demand. Fully private schools sit outside SAE, non-applicants are unobserved, transfer grades capture selected movers, city choice trims rare outside preferences, and one year cannot separate persistent markets from single-snapshot noise. \Cref{fig:rawmarkets} maps the raw pooled Antofagasta Leiden communities\footcite{traag2019louvain} and confirms that dropping continuity rows leaves partitions nearly unchanged relative to Cortés's pooled design.\footcite{cortes2026school}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth,height=0.48\textheight,keepaspectratio]{10_networks/antofagasta_2024/fig_raw_markets_pooled_ANF_2024.png}
+    \caption[Raw co-listing communities in Antofagasta, all grades pooled]{Raw co-listing communities in Antofagasta, all grades pooled, before null adjustment. Schools sit at their geographic locations, colors show Leiden communities, copay schools are dark-bordered diamonds, and node size reflects listings. The left panel excludes continuity rows, while the right restores them to follow Cortés (2026). Community sizes differ by at most one school. Copay schools cluster in northern coastal and southern communities.}
+    \label{fig:rawmarkets}
+\end{figure}
+
+Residential coordinates add further constraints. MINEDUC injects privacy noise into declared home locations, which need not match current residences, and geocodes 2.0\%--10.3\% of eligible families only to the municipal center. I exclude those municipality-centered families from observed and null networks whenever the home null is evaluated. Distances are great-circle rather than road distances. Because 13.2\%--19.6\% of 2°--6° applicants share a household with a sibling in the same network, I resample household clusters for spatial cross-validation and CIs, though current home-null draws still sample siblings independently. \Cref{fig:ladder} in \cref{app:figures} summarizes the margins controlled by each rung.
+
+% ====================================================================
+\section{Measuring bipartite structure and its projection}\label{sec:measures}
+
+Because binary degree saturates in dense Antofagasta networks, I measure four complementary distributions spanning family, school, and pair levels, alongside pairwise $\phi$ in \cref{sec:rung1}.
+
+\paragraph{Family list length $k_f$.}
+In ANF, mean list length runs from 3.15 (2°--6°) to 4.43 (1° medio), with a median of three in every grade except 1° medio (four). One-school lists range from 1.1\% (Pre-K) to 28.3\% (7°--8°), while 21\%--39\% of families list five or more schools. Lists are short and bounded. Because curveball fixes every $k_f$ identically, the list-length CCDF (\cref{fig:listlength} in \cref{app:figures}) acts as an invariance check.
+
+\paragraph{School strength per listing $s_i/p_i$.}
+This vertex-level metric separates applicant search breadth from popularity and supplies the node attribute mapped in \cref{fig:spl}. Popularity $p_i$ counts all families listing school $i$, including one-school applicants, keeping $p_i$ fixed across curveball draws. Observed $s_i/p_i$ departs from the curveball null in 27 of 30 networks (29 of 30 if $p_i$ counts only multi-school families, see \cref{app:notes}), with cross-school spread above the null mean in 29 of 30 and above the 97.5th percentile in 14 (peaking in ANF 1° medio at SD 1.18 versus null mean 0.29). Crucially, copay schools show higher mean $s_i/p_i$ than free schools in five of six ANF grades (all except 7°--8°), all six grades in LSC and CCP, and four in VAP, though none in IQQ. Longer copay lists create a strength margin invisible to popularity-only nulls.
+
+\paragraph{Pair lift $r_{ij}=M_{ij}/(M_i M_j / 2Z)$.}
+Writing $M_i\equiv s_i$ and $Z=\frac{1}{2}\sum_k M_k$, pair lift divides observed co-listing weight by the baseline expected when school strengths pair at random (\cref{app:notes}). Values above one indicate pairs co-listed more often than their strengths alone predict, while zeros mark pairs never co-listed together. Across all school pairs in ANF (\cref{fig:lift}), only 31.0\%--42.3\% reach $r_{ij}\ge 1$ versus 45.7\%--57.5\% under curveball, showing that real families spread the same application volume over fewer, more heavily repeated school pairs.
+
+\paragraph{Co-listing distance and raw strength.}
+The pair-weighted distance CCDF (\cref{fig:distance}) captures spatial locality omitted at rung 1, with observed mean distance just 0.19--0.79 times the curveball mean across all 30 networks. Unnormalized strength $s_i$ differs from $s_i/p_i$ and departs from rung 1 in 20 of 30 networks (ANF 1° básico, 2°--6°, and 1° medio, shown in \cref{tab:rung1} and \cref{fig:byrung}). In \crefrange{fig:spl}{fig:distance}, pointwise 95\% confidence bands (2.5th--97.5th percentiles across 1,000 draws) are widest in smaller grades such as 7°--8° and in sparse upper tails, where fewer schools or high-weight pairs increase variability.
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/antofagasta_2024/fig_map_strength_per_listing_ANF_2024.png}\\[4pt]
+    \includegraphics[width=\linewidth]{20_popularity_null/antofagasta_2024/fig_ccdf_strength_per_listing_ANF_2024.png}
+    \caption{Spatial map and CCDF of school strength per listing, $s_i/p_i$, in ANF. Top panels scale node size by popularity $p_i$, color by $s_i/p_i$ on a common scale, and mark copay schools as diamonds. High $s_i/p_i$ separates from popularity and favors copay schools. Bottom panels overlay observed CCDFs on the curveball mean and 95\% band with Monte Carlo KS $p$-values, showing excess list-length disparity in four of six grade pools.}
+    \label{fig:spl}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/antofagasta_2024/fig_ccdf_lift_ANF_2024.png}
+    \caption{CCDF of pair lift $r_{ij}$ across all Antofagasta school pairs, zeros included, against the curveball mean and 95\% band. Observed curves start lower because fewer pairs are co-listed at all, then cross above the null because realized pairs carry higher weight than endpoint strengths predict.}
+    \label{fig:lift}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/antofagasta_2024/fig_ccdf_distance_ANF_2024.png}
+    \caption{Pair-weighted CCDF of school-to-school distance in Antofagasta against the curveball mean and 95\% band. Co-listed schools sit far closer together than random lists with identical lengths and popularities predict. The axis is truncated for display while the KS test uses the full range.}
+    \label{fig:distance}
+\end{figure}
+
+% ====================================================================
+\section{Popularity, list lengths, and the edge backbone (Rung 1)}\label{sec:rung1}
+
+\subsection{Curveball ensembles}\label{sec:curveball}
+
+Rung 1 applies curveball trades\footcite{strona2014fast} within each grade, preserving every row sum ($k_f$) and column sum ($p_s$) of $B$ exactly across 1,000 draws (ten trades per family, verified on every draw). Single-school families stay fixed, making this a microcanonical bipartite configuration model for multi-school lists. Because list lengths can re-couple differently with popularity, projected strength varies across draws. Across the 30 networks, the median ratio of curveball expected weight to $M_i M_j / 2Z$ runs from 0.86 to 1.19, and strength Gini coefficients exceeds the null (one-sided $p\le 0.05$) in 19 networks while falling below it in six, indicating the popularity-to-strength margin gap.
+
+\subsection{Why the denominator is \texorpdfstring{$2Z$}{2Z}}\label{sec:twoZ}
+
+With $M_i=\sum_j M_{ij}$ and total co-application pairs $Z=\sum_i M_i / 2$, Candia et al.\footcite{candia2019higher} adapt an earlier bipartite-projection $\phi$\footcites{hidalgo2009dynamic}{ronen2014links} and define
+\[
+\phi^Z_{ij}=\frac{M_{ij}Z-M_iM_j}{\sqrt{M_iM_j(Z-M_i)(Z-M_j)}},
+\]
+which is Pearson's $\phi$ over the $Z$ unordered pairs for indicators ``pair contains $i$'' and ``pair contains $j$''. Its zero sits at $M_{ij}=M_i M_j / Z$, double the configuration-model stub-matching expectation\footcite{newman2001random}
+\[
+\mathbb{E}[M_{ij}]\approx\frac{M_iM_j}{2Z}.
+\]
+Under random mixing, $\phi^Z$ is therefore negative, and $\phi^Z>0$ already demands roughly twice the configuration expectation. Computing the same correlation over the $2Z$ ordered pairs replaces $Z$ by $2Z$,
+\[
+\phi_{ij}=\frac{2ZM_{ij}-M_iM_j}{\sqrt{M_iM_j(2Z-M_i)(2Z-M_j)}},
+\]
+placing its zero at $M_i M_j / 2Z$. Empirically (\cref{tab:phi}, \cref{fig:phiZvs2Z}), mean curveball null $\phi$ is negative in all 30 networks under $Z$ ($-0.0260$ to $-0.0044$) and near zero under $2Z$ ($0.0000$ to $0.0007$). Candia et al.'s formula is a valid correlation centered on a different baseline. I use $2Z$ strictly as a re-centering onto the configuration null, not as a correction of an error or a new statistic. Because strengths vary across curveball draws, re-centering also alters which pairs pass sign and shuffle thresholds (\cref{app:notes}).
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/fig_phi_z_vs_2z_cross_city_2024.png}
+    \caption{Candia et al.'s $Z$ form (diamonds) against the re-centered $2Z$ form (circles) across all 30 networks, six grades per area from Pre-K to 1° medio. Panel A plots mean null $\phi$ (negative under $Z$, near zero under $2Z$). Panels B and C plot the share of edges with $\phi>0$ and school coverage under the one-tailed $t$-test replication, rising sharpest in dense ANF and IQQ networks.}
+    \label{fig:phiZvs2Z}
+\end{figure}
+
+\subsection{The \texorpdfstring{$t$}{t}-test backbone is not a shuffle backbone}\label{sec:ttest}
+
+Replicating Candia et al.'s $t$-test, $t_{ij}=\phi_{ij}\sqrt{D-2}/\sqrt{1-\phi_{ij}^2}$ with $D=\max(M_i,M_j)$, implies an analytic standard error of $1/\sqrt{D-2}$ (critical-value check in \cref{app:notes}). Across all 55,781 co-listed pairs, this SE is a median 6.1--12.7 times the empirical shuffle SD of $2Z$ $\phi$ (\cref{fig:sevsd} in \cref{app:figures}). Passing the one-tailed $t$-test requires a median 10.1--20.8 null SDs, and zero edges retained by either $t$-test fail the empirical shuffle test.
+
+In sparse cities this conservatism collapses the network (\cref{tab:phi}, \cref{fig:coverage}). The one-tailed $t$-test keeps only 32 of 251 schools in VAP Kinder, 49 of 225 in CCP Kinder, and 12\% in VAP 7°--8°, whereas the Benjamini--Hochberg (BH) shuffle filter\footcite{benjamini1995controlling} keeps 251, 224, and 98\%--100\% across areas. Comparing $t$-test communities across dense and sparse cities would confound topological structure with statistical power, echoing recent findings requiring spatial and density-aware backbone validation on bipartite projections.\footcite{neal2022analysis} My primary backbone therefore retains positive-$2Z$ $\phi$ edges passing one-tailed shuffle tests at BH $q=0.05$, keeping 71.0\%--91.1\% of unadjusted shuffle edges and 95.6\%--100\% of schools.
+
+\begin{table}[tbp]
+    \centering
+    \caption{$\phi$ normalization and edge backbones, SAE 2024.}
+    \label{tab:phi}
+    {\footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabularx}{\linewidth}{@{}l
+        >{\raggedright\arraybackslash\hsize=1.25\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.9\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.35\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.15\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.85\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.85\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.8\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.85\hsize}X@{}}
+    \toprule
+    Area & Mean null $\phi$, $Z$ & Mean null $\phi$, $2Z$ & Shuffle edges, $Z\rightarrow2Z$ & BH edges (share of shuffle) & $t$-test SE / shuffle SD (median) & One-tailed $t$-test edges & Schools kept, BH & Schools kept, $t$-test \\
+    \midrule
+    ANF & $-0.0260$ to $-0.0144$ & 0.0004--0.0007 & 74--332 $\rightarrow$ 187--368 & 162--313 (72--89\%) & 6.4--7.9 & 23--57 & 98--100\% & 33--95\% \\
+    IQQ & $-0.0240$ to $-0.0132$ & 0.0003--0.0007 & 152--484 $\rightarrow$ 169--544 & 131--460 (74--91\%) & 6.1--8.4 & 17--57 & 96--100\% & 28--84\% \\
+    LSC & $-0.0130$ to $-0.0090$ & 0.0001--0.0003 & 359--840 $\rightarrow$ 376--910 & 267--742 (71--88\%) & 7.4--8.8 & 21--93 & 98--100\% & 28--70\% \\
+    VAP & $-0.0070$ to $-0.0044$ & 0.0000--0.0002 & 1112--1999 $\rightarrow$ 1116--2004 & 967--1673 (78--87\%) & 10.3--12.7 & 24--142 & 98--100\% & 12--63\% \\
+    CCP & $-0.0082$ to $-0.0056$ & 0.0001--0.0003 & 970--1543 $\rightarrow$ 977--1563 & 833--1419 (85--91\%) & 8.5--11.1 & 44--276 & 96--100\% & 22--83\% \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Ranges span the six grade networks per area. BH is the primary backbone and the one-tailed $t$-test replicates Candia et al. Zero edges retained by either $t$-test fail the empirical shuffle test in any network.}
+    }
+\end{table}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/fig_filter_coverage_cross_city_2024.png}
+    \caption{Share of schools kept by each edge filter across all 30 networks. The primary BH shuffle backbone and unadjusted shuffle test (open rings) retain nearly every school everywhere, whereas $t$-test replications collapse in sparse primary networks, keeping as few as 12\% of schools in VAP 7°--8° and 22\% in CCP Kinder.}
+    \label{fig:coverage}
+\end{figure}
+
+\subsection{Which distributions exceed the popularity null?}\label{sec:dist1}
+
+For empirical CCDF $F_0$ and null-draw CCDFs $F_b$ with ensemble mean $\overline{F}$, I compute the Kolmogorov--Smirnov (KS) distances
+\[
+D_0=\sup_x|F_0(x)-\overline{F}(x)|,\qquad D_b=\sup_x|F_b(x)-\overline{F}(x)|,
+\]
+and the Monte Carlo upper-tail $p$-value $(1+\sum_b\mathbf{1}[D_b\ge D_0])/(N+1)$ over $N=1{,}000$ draws. Calibrating KS against the null ensemble avoids the textbook two-sample KS $p$-value, which falsely assumes independent observations across shared-family pairs and would manufacture tiny $p$-values if 1,000 draws were pooled into one sample.
+
+As \cref{tab:rung1} shows, lift and co-listing distance reject in all 30 networks ($p<0.001$), with $D_0/\max D_b$ spanning 2.72--33.78 for lift and 12.15--66.49 for distance. Strength per listing rejects in 27 of 30 and raw strength in 20 of 30, while list length matches by construction. Global summaries (\cref{fig:stats} in \cref{app:figures}) show weighted Leiden modularity $Q$\footcite{newman2004analysis} of 0.25--0.71 (null 0.00--0.15) and ANF copay assortativity of 0.411--0.518 (null $\le 0.011$). Because families applying to nearby schools in a residentially segregated city will naturally co-list similar school types even without any type preference, rung 1 serves only as a non-spatial baseline.
+
+\begin{table}[tbp]
+    \centering
+    \caption{\Cref{sec:measures} distributions against the rung-1 curveball null.}
+    \label{tab:rung1}
+    {\small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{@{}llllll@{}}
+    \toprule
+    Area & Pair lift & Co-listing distance & Raw strength & Strength per listing $s_i/p_i$ & List length $k_f$ \\
+    \midrule
+    ANF & 6/6 (2.72--11.76) & 6/6 (12.15--24.70) & 3/6 (0.67--1.86) & 5/6 (0.73--2.53) & fixed \\
+    IQQ & 6/6 (6.77--14.81) & 6/6 (12.48--29.23) & 5/6 (0.54--1.20) & 5/6 (0.62--1.81) & fixed \\
+    LSC & 6/6 (7.60--22.20) & 6/6 (16.04--39.03) & 5/6 (0.71--1.36) & 6/6 (0.90--2.39) & fixed \\
+    VAP & 6/6 (11.69--23.82) & 6/6 (24.04--51.17) & 2/6 (0.49--1.06) & 5/6 (0.65--2.46) & fixed \\
+    CCP & 6/6 (12.58--33.78) & 6/6 (30.16--66.49) & 5/6 (0.45--1.44) & 6/6 (1.19--2.77) & fixed \\
+    \midrule
+    All & 30/30 & 30/30 & 20/30 & 27/30 &  \\
+    \bottomrule
+    \end{tabular}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Networks with Monte Carlo $p\le 0.05$ out of six grades, with $D_0/\max D_b$ ranges in parentheses (1,000 curveball draws, seed 1, simulation floor $p<0.001$). Lift and distance hit $p<0.001$ everywhere. Strength per listing uses all-family $p_i$. List length is fixed identically.}
+    }
+\end{table}
+
+% ====================================================================
+\section{Further controlled nulls}\label{sec:ladder}
+
+The three rungs form an exploratory ladder rather than true nested models. Rung 1 fixes bipartite degrees, rung 2 fixes projected strength with school-to-school distance, and rung 3 restores fixed list lengths with declared home locations and SES-specific decay while leaving projected strength and comuna borders free. Multi-comuna comparisons between rung 2 (with border term $\beta$) and rung 3 (without one) therefore answer distinct counterfactuals.
+
+\subsection{Exact school strength and spatial decay (Rung 2)}\label{sec:rung2}
+
+The doubly constrained gravity null specifies the expected co-listing weight $P_{ij}$ between distinct schools $i \ne j$ as
+\[
+P_{ij} = x_i x_j f(d_{ij}) \exp(\beta\,\mathbf{1}[c_i \ne c_j]),\qquad \sum_{j\ne i}P_{ij}=s_i,
+\]
+where $d_{ij}$ is the great-circle distance between schools $i$ and $j$, $f(d_{ij}) > 0$ is a decreasing spatial deterrence function, and $x_i > 0$ are school-level balancing factors solved jointly so each school's expected co-listing strength equals its observed strength $s_i$. Unlike raw strengths, the balancing factors adjust for geography, assigning higher $x_i$ to peripheral schools that have fewer nearby neighbors. Outside single-comuna ANF, the indicator $\mathbf{1}[c_i \ne c_j]$ equals one when schools $i$ and $j$ sit in different comunas, so $\exp(\beta)$ absorbs average border friction in type-market tests (with $\beta = 0$ in ANF). By Flowerdew and Aitkin,\footcite{flowerdew1982method} the Poisson maximum-likelihood score equations coincide with the strength constraints $\sum_{j\ne i}P_{ij}=s_i$, so Poisson MLE and iterative proportional fitting (IPF)\footcite{sinkhorn1967concerning} yield the same solution (verified independently to $\le 1.4\times 10^{-10}$ relative error in all 30 networks).
+
+Five-fold household distance cross-validation selected a positive monotone I-spline\footcite{ramsay1988monotone} for $f(d)$ before inspecting substantive results, avoiding zero-prediction failures of 20-bin decay in sparse tails and avoiding border-dip overfitting (\cref{fig:decay} in \cref{app:figures}, CV details in \cref{app:notes}). By contrast, Expert et al.'s singly constrained null\footcites{expert2011uncovering}{sarzynska2016null} replaces $x_i x_j$ with raw strengths ($P_{ij} \propto s_i s_j f(d_{ij})$), which fails to preserve individual node strengths and misassigns 3.4\%--26.0\% of strength along comuna borders.
+
+\subsection{Declared homes and SES-specific decay (Rung 3)}\label{sec:rung3}
+
+To control residential geography directly, rung 3 returns to the bipartite graph. Among located families with $k_f\ge 2$, a conditional-Poisson model\footcite{chen1994weighted} samples a $k_f$-subset $S$ with
+\[
+\Pr(S)\propto \prod_{s\in S} A_s\, g_{G(f)}(d_{fs}),
+\]
+where $d_{fs}$ is great-circle distance from declared home to school. Parameters $A_s$ match expected popularity, $k_f$ stays exact, and binned deterrence $g$ matches expected listings per distance bin (some sparse bins stay empty). I generate 1,000 draws each for three variants. The flat-decay home null omits distance (distinct from the strength-only zero-diagonal configuration baseline). The single-decay home null uses one curve for all families. The SES-specific home null (rung 3) fits separate curves for SEP prioritario and non-prioritario families, without conditioning on copay choice.
+
+Importantly, rung 3 leaves projected strength unconstrained. In ANF, observed copay strength is 1.04--1.15 times its rung-3 expectation while free-school strength is 0.84--0.91 times expected, so longer copay lists can manufacture apparent copay excess. Applying an IPF rescaling to align rung-3 expected strengths with observed strengths lowers ANF far copay ratios from 1.21 to 0.99 in 2°--6° and 1.09 to 0.99 in 7°--8°, while Pre-K (1.81 to 1.52), Kinder (1.73 to 1.44), 1° básico (1.65 to 1.26), and 1° medio (1.58 to 1.19) remain above one. The same rescaling raises ANF free--free ratios over all pairs from 1.16--1.73 to 1.62--2.11 while barely shifting copay--free pairs, pointing partly toward general two-bucket sorting of pairs. Outside ANF, surviving cells stay above one (CCP 1° básico 3.18 to 2.63, CCP 1° medio 1.59 to 1.29, VAP Pre-K 1.73 to 1.65), and IQQ rises because IQQ copay strength lies at 0.85--1.01 times expected. These rescaled ratios are diagnostics without valid $p$-values, not yet a finished fourth rung.
+
+\subsection{One copay statistic across the ladder}\label{sec:copay}
+
+To test whether families actively search across fee-charging (``copay'') schools beyond neighborhood proximity, I restrict to distant copay pairs separated by at least the grade's median school-pair distance $d$. Writing $C$ for the set of copay schools, $M_{ij}$ for observed co-listing weight, and $P_{ij}$ for expected co-listing weight under a given null model, the distant copay ratio is
+\[
+R_{CC}(d)=\frac{\sum_{i<j,\, d_{ij}\ge d,\, i,j\in C} M_{ij}}{\sum_{i<j,\, d_{ij}\ge d,\, i,j\in C} P_{ij}}.
+\]
+A ratio of $R_{CC}(d)=1$ matches the null baseline, values above one indicate that families co-list distant copay schools more often than expected (excess), and values below one indicate fewer co-listings than expected (depletion). Because denominators can be small, I evaluate $R_{CC}(d)$ alongside raw excess $\Delta=O-E$ and flag sparse cells directly (\cref{tab:farcopay}, \cref{fig:farladder}, and full ANF distance-threshold curves in \cref{fig:farpairs} in \cref{app:figures}).
+
+\begin{table}[tbp]
+    \centering
+    \caption{Far copay--copay co-listing, observed over expected, across the ladder.}
+    \label{tab:farcopay}
+    {\footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabularx}{\linewidth}{@{}l
+        >{\raggedright\arraybackslash\hsize=1.05\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.75\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.85\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.85\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.5\hsize}X@{}}
+    \toprule
+    Area & Popularity only, flat-decay home null & Strength only, no distance & Strength + distance (rung 2) & SES-specific home null (rung 3) & Interpretation \\
+    \midrule
+    ANF & 0.59--1.19, below 1 in 4/6 (Kinder 1.00, $p=0.46$, 1° medio 1.19, $p=0.001$) & 0.50--0.91, all CIs $<1$ & 1.28--2.28, all CIs $>1$ & 1.09--1.81, $p\le 0.004$ in 6/6 & Omitting distance makes far pairs look depleted. Excess emerges with distance, though unmatched strength shrinks two grades to about 1 \\
+    \addlinespace
+    IQQ & 2.04--3.53, $p=0.001$ in 6/6 & 3.21--5.37, all CIs $>1$ & 1.86--3.79 with border, all CIs $>1$ & 2.78--9.14 & Excess at every rung because every copay school sits in Iquique, so far copay pairs never cross the border. Home null lacks $\beta$, and Pre-K (1 pair) and Kinder (6 pairs) are sparse \\
+    \addlinespace
+    LSC & 0.03--0.23 & 0.03--0.19 & With border, only 1° medio exceeds 1 significantly (1.72) & 0.23--0.76, none in excess & Declared homes erase the apparent 1° medio excess \\
+    \addlinespace
+    VAP & 0.05--0.16 & 0.05--0.15 & 1.54--4.05 with border, all CIs $>1$ & Only Pre-K remains (1.73, $p=0.001$) & Most school-pair excess disappears once home locations enter \\
+    \addlinespace
+    CCP & 0.03--0.21 & 0.03--0.16 & 1.81--3.75 with border, CIs $>1$ in 5/6 (not Pre-K) & 1° básico 3.18 and 1° medio 1.59 ($p=0.001$) & Two grades retain excess, subject to the strength mismatch and sensitivity checks \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright The flat-decay home null matches popularity in expectation and is distinct from the strength-only zero-diagonal configuration null (rung 2 with constant $f$). Strength + distance omits $\beta$ in ANF and includes $\beta$ elsewhere with household-bootstrap 95\% CIs. Far pairs sit at least the grade median school-pair distance apart. Home-null columns exclude municipality-centered homes while strength columns include all families (\cref{app:notes}).}
+    }
+\end{table}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{40_home_null/fig_far_copay_ladder_2024.png}
+    \caption{Far copay--copay observed-over-expected co-listing across all five areas and six grades (log scale) under popularity only (flat-decay home null), strength only, strength plus distance (rung 2, with $\beta$ outside ANF), and declared homes with SES-specific decay (rung 3). Bars show household-bootstrap 95\% CIs for strength nulls and 2.5--97.5\% null bands for home nulls. Faded starred points mark sparse cells ($<10$ pairs or expected weight $<5$, IQQ Pre-K and Kinder). Ratios surge when distance enters in LSC, VAP, and CCP, then fall back under homes in LSC and VAP. Diagnostic strength rescaling lowers ANF, CCP, and VAP ratios while raising IQQ's.}
+    \label{fig:farladder}
+\end{figure}
+
+The central finding is that substantive conclusions reverse as null controls tighten. Without a spatial term, distant copay pairs in Antofagasta look depleted under both strength-only nulls (0.50--0.91) and four grades of popularity-only nulls (0.59--0.85), simply because non-spatial baselines scatter co-listings evenly across all distances and therefore over-predict far pairs. Once school-to-school distance enters at rung 2, expected far co-listings drop sharply and Antofagasta flips from depletion into clear excess (1.28--2.28). Moving to declared homes at rung 3 keeps all six ANF grades above one (1.09--1.81), and single-decay and SES-specific ratios are nearly identical, showing that group-level travel decay alone does not explain the pattern. Even there, however, diagnostic strength rescaling pulls 2°--6° and 7°--8° down to 0.99, confirming that part of the residual excess reflects longer lists among copay applicants rather than pure sector preference. Across the remaining cities, home locations erase all apparent excess in LSC and five of six grades in VAP (leaving only VAP Pre-K and two CCP grades), while IQQ's persistent excess reflects municipal siting because every copay school lies inside Iquique and never crosses the border to Alto Hospicio. Claiming that socioeconomic school markets survive every control would therefore overstate the evidence (sample sensitivities in \cref{app:notes}).
+
+\subsection{Which distributions match the more careful nulls?}\label{sec:dist2}
+
+Repeating the Monte Carlo KS tests across all rungs (1,000 upper-triangle Poisson draws for rung 2 and 1,000 conditional-Poisson draws for rung 3, comparing rungs 1--2 against all families and rung 3 against located families) shows which distributions each margin explains (\cref{tab:ksladder}, \cref{fig:byrung}).
+
+\begin{table}[tbp]
+    \centering
+    \caption{\Cref{sec:measures} distributions across the null ladder.}
+    \label{tab:ksladder}
+    {\footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.2}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hsize=1.1\hsize}X
+        *{6}{>{\raggedright\arraybackslash\hsize=0.983\hsize}X}@{}}
+    \toprule
+    Distribution & Rung 1, curveball & Rung 2, gravity & Rung 2 + border $\beta$ & Flat-decay home null & Rung 3, single decay & Rung 3, SES-specific decay \\
+    \midrule
+    Pair lift & 30/30 (2.72--33.78) & 30/30 (1.10--10.27) & 24/24 (0.81--10.88) & 30/30 (3.39--27.05) & 30/30 (2.29--8.87) & 30/30 (2.61--8.49) \\
+    Co-listing distance & 30/30 (12.15--66.49) & 13/30 (0.26--1.40) & 8/24 (0.30--1.10) & 30/30 (10.02--52.73) & 30/30 (2.66--10.26) & 30/30 (3.02--10.11) \\
+    Raw strength & 20/30 (0.45--1.86) & 0/30 (0.27--0.58, check) & 0/24 (0.29--0.53, check) & 19/30 (0.44--1.74) & 17/30 (0.45--1.55) & 18/30 (0.45--1.68) \\
+    Strength per listing & 27/30 (0.62--2.77) & not defined & not defined & not testable & not testable & not testable \\
+    List length & fixed (check) & not defined & not defined & fixed (check) & fixed (check) & fixed (check) \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Networks with Monte Carlo $p\le 0.05$ out of those tested, with $D_0/\max D_b$ ranges in parentheses. Rung 2 + $\beta$ covers the 24 multi-comuna networks. List length is fixed under rungs 1 and 3, and raw strength under rung 2 is a solver check. Strength per listing uses all-family $p_i$, lacks a family layer in rung 2, and is not testable under saved rung-3 pair counts.}
+    }
+\end{table}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{40_home_null/antofagasta_2024/fig_distributions_by_rung_ANF_2024.png}
+    \caption{Lift (top), co-listing distance (middle), and raw strength (bottom) CCDFs in Antofagasta under rung 1 (blue), rung 2 without border (dashed orange), and rung 3 SES-specific homes (green), showing means and 95\% bands against observed curves (solid black all families, dotted black without municipality-centered homes). The bottom row plots null minus observed CCDF. Rung 2 overlays observed distance while rung 3 sits between rung 1 and observation. Every null misses observed pair lift.}
+    \label{fig:byrung}
+\end{figure}
+
+Exact strength plus school-to-school distance removes most distance discrepancy. Ratios $D_0/\max D_b$ drop from 12.15--66.49 (rung 1) to 0.26--1.40 (rung 2), matching observed distance in 17 of 30 networks (16 of 24 with $\beta$) and placing ANF weighted medians within 0.04 km of the observed 1.57--2.72 km (versus 4.06--4.55 km under rung 1). Declared homes reduce the gap (ratios 3.02--10.11) yet still reject all 30 networks, with ANF medians 0.39--0.48 km (17\%--27\%) longer than observed, which I read cautiously as a potential outcome of added privacy noise and binned decay effect.
+
+Pair lift, however, rejects in 30 of 30 networks under every null ($D_0/\max D_b$ of 1.10--10.27 under rung 2 and 2.61--8.49 under rung 3). In ANF, 0.31--0.42 of pairs reach lift of at least one versus 0.38--0.58 across nulls, and real families co-list fewer distinct pairs than the null mean in 173 of 174 network-null comparisons (\cref{app:notes}). Raw strength matches rung 2 by construction (solver check in \cref{app:notes}) yet departs in 20 of 30 networks under rung 1 and 18 of 30 under rung 3 (including five ANF grades at $p\le 0.048$), while $s_i/p_i$ cannot yet be tested from saved rung-3 pair counts. Across the ladder, adding strength and geography accounts for most of the distance structure in co-application lists, yet real families still concentrate their choices onto far fewer school combinations than any null predicts.
+
+% ====================================================================
+\section{Discussion}\label{sec:discussion}
+
+One observation unifies these findings. Statements about revealed school markets must name the null model and the margins it fixes. Curveball tests exchangeability given list lengths and popularity, doubly constrained gravity tests spatial allocation given exact strength, and the home null tests residential proximity with socioeconomic travel decay. None represents universal chance, and rejecting any of them diagnoses departure from a stated margin rather than causal household preferences.
+
+The same principle governs network preprocessing. Centering $\phi$ away from the configuration expectation and testing it with an analytic standard error an order of magnitude wider than empirical shuffle variation does not merely prune weak noise. In sparse primary-grade networks, it reshapes the graph itself, discarding up to 78\%--88\% of schools in Gran Valparaíso and Gran Concepción where a Benjamini--Hochberg shuffle filter keeps nearly the entire system intact. For comparative network science across co-choice, trade, or mobility projections, backbone filters validated on dense networks cannot be applied blindly to sparse ones without confounding structure with statistical power.
+
+Substantively, the ladder speaks to three school-choice debates. First, the 173-of-174 pair-concentration result challenges full-choice-set and fixed-radius assumptions in structural school-demand models, reinforcing evidence from Baltimore transfers\footcite{burdickwill2020socially} and Chilean SAE surveys showing that entry-grade families list an average of three schools despite having thirteen with available seats within 2 km of home.\footcite{agte2024search} Even conditioning on popularity, exact strength, school distance, and declared homes with SES-specific decay, real applicants coordinate on far fewer school combinations than chance predicts. Second, higher $s_i/p_i$ at copay schools highlights search-breadth inequity in centralized admissions. Experimental and administrative evidence from SAE shows that families systematically underestimate non-placement risk and expand their lists when informed, with beliefs varying across socioeconomic groups.\footcites{arteaga2022smart}{elacqua2025navigating} Because longer lists mechanically amplify copay schools in co-application projections, unequal search breadth links directly to network inference. Third, sharp cross-city contrasts warn against generalizing from a single topology, since apparent copay structure disappears under homes in LSC and most of VAP, reflects borders and physical geography in IQQ, and entangles with list length in ANF. 
+
+% ====================================================================
+\section{Limitations and planned next steps}\label{sec:limitations}
+
+The current methodological limit is that rung 3 does not fix projected school strength, so the remaining copay excesses could shrink under a strength-matched home null, and the IPF rescaling check gives no formal $p$-values. Current home draws also treat siblings as independent (likely understating uncertainty where 13\%--20\% of applicants share a household), use discrete distance bins with empty tail cells, treat approximate block-level geocodes as exact, and measure straight-line rather than street or travel distance. Empirically, SAE data excludes fully private schools and non-applicants, spans one cycle, and measures applications rather than enrollments without identifying causal preferences.
+
+Four planned extensions target these specific questions.
+
+\begin{enumerate}
+\item Strength-tilted smooth home null with household resampling. Adding school strength tilting (pooled for thin schools), cross-validated monotone home decay, intact household resampling, and saved family-level draws will create a valid fourth rung. This resolves the strength mismatch, enables KS tests of $s_i/p_i$ under home locations, and tests rigorously whether socioeconomic markets survive residential geography and list-length inequality together.
+
+\item Road distance and travel time via OpenStreetMap routing.\footcite{boeing2017osmnx} Replacing straight-line distance with routed street distance and travel time will separate physical urban barriers (escarpments, rivers, hills, infrastructure) from administrative comuna borders and test whether straight-line distance understates travel friction in rung 3. Better visualization and tiling will allow for easier comprehension of the physical effects of such barriers, such as the ANF railway.
+
+\item Longitudinal SAE panel across post-rollout cycles and policy reforms. Because SAE entered Tarapacá and Coquimbo (IQQ and LSC) in 2017 and Antofagasta, Valparaíso, and Biobío (ANF, VAP, and CCP) in 2018,\footcite{elacqua2025navigating} extending the ladder through 2025 covers eight balanced admission cycles across all five areas. That panel will test how revealed markets respond to the gradual ten-year copayment phase-out under Chile's 2015 Inclusion Law\footcites{kutscher2023centralized}{elacqua2025navigating} (asking whether copay clusters dissolve or shift onto other school attributes) and to staggered public-school transfers from 345 municipalities into 70 multi-comuna SLEPs, answering recent calls for quantitative longitudinal evidence across SLEP territories.\footcite{queupil2026slep}
+
+\item Rank-ordered lists, assignment outcomes, and bridge schools. Incorporating list rank (top versus backup choices) and actual assignments would separate aspirational from realized integration, while degree-corrected and nested stochastic block models\footcites{karrer2011stochastic}{peixoto2014hierarchical} on spatially adjusted residuals will identify bridge schools connecting segregated neighborhoods.
+\end{enumerate}
+
+% ====================================================================
+\clearpage
+\appendix
+
+\section{Technical notes and diagnostic checks}\label{app:notes}
+
+\paragraph{Continuity rows and Cortés sample check.}
+When system-added continuity rows are retained and all grades are pooled in Antofagasta, my data pipeline yields 14,944 families and 71 schools, closely matching the 14,946 families reported by Cortés.\footcite{cortes2026school} Excluding continuity rows leaves descriptive pooled Leiden community sizes differing by at most one school (\cref{fig:rawmarkets}).
+
+\paragraph{Robustness of strength per listing.}
+In the main analysis, $s_i/p_i$ defines $p_i$ over all listing families, including one-school applicants who contribute zero co-listing partners. Recomputing the rung-1 KS test using only families who list at least two city schools raises rejections from 27 of 30 networks to 29 of 30. The two networks whose significance changes are ANF 7°--8° ($p=0.087$ primary versus $p=0.041$ alternative) and IQQ Pre-K ($p=0.066$ versus $p=0.012$). The copay-versus-free ordering of mean $s_i/p_i$ in Antofagasta is unchanged under both definitions.
+
+\paragraph{Lift denominator and \texorpdfstring{$\phi$}{phi} normalization shifts.}
+The diagonal-inclusive configuration expectation $M_i M_j / 2Z$ summed over unordered school pairs $i<j$ falls short of total co-listing weight $Z$ by $\sum_i M_i^2 / (4Z)$. Because the same formula is applied identically to the observed network and to every null draw at every rung, comparisons remain like for like, while a zero-diagonal denominator shifts all curves together. Between the $Z$ and $2Z$ normalizations of $\phi$, shuffle $p$-values are not invariant because school strengths fluctuate across curveball draws. On the $p$-value alone, 7--67 pairs per network cross $p=0.05$, and under the full backbone rule ($\phi>0$ and $p\le 0.05$), 8--161 pairs change status, driven primarily by pairs with $M_i M_j / 2Z < M_{ij} < M_i M_j / Z$ switching sign from $\phi^Z<0$ to $\phi^{2Z}>0$.
+
+\paragraph{Critical values and Monte Carlo stability of backbones.}
+Candia et al.\ quote a critical threshold of ``$t=2.06$ for $D=25$, one tailed'',\footcite[5]{candia2019higher} which corresponds to the two-tailed 5\% critical value (the one-tailed 5\% value is about 1.71). I therefore evaluate both one-tailed (the Candia replication) and two-tailed $t$-tests (\cref{fig:coverage}). Between two independent 1,000-draw curveball ensembles (seed 1 and seed 2), 4--106 pairs per network change BH backbone status. I treat this discrepancy as Monte Carlo simulation noise rather than substantive edge structure.
+
+\paragraph{Spatial deterrence cross-validation and solver verification.}
+Five-fold household-level cross-validation selected the positive monotone I-spline prior to inspecting substantive market results. Twenty-bin empirical decay produces 43 zero-prediction events and infinite held-out deviance across 11 networks. Among monotone forms, the I-spline wins 26 of 30 network comparisons. Across all 30 networks combined, its total held-out deviance is 599,964 against 599,957 for an unconstrained spline, justifying the monotone constraint for well-defined tail predictions and border robustness. Independently coded IPF and Poisson MLE solvers agree to $1.4\times 10^{-10}$ relative error or better in every network. In the rung-2 Poisson simulations, per-school $z$-scores comparing mean draw strength to observed strength exceed 1.96 in absolute value in 406 of 7,841 positive-strength school-grade cases across both rung-2 variants combined (5.2\%), and in 211 of 4,073 cases for the no-border variant alone, matching the nominal 5\% rate expected from an exact fit.
+
+\paragraph{Home-null sample alignment and sensitivity.}
+Excluding municipality-centered homes (2.0\%--10.3\% of otherwise eligible families) creates small differences in observed far copay weights between the all-family strength columns and the located-family home columns of \cref{tab:farcopay} (for example, ANF Pre-K far copay weight is 1,641 without municipality-centered homes against 1,659 with all families). Dropping families whose declared homes sit more than 5 km from every school alters significance in CCP 2°--6° and VAP 7°--8°.
+
+\paragraph{Pair-lift concentration breakdown.}
+Across 174 network-null comparisons, the sole exception in which real families co-list a higher share of pairs than the null mean is ANF 7°--8° under rung 2 (75\% observed versus 70\% null). In ANF 2°--6°, for instance, 65\% of pairs are co-listed (64\% without municipality-centered homes), compared with 85\% under rung 1, 75\% under rung 2, and 83\% under the SES-specific home null. In the upper tail, the observed share of pairs with lift of roughly two or more exceeds the null mean under every null in all six ANF grades and in 30 of 36 IQQ network-null comparisons, but in only 2 of 36 comparisons in VAP and in CCP, where the shortfall in co-listed pairs dominates.
+
+% ====================================================================
+
+\section{Additional figures}\label{app:figures}
+
+\begin{figure}[tbp]
+    \centering
+    \input{figures/F2_ladder_body.tex}
+    \caption{The null-model ladder and the margins controlled by each rung. So far, no single rung fixes every margin simultaneously. Notably, the home-location null (rung 3) matches popularity only in expectation and leaves projected strength free.}
+    \label{fig:ladder}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=0.68\linewidth]{20_popularity_null/antofagasta_2024/fig_ccdf_list_length_ANF_2024.png}
+    \caption{CCDF of family list length $k_f$ in Antofagasta on a log scale, one curve per grade. Mean lists span 3.15 schools (2°--6°) to 4.43 (1° medio), and 21\%--39\% of families list five or more schools. No null curve is plotted because the curveball null preserves every $k_f$ identically.}
+    \label{fig:listlength}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/fig_ttest_se_vs_shuffle_cross_city_2024.png}
+    \caption{Analytic $t$-test standard error $1/\sqrt{D-2}$ against empirical curveball shuffle standard deviation of $2Z$ $\phi$ across all 55,781 co-listed school pairs in the five areas (log-log scale). Every pair lies above the $\mathrm{SE}=\mathrm{SD}$ identity line by a factor of at least 3.6, with area medians of 6.1--12.7.}
+    \label{fig:sevsd}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/fig_statistics_vs_null_cross_city_2024.png}
+    \caption{Six scalar network statistics across all 30 networks (one point per grade) against the rung-1 curveball mean and 95\% band. Weighted Leiden modularity, co-listing weight share under 2 km, and copay, IVE, and dependency assortativity exceed all 1,000 null draws in every network ($p<0.001$), while mean co-listing distance lies below every draw. The narrowest margin occurs in IQQ 7°--8° dependency assortativity.}
+    \label{fig:stats}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{30_spatial_null/antofagasta_2024/fig_decay_ANF_2024.png}\\[4pt]
+    \includegraphics[width=\linewidth]{30_spatial_null/gran_concepcion_2024/fig_balancing_factors_CCP_2024.png}
+    \caption{Rung-2 spatial gravity diagnostics. Top panels compare the smooth monotone I-spline deterrence $f(d)/f(0)$ (line) against the 20-bin diagnostic (points) in Antofagasta on a log scale, illustrating how the spline tracks dense bins while remaining strictly positive in the sparse tail. Bottom panels map balancing factors $a_i=x_i/s_i$ across Gran Concepción relative to each grade median, rising smoothly from central to peripheral schools (Spearman correlation 0.73--0.90 with mean school distance across CCP grades, weaker elsewhere and near zero in VAP).}
+    \label{fig:decay}
+\end{figure}
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=0.72\linewidth]{30_spatial_null/antofagasta_2024/fig_type_far_pairs_ANF_2024.png}\\[4pt]
+    \includegraphics[width=0.9\linewidth]{40_home_null/antofagasta_2024/fig_home_null_far_pairs_ANF_2024.png}
+    \caption{Antofagasta far-pair excess by school-type pair under the gravity null (top) and the home-location null (bottom). Top panels trace $R_X(d)$ across distance threshold $d$ with household CIs at the grade median and 75th percentile (headers show the 75th-percentile value where curves rise). Copay--copay stays above one at every threshold while copay--free stays below one until the sparse tail beyond 16 km. Bottom panels fix $d$ at the grade median and compare a gravity null refitted without municipality-centered homes against single-decay and SES-specific home nulls. Copay--copay remains above one in all six grades, though below the all-family gravity ratios of \cref{tab:farcopay} in five grades (all except 1° medio), and no free--free or copay--free cell shows significant excess.}
+    \label{fig:farpairs}
+\end{figure}
+
+% ====================================================================
+\clearpage
+\section{Code, data, and reproducibility}\label{app:repro}
+
+\paragraph{Data and privacy.}
+All source data is public, drawn from the MINEDUC open-data portal for the 2024 SAE regular admission cycle, the official school directory, the SEP priority-student summary, and JUNAEB IVE vulnerability records. A download script verifies every raw input against recorded SHA-256 checksums before execution so any upstream file change is detected automatically. All published artifacts under \path{outputs/} contain school-level and school-pair-level aggregates only.
+
+\paragraph{Pipeline.}
+The reproducible Python pipeline runs in five sequential stages covering data preparation and verification, network construction (\path{src/10_networks/}), popularity-null curveball ensembles and backbone tests (\path{src/20_popularity_null/}), cross-validated spatial gravity modelling (\path{src/30_spatial_null/}), and conditional-Poisson home nulls, strength-rescaling diagnostics, and cross-rung KS comparisons (\path{src/40_home_null/}), followed by independent IPF-versus-Poisson-MLE verification. Every numerical value in this report is read directly from files written to \path{outputs/} as cataloged in \cref{tab:repro}.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Reproducibility map from report figures, tables, and supporting checks to pipeline scripts and saved outputs.}
+    \label{tab:repro}
+    {\scriptsize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.08}
+    \begin{tabularx}{\linewidth}{@{}
+        >{\raggedright\arraybackslash\hsize=0.65\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.15\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.2\hsize}X@{}}
+    \toprule
+    Report element & Generating script(s) & Primary output file(s) under \path{outputs/} \\
+    \midrule
+    \Cref{fig:rawmarkets} & \path{src/10_networks/11_raw_markets.py} & \path{10_networks/antofagasta_2024/fig_raw_markets_pooled_ANF_2024.png} \\
+    \Cref{fig:spl} & \path{src/20_popularity_null/27_strength_per_listing.py} & \path{20_popularity_null/antofagasta_2024/fig_map_strength_per_listing_ANF_2024.png}, \path{fig_ccdf_strength_per_listing_ANF_2024.png} \\
+    \Cref{fig:lift,fig:distance,fig:listlength} & \path{src/20_popularity_null/23_ccdf_null.py} & \path{20_popularity_null/antofagasta_2024/fig_ccdf_lift_ANF_2024.png}, \path{fig_ccdf_distance_ANF_2024.png}, \path{fig_ccdf_list_length_ANF_2024.png} \\
+    \Cref{fig:phiZvs2Z,fig:coverage} & \path{src/20_popularity_null/24_test_variants.py} & \path{20_popularity_null/fig_phi_z_vs_2z_cross_city_2024.png}, \path{fig_filter_coverage_cross_city_2024.png} \\
+    \Cref{fig:farladder} & \path{src/40_home_null/44_fig_far_copay_ladder.py} & \path{40_home_null/fig_far_copay_ladder_2024.png} \\
+    \Cref{fig:byrung} & \path{src/40_home_null/43_distributions_by_rung.py} & \path{40_home_null/antofagasta_2024/fig_distributions_by_rung_ANF_2024.png} \\
+    \Cref{fig:ladder} & \path{papers/cnet5051/figures/F2_ladder.tex} & \path{papers/cnet5051/figures/F2_ladder_body.tex} \\
+    \Cref{fig:sevsd} & \path{src/20_popularity_null/29_fig_ttest_se_vs_shuffle.py} & \path{20_popularity_null/fig_ttest_se_vs_shuffle_cross_city_2024.png} \\
+    \Cref{fig:stats} & \path{src/20_popularity_null/22_statistics_vs_null.py} & \path{20_popularity_null/fig_statistics_vs_null_cross_city_2024.png} \\
+    \Cref{fig:decay} & \path{src/30_spatial_null/30_spatial_null.py}, \path{33_spatial_diagnostics.py} & \path{30_spatial_null/antofagasta_2024/fig_decay_ANF_2024.png}, \path{gran_concepcion_2024/fig_balancing_factors_CCP_2024.png} \\
+    \Cref{fig:farpairs} & \path{src/30_spatial_null/32_type_far_pairs.py}, \path{src/40_home_null/41_fig_home_null.py} & \path{30_spatial_null/antofagasta_2024/fig_type_far_pairs_ANF_2024.png}, \path{40_home_null/antofagasta_2024/fig_home_null_far_pairs_ANF_2024.png} \\
+    \Cref{tab:areas} & \path{src/10_networks/13_basic_descriptives.py} & \path{10_networks/basic_descriptives_2024.csv} \\
+    \Cref{tab:phi} & \path{src/20_popularity_null/28_table_phi_backbones.py}, \path{25_phi_normalization_summary.py} & \path{20_popularity_null/table_phi_backbones_2024.csv}, \path{phi_normalization_summary_2024.csv} \\
+    \Cref{tab:rung1,tab:ksladder} & \path{src/40_home_null/45_table_ks_ladder.py}, \path{43_distributions_by_rung.py}, \path{src/20_popularity_null/27_strength_per_listing.py} & \path{40_home_null/table_ks_ladder_2024.csv}, \path{distributions_by_rung_summary_2024.csv}, \path{20_popularity_null/strength_per_listing_summary_2024.csv} \\
+    \Cref{tab:farcopay} & \path{src/30_spatial_null/32_type_far_pairs.py}, \path{src/40_home_null/40_home_null.py}, \path{44_fig_far_copay_ladder.py} & \path{40_home_null/far_copay_ladder_2024.csv}, \path{strength_rescale_diagnostic_2024.csv} \\
+    Supporting diagnostics (\cref{app:notes}) & \path{src/20_popularity_null/30_table_copay_strength_per_listing.py}, \path{src/30_spatial_null/30a_cv_select_f.py}, \path{36_table_balancing_distance_corr.py}, \path{src/40_home_null/46_table_lift_coverage.py}, \path{47_table_ladder_checks.py} & \path{20_popularity_null/copay_strength_per_listing_2024.csv}, \path{30_spatial_null/cv_f_selection_2024.csv}, \path{balancing_distance_corr_2024.csv}, \path{40_home_null/lift_pairs_colisted_2024.csv}, \path{ladder_checks_2024.txt} \\
+    \bottomrule
+    \end{tabularx}
+    }
+\end{table}
+\section{Acknowledgments}
+
+I thank Dr. Yasna Cort\'es (Universidad Cat\'olica del Norte, Antofagasta, CL) for discussions of SAE data
+and socio-spatial inequality in Antofagasta, in addition to her own study design, for helpful guidance and feedback on the research design and interpretation of results. All errors remain my own. I also wish to thank Dr. Daniel O'Brien for his review of school choice methods and public policy implications. Finally, I thank Dr. Milo Trujillo for ongoing guidance and feedback with statistical methods, implementation, and visualization.
+
+During this project, I used various AI coding assistants and generative models to help debug analysis scripts, format \LaTeX{} tables and figures, and reproduce prior work. These include Claude Opus 5.5, Gemini 4 Neon, and Kimi K3.1 Pro. I designed the research questions, verified all data pipelines, statistical outputs, and literature citations against primary sources.
+
+\clearpage
+\printbibliography
+
+\end{document}

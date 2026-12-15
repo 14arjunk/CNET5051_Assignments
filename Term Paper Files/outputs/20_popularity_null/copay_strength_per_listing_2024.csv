@@ -1,0 +1,31 @@
+city,spec,grade,n_copay,n_free,mean_sp_copay_all,mean_sp_free_all,copay_higher_all,mean_sp_copay_ge2,mean_sp_free_ge2,copay_higher_ge2
+ANF,prek,Pre-K,11,30,3.65851,3.11261,True,3.66474,3.18015,True
+ANF,k,Kinder,13,34,4.08241,3.71661,True,4.15869,3.84867,True
+ANF,b1,1° básico,19,41,4.71888,3.62792,True,4.79854,3.74558,True
+ANF,b2_6,2°–6° básico,19,41,3.9443,2.82458,True,4.14961,3.12969,True
+ANF,b7_8,7°–8° básico,20,40,4.65501,5.50372,False,4.9126,5.83179,False
+ANF,medio1,1° medio,22,15,6.03549,4.48597,True,6.0939,4.49796,True
+IQQ,prek,Pre-K,2,41,1.97041,2.57955,False,2.06701,2.6614,False
+IQQ,k,Kinder,5,43,2.05128,2.81013,False,2.13678,3.00014,False
+IQQ,b1,1° básico,14,61,3.06046,3.07869,False,3.08805,3.16495,False
+IQQ,b2_6,2°–6° básico,14,62,3.17282,3.22623,False,3.3929,3.43395,False
+IQQ,b7_8,7°–8° básico,14,57,3.65997,3.75088,False,3.92996,3.96727,False
+IQQ,medio1,1° medio,12,37,4.53156,4.60271,False,4.57988,4.67437,False
+LSC,prek,Pre-K,11,90,2.91198,2.36738,True,2.91653,2.48627,True
+LSC,k,Kinder,21,78,3.08536,2.8053,True,3.13106,2.90068,True
+LSC,b1,1° básico,28,106,4.03157,3.02786,True,4.09778,3.21887,True
+LSC,b2_6,2°–6° básico,28,102,4.38024,3.05695,True,4.58544,3.47269,True
+LSC,b7_8,7°–8° básico,29,99,4.54288,3.43175,True,4.71284,3.75328,True
+LSC,medio1,1° medio,30,51,5.92115,4.84681,True,5.98882,4.95935,True
+VAP,prek,Pre-K,32,204,2.49284,2.49367,False,2.49603,2.50608,False
+VAP,k,Kinder,49,202,2.51943,2.30844,True,2.59902,2.39354,True
+VAP,b1,1° básico,59,223,2.91824,2.74818,True,3.00411,2.86018,True
+VAP,b2_6,2°–6° básico,59,222,2.70804,2.75904,False,3.02733,3.165,False
+VAP,b7_8,7°–8° básico,57,201,3.32749,2.92386,True,3.7242,3.25032,True
+VAP,medio1,1° medio,52,103,4.62989,4.12335,True,4.71977,4.19303,True
+CCP,prek,Pre-K,31,206,2.86763,2.3344,True,2.86796,2.44405,True
+CCP,k,Kinder,37,188,2.85031,2.51958,True,2.9187,2.58485,True
+CCP,b1,1° básico,40,216,3.3314,2.51977,True,3.42478,2.61655,True
+CCP,b2_6,2°–6° básico,40,208,2.96271,2.39287,True,3.25506,2.82397,True
+CCP,b7_8,7°–8° básico,40,169,3.71829,3.18562,True,3.95761,3.60236,True
+CCP,medio1,1° medio,34,99,5.09146,3.94541,True,5.15062,4.03759,True

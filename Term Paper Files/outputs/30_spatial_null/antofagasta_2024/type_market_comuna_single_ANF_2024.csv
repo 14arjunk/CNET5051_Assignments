@@ -1,0 +1,13 @@
+spec,partition,n_schools,n_communities,n_copay,n_copay_missing,top_community,tied,top_size,copay_in_top,copay_areas,i_half_of_copay,ii_half_copay,iii_two_areas,verdict,ari_comuna,nmi_comuna,communities_multi_comuna,schools_minority_side,cross_share_observed,cross_share_expected_newman,cross_share_expected_spatial,ratio_obs_newman,ratio_obs_spatial
+prek,raw_leiden,41,4,11,0,4,False,8,6,north: 0; middle: 0; south: 6,True,True,False,not a type market,,,,,,,,,
+prek,spatial,41,3,11,0,2,False,14,11,north: 5; middle: 0; south: 6,True,True,True,TYPE MARKET,,,,,,,,,
+k,raw_leiden,47,3,13,0,3,False,21,7,north: 0; middle: 1; south: 6,True,False,False,not a type market,,,,,,,,,
+k,spatial,47,3,13,0,2,False,13,10,north: 4; middle: 0; south: 6,True,True,True,TYPE MARKET,,,,,,,,,
+b1,raw_leiden,60,4,19,0,4,False,25,11,north: 0; middle: 2; south: 9,True,False,False,not a type market,,,,,,,,,
+b1,spatial,60,4,19,0,4,False,17,15,north: 5; middle: 1; south: 9,True,True,True,TYPE MARKET,,,,,,,,,
+b2_6,raw_leiden,60,4,19,0,4,False,14,11,north: 0; middle: 2; south: 9,True,True,False,not a type market,,,,,,,,,
+b2_6,spatial,60,3,19,0,3,False,18,15,north: 5; middle: 1; south: 9,True,True,True,TYPE MARKET,,,,,,,,,
+b7_8,raw_leiden,60,3,20,0,3,False,13,11,north: 0; middle: 2; south: 9,True,True,False,not a type market,,,,,,,,,
+b7_8,spatial,60,3,20,0,3,False,18,15,north: 5; middle: 1; south: 9,True,True,True,TYPE MARKET,,,,,,,,,
+medio1,raw_leiden,37,3,22,0,3,False,16,13,north: 0; middle: 6; south: 7,True,True,False,not a type market,,,,,,,,,
+medio1,spatial,37,2,22,0,2,False,25,21,north: 7; middle: 7; south: 7,True,True,True,TYPE MARKET,,,,,,,,,

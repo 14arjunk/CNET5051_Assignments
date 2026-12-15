@@ -1,0 +1,57 @@
+Raw co-application community agreement with directory comunas, SAE 2024
+Script: src/10_networks/13_basic_descriptives.py (outline_5050.md item 6)
+
+Definitions:
+  - Partitions: best-Q Louvain and Leiden partitions (100 seeds, n_iterations=-1)
+    from stage 10 step 11 (raw_membership_<CODE>_2024.csv), before any distance
+    or popularity control.
+  - ari_comuna, nmi_comuna: igraph adjusted Rand index and normalized mutual
+    information against school directory cod_comuna (NaN for single-comuna ANF).
+  - n_communities_ge3: communities with >= 3 schools.
+  - n_spanning_comunas (n_spanning_ge3): communities (with >= 3 schools) holding
+    schools from > 1 comuna.
+  - share_schools_in_spanning: share of all schools in a spanning community.
+  - Cross-check: PASS vs raw_comuna_ari_2024.csv: 80/80 rows matched; max |dARI| = 4.55e-07 (step-12 CSV formatted %.6g); exact match on n_communities, n_spanning_comunas, schools_in_spanning.
+
+== Leiden (CSV also includes Louvain) ==
+code          spec  schools  n_comunas  ari_comuna  nmi_comuna  n_communities  n_communities_ge3  n_spanning_comunas  n_spanning_ge3  share_schools_in_spanning
+ ANF        pooled       71          1         NaN         NaN              4                  4                   0               0                      0.000
+ ANF pooled_cortes       71          1         NaN         NaN              4                  4                   0               0                      0.000
+ ANF          prek       41          1         NaN         NaN              4                  4                   0               0                      0.000
+ ANF             k       47          1         NaN         NaN              3                  3                   0               0                      0.000
+ ANF            b1       60          1         NaN         NaN              4                  4                   0               0                      0.000
+ ANF          b2_6       60          1         NaN         NaN              4                  4                   0               0                      0.000
+ ANF          b7_8       60          1         NaN         NaN              3                  3                   0               0                      0.000
+ ANF        medio1       37          1         NaN         NaN              3                  3                   0               0                      0.000
+ IQQ        pooled       84          2       1.000       1.000              2                  2                   0               0                      0.000
+ IQQ pooled_cortes       84          2       1.000       1.000              2                  2                   0               0                      0.000
+ IQQ          prek       43          2       0.953       0.936              3                  2                   0               0                      0.000
+ IQQ             k       48          2       0.961       0.942              3                  2                   0               0                      0.000
+ IQQ            b1       75          2       1.000       1.000              2                  2                   0               0                      0.000
+ IQQ          b2_6       76          2       1.000       1.000              2                  2                   0               0                      0.000
+ IQQ          b7_8       71          2       1.000       1.000              2                  2                   0               0                      0.000
+ IQQ        medio1       49          2       0.655       0.769              3                  3                   0               0                      0.000
+ LSC        pooled      155          2       0.484       0.619              5                  5                   1               1                      0.187
+ LSC pooled_cortes      156          2       0.505       0.646              4                  4                   1               1                      0.186
+ LSC          prek      101          2       0.426       0.602              6                  5                   0               0                      0.000
+ LSC             k       99          2       0.445       0.615              6                  5                   0               0                      0.000
+ LSC            b1      134          2       0.474       0.628              7                  5                   0               0                      0.000
+ LSC          b2_6      130          2       0.491       0.632              5                  5                   0               0                      0.000
+ LSC          b7_8      128          2       0.447       0.570              6                  5                   1               1                      0.195
+ LSC        medio1       81          2       0.438       0.571              4                  4                   1               1                      0.198
+ VAP        pooled      314          5       0.828       0.884              5                  5                   1               1                      0.334
+ VAP pooled_cortes      314          5       0.828       0.884              5                  5                   1               1                      0.334
+ VAP          prek      236          5       0.918       0.916              6                  6                   2               2                      0.347
+ VAP             k      251          5       0.641       0.773              7                  7                   3               3                      0.390
+ VAP            b1      282          5       0.765       0.849              8                  7                   2               2                      0.340
+ VAP          b2_6      281          5       0.795       0.857              6                  5                   2               2                      0.644
+ VAP          b7_8      258          5       0.760       0.818             11                  5                   2               2                      0.612
+ VAP        medio1      155          5       0.795       0.898              4                  4                   1               1                      0.419
+ CCP        pooled      311         10       0.907       0.942             11                  8                   3               3                      0.479
+ CCP pooled_cortes      314         10       0.900       0.939              9                  8                   4               4                      0.497
+ CCP          prek      237         10       0.923       0.943             13                 10                   4               4                      0.489
+ CCP             k      225         10       0.954       0.970             12                 10                   2               2                      0.320
+ CCP            b1      256         10       0.946       0.957             13                  9                   2               2                      0.238
+ CCP          b2_6      248         10       0.862       0.900             20                  9                   3               3                      0.407
+ CCP          b7_8      209         10       0.746       0.860             14                  6                   4               4                      0.756
+ CCP        medio1      133         10       0.867       0.929              7                  7                   3               3                      0.662

@@ -1,0 +1,42 @@
+Mean strength per listing s_i / p_i, copay vs free schools, SAE 2024
+Script: src/20_popularity_null/30_table_copay_strength_per_listing.py (definitions of step 27; p = all-family popularity, ge2 = robustness).
+
+ANF: copay mean above free in 5 of 6 grades (all-family p); 5 of 6 (ge2 p)
+IQQ: copay mean above free in 0 of 6 grades (all-family p); 0 of 6 (ge2 p)
+LSC: copay mean above free in 6 of 6 grades (all-family p); 6 of 6 (ge2 p)
+VAP: copay mean above free in 4 of 6 grades (all-family p); 4 of 6 (ge2 p)
+CCP: copay mean above free in 6 of 6 grades (all-family p); 6 of 6 (ge2 p)
+
+city   spec        grade  n_copay  n_free  mean_sp_copay_all  mean_sp_free_all  copay_higher_all  mean_sp_copay_ge2  mean_sp_free_ge2  copay_higher_ge2
+ ANF   prek        Pre-K       11      30              3.659             3.113              True              3.665             3.180              True
+ ANF      k       Kinder       13      34              4.082             3.717              True              4.159             3.849              True
+ ANF     b1    1° básico       19      41              4.719             3.628              True              4.799             3.746              True
+ ANF   b2_6 2°–6° básico       19      41              3.944             2.825              True              4.150             3.130              True
+ ANF   b7_8 7°–8° básico       20      40              4.655             5.504             False              4.913             5.832             False
+ ANF medio1     1° medio       22      15              6.035             4.486              True              6.094             4.498              True
+ IQQ   prek        Pre-K        2      41              1.970             2.580             False              2.067             2.661             False
+ IQQ      k       Kinder        5      43              2.051             2.810             False              2.137             3.000             False
+ IQQ     b1    1° básico       14      61              3.060             3.079             False              3.088             3.165             False
+ IQQ   b2_6 2°–6° básico       14      62              3.173             3.226             False              3.393             3.434             False
+ IQQ   b7_8 7°–8° básico       14      57              3.660             3.751             False              3.930             3.967             False
+ IQQ medio1     1° medio       12      37              4.532             4.603             False              4.580             4.674             False
+ LSC   prek        Pre-K       11      90              2.912             2.367              True              2.917             2.486              True
+ LSC      k       Kinder       21      78              3.085             2.805              True              3.131             2.901              True
+ LSC     b1    1° básico       28     106              4.032             3.028              True              4.098             3.219              True
+ LSC   b2_6 2°–6° básico       28     102              4.380             3.057              True              4.585             3.473              True
+ LSC   b7_8 7°–8° básico       29      99              4.543             3.432              True              4.713             3.753              True
+ LSC medio1     1° medio       30      51              5.921             4.847              True              5.989             4.959              True
+ VAP   prek        Pre-K       32     204              2.493             2.494             False              2.496             2.506             False
+ VAP      k       Kinder       49     202              2.519             2.308              True              2.599             2.394              True
+ VAP     b1    1° básico       59     223              2.918             2.748              True              3.004             2.860              True
+ VAP   b2_6 2°–6° básico       59     222              2.708             2.759             False              3.027             3.165             False
+ VAP   b7_8 7°–8° básico       57     201              3.327             2.924              True              3.724             3.250              True
+ VAP medio1     1° medio       52     103              4.630             4.123              True              4.720             4.193              True
+ CCP   prek        Pre-K       31     206              2.868             2.334              True              2.868             2.444              True
+ CCP      k       Kinder       37     188              2.850             2.520              True              2.919             2.585              True
+ CCP     b1    1° básico       40     216              3.331             2.520              True              3.425             2.617              True
+ CCP   b2_6 2°–6° básico       40     208              2.963             2.393              True              3.255             2.824              True
+ CCP   b7_8 7°–8° básico       40     169              3.718             3.186              True              3.958             3.602              True
+ CCP medio1     1° medio       34      99              5.091             3.945              True              5.151             4.038              True
+
+run time 2.8 s

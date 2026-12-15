@@ -1,0 +1,36 @@
+t-test tail comparison, Iquique + Alto Hospicio 2024 (Leiden on the φ backbone, best of 100 seeds)
+
+      network tail  edges  schools_kept  schools_total  components  communities  communities_ge3  cross_raw  schools_in_cross_raw  mix_copay_free  schools_in_mix  copay_unknown  fail_shuffle
+         prek  two     33            32             43           6            8                7          0                     0               1               6              0           0.0
+         prek  one     45            36             43           5            8                7          0                     0               1               7              0           0.0
+            k  two      8            10             48           3            3                3          0                     0               1               4              0           0.0
+            k  one     17            17             48           4            4                3          0                     0               1               6              0           0.0
+           b1  two     37            31             75           3            5                4          0                     0               1               8              0           0.0
+           b1  one     49            36             75           3            5                5          0                     0               1              11              0           0.0
+         b2_6  two     40            37             76           7            7                5          0                     0               1              11              0           0.0
+         b2_6  one     57            43             76           5            7                6          0                     0               1              14              0           0.0
+         b7_8  two     20            16             71           3            4                4          0                     0               0               0              0           0.0
+         b7_8  one     28            20             71           4            4                3          0                     0               1               5              0           0.0
+       medio1  two     39            24             49           4            5                3          0                     0               0               0              0           0.0
+       medio1  one     55            31             49           4            5                4          0                     0               0               0              0           0.0
+       pooled  two    146            68             84           3            8                8          0                     0               1              18              0           NaN
+       pooled  one    180            71             84           3            7                7          0                     0               1              22              0           NaN
+pooled_cortes  two    150            66             84           4            7                7          0                     0               1              17              0           NaN
+pooled_cortes  one    188            70             84           2            6                6          0                     0               1              22              0           NaN
+
+prek           two-tailed vs one-tailed partitions on the 32 schools both keep: ARI 1.000
+               one-tailed communities merging >1 two-tailed community: 0
+k              two-tailed vs one-tailed partitions on the 10 schools both keep: ARI 1.000
+               one-tailed communities merging >1 two-tailed community: 0
+b1             two-tailed vs one-tailed partitions on the 31 schools both keep: ARI 1.000
+               one-tailed communities merging >1 two-tailed community: 0
+b2_6           two-tailed vs one-tailed partitions on the 37 schools both keep: ARI 1.000
+               one-tailed communities merging >1 two-tailed community: 0
+b7_8           two-tailed vs one-tailed partitions on the 16 schools both keep: ARI 0.652
+               one-tailed communities merging >1 two-tailed community: 1
+medio1         two-tailed vs one-tailed partitions on the 24 schools both keep: ARI 0.796
+               one-tailed communities merging >1 two-tailed community: 2
+pooled         two-tailed vs one-tailed partitions on the 68 schools both keep: ARI 0.842
+               one-tailed communities merging >1 two-tailed community: 2
+pooled_cortes  two-tailed vs one-tailed partitions on the 66 schools both keep: ARI 0.812
+               one-tailed communities merging >1 two-tailed community: 3

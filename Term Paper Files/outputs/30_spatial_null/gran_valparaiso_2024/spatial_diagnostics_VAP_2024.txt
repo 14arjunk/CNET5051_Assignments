@@ -1,0 +1,59 @@
+Gran Valparaíso, SAE 2024: Stage 30 Step 1c diagnostics (double spatial null)
+  Balancing factors a_i = x_i / k_i (double null) and 100-seed Leiden ensemble stability.
+  K_eff = exp(-sum_c p_c ln p_c) (Hill-1, weighted by school listing count `popularity`;
+  matches docs/statistics_review.md §3(e)). No consensus partition is constructed.
+
+[prek] Pre-K (236 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.24e-11; a_i p10=0.75, med=1.00, p90=1.54 (max/min 246.8x); Spearman(a_i, mean_dist) = -0.044
+  highest a_i / med: 1901 (QUILPUÉ, 137.61x, d̄=23.2km), 1474 (CONCÓN, 24.18x, d̄=15.5km), 1976 (VILLA ALEMANA, 11.08x, d̄=18.9km)
+  lowest  a_i / med: 1528 (VALPARAÍSO, 0.56x, d̄=10.1km), 1521 (VALPARAÍSO, 0.57x, d̄=10.2km), 1533 (VALPARAÍSO, 0.60x, d̄=10.2km)
+  off-diagonal Q_spa: best 0.2372 (min 0.2291, med 0.2362, 86/100 within 1% of best)
+  communities K: best 11, range 9–13, mode 11 (57%), counts {9: 1, 10: 15, 11: 57, 12: 25, 13: 2}
+  K_eff (listings): best 7.50, med 7.69 [p10 7.15, p90 8.45, range 6.64–8.83] (schools-weighted: best 8.46, med 8.66)
+  co-assignment: mean ARI vs best 0.808 (min 0.569); pairs always same 4.8%, always diff 59.0%, ambiguous [0.1,0.9] 11.6%, mean entropy 0.133 bits
+
+[k] Kinder (251 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 7.38e-11; a_i p10=0.69, med=1.00, p90=1.72 (max/min 448.3x); Spearman(a_i, mean_dist) = +0.065
+  highest a_i / med: 1901 (QUILPUÉ, 212.18x, d̄=23.4km), 1474 (CONCÓN, 19.41x, d̄=15.7km), 1976 (VILLA ALEMANA, 10.21x, d̄=19.2km)
+  lowest  a_i / med: 1521 (VALPARAÍSO, 0.47x, d̄=9.9km), 1528 (VALPARAÍSO, 0.47x, d̄=9.9km), 1533 (VALPARAÍSO, 0.49x, d̄=10.0km)
+  off-diagonal Q_spa: best 0.2420 (min 0.2327, med 0.2403, 58/100 within 1% of best)
+  communities K: best 12, range 11–15, mode 13 (38%), counts {11: 9, 12: 35, 13: 38, 14: 15, 15: 3}
+  K_eff (listings): best 7.93, med 7.91 [p10 7.36, p90 8.74, range 6.86–9.52] (schools-weighted: best 8.64, med 9.52)
+  co-assignment: mean ARI vs best 0.734 (min 0.502); pairs always same 3.3%, always diff 63.2%, ambiguous [0.1,0.9] 13.7%, mean entropy 0.139 bits
+
+[b1] 1° básico (282 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.47e-11; a_i p10=0.75, med=1.00, p90=1.65 (max/min 36.3x); Spearman(a_i, mean_dist) = +0.106
+  highest a_i / med: 1474 (CONCÓN, 22.65x, d̄=15.5km), 1976 (VILLA ALEMANA, 8.75x, d̄=18.9km), 1578 (VALPARAÍSO, 8.10x, d̄=15.5km)
+  lowest  a_i / med: 1985 (VILLA ALEMANA, 0.62x, d̄=13.8km), 14518 (VILLA ALEMANA, 0.63x, d̄=13.5km), 1987 (VILLA ALEMANA, 0.63x, d̄=13.7km)
+  off-diagonal Q_spa: best 0.2327 (min 0.2258, med 0.2310, 72/100 within 1% of best)
+  communities K: best 13, range 11–15, mode 13 (52%), counts {11: 3, 12: 13, 13: 52, 14: 26, 15: 6}
+  K_eff (listings): best 8.52, med 9.23 [p10 8.57, p90 10.34, range 7.65–11.22] (schools-weighted: best 8.93, med 9.59)
+  co-assignment: mean ARI vs best 0.696 (min 0.421); pairs always same 2.5%, always diff 62.6%, ambiguous [0.1,0.9] 19.5%, mean entropy 0.179 bits
+
+[b2_6] 2°–6° básico (281 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.14e-11; a_i p10=0.78, med=1.00, p90=1.53 (max/min 100.9x); Spearman(a_i, mean_dist) = +0.036
+  highest a_i / med: 1901 (QUILPUÉ, 65.95x, d̄=23.3km), 1474 (CONCÓN, 12.37x, d̄=15.6km), 1577 (VALPARAÍSO, 6.92x, d̄=16.4km)
+  lowest  a_i / med: 1537 (VALPARAÍSO, 0.65x, d̄=10.4km), 1521 (VALPARAÍSO, 0.66x, d̄=10.0km), 1528 (VALPARAÍSO, 0.66x, d̄=10.0km)
+  off-diagonal Q_spa: best 0.2252 (min 0.2231, med 0.2250, 100/100 within 1% of best)
+  communities K: best 10, range 8–10, mode 10 (60%), counts {8: 1, 9: 39, 10: 60}
+  K_eff (listings): best 6.00, med 5.96 [p10 5.93, p90 6.01, range 5.27–7.43] (schools-weighted: best 6.81, med 6.78)
+  co-assignment: mean ARI vs best 0.922 (min 0.686); pairs always same 10.1%, always diff 74.9%, ambiguous [0.1,0.9] 6.4%, mean entropy 0.069 bits
+
+[b7_8] 7°–8° básico (258 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.56e-11; a_i p10=0.83, med=1.00, p90=1.54 (max/min 52.7x); Spearman(a_i, mean_dist) = +0.066
+  highest a_i / med: 1901 (QUILPUÉ, 39.42x, d̄=23.1km), 1474 (CONCÓN, 8.97x, d̄=15.5km), 1577 (VALPARAÍSO, 6.94x, d̄=16.6km)
+  lowest  a_i / med: 1537 (VALPARAÍSO, 0.75x, d̄=10.6km), 1529 (VALPARAÍSO, 0.76x, d̄=10.7km), 1521 (VALPARAÍSO, 0.76x, d̄=10.2km)
+  off-diagonal Q_spa: best 0.2141 (min 0.2088, med 0.2124, 63/100 within 1% of best)
+  communities K: best 19, range 15–21, mode 18 (42%), counts {15: 1, 16: 5, 17: 17, 18: 42, 19: 32, 20: 2, 21: 1}
+  K_eff (listings): best 7.34, med 8.04 [p10 6.72, p90 8.86, range 6.16–9.54] (schools-weighted: best 10.97, med 10.07)
+  co-assignment: mean ARI vs best 0.730 (min 0.499); pairs always same 3.7%, always diff 63.3%, ambiguous [0.1,0.9] 13.4%, mean entropy 0.144 bits
+
+[medio1] 1° medio (155 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.40e-11; a_i p10=0.70, med=1.00, p90=1.46 (max/min 5.7x); Spearman(a_i, mean_dist) = +0.121
+  highest a_i / med: 14413 (VALPARAÍSO, 3.73x, d̄=13.5km), 14783 (VALPARAÍSO, 3.24x, d̄=14.4km), 14605 (CONCÓN, 2.59x, d̄=13.8km)
+  lowest  a_i / med: 1519 (VALPARAÍSO, 0.65x, d̄=10.7km), 1632 (VALPARAÍSO, 0.66x, d̄=11.4km), 1517 (VALPARAÍSO, 0.66x, d̄=11.6km)
+  off-diagonal Q_spa: best 0.2069 (min 0.1981, med 0.2061, 80/100 within 1% of best)
+  communities K: best 6, range 5–7, mode 6 (62%), counts {5: 14, 6: 62, 7: 24}
+  K_eff (listings): best 4.64, med 4.64 [p10 4.22, p90 5.48, range 3.83–6.00] (schools-weighted: best 5.16, med 5.17)
+  co-assignment: mean ARI vs best 0.851 (min 0.548); pairs always same 9.5%, always diff 54.6%, ambiguous [0.1,0.9] 15.0%, mean entropy 0.136 bits
+

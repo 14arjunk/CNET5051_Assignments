@@ -1,0 +1,22 @@
+La Serena + Coquimbo (comunas [4101, 4102]), SAE 2024: CCDFs vs. 1,000 within-grade curveball shuffles (seed 1, 10 trades per family)
+spec                        prek       k      b1    b2_6    b7_8  medio1
+pairs                       5050    4851    8911    8385    8128    3240
+share_lift_ge1_obs        0.1651  0.1503  0.1666  0.1698  0.1577  0.3164
+share_lift_ge1_null_mean  0.3302  0.2395  0.3081  0.3046  0.2483  0.4952
+share_lift_ge1_null_p025  0.3216  0.2311  0.3015  0.2966  0.2409  0.4849
+share_lift_ge1_null_p975   0.339  0.2482  0.3144  0.3125  0.2554  0.5056
+share_lift_ge2_obs         0.121  0.1093   0.124   0.121  0.1117  0.1704
+share_lift_ge2_null_mean  0.1211  0.1142  0.1245  0.1047  0.0904  0.0221
+share_lift_ge2_null_p975  0.1271  0.1206  0.1291  0.1095  0.0957  0.0266
+ks_lift_D_obs             0.2675  0.1364  0.2337  0.2323  0.1625  0.4613
+ks_lift_D_null_max        0.0204  0.0179  0.0152  0.0187  0.0146  0.0208
+ks_lift_p                  0.001   0.001   0.001   0.001   0.001   0.001
+ks_dist_D_obs             0.5569  0.4958  0.5642  0.4702  0.4774  0.4446
+ks_dist_D_null_max        0.0243  0.0309  0.0212  0.0139  0.0166  0.0114
+ks_dist_p                  0.001   0.001   0.001   0.001   0.001   0.001
+families                    2450     825    1816    3459    2421    3070
+list_len_mean               2.94  3.1055  3.4334  3.1509  3.2148  4.3603
+list_len_median              3.0     3.0     3.0     3.0     3.0     4.0
+list_len_max                  23      15      15      35      19      44
+share_len1                 0.051  0.0764  0.1008  0.2515  0.2449  0.0788
+share_len_ge5             0.1151  0.1709  0.2258  0.2116  0.2148  0.3922

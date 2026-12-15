@@ -1,0 +1,20 @@
+Iquique + Alto Hospicio (IQQ_2024), SAE 2024: trimmed [d_ov_p05, d_ov_p95] border exp(beta)
+Script: src/30_spatial_null/35_gravity_diagnostics.py (outline_5050.md item 11)
+
+Definitions:
+  - Trimmed support: pairs with d_ov_p05 <= d_ij <= d_ov_p95, where
+    d_ov_p05 = max(q05 within, q05 cross) and d_ov_p95 = min(q95 within, q95 cross)
+    (identical to shared.spatial.overlap_support and spatial_beta_<CODE>_<year>.csv).
+  - Model: doubly constrained monotone_spline + comuna border beta, refitted on the
+    trimmed pair mask with interior knots recomputed on trimmed pair distances.
+  - Uncertainty: B = 400 household-cluster bootstrap (F1 sibling
+    clusters, matching stage 30 S13); 95% percentile CI [ci_lo, ci_hi].
+
+== Side-by-side comparison: full vs common-support (ov) vs trimmed [p05, p95] ==
+  spec  d_ov_p05_km  d_ov_p95_km  n_pairs_trimmed  n_pairs_active  weight_share_trimmed  exp_beta_full  exp_beta_ov  exp_beta_trimmed  ci_lo  ci_hi  boot_n_valid  converged  underidentified
+  prek        2.997        8.808              485             485                 0.075          0.047        0.039             0.036  0.018  0.063           400       True            False
+     k        2.940        8.717              631             506                 0.252          0.058        0.059             0.056  0.012  0.110           400       True            False
+    b1        2.917       10.140             1638            1543                 0.159          0.044        0.056             0.044  0.026  0.064           400       True            False
+  b2_6        2.869       10.092             1708            1612                 0.172          0.035        0.037             0.037  0.022  0.055           400       True            False
+  b7_8        2.884        8.636             1377            1343                 0.182          0.094        0.091             0.092  0.056  0.150           400       True            False
+medio1        2.659        8.226              622             622                 0.272          0.068        0.068             0.066  0.050  0.082           400       True            False

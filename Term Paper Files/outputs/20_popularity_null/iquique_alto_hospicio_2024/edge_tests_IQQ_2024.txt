@@ -1,0 +1,77 @@
+[prek] Pre-K: Iquique + Alto Hospicio, SAE 2024, cod_nivel [-1]; continuity rows dropped
+  1,877 families, 43 schools; 88 list one city school; mean city-list length 2.88
+  445 edges of 903 possible; median weight 7, max 157
+  families shuffled (>= 2 schools), by grade: -1: 1,789
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 291 of 445; t-test (two-tailed): 33; one-tailed: 45
+  shuffle test (φ > 0, p <= 0.05): seed 1 195, seed 2 197; changing status 4; with BH 171
+  shuffle on raw counts (V3): 188
+  BOTH (Candia's full recipe): 33; t-test edges failing the shuffle: 0
+  null φ: mean 0.0007, median sd 0.0079; null mean weight / (Mi Mj / 2Z): median 1.02 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[k] Kinder: Iquique + Alto Hospicio, SAE 2024, cod_nivel [0]; continuity rows dropped
+  817 families, 48 schools; 102 list one city school; mean city-list length 2.70
+  466 edges of 1,128 possible; median weight 2, max 119
+  families shuffled (>= 2 schools), by grade: 0: 715
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 323 of 466; t-test (two-tailed): 8; one-tailed: 17
+  shuffle test (φ > 0, p <= 0.05): seed 1 169, seed 2 166; changing status 7; with BH 131
+  shuffle on raw counts (V3): 161
+  BOTH (Candia's full recipe): 8; t-test edges failing the shuffle: 0
+  null φ: mean 0.0006, median sd 0.0127; null mean weight / (Mi Mj / 2Z): median 0.86 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b1] 1° básico: Iquique + Alto Hospicio, SAE 2024, cod_nivel [1]; continuity rows dropped
+  1,927 families, 75 schools; 106 list one city school; mean city-list length 3.29
+  1,129 edges of 2,775 possible; median weight 3, max 166
+  families shuffled (>= 2 schools), by grade: 1: 1,821
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 786 of 1129; t-test (two-tailed): 37; one-tailed: 49
+  shuffle test (φ > 0, p <= 0.05): seed 1 449, seed 2 450; changing status 15; with BH 370
+  shuffle on raw counts (V3): 394
+  BOTH (Candia's full recipe): 37; t-test edges failing the shuffle: 0
+  null φ: mean 0.0003, median sd 0.0069; null mean weight / (Mi Mj / 2Z): median 1.04 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b2_6] 2°–6° básico: Iquique + Alto Hospicio, SAE 2024, cod_nivel [2, 3, 4, 5, 6]; continuity rows dropped
+  3,030 families, 76 schools; 699 list one city school; mean city-list length 2.96
+  1,182 edges of 2,850 possible; median weight 4, max 271
+  families shuffled (>= 2 schools), by grade: 2: 379, 3: 413, 4: 448, 5: 677, 6: 414
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, stratified by grade) ==
+  φ > 0: 843 of 1182; t-test (two-tailed): 40; one-tailed: 57
+  shuffle test (φ > 0, p <= 0.05): seed 1 544, seed 2 548; changing status 16; with BH 460
+  shuffle on raw counts (V3): 445
+  BOTH (Candia's full recipe): 40; t-test edges failing the shuffle: 0
+  null φ: mean 0.0004, median sd 0.0054; null mean weight / (Mi Mj / 2Z): median 1.18 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b7_8] 7°–8° básico: Iquique + Alto Hospicio, SAE 2024, cod_nivel [7, 8]; continuity rows dropped
+  2,010 families, 71 schools; 486 list one city school; mean city-list length 2.94
+  1,164 edges of 2,485 possible; median weight 2, max 308
+  families shuffled (>= 2 schools), by grade: 7: 969, 8: 555
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, stratified by grade) ==
+  φ > 0: 818 of 1164; t-test (two-tailed): 20; one-tailed: 28
+  shuffle test (φ > 0, p <= 0.05): seed 1 457, seed 2 454; changing status 11; with BH 338
+  shuffle on raw counts (V3): 424
+  BOTH (Candia's full recipe): 20; t-test edges failing the shuffle: 0
+  null φ: mean 0.0004, median sd 0.0067; null mean weight / (Mi Mj / 2Z): median 0.91 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[medio1] 1° medio: Iquique + Alto Hospicio, SAE 2024, cod_nivel [9]; continuity rows dropped
+  2,237 families, 49 schools; 207 list one city school; mean city-list length 3.81
+  867 edges of 1,176 possible; median weight 8, max 305
+  families shuffled (>= 2 schools), by grade: 9: 2,030
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 466 of 867; t-test (two-tailed): 39; one-tailed: 55
+  shuffle test (φ > 0, p <= 0.05): seed 1 364, seed 2 368; changing status 8; with BH 330
+  shuffle on raw counts (V3): 355
+  BOTH (Candia's full recipe): 39; t-test edges failing the shuffle: 0
+  null φ: mean 0.0005, median sd 0.0047; null mean weight / (Mi Mj / 2Z): median 0.95 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)

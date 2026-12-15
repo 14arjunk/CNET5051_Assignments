@@ -1,0 +1,13 @@
+Iquique + Alto Hospicio (IQQ_2024), SAE 2024: ccdf_degree
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Binary degree CCDF vs the curveball null (degree = schools co-listed at least once with i). Same format as ccdf_strength; rows: every integer degree 0..n. Saturates on dense networks (ANF density 0.65-0.99).
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_degree_obs  mean_degree_null  max_degree_obs  max_degree_null_mean
+  prek    0.8856         0.1225         0.1923 0.000999             20.7              36.8              31                    41
+     k    0.4636         0.1095           0.15 0.000999            19.42              28.7              32                 45.19
+    b1    0.7069        0.07656         0.1182 0.000999            30.11             52.92              52                 72.25
+  b2_6      0.67          0.077          0.119 0.000999            31.11              52.5              53                 73.02
+  b7_8    0.2829        0.08874         0.1404 0.000999            32.79             41.42              57                 69.45
+medio1    0.7066         0.1029         0.1696 0.000999            35.39             46.17              47                    48

@@ -1,0 +1,55 @@
+Gran Concepción (CCP_2024), SAE 2024: topology_vs_null
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Binary topology vs the curveball null (graph of pairs with M_ij > 0). transitivity = global clustering 3 x triangles / connected triples; avg_local_clustering over schools with degree >= 2; degeneracy = maximum k-core number; max_core_size/share = schools in that core; degree_assortativity = Newman (binary); strength_assortativity = Pearson correlation of s_i, s_j over edge ends, weighted by M_ij. All saturate on dense networks (ANF).
+
+
+  spec              statistic  observed  null_mean  null_sd  null_lo   null_hi  ratio_obs_null  p_upper  p_lower  n_null
+  prek                density   0.09447     0.2824 0.001768    0.279    0.2858          0.3346        1 0.000999    1000
+  prek           transitivity    0.5108     0.5596  0.00285   0.5538     0.565          0.9127        1 0.000999    1000
+  prek   avg_local_clustering    0.6561     0.6931  0.00516   0.6831    0.7028          0.9467        1 0.000999    1000
+  prek             degeneracy        21      57.77   0.8646       56        59          0.3635        1 0.000999    1000
+  prek          max_core_size        30      85.85    5.216       75        96          0.3495        1 0.000999    1000
+  prek         max_core_share    0.1266     0.3622  0.02201   0.3165    0.4051          0.3495        1 0.000999    1000
+  prek   degree_assortativity    0.2721    -0.2486 0.007563  -0.2632   -0.2337          -1.095 0.000999        1    1000
+  prek strength_assortativity    0.4871   -0.01469 0.006619 -0.02793 -0.001663          -33.16 0.000999        1    1000
+     k                density   0.06714     0.1452 0.001271   0.1427    0.1477          0.4625        1 0.000999    1000
+     k           transitivity    0.4772     0.4574 0.004938   0.4479    0.4668           1.043 0.000999        1    1000
+     k   avg_local_clustering    0.6581     0.6355 0.009443   0.6162    0.6536           1.036 0.004995    0.996    1000
+     k             degeneracy        16       33.9   0.7676       33        35           0.472        1 0.000999    1000
+     k          max_core_size        40      58.42    6.082       48        70          0.6847        1 0.000999    1000
+     k         max_core_share    0.1778     0.2596  0.02703   0.2133    0.3111          0.6847        1 0.000999    1000
+     k   degree_assortativity     0.283      -0.19  0.01243  -0.2152   -0.1669           -1.49 0.000999        1    1000
+     k strength_assortativity    0.3936   -0.01407  0.01239 -0.03853  0.009701          -27.98 0.000999        1    1000
+    b1                density   0.08012     0.2058 0.001462    0.203    0.2087          0.3892        1 0.000999    1000
+    b1           transitivity    0.5126     0.4922  0.00356   0.4852    0.4989           1.042 0.000999        1    1000
+    b1   avg_local_clustering    0.6499     0.6394  0.00637   0.6268    0.6516           1.016  0.04496    0.956    1000
+    b1             degeneracy        20      46.89   0.8701       45        49          0.4266        1 0.000999    1000
+    b1          max_core_size        36      81.83    7.661       68        97            0.44        1 0.000999    1000
+    b1         max_core_share    0.1406     0.3196  0.02992   0.2656    0.3789            0.44        1 0.000999    1000
+    b1   degree_assortativity     0.302    -0.2118 0.008212  -0.2273   -0.1946          -1.426 0.000999        1    1000
+    b1 strength_assortativity    0.4436   -0.01819 0.008107 -0.03475 -0.002498          -24.39 0.000999        1    1000
+  b2_6                density   0.08029     0.1772 0.001512   0.1741    0.1801          0.4531        1 0.000999    1000
+  b2_6           transitivity    0.5071     0.5232 0.004089   0.5156    0.5316          0.9693        1 0.000999    1000
+  b2_6   avg_local_clustering    0.6706      0.752 0.005747   0.7405    0.7628          0.8917        1 0.000999    1000
+  b2_6             degeneracy        23       46.8   0.7878       45        48          0.4915        1 0.000999    1000
+  b2_6          max_core_size        38      63.53    5.215       54        75          0.5981        1 0.000999    1000
+  b2_6         max_core_share    0.1532     0.2562  0.02103   0.2177    0.3024          0.5981        1 0.000999    1000
+  b2_6   degree_assortativity    0.2365    -0.3278 0.008507  -0.3438     -0.31         -0.7215 0.000999        1    1000
+  b2_6 strength_assortativity    0.3897   -0.01846 0.007094 -0.03202 -0.004857          -21.11 0.000999        1    1000
+  b7_8                density    0.1027     0.1865 0.002024   0.1826    0.1905          0.5508        1 0.000999    1000
+  b7_8           transitivity    0.5308     0.5599 0.005533    0.549     0.571           0.948        1 0.000999    1000
+  b7_8   avg_local_clustering    0.7283     0.7905 0.005934    0.778    0.8011          0.9213        1 0.000999    1000
+  b7_8             degeneracy        25      44.19   0.8555       43        46          0.5657        1 0.000999    1000
+  b7_8          max_core_size        41      59.93    4.485       52        69          0.6841        1 0.000999    1000
+  b7_8         max_core_share    0.1962     0.2868  0.02146   0.2488    0.3301          0.6841        1 0.000999    1000
+  b7_8   degree_assortativity    0.1578    -0.3367 0.009948  -0.3556   -0.3167         -0.4687 0.000999        1    1000
+  b7_8 strength_assortativity    0.3696   -0.03466 0.007036  -0.0481  -0.02117          -10.67 0.000999        1    1000
+medio1                density    0.4107     0.8467 0.003133   0.8404    0.8528          0.4851        1 0.000999    1000
+medio1           transitivity     0.657     0.9128 0.001862   0.9094    0.9166          0.7198        1 0.000999    1000
+medio1   avg_local_clustering    0.7234     0.9214 0.001704   0.9179    0.9247          0.7851        1 0.000999    1000
+medio1             degeneracy        42      97.83   0.9098       96       100          0.4293        1 0.000999    1000
+medio1          max_core_size        62        107    1.893      103       111          0.5797        1 0.000999    1000
+medio1         max_core_share    0.4662     0.8042  0.01423   0.7744    0.8346          0.5797        1 0.000999    1000
+medio1   degree_assortativity   0.01848     -0.116  0.00669  -0.1286    -0.103         -0.1594 0.000999        1    1000
+medio1 strength_assortativity     0.292   -0.01632 0.003722 -0.02322 -0.008615           -17.9 0.000999        1    1000

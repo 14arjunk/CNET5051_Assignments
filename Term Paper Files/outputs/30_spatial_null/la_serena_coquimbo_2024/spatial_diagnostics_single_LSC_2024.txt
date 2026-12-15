@@ -1,0 +1,47 @@
+La Serena + Coquimbo, SAE 2024: Stage 30 Step 1c diagnostics (single spatial null)
+  Balancing factors a_i = x_i / k_i (double null) and 100-seed Leiden ensemble stability.
+  K_eff = exp(-sum_c p_c ln p_c) (Hill-1, weighted by school listing count `popularity`;
+  matches docs/statistics_review.md §3(e)). No consensus partition is constructed.
+
+[prek] Pre-K (101 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.04e-01
+  off-diagonal Q_spa: best 0.2168 (min 0.2080, med 0.2151, 90/100 within 1% of best)
+  communities K: best 7, range 7–8, mode 8 (84%), counts {7: 16, 8: 84}
+  K_eff (listings): best 5.13, med 6.23 [p10 6.01, p90 6.24, range 5.11–6.38] (schools-weighted: best 5.60, med 6.73)
+  co-assignment: mean ARI vs best 0.812 (min 0.661); pairs always same 9.2%, always diff 70.4%, ambiguous [0.1,0.9] 3.8%, mean entropy 0.067 bits
+
+[k] Kinder (99 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 1.00e+00
+  off-diagonal Q_spa: best 0.2594 (min 0.2469, med 0.2527, 14/100 within 1% of best)
+  communities K: best 7, range 7–9, mode 8 (57%), counts {7: 26, 8: 57, 9: 17}
+  K_eff (listings): best 4.57, med 5.62 [p10 4.90, p90 6.38, range 4.57–6.95] (schools-weighted: best 4.17, med 4.77)
+  co-assignment: mean ARI vs best 0.614 (min 0.293); pairs always same 8.8%, always diff 44.7%, ambiguous [0.1,0.9] 35.5%, mean entropy 0.328 bits
+
+[b1] 1° básico (134 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.88e-01
+  off-diagonal Q_spa: best 0.2296 (min 0.2182, med 0.2284, 61/100 within 1% of best)
+  communities K: best 13, range 12–15, mode 13 (41%), counts {12: 18, 13: 41, 14: 39, 15: 2}
+  K_eff (listings): best 6.98, med 6.99 [p10 6.57, p90 7.51, range 6.16–7.96] (schools-weighted: best 6.48, med 6.86)
+  co-assignment: mean ARI vs best 0.838 (min 0.414); pairs always same 6.7%, always diff 60.8%, ambiguous [0.1,0.9] 13.1%, mean entropy 0.137 bits
+
+[b2_6] 2°–6° básico (130 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.72e-01
+  off-diagonal Q_spa: best 0.2304 (min 0.2282, med 0.2297, 100/100 within 1% of best)
+  communities K: best 11, range 11–12, mode 11 (98%), counts {11: 98, 12: 2}
+  K_eff (listings): best 6.22, med 6.49 [p10 6.11, p90 6.83, range 6.01–6.95] (schools-weighted: best 4.72, med 4.71)
+  co-assignment: mean ARI vs best 0.938 (min 0.807); pairs always same 27.0%, always diff 60.6%, ambiguous [0.1,0.9] 10.3%, mean entropy 0.073 bits
+
+[b7_8] 7°–8° básico (128 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 1.00e+00
+  off-diagonal Q_spa: best 0.2320 (min 0.2262, med 0.2316, 87/100 within 1% of best)
+  communities K: best 10, range 8–11, mode 10 (79%), counts {8: 5, 9: 13, 10: 79, 11: 3}
+  K_eff (listings): best 6.53, med 6.49 [p10 5.70, p90 6.53, range 4.89–6.77] (schools-weighted: best 5.51, med 5.51)
+  co-assignment: mean ARI vs best 0.917 (min 0.597); pairs always same 15.4%, always diff 48.8%, ambiguous [0.1,0.9] 12.7%, mean entropy 0.107 bits
+
+[medio1] 1° medio (81 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 7.86e-01
+  off-diagonal Q_spa: best 0.2062 (min 0.1938, med 0.2054, 90/100 within 1% of best)
+  communities K: best 8, range 7–8, mode 7 (68%), counts {7: 68, 8: 32}
+  K_eff (listings): best 4.93, med 5.17 [p10 4.93, p90 5.45, range 4.01–5.58] (schools-weighted: best 4.81, med 5.09)
+  co-assignment: mean ARI vs best 0.778 (min 0.371); pairs always same 7.7%, always diff 56.2%, ambiguous [0.1,0.9] 12.9%, mean entropy 0.129 bits
+

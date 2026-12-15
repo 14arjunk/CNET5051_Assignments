@@ -1,0 +1,40 @@
+Spearman correlation of log10 relative balancing factor with mean distance, SAE 2024
+Script: src/30_spatial_null/36_table_balancing_distance_corr.py (reads spatial_balancing_<CODE>_<year>.csv).
+
+ANF: rho -0.25 to 0.87 over six grades
+IQQ: rho -0.08 to 0.39 over six grades
+LSC: rho 0.53 to 0.77 over six grades
+VAP: rho -0.04 to 0.12 over six grades
+CCP: rho 0.73 to 0.90 over six grades
+
+city   spec        grade  n_schools  spearman_rho  spearman_p
+ ANF   prek        Pre-K         41        -0.169       0.291
+ ANF      k       Kinder         47        -0.185       0.212
+ ANF     b1    1° básico         60        -0.176       0.178
+ ANF   b2_6 2°–6° básico         60        -0.250       0.054
+ ANF   b7_8 7°–8° básico         60        -0.030       0.820
+ ANF medio1     1° medio         37         0.874       0.000
+ IQQ   prek        Pre-K         42         0.279       0.073
+ IQQ      k       Kinder         47         0.394       0.006
+ IQQ     b1    1° básico         75         0.099       0.398
+ IQQ   b2_6 2°–6° básico         76         0.023       0.844
+ IQQ   b7_8 7°–8° básico         71        -0.081       0.503
+ IQQ medio1     1° medio         49         0.265       0.066
+ LSC   prek        Pre-K        101         0.531       0.000
+ LSC      k       Kinder         99         0.770       0.000
+ LSC     b1    1° básico        132         0.643       0.000
+ LSC   b2_6 2°–6° básico        130         0.746       0.000
+ LSC   b7_8 7°–8° básico        127         0.716       0.000
+ LSC medio1     1° medio         81         0.634       0.000
+ VAP   prek        Pre-K        236        -0.044       0.505
+ VAP      k       Kinder        251         0.065       0.308
+ VAP     b1    1° básico        281         0.106       0.077
+ VAP   b2_6 2°–6° básico        280         0.036       0.552
+ VAP   b7_8 7°–8° básico        253         0.066       0.297
+ VAP medio1     1° medio        155         0.121       0.133
+ CCP   prek        Pre-K        234         0.880       0.000
+ CCP      k       Kinder        224         0.840       0.000
+ CCP     b1    1° básico        253         0.731       0.000
+ CCP   b2_6 2°–6° básico        237         0.896       0.000
+ CCP   b7_8 7°–8° básico        201         0.862       0.000
+ CCP medio1     1° medio        133         0.859       0.000

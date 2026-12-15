@@ -1,0 +1,13 @@
+La Serena + Coquimbo (LSC_2024), SAE 2024: triangle_lift
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Triangle lift. T = sum_i sum_(j != h) w_ij w_ih w_jh / sum_i sum_(j != h) w_ij w_ih, the wedge-weighted mean weight of the closing edge. lift = T_obs / mean T_null; lift_null_lo/hi = null 2.5/97.5% of T divided by its mean. The null keeps list lengths, so the C(k,3) triangles each list adds are in both.
+
+
+  spec  T_obs  T_null_mean  T_null_sd  T_null_lo  T_null_hi  lift  lift_null_lo  lift_null_hi  p_upper  p_lower  n_null
+  prek  24.57         7.81     0.1471      7.523        8.1 3.146        0.9633         1.037 0.000999        1    1000
+     k  11.29        3.568     0.1081      3.375      3.803 3.163        0.9457         1.066 0.000999        1    1000
+    b1  15.05        4.355     0.0823      4.211      4.529 3.455        0.9668          1.04 0.000999        1    1000
+  b2_6  39.03        14.26     0.2145      13.86      14.69 2.738        0.9723          1.03 0.000999        1    1000
+  b7_8  26.41         10.7     0.1761      10.37      11.04 2.469        0.9694         1.032 0.000999        1    1000
+medio1  33.55        17.91     0.1632      17.61      18.23 1.874        0.9833         1.018 0.000999        1    1000

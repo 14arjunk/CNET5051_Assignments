@@ -1,0 +1,464 @@
+Gran Concepción, SAE 2024: doubly constrained smooth gravity null (f = monotone_spline, CV-selected; P_ij = x_i x_j f(d_ij), row sums = k_i, n_iterations=-1; joint comuna border beta + B=400 household-cluster bootstrap), per grade network; off-diagonal Q_spa (S1)
+
+[prek] Pre-K: 237 schools, 2,642 edges; raw Leiden (stage 10): 13 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 829126.8x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=1008, max row err=9.56e-11, n_on_bound=0); balancing factors a_i: p10=0.59, med=1.00, p90=2.25, range=[0.47, 506.33]
+  check, constant f (Newman): best off-diagonal Q_spa 0.7202; communities per seed {13: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2332; communities per seed {13: 2, 14: 25, 15: 43, 16: 27, 17: 3}; stability ARI 0.795
+    vs raw Leiden: ARI 0.516
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6   7   8   9   10  11  12  13
+spa                                                    
+1     7   0   0   0   0   0   0   0   0   0   0   0   0
+2     8   0   0   0   0   0   0   0   0   0   0   0   0
+3     0   0   5   0   0   1   0   0   0   0   0   0   0
+4     7   2   0   0   0   7   5   3   0   0   1   0   0
+5     0   0   0  17   0   0   0   0   0   0   0   0   0
+6     0   0   0   0   1   0   0   0   0   0   0   0   0
+7     0  20   0   4   0   0   0   0   0   0  11   0   0
+8     0   0   0   0   0  37   0   0   0   1   5   0   0
+9     0   9   0   0   0   0   0  16   0   1   0   0   0
+10    0   0   0   0   0   0  23   0   0   0   9   0   0
+11    0   0  13   0   0   0   0   0   0   0   0   0  11
+12    0   0   0   0   0   0   0   3   0   0   0   0   0
+13    0   0   0   0   0   0   0   0   1   0   0   0   0
+14    0   0   0   0   0   0   0   0   0   4   0   0   0
+15    0   0   0   0   0   0   0   0   0   0   0   1   0
+16    0   0   0   0   0   0   0   0   0   0   0   0   4
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         7       163   -36.586     0.906       0.706      7            0.000
+2         8       230   -36.624     0.898       0.691      8            0.000
+3         6       594   -36.754     0.787       0.598      6            1.000
+4        25      4270   -36.785     0.597       0.357     25            0.760
+5        17      1028   -36.790     0.830       0.625     17            0.529
+6         1         3   -36.816     0.870       0.667      1            1.000
+7        35       620   -36.826     0.857       0.663     35            0.086
+8        43      3142   -36.843     0.772       0.539     43            0.465
+9        26      1646   -36.872     0.849       0.549     26            0.654
+10       32      1504   -36.888     0.882       0.620     32            0.531
+11       24       543   -36.898     0.917       0.733     24            0.125
+12        3       249   -36.924     0.783       0.418      3            1.000
+13        1         1   -36.976     0.975       1.000      1            0.000
+14        4       172   -36.992     0.932       0.814      4            0.000
+15        1         6   -37.045     0.952       0.500      1            0.000
+16        4       501   -37.089     0.834       0.647      4            1.000
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         7          0            0              0         7             0            0          0
+    2         8          0            0              0         8             0            0          0
+    3         6          6            1              0         5             1            0          1
+    4        25         19           15              0        10            15            0          0
+    5        17          9            3              0        14             3            0          2
+    6         1          1            0              0         1             0            0          0
+    7        35          3            0              0        35             0            0          0
+    8        43         20            4              0        39             4            0          0
+    9        26         17            5              0        21             5            0          1
+    10       32         17            1              0        31             1            0          3
+    11       24          3            0              0        24             0            0          1
+    12        3          3            1              0         1             2            0          0
+    13        1          0            0              0         1             0            0          0
+    14        4          0            0              0         4             0            0          0
+    15        1          0            0              0         1             0            0          0
+    16        4          4            1              0         3             1            0          0
+    median within-community distance (km): C1 7.4, C2 3.2, C3 1.3, C4 17.2, C5 1.4, C7 7.3, C8 3.8, C9 19.4, C10 5.3, C11 35.9, C12 2.5, C14 5.2, C16 1.0
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.2082; communities per seed {14: 2, 15: 5, 16: 42, 17: 51}; stability ARI 0.761
+    RQ2 vs RQ1 spatial: ARI 0.478; vs raw Leiden: ARI 0.413
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.167 [95% CI 0.143, 0.191] (beta = -1.791; 400/400 valid; row err 2.5e-10, cross err 0.0e+00)
+    common support: [0.66, 35.67] km (p05-p95 [6.08, 13.38] km; 88.5% pairs, 85.0% weight; within 82.7%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.168 [95% CI 0.146, 0.193] (beta_ov = -1.783; 400/400 valid)
+    f-form sens   : exp=0.193, power=0.198, exp_power=0.187, monotone_spline=0.167, spline_free=0.167
+    secondary comuna metrics (RQ1): ARI=0.524, NMI=0.698, multi-comuna comm=7 (67 minority schools); cross share obs=0.1297, obs/exp Newman=0.154, smooth spatial=0.597
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[k] Kinder: 225 schools, 1,692 edges; raw Leiden (stage 10): 12 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 1967958177.1x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=700, max row err=8.84e-11, n_on_bound=0); balancing factors a_i: p10=0.62, med=1.00, p90=2.35, range=[0.51, 64432.11]
+  check, constant f (Newman): best off-diagonal Q_spa 0.6967; communities per seed {12: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2174; communities per seed {15: 1, 16: 6, 17: 31, 18: 47, 19: 15}; stability ARI 0.741
+    vs raw Leiden: ARI 0.448
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6   7   8   9   10  11  12
+spa                                                
+1     4   0   0   0   0   0   0   0   0   0   0   0
+2     7   0   0   0   0   0   0   0   0   0   0   0
+3     0   0   2   0   0   0   0   0   0   0   0   0
+4     0   0  13   0   0   2   0   1   0   0   0   0
+5     0  17   0   0   1   4   0   0   0   0   0   0
+6     0   0   0   2   0   0   0   0   0   0   0   0
+7     0   0   0   0  16   0   0   0   0   0   0   0
+8     0  14   0   0   0   0   0  19   0   0   4   0
+9     5   3   0   0   0   6   0   2   5   0   1   3
+10    0   0   0   0   0   0   1   0   0   0   0   0
+11    0   0   0   0   0  32   0   0   0   0   7   2
+12    0   0   0   0   0   0   0   0   4   0   0   0
+13    0   0   0   0   0   0   0   0  10   0   0   0
+14    0   0   0   0   0   0   0   6   0   0   3   4
+15    0   0   0   0   0   0   0   0   0   3   0   0
+16    0   0   0   0   0   0   0   0   0   0  15   0
+17    0   0   0   0   0   0   0   0   0   4   0   0
+18    0   0   0   0   0   0   0   0   0   0   0   3
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         4        42   -36.611     0.820       0.690      4            0.500
+2         7        36   -36.617     0.872       0.722      7            0.000
+3         2         4   -36.711     0.922       1.000      2            0.000
+4        16       207   -36.762     0.839       0.715     16            0.438
+5        22       601   -36.764     0.788       0.501     22            0.636
+6         2         4   -36.777     0.762       1.000      2            0.000
+7        16       377   -36.789     0.837       0.621     16            0.562
+8        37       415   -36.817     0.876       0.627     37            0.378
+9        25      1009   -36.826     0.650       0.327     25            0.720
+10        1         1   -36.830     0.876       0.000      1            0.000
+11       41       796   -36.860     0.782       0.574     41            0.512
+12        4        30   -36.929     0.866       0.567      4            0.500
+13       10       197   -36.929     0.838       0.487     10            0.800
+14       13       620   -36.950     0.788       0.594     13            0.692
+15        3        64   -36.975     0.903       0.500      3            0.667
+16       15       160   -37.008     0.878       0.769     15            0.200
+17        4        22   -37.017     0.923       0.318      4            0.250
+18        3         9   -37.090     0.950       0.778      3            0.000
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         4          2            0              0         4             0            0          0
+    2         7          0            0              0         7             0            0          0
+    3         2          0            0              0         2             0            0          1
+    4        16          7            1              0        15             1            0          1
+    5        22         14            6              0        16             6            0          0
+    6         2          0            0              0         2             0            0          0
+    7        16          9            3              0        13             3            0          2
+    8        37         14            0              0        37             0            0          3
+    9        25         18           15              0        10            15            0          0
+    10        1          0            0              0         1             0            0          0
+    11       41         21            4              0        37             4            0          0
+    12        4          2            0              0         4             0            0          0
+    13       10          8            3              0         7             3            0          0
+    14       13          9            5              0         8             5            0          0
+    15        3          2            0              0         3             0            0          0
+    16       15          3            0              0        15             0            0          0
+    17        4          1            0              0         4             0            0          0
+    18        3          0            0              0         3             0            0          0
+    median within-community distance (km): C1 7.5, C2 1.9, C3 0.5, C4 3.1, C5 3.8, C6 0.6, C7 1.1, C8 13.0, C9 20.1, C11 4.5, C12 1.5, C13 1.6, C14 14.2, C15 0.6, C16 2.9, C17 11.0, C18 0.9
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1895; communities per seed {16: 1, 17: 8, 18: 27, 19: 34, 20: 28, 21: 2}; stability ARI 0.743
+    RQ2 vs RQ1 spatial: ARI 0.607; vs raw Leiden: ARI 0.318
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.197 [95% CI 0.153, 0.247] (beta = -1.622; 400/400 valid; row err 2.8e-10, cross err 0.0e+00)
+    common support: [0.66, 34.05] km (p05-p95 [5.74, 7.88] km; 89.5% pairs, 84.9% weight; within 82.3%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.201 [95% CI 0.159, 0.261] (beta_ov = -1.603; 400/400 valid)
+    f-form sens   : exp=0.226, power=0.231, exp_power=0.219, monotone_spline=0.197, spline_free=0.197
+    secondary comuna metrics (RQ1): ARI=0.422, NMI=0.646, multi-comuna comm=6 (63 minority schools); cross share obs=0.1445, obs/exp Newman=0.172, smooth spatial=0.635
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[b1] 1° básico: 256 schools, 2,615 edges; raw Leiden (stage 10): 13 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 86451.4x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=566, max row err=9.36e-11, n_on_bound=0); balancing factors a_i: p10=0.65, med=1.00, p90=2.64, range=[0.56, 35.26]
+  check, constant f (Newman): best off-diagonal Q_spa 0.7123; communities per seed {13: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2180; communities per seed {15: 1, 16: 1, 17: 9, 18: 29, 19: 43, 20: 17}; stability ARI 0.826
+    vs raw Leiden: ARI 0.467
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6   7   8   9   10  11  12  13
+spa                                                    
+1     8   0   0   0   0   0   0   0   0   0   0   0   0
+2     0   2   0   0   0   0   0   0   0   0   0   0   0
+3     0   0   1   0   0   0   0   0   0   0   0   0   0
+4     8   0   0   0  18   0   0   0   0   0   0   0   0
+5     0   0   0  23   0   0   0   0   0   0   0   0   0
+6     0   0   0   0   0   0  13   0   0   0   0   0   0
+7     0   0   0   0   0  18   0   0   0   0   0   2   0
+8     0   0   0  12   0   0  20   0   7   0   0   0   0
+9     0   0   0   0   0   0  11   0   0   0   0   0   0
+10    0   0   0   0   0   0   0  24   0   0   0   4   0
+11    0   0   0   3   0   0   9   7   4   7   0   0   0
+12    0   0   0   0   0   0   0   0   6   0   0   0   0
+13    0   0   0   0   0   0   0   0  13   0   0   0   0
+14    0   0   0   0   0   0   0   0   0  24   0   0   0
+15    0   0   0   0   0   0   0   0   0   0   1   0   0
+16    0   0   0   0   0   0   0   0   0   1   0   9   0
+17    0   0   0   0   0   0   0   0   0   0   0   0   1
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         8        84   -36.625     0.905       0.774      8            0.000
+2         2         2   -36.629     0.886       1.000      2            0.500
+3         1         1   -36.641     0.830       1.000      1            1.000
+4        26       424   -36.699     0.857       0.632     26            0.346
+5        23       259   -36.730     0.855       0.761     23            0.130
+6        13       625   -36.807     0.762       0.646     13            0.538
+7        20       394   -36.819     0.840       0.594     20            0.500
+8        39      1490   -36.822     0.769       0.583     39            0.590
+9        11       175   -36.825     0.827       0.583     11            0.545
+10       28      1111   -36.879     0.867       0.689     28            0.643
+11       30      2836   -36.883     0.606       0.526     30            0.967
+12        6       171   -36.929     0.843       0.684      6            1.000
+13       13       161   -36.934     0.891       0.733     13            0.462
+14       24       839   -37.005     0.879       0.752     24            0.375
+15        1         1   -37.022     0.860       1.000      1            0.000
+16       10        97   -37.082     0.921       0.876     10            0.300
+17        1         5   -37.117     0.933       1.000      1            0.000
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         8          0            0              0         8             0            0          0
+    2         2          1            0              0         2             0            0          0
+    3         1          1            0              0         1             0            0          0
+    4        26          9            1              0        25             1            0          1
+    5        23          3            0              0        23             0            0          0
+    6        13          7            0              0        13             0            0          2
+    7        20         10            3              0        17             3            0          2
+    8        39         23            9              0        30             9            0          1
+    9        11          6            1              0        10             1            0          0
+    10       28         18            2              0        26             2            0          3
+    11       30         29           22              0         8            22            0          1
+    12        6          6            2              0         4             2            0          0
+    13       13          6            0              0        13             0            0          1
+    14       24          9            0              0        24             0            0          0
+    15        1          0            0              0         1             0            0          0
+    16       10          3            0              0        10             0            0          0
+    17        1          0            0              0         1             0            0          0
+    median within-community distance (km): C1 2.0, C2 0.2, C4 5.8, C5 2.8, C6 1.6, C7 1.7, C8 8.6, C9 2.2, C10 3.6, C11 13.9, C12 1.6, C13 1.8, C14 2.7, C16 1.3
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.2015; communities per seed {17: 7, 18: 25, 19: 52, 20: 10, 21: 5, 22: 1}; stability ARI 0.735
+    RQ2 vs RQ1 spatial: ARI 0.618; vs raw Leiden: ARI 0.320
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.180 [95% CI 0.140, 0.225] (beta = -1.714; 400/400 valid; row err 8.7e-10, cross err 1.1e-16)
+    common support: [0.66, 16.75] km (p05-p95 [5.84, 7.92] km; 51.7% pairs, 85.6% weight; within 84.6%, cross 93.8%)
+    common-sup est: exp(beta_ov) = 0.178 [95% CI 0.140, 0.220] (beta_ov = -1.727; 400/400 valid)
+    f-form sens   : exp=0.207, power=0.211, exp_power=0.188, monotone_spline=0.180, spline_free=0.180
+    secondary comuna metrics (RQ1): ARI=0.465, NMI=0.712, multi-comuna comm=6 (55 minority schools); cross share obs=0.1116, obs/exp Newman=0.136, smooth spatial=0.625
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[b2_6] 2°–6° básico: 248 schools, 2,459 edges; raw Leiden (stage 10): 20 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 764488.3x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=818, max row err=9.01e-11, n_on_bound=1); balancing factors a_i: p10=0.55, med=1.00, p90=3.58, range=[0.47, 2583.20]
+  check, constant f (Newman): best off-diagonal Q_spa 0.6057; communities per seed {19: 28, 20: 72}; stability ARI 0.988
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2031; communities per seed {23: 92, 24: 6, 25: 2}; stability ARI 0.849
+    vs raw Leiden: ARI 0.520
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6   7   8   9   10  11  12  13  14  15  16  17  18  19  20
+spa                                                                                
+1     8   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+2     0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+3     0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+4     0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+5     0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+6     0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0   0
+7     0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0   0   0   0   0
+8     0   0   0   0   0   0   0   0  16   0   0   0   0   0   0   0   0   0   0   0
+9     0   0   0   0   0   0   0   0   0  18   0   0   0   0   0   0   0   0   0   0
+10    6   0   0   0   0   0   0   0   0   0   0  42   0   0   0   0   0   0   0   0
+11    0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0   0   0
+12    0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0   0
+13    0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0   0   0   0   0
+14    0   0   0   0   0   0   0  23   0   0   0   0   0   0   0  22   0   0   0   0
+15    0   0   0   0   0   0   0   2   0   0   0   8   0   0   5   2   5   0   0   0
+16    0   0   0   0   0   0   0   8   0   0   0   0   0   0  25   0  18   0   0   0
+17    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   6   0   0   0   0
+18    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   5   0   0   0
+19    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0   0
+20    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0  10   0   0   0
+21    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   1   0
+22    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   3   0   0   0
+23    0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   0   5
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         8        54   -36.617     0.904       0.759      8            0.000
+2         1         1   -36.626     0.923       1.000      1            0.000
+3         1         1   -36.629     0.890       1.000      1            0.000
+4         1         1   -36.705     0.947       1.000      1            0.000
+5         1         1   -36.721     0.928       1.000      1            0.000
+6         1         1   -36.723     0.904       1.000      1            0.000
+7         1         1   -36.729     0.900       1.000      1            0.000
+8        16       422   -36.740     0.867       0.678     16            0.375
+9        18       509   -36.790     0.830       0.601     18            0.556
+10       48      2265   -36.791     0.771       0.519     48            0.542
+11        1         1   -36.816     0.870       1.000      1            1.000
+12        1         2   -36.827     0.884       1.000      1            0.000
+13        1         2   -36.830     0.876       1.000      1            0.000
+14       45      1512   -36.834     0.833       0.594     45            0.622
+15       22      3742   -36.876     0.545       0.373     22            0.909
+16       51      1766   -36.879     0.864       0.635     51            0.510
+17        6        31   -36.973     0.882       0.839      6            0.333
+18        5       941   -36.999     0.775       0.604      5            0.800
+19        1         2   -37.022     0.860       1.000      1            0.000
+20       10       151   -37.045     0.897       0.735     10            0.300
+21        1         1   -37.081     0.892       1.000      1            0.000
+22        3        12   -37.081     0.942       0.917      3            0.333
+23        5        16   -37.094     0.938       0.938      5            0.000
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         8          0            0              0         8             0            0          0
+    2         1          0            0              0         1             0            0          0
+    3         1          0            0              0         1             0            0          0
+    4         1          0            0              0         1             0            0          0
+    5         1          0            0              0         1             0            0          0
+    6         1          0            0              0         1             0            0          0
+    7         1          0            0              0         1             0            0          0
+    8        16          6            1              0        15             1            0          1
+    9        18         10            3              0        15             3            0          2
+    10       48         26            4              0        44             4            0          4
+    11        1          1            0              0         1             0            0          0
+    12        1          0            0              0         1             0            0          0
+    13        1          0            0              0         1             0            0          0
+    14       45         28            9              0        36             9            0          1
+    15       22         20           18              0         4            18            0          0
+    16       51         26            3              0        48             3            0          3
+    17        6          2            0              0         6             0            0          0
+    18        5          4            1              0         4             1            0          0
+    19        1          0            0              0         1             0            0          0
+    20       10          3            1              0         9             1            0          0
+    21        1          0            0              0         1             0            0          0
+    22        3          1            0              0         3             0            0          0
+    23        5          0            0              0         5             0            0          0
+    median within-community distance (km): C1 1.9, C8 2.0, C9 1.4, C10 3.2, C14 17.0, C15 11.8, C16 14.0, C17 1.1, C18 4.0, C20 6.9, C22 0.9, C23 1.0
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1792; communities per seed {21: 1, 22: 1, 23: 54, 24: 31, 25: 12, 26: 1}; stability ARI 0.667
+    RQ2 vs RQ1 spatial: ARI 0.679; vs raw Leiden: ARI 0.319
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.228 [95% CI 0.191, 0.277] (beta = -1.479; 400/400 valid; row err 3.4e-10, cross err 0.0e+00)
+    common support: [1.07, 35.67] km (p05-p95 [5.92, 8.92] km; 90.5% pairs, 73.3% weight; within 67.6%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.256 [95% CI 0.213, 0.301] (beta_ov = -1.363; 400/400 valid)
+    f-form sens   : exp=0.261, power=0.267, exp_power=0.260, monotone_spline=0.228, spline_free=0.228
+    secondary comuna metrics (RQ1): ARI=0.503, NMI=0.698, multi-comuna comm=6 (74 minority schools); cross share obs=0.1770, obs/exp Newman=0.229, smooth spatial=0.715
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[b7_8] 7°–8° básico: 209 schools, 2,233 edges; raw Leiden (stage 10): 14 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 38363337.4x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=728, max row err=9.13e-11, n_on_bound=1); balancing factors a_i: p10=0.61, med=1.00, p90=3.62, range=[0.53, 2822.94]
+  check, constant f (Newman): best off-diagonal Q_spa 0.5896; communities per seed {14: 100}; stability ARI 0.987
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.1630; communities per seed {18: 14, 19: 30, 20: 36, 21: 20}; stability ARI 0.854
+    vs raw Leiden: ARI 0.465
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3   4   5   6   7   8   9   10  11  12  13  14
+spa                                                        
+1     0  10   0   0   0   0   0   0   0   0   0   0   0   0
+2     1   0   0   0   0   0   0   0   0   0   0   0   0   0
+3     0   2   0   0   0   0   0   0   0   0   0   0   0   0
+4     0   0   1   0   0   0   0   0   0   0   0   0   0   0
+5     0   0   0   0   0   4   0   0   0   0   0   0   0   0
+6     0   0   0   0   1   0   0   0   0   0   0   0   0   0
+7     0   0   0  15   0   0   0   0   0   0   0   0   0   0
+8     0   2   0   2   0  15   0   0   0   0   2   0   0   0
+9     0   3   0   0   0  35   0   0   0   0   3   0   0   0
+10    0   0   0   0   0   0   1   0   0   0   0   0   0   0
+11    0   0   0   0   0   0   0   1   0   0   0   0   0   0
+12    0   0   0   0   0   0   0   0   1   0   0   0   0   0
+13    0   0   0   2   0   0   0   0   0  20   0   0   0   0
+14    0   0   0  17   0   2   0   0   0   0  17   0   0   0
+15    0   0   0   0   0   1   0   0   0   6   0  10   0   0
+16    0   0   0   0   0   0   0   0   0   0   6   0   0   0
+17    0   0   0   0   0   0   0   0   0   0   0  23   0   0
+18    0   0   0   0   0   0   0   0   0   0   0   4   0   0
+19    0   0   0   0   0   0   0   0   0   0   0   0   1   0
+20    0   0   0   0   0   0   0   0   0   0   0   0   0   1
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1        10        31   -36.608     0.860       0.968     10            0.200
+2         1         2   -36.611     0.942       1.000      1            0.000
+3         2        10   -36.633     0.893       0.800      2            0.000
+4         1         1   -36.673     0.933       1.000      1            0.000
+5         4         9   -36.735     0.860       0.889      4            0.500
+6         1         1   -36.782     0.928       1.000      1            0.000
+7        15       233   -36.791     0.820       0.738     15            0.600
+8        21      1174   -36.794     0.628       0.353     21            0.762
+9        41      1577   -36.800     0.769       0.620     41            0.537
+10        1         1   -36.802     0.875       1.000      1            0.000
+11        1         1   -36.811     0.580       0.000      1            0.000
+12        1         3   -36.830     0.876       1.000      1            0.000
+13       22       662   -36.834     0.875       0.648     22            0.545
+14       36      1087   -36.835     0.825       0.639     36            0.694
+15       17      3125   -36.950     0.679       0.551     17            0.882
+16        6        30   -36.986     0.922       0.533      6            0.333
+17       23       259   -37.004     0.878       0.699     23            0.522
+18        4        11   -37.088     0.930       0.909      4            0.500
+19        1         1   -37.095     0.960       1.000      1            0.000
+20        1         2   -37.162     0.902       1.000      1            0.000
+    composition (spatial null; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1        10          2            0              0        10             0            0          0
+    2         1          0            0              0         1             0            0          0
+    3         2          0            0              0         2             0            0          0
+    4         1          0            0              0         1             0            0          0
+    5         4          2            1              0         3             1            0          0
+    6         1          0            0              0         1             0            0          0
+    7        15          9            3              0        12             3            0          2
+    8        21         16           13              0         8            13            0          0
+    9        41         22            3              0        38             3            0          3
+    10        1          0            0              0         1             0            0          0
+    11        1          0            0              0         1             0            0          0
+    12        1          0            0              0         1             0            0          0
+    13       22         12            0              0        22             0            0          3
+    14       36         25            9              0        27             9            0          1
+    15       17         15           10              0         7            10            0          1
+    16        6          2            0              0         6             0            0          0
+    17       23         12            1              0        22             1            0          1
+    18        4          2            0              0         4             0            0          0
+    19        1          0            0              0         1             0            0          0
+    20        1          0            0              0         1             0            0          0
+    median within-community distance (km): C1 6.7, C3 5.0, C5 0.7, C7 1.4, C8 8.2, C9 4.3, C13 3.8, C14 14.2, C15 12.3, C16 1.1, C17 2.7, C18 1.0
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1458; communities per seed {17: 5, 18: 43, 19: 47, 20: 5}; stability ARI 0.677
+    RQ2 vs RQ1 spatial: ARI 0.679; vs raw Leiden: ARI 0.508
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.256 [95% CI 0.205, 0.310] (beta = -1.364; 400/400 valid; row err 9.3e-10, cross err 0.0e+00)
+    common support: [1.17, 34.90] km (p05-p95 [5.68, 9.73] km; 88.4% pairs, 72.5% weight; within 65.5%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.279 [95% CI 0.221, 0.349] (beta_ov = -1.278; 400/400 valid)
+    f-form sens   : exp=0.301, power=0.316, exp_power=0.301, monotone_spline=0.256, spline_free=0.256
+    secondary comuna metrics (RQ1): ARI=0.493, NMI=0.695, multi-comuna comm=5 (51 minority schools); cross share obs=0.2045, obs/exp Newman=0.262, smooth spatial=0.784
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[medio1] 1° medio: 133 schools, 3,605 edges; raw Leiden (stage 10): 7 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 22244.3x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=295, max row err=8.79e-11, n_on_bound=0); balancing factors a_i: p10=0.64, med=1.00, p90=2.14, range=[0.60, 491.16]
+  check, constant f (Newman): best off-diagonal Q_spa 0.6066; communities per seed {7: 100}; stability ARI 0.981
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.1920; communities per seed {6: 14, 7: 64, 8: 22}; stability ARI 0.782
+    vs raw Leiden: ARI 0.320
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3  4   5  6  7
+spa                        
+1    3   0   0  0   0  0  0
+2    2  10  17  0   0  0  0
+3    0   8   1  0   0  0  0
+4    0   8   0  0   7  0  0
+5    1   0  26  8   0  9  0
+6    0   0   0  0  11  0  0
+7    0   0   0  6   0  7  3
+8    0   0   0  0   0  0  6
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        3      1165   -36.610     0.913       0.779      3            0.000
+2       29      6502   -36.772     0.668       0.602     29            0.966
+3        9      1116   -36.791     0.857       0.729      9            0.444
+4       15      1667   -36.832     0.899       0.801     15            0.200
+5       44      8389   -36.854     0.847       0.751     44            0.295
+6       11      2596   -36.926     0.744       0.653     11            1.000
+7       16      5814   -36.950     0.663       0.655     16            0.938
+8        6       595   -37.086     0.942       0.844      6            0.167
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        3          0            0              0         3             0            0          2
+    2       29         28           18              0        11            18            0          0
+    3        9          4            0              0         9             0            0          4
+    4       15          3            0              0        15             0            0          6
+    5       44         13            0              0        44             0            0         23
+    6       11         11            6              0         5             6            0          0
+    7       16         15           10              0         6            10            0          0
+    8        6          1            0              0         6             0            0          2
+    median within-community distance (km): C1 1.3, C2 7.7, C3 1.4, C4 18.5, C5 10.2, C6 2.5, C7 11.8, C8 1.4
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1843; communities per seed {5: 1, 6: 78, 7: 21}; stability ARI 0.812
+    RQ2 vs RQ1 spatial: ARI 0.595; vs raw Leiden: ARI 0.151
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.311 [95% CI 0.278, 0.346] (beta = -1.169; 400/400 valid; row err 5.4e-10, cross err 0.0e+00)
+    common support: [1.39, 34.41] km (p05-p95 [5.79, 5.93] km; 88.7% pairs, 68.8% weight; within 59.3%, cross 99.9%)
+    common-sup est: exp(beta_ov) = 0.394 [95% CI 0.350, 0.437] (beta_ov = -0.931; 400/400 valid)
+    f-form sens   : exp=0.352, power=0.379, exp_power=0.352, monotone_spline=0.311, spline_free=0.311
+    secondary comuna metrics (RQ1): ARI=0.318, NMI=0.590, multi-comuna comm=6 (52 minority schools); cross share obs=0.2330, obs/exp Newman=0.285, smooth spatial=0.856
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+

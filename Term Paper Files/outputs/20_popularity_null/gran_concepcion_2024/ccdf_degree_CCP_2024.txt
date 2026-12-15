@@ -1,0 +1,13 @@
+Gran Concepción (CCP_2024), SAE 2024: ccdf_degree
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Binary degree CCDF vs the curveball null (degree = schools co-listed at least once with i). Same format as ccdf_strength; rows: every integer degree 0..n. Saturates on dense networks (ANF density 0.65-0.99).
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_degree_obs  mean_degree_null  max_degree_obs  max_degree_null_mean
+  prek    0.5077        0.03356        0.04784 0.000999             22.3             66.64              77                 182.3
+     k    0.2774        0.03856         0.0644 0.000999            15.04             32.52              62                 118.8
+    b1    0.3952        0.03385        0.04245 0.000999            20.43             52.49              74                 179.3
+  b2_6    0.2825        0.03641        0.04994 0.000999            19.83             43.77              83                 162.7
+  b7_8    0.2374         0.0431        0.06627 0.000999            21.37              38.8              84                 151.5
+medio1    0.8067        0.06326        0.09802 0.000999            54.21             111.8             106                 130.7

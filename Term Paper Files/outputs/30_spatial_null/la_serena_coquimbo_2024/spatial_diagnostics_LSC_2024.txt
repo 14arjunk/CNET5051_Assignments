@@ -1,0 +1,59 @@
+La Serena + Coquimbo, SAE 2024: Stage 30 Step 1c diagnostics (double spatial null)
+  Balancing factors a_i = x_i / k_i (double null) and 100-seed Leiden ensemble stability.
+  K_eff = exp(-sum_c p_c ln p_c) (Hill-1, weighted by school listing count `popularity`;
+  matches docs/statistics_review.md §3(e)). No consensus partition is constructed.
+
+[prek] Pre-K (101 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.32e-11; a_i p10=0.75, med=1.00, p90=12.42 (max/min 276.1x); Spearman(a_i, mean_dist) = +0.531
+  highest a_i / med: 626 (COQUIMBO, 181.99x, d̄=41.5km), 639 (COQUIMBO, 69.93x, d̄=30.6km), 632 (COQUIMBO, 50.22x, d̄=32.7km)
+  lowest  a_i / med: 525 (LA SERENA, 0.66x, d̄=8.9km), 528 (LA SERENA, 0.70x, d̄=8.9km), 40298 (LA SERENA, 0.71x, d̄=8.1km)
+  off-diagonal Q_spa: best 0.1676 (min 0.1617, med 0.1663, 64/100 within 1% of best)
+  communities K: best 6, range 5–7, mode 6 (84%), counts {5: 13, 6: 84, 7: 3}
+  K_eff (listings): best 5.12, med 5.09 [p10 4.27, p90 5.70, range 3.67–6.23] (schools-weighted: best 5.32, med 5.26)
+  co-assignment: mean ARI vs best 0.785 (min 0.624); pairs always same 10.6%, always diff 60.8%, ambiguous [0.1,0.9] 13.3%, mean entropy 0.149 bits
+
+[k] Kinder (99 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.81e-11; a_i p10=0.66, med=1.00, p90=6.91 (max/min 649.3x); Spearman(a_i, mean_dist) = +0.770
+  highest a_i / med: 626 (COQUIMBO, 386.87x, d̄=41.7km), 632 (COQUIMBO, 45.00x, d̄=32.9km), 643 (COQUIMBO, 44.12x, d̄=29.2km)
+  lowest  a_i / med: 521 (LA SERENA, 0.60x, d̄=7.7km), 525 (LA SERENA, 0.60x, d̄=8.4km), 40298 (LA SERENA, 0.60x, d̄=7.7km)
+  off-diagonal Q_spa: best 0.2010 (min 0.1957, med 0.1989, 50/100 within 1% of best)
+  communities K: best 8, range 6–8, mode 8 (71%), counts {6: 3, 7: 26, 8: 71}
+  K_eff (listings): best 5.14, med 5.89 [p10 4.49, p90 6.44, range 4.34–6.47] (schools-weighted: best 5.83, med 6.22)
+  co-assignment: mean ARI vs best 0.750 (min 0.525); pairs always same 8.3%, always diff 56.3%, ambiguous [0.1,0.9] 21.1%, mean entropy 0.197 bits
+
+[b1] 1° básico (134 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.98e-11; a_i p10=0.73, med=1.00, p90=15.93 (max/min 459.9x); Spearman(a_i, mean_dist) = +0.643
+  highest a_i / med: 632 (COQUIMBO, 284.38x, d̄=32.7km), 641 (COQUIMBO, 105.56x, d̄=37.5km), 642 (COQUIMBO, 94.89x, d̄=23.9km)
+  lowest  a_i / med: 525 (LA SERENA, 0.62x, d̄=9.3km), 528 (LA SERENA, 0.63x, d̄=9.3km), 13330 (LA SERENA, 0.67x, d̄=9.2km)
+  off-diagonal Q_spa: best 0.1637 (min 0.1541, med 0.1632, 69/100 within 1% of best)
+  communities K: best 7, range 7–9, mode 7 (70%), counts {7: 70, 8: 29, 9: 1}
+  K_eff (listings): best 4.06, med 4.05 [p10 3.79, p90 4.48, range 3.35–5.32] (schools-weighted: best 4.34, med 4.45)
+  co-assignment: mean ARI vs best 0.718 (min 0.284); pairs always same 5.5%, always diff 41.6%, ambiguous [0.1,0.9] 38.4%, mean entropy 0.320 bits
+
+[b2_6] 2°–6° básico (130 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.88e-11; a_i p10=0.59, med=1.00, p90=11.04 (max/min 291.0x); Spearman(a_i, mean_dist) = +0.746
+  highest a_i / med: 645 (COQUIMBO, 152.91x, d̄=52.4km), 626 (COQUIMBO, 74.35x, d̄=41.2km), 632 (COQUIMBO, 50.80x, d̄=32.7km)
+  lowest  a_i / med: 525 (LA SERENA, 0.53x, d̄=9.0km), 528 (LA SERENA, 0.54x, d̄=9.0km), 526 (LA SERENA, 0.55x, d̄=8.5km)
+  off-diagonal Q_spa: best 0.1429 (min 0.1412, med 0.1426, 89/100 within 1% of best)
+  communities K: best 7, range 5–7, mode 7 (50%), counts {5: 3, 6: 47, 7: 50}
+  K_eff (listings): best 5.55, med 5.35 [p10 4.63, p90 5.55, range 4.43–5.60] (schools-weighted: best 6.70, med 5.95)
+  co-assignment: mean ARI vs best 0.804 (min 0.560); pairs always same 9.8%, always diff 55.8%, ambiguous [0.1,0.9] 15.7%, mean entropy 0.162 bits
+
+[b7_8] 7°–8° básico (128 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.19e-11; a_i p10=0.61, med=1.00, p90=3.94 (max/min 982.7x); Spearman(a_i, mean_dist) = +0.716
+  highest a_i / med: 644 (COQUIMBO, 540.58x, d̄=50.9km), 626 (COQUIMBO, 177.59x, d̄=41.7km), 632 (COQUIMBO, 82.39x, d̄=33.0km)
+  lowest  a_i / med: 525 (LA SERENA, 0.55x, d̄=7.9km), 528 (LA SERENA, 0.55x, d̄=7.9km), 516 (LA SERENA, 0.56x, d̄=8.0km)
+  off-diagonal Q_spa: best 0.1457 (min 0.1396, med 0.1443, 56/100 within 1% of best)
+  communities K: best 7, range 5–8, mode 6 (41%), counts {5: 28, 6: 41, 7: 30, 8: 1}
+  K_eff (listings): best 4.97, med 3.90 [p10 2.87, p90 4.89, range 2.87–4.98] (schools-weighted: best 5.81, med 4.58)
+  co-assignment: mean ARI vs best 0.628 (min 0.380); pairs always same 8.8%, always diff 49.7%, ambiguous [0.1,0.9] 30.8%, mean entropy 0.294 bits
+
+[medio1] 1° medio (81 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 7.88e-11; a_i p10=0.72, med=1.00, p90=1.42 (max/min 2562.3x); Spearman(a_i, mean_dist) = +0.634
+  highest a_i / med: 13461 (COQUIMBO, 1755.20x, d̄=42.1km), 13333 (LA SERENA, 20.33x, d̄=20.1km), 629 (COQUIMBO, 10.79x, d̄=14.1km)
+  lowest  a_i / med: 13330 (LA SERENA, 0.69x, d̄=6.4km), 516 (LA SERENA, 0.69x, d̄=6.7km), 578 (LA SERENA, 0.69x, d̄=6.8km)
+  off-diagonal Q_spa: best 0.1799 (min 0.1719, med 0.1791, 82/100 within 1% of best)
+  communities K: best 4, range 3–5, mode 4 (81%), counts {3: 10, 4: 81, 5: 9}
+  K_eff (listings): best 3.27, med 3.27 [p10 3.05, p90 3.31, range 2.69–3.76] (schools-weighted: best 3.44, med 3.44)
+  co-assignment: mean ARI vs best 0.938 (min 0.429); pairs always same 15.2%, always diff 51.6%, ambiguous [0.1,0.9] 16.8%, mean entropy 0.114 bits
+

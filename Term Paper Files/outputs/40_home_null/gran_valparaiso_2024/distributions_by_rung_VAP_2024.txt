@@ -1,0 +1,75 @@
+Gran Valparaíso (VAP_2024), SAE 2024: Section 3 distributions under the null ladder
+Script: src/40_home_null/43_distributions_by_rung.py. Monte Carlo KS against the mean null CCDF; p = (1 + #{D_b >= D0}) / (N + 1), floor 1/1001.
+Rung 1 (curveball, seed 1) and rung 2 (Poisson draws from stage 30's doubly constrained gravity expectation, default_rng(1)) are compared with the all-family network. Rung 3 (stage 40's saved seed-1 draws) excludes calidad_georef 4 families and is compared with the code-4-free network. home0 has flat decay and is the no-distance reference.
+Under rung 2, strength matches only in expectation, so the strength result there is a solver check, not a test.
+Summaries: lift = share of all pairs with lift >= 1; distance = weighted median co-listing distance (km); strength = coefficient of variation (sd / mean).
+
+== lift: D0 / max D_b (p) ==
+             curveball         spatial    spatial_beta           home0           home1        home_ses
+prek    23.82 (<0.001)   4.82 (<0.001)   5.05 (<0.001)  14.60 (<0.001)   7.56 (<0.001)   8.49 (<0.001)
+k       13.55 (<0.001)   1.78 (<0.001)   1.40 (<0.001)   6.86 (<0.001)   3.83 (<0.001)   4.15 (<0.001)
+b1      16.59 (<0.001)   2.66 (<0.001)   3.33 (<0.001)  12.81 (<0.001)   6.34 (<0.001)   6.27 (<0.001)
+b2_6    16.27 (<0.001)   3.30 (<0.001)   2.87 (<0.001)  12.30 (<0.001)   5.34 (<0.001)   5.99 (<0.001)
+b7_8    11.69 (<0.001)   2.54 (<0.001)   1.66 (<0.001)   7.26 (<0.001)   2.85 (<0.001)   2.97 (<0.001)
+medio1  23.55 (<0.001)   6.32 (<0.001)   5.03 (<0.001)  16.85 (<0.001)   8.19 (<0.001)   7.89 (<0.001)
+-- share of pairs with lift >= 1: observed / null mean --
+            curveball        spatial   spatial_beta          home0          home1       home_ses
+prek    0.098 / 0.221  0.098 / 0.123  0.098 / 0.120  0.097 / 0.212  0.097 / 0.145  0.097 / 0.145
+k       0.051 / 0.096  0.051 / 0.058  0.051 / 0.056  0.050 / 0.092  0.050 / 0.068  0.050 / 0.068
+b1      0.082 / 0.162  0.082 / 0.095  0.082 / 0.094  0.080 / 0.153  0.080 / 0.110  0.080 / 0.110
+b2_6    0.082 / 0.148  0.082 / 0.092  0.082 / 0.090  0.070 / 0.135  0.070 / 0.100  0.070 / 0.100
+b7_8    0.066 / 0.112  0.066 / 0.073  0.066 / 0.072  0.065 / 0.106  0.065 / 0.083  0.065 / 0.083
+medio1  0.225 / 0.416  0.225 / 0.261  0.225 / 0.254  0.224 / 0.411  0.224 / 0.295  0.224 / 0.295
+
+== distance: D0 / max D_b (p) ==
+             curveball         spatial   spatial_beta           home0           home1        home_ses
+prek    37.35 (<0.001)    0.40 (0.509)   0.47 (0.350)  34.08 (<0.001)   6.88 (<0.001)   7.79 (<0.001)
+k       24.04 (<0.001)    0.26 (0.781)   0.30 (0.730)  17.39 (<0.001)   4.67 (<0.001)   4.67 (<0.001)
+b1      31.71 (<0.001)    0.39 (0.363)   0.37 (0.352)  29.06 (<0.001)   5.26 (<0.001)   6.85 (<0.001)
+b2_6    32.43 (<0.001)    0.41 (0.379)   0.58 (0.131)  30.49 (<0.001)   5.79 (<0.001)   6.21 (<0.001)
+b7_8    27.15 (<0.001)    0.38 (0.506)   0.47 (0.363)  21.77 (<0.001)   3.95 (<0.001)   4.10 (<0.001)
+medio1  51.17 (<0.001)   1.01 (<0.001)   0.79 (0.008)  36.26 (<0.001)  10.26 (<0.001)  10.09 (<0.001)
+-- weighted median co-listing distance (km): observed / null mean --
+             curveball        spatial   spatial_beta           home0          home1       home_ses
+prek    1.459 / 10.764  1.459 / 1.458  1.459 / 1.460  1.464 / 10.796  1.464 / 2.116  1.464 / 2.119
+k       1.295 / 10.650  1.295 / 1.321  1.295 / 1.328  1.293 / 10.679  1.293 / 2.085  1.293 / 2.089
+b1      1.488 / 10.264  1.488 / 1.491  1.488 / 1.492  1.489 / 10.333  1.489 / 2.158  1.489 / 2.161
+b2_6    1.661 / 10.979  1.661 / 1.686  1.661 / 1.688  1.615 / 11.031  1.615 / 2.336  1.615 / 2.330
+b7_8    1.846 / 10.894  1.846 / 1.866  1.846 / 1.876  1.846 / 10.908  1.846 / 2.539  1.846 / 2.539
+medio1   2.174 / 8.652  2.174 / 2.170  2.174 / 2.171   2.169 / 8.788  2.169 / 2.903  2.169 / 2.902
+
+== strength: D0 / max D_b (p) ==
+             curveball        spatial   spatial_beta           home0           home1        home_ses
+prek      0.49 (0.483)   0.40 (0.957)   0.35 (0.948)    0.58 (0.207)    0.67 (0.111)    0.67 (0.101)
+k         0.85 (0.005)   0.58 (0.337)   0.53 (0.278)    0.79 (0.018)    0.79 (0.020)    0.84 (0.018)
+b1        0.51 (0.572)   0.33 (0.993)   0.37 (0.981)    0.55 (0.309)    0.51 (0.377)    0.51 (0.331)
+b2_6      0.69 (0.085)   0.42 (0.939)   0.42 (0.940)    0.69 (0.072)    0.72 (0.011)    0.90 (0.008)
+b7_8      0.62 (0.166)   0.57 (0.351)   0.48 (0.382)   1.12 (<0.001)   1.21 (<0.001)   1.27 (<0.001)
+medio1   1.06 (<0.001)   0.44 (0.923)   0.42 (0.910)    0.90 (0.002)    0.84 (0.016)    0.80 (0.011)
+-- coefficient of variation of strength (sd / mean): observed / null mean --
+            curveball        spatial   spatial_beta          home0          home1       home_ses
+prek    1.022 / 1.032  1.022 / 1.026  1.022 / 1.027  1.023 / 1.046  1.023 / 1.004  1.023 / 1.006
+k       1.347 / 1.281  1.347 / 1.357  1.347 / 1.356  1.358 / 1.316  1.358 / 1.328  1.358 / 1.328
+b1      0.993 / 0.963  0.993 / 1.000  0.993 / 1.000  0.999 / 0.996  0.999 / 0.979  0.999 / 0.980
+b2_6    1.295 / 1.308  1.295 / 1.299  1.295 / 1.299  1.359 / 1.352  1.359 / 1.317  1.359 / 1.318
+b7_8    1.330 / 1.349  1.330 / 1.336  1.330 / 1.336  1.326 / 1.370  1.326 / 1.319  1.326 / 1.319
+medio1  0.905 / 0.956  0.905 / 0.906  0.905 / 0.906  0.885 / 0.945  0.885 / 0.917  0.885 / 0.917
+
+Rung 2 solver check: mean draw strength vs observed strength, max relative difference over schools 5.50% (worst grade); P row-sum error at most 5.1e-08.
+A relative difference mixes solver error with Poisson noise in the mean of 1,000 draws. Scaled by that noise, z_i = (mean draw strength - s_i) / sqrt(s_i / 1000) for schools with s_i > 0 (about 5% of |z| > 1.96 is expected if the solver is exact):
+                    max rel diff max |z| share |z|>1.96  s_i = 0
+spec   null                                                     
+prek   spatial             1.90%    3.45           8.1%        0
+       spatial_beta        6.20%    3.03           6.8%        0
+k      spatial             5.50%    2.71           3.6%        0
+       spatial_beta        5.50%    3.32           6.0%        0
+b1     spatial             2.96%    3.21           4.6%        1
+       spatial_beta        4.05%    2.93           5.7%        1
+b2_6   spatial             4.40%    3.10           5.4%        1
+       spatial_beta        6.70%    2.96           5.0%        1
+b7_8   spatial             4.47%    2.45           5.1%        5
+       spatial_beta        8.20%    3.68           4.3%        5
+medio1 spatial             0.83%    3.13           5.8%        0
+       spatial_beta        1.03%    2.71           1.9%        0
+Over all grades and rung-2 variants: max |z| 3.68; |z| > 1.96 for 153 of 2912 school-grade cases (5.3%; per grade 1.9% to 8.1%) (per-grade table: rung2_strength_check_VAP_2024.csv).
+Distance figure axis cut at 26 km (display only).

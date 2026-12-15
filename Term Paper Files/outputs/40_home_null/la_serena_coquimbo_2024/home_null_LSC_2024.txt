@@ -1,0 +1,747 @@
+[prek] La Serena + Coquimbo (4101, 4102), SAE 2024, cod_nivel [-1]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  2,450 families, 125 list one city school (left out of the null, as in steps 14-15); null families 2,325, 101 schools; 7,078 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,296 (55.7%)
+  calidad_georef: 1: 1586, 2: 496, 4: 79, 5: 164  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 79 (3.4%) of 2,325 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 21 (0.9% of the kept families); km to the nearest school: 5-10 km 11, 10-20 km 0, 20-50 km 2, > 50 km 8
+    nearest school of the 5-20 km homes, by comuna: LA SERENA 1; COQUIMBO 10
+  copay schools: 11 of 101; schools by comuna (copay): LA SERENA 48 (9); COQUIMBO 53 (2)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (101 of 101 schools, 8,996 co-listings; converged=True, lbfgs=338, max row err 9.8e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1695; communities per seed {5: 12, 6: 67, 7: 21}; stability ARI 0.793
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.764
+  far pairs: school pairs >= 9.38 km apart (the grade's median pair distance): 13 copay-copay, 374 copay-free, 2138 free-free (of 55, 990, 4005 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,246 families (calidad_georef 4 dropped from observed and null; 8,996 of 9,467 co-listings remain) ==
+  distance bins: 20 equal-count bins of 226,846 candidate (family, school) pairs; inner edges 1.29, 2.15, 2.98, 3.73, 4.47, 5.34, 6.30, 7.26, 8.08, 8.76, 9.40, 10.14, 11.01, 12.12, 13.13, 14.18, 15.53, 18.96, 26.86 km
+  [home0] fit: 107 L-BFGS + 1 polish iterations, largest relative margin error 8.3e-09 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.12 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.85 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.513, largest E 32.7; sum E 8996.0 (= observed total weight 8996)
+  home0 communities: best off-diagonal Q_spa 0.5808; communities per seed {5: 2, 6: 98}; stability ARI 0.983
+  home0 (E from seed 2): best off-diagonal Q_spa 0.5809; communities per seed {5: 2, 6: 98}; stability ARI 0.981
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.402
+    home0: 6 communities; most copay in C2: 9 of 11 copay schools (by comuna: LA SERENA 9); C2 has 24 schools in 1 comuna(s), 15 free (by comuna: LA SERENA 15)
+    home0            far>=9.4km copay-copay   13 pairs: observed   18, expected   167.7, obs/exp  0.11, null 95% 139-196, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=9.4km free-free    2138 pairs: observed  123, expected  1879.6, obs/exp  0.07, null 95% 1782-1976, p 1.0000, pairs with p<=0.05: 17
+    home0            far>=9.4km copay-free   374 pairs: observed   54, expected  1006.9, obs/exp  0.05, null 95% 931-1077, p 1.0000, pairs with p<=0.05: 0
+    check vs stage 20 shuffle mean on 1337 observed edges: correlation 0.9994, max |diff| 1.85, median ratio 0.948
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 138 L-BFGS + 0 polish iterations, largest relative margin error 8.0e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 9 (0.44% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.65 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.56 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.753, largest E 80.6; sum E 8996.0 (= observed total weight 8996)
+  home1 communities: best off-diagonal Q_spa 0.2477; communities per seed {8: 1, 9: 99}; stability ARI 0.952
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2477; communities per seed {8: 1, 9: 99}; stability ARI 0.950
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.741
+    home1: 9 communities; most copay in C5: 9 of 11 copay schools (by comuna: LA SERENA 9); C5 has 9 schools in 1 comuna(s), 0 free (by comuna: none)
+    home1            far>=9.4km copay-copay   13 pairs: observed   18, expected    26.7, obs/exp  0.67, null 95% 15-42, p 0.9301, pairs with p<=0.05: 0
+    home1            far>=9.4km free-free    2138 pairs: observed  123, expected   254.5, obs/exp  0.48, null 95% 206-306, p 1.0000, pairs with p<=0.05: 20
+    home1            far>=9.4km copay-free   374 pairs: observed   54, expected   166.6, obs/exp  0.32, null 95% 131-204, p 1.0000, pairs with p<=0.05: 1
+  [home_ses] fit: 133 L-BFGS + 0 polish iterations, largest relative margin error 7.8e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 3 (0.31% of listings), prio1 6 (0.55% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.66 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.72 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.587, largest E 81.1; sum E 8996.0 (= observed total weight 8996)
+  home_ses communities: best off-diagonal Q_spa 0.2474; communities per seed {9: 100}; stability ARI 0.956
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2475; communities per seed {9: 100}; stability ARI 0.956
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.741
+    home_ses: 9 communities; most copay in C5: 9 of 11 copay schools (by comuna: LA SERENA 9); C5 has 9 schools in 1 comuna(s), 0 free (by comuna: none)
+    home_ses         far>=9.4km copay-copay   13 pairs: observed   18, expected    27.2, obs/exp  0.66, null 95% 15-41, p 0.9371, pairs with p<=0.05: 0
+    home_ses         far>=9.4km free-free    2138 pairs: observed  123, expected   256.0, obs/exp  0.48, null 95% 209-306, p 1.0000, pairs with p<=0.05: 19
+    home_ses         far>=9.4km copay-free   374 pairs: observed   54, expected   169.4, obs/exp  0.32, null 95% 136-207, p 1.0000, pairs with p<=0.05: 1
+
+== descriptive (not part of any null): families listing a far pair (>= 9.38 km, the median school-pair distance) ==
+  all null families in this network: 2,246 families, prioritario 55.6%
+  at least one far copay-copay pair: 5 families, prioritario 40.0%
+  at least one far free-free pair: 43 families, prioritario 60.5%
+  at least one far copay-free pair: 14 families, prioritario 42.9%
+
+== home null, drop5km: 2,225 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 8,882 of 9,467 co-listings remain) ==
+  distance bins: 20 equal-count bins of 224,725 candidate (family, school) pairs; inner edges 1.28, 2.14, 2.96, 3.71, 4.43, 5.29, 6.24, 7.20, 8.02, 8.70, 9.33, 10.06, 10.90, 12.00, 13.02, 14.06, 15.33, 18.49, 26.13 km
+  [home1] fit: 132 L-BFGS + 0 polish iterations, largest relative margin error 7.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.69 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.33 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.595, largest E 81.3; sum E 8882.0 (= observed total weight 8882)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2467; communities per seed {10: 53, 11: 47}; stability ARI 0.937
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2472; communities per seed {10: 100}; stability ARI 0.983
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.744
+    home1_drop5km: 10 communities; most copay in C6: 9 of 11 copay schools (by comuna: LA SERENA 9); C6 has 9 schools in 1 comuna(s), 0 free (by comuna: none)
+    home1_drop5km    far>=9.4km copay-copay   13 pairs: observed   18, expected    25.6, obs/exp  0.70, null 95% 14-40, p 0.9091, pairs with p<=0.05: 0
+    home1_drop5km    far>=9.4km free-free    2138 pairs: observed  117, expected   234.7, obs/exp  0.50, null 95% 188-284, p 1.0000, pairs with p<=0.05: 21
+    home1_drop5km    far>=9.4km copay-free   374 pairs: observed   54, expected   153.2, obs/exp  0.35, null 95% 119-192, p 1.0000, pairs with p<=0.05: 1
+  [home_ses] fit: 138 L-BFGS + 0 polish iterations, largest relative margin error 5.8e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.68 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.51 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.827, largest E 81.9; sum E 8882.0 (= observed total weight 8882)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2465; communities per seed {10: 100}; stability ARI 0.957
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2468; communities per seed {10: 100}; stability ARI 0.982
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.744
+    home_ses_drop5km: 10 communities; most copay in C6: 9 of 11 copay schools (by comuna: LA SERENA 9); C6 has 9 schools in 1 comuna(s), 0 free (by comuna: none)
+    home_ses_drop5km far>=9.4km copay-copay   13 pairs: observed   18, expected    25.9, obs/exp  0.70, null 95% 14-40, p 0.9171, pairs with p<=0.05: 0
+    home_ses_drop5km far>=9.4km free-free    2138 pairs: observed  117, expected   235.9, obs/exp  0.50, null 95% 191-285, p 1.0000, pairs with p<=0.05: 21
+    home_ses_drop5km far>=9.4km copay-free   374 pairs: observed   54, expected   155.0, obs/exp  0.35, null 95% 120-193, p 1.0000, pairs with p<=0.05: 1
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.812      1.000           1.000           1.000
+1          1.730      0.280           0.330           0.243
+2          2.569      0.142           0.192           0.106
+3          3.374      0.078           0.119           0.051
+4          4.099      0.047           0.073           0.031
+5          4.887      0.031           0.045           0.021
+6          5.819      0.016           0.024           0.011
+7          6.781      0.011           0.013           0.010
+8          7.693      0.006           0.009           0.004
+9          8.440      0.006           0.009           0.005
+10         9.072      0.004           0.004           0.004
+11         9.752      0.003           0.004           0.002
+12        10.550      0.002           0.002           0.001
+13        11.559      0.002           0.002           0.002
+14        12.626      0.002           0.003           0.001
+15        13.654      0.001           0.001           0.001
+16        14.734      0.001           0.001           0.001
+17        16.553      0.001           0.001           0.001
+18        22.030      0.000           0.000           0.000
+19        34.126      0.000           0.000           0.000
+  home1:all: g at bin 10 (median 9.1 km) = 0.004 of bin 0; last bin 0.0000
+  home_ses:prio0: g at bin 10 (median 9.1 km) = 0.004 of bin 0; last bin 0.0000
+  home_ses:prio1: g at bin 10 (median 9.1 km) = 0.004 of bin 0; last bin 0.0001
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.402  0.741     0.741          0.744             0.744
+home0                            0.402  1.000  0.579     0.579          0.569             0.569
+home1                            0.741  0.579  1.000     1.000          0.990             0.990
+home_ses                         0.741  0.579  1.000     1.000          0.990             0.990
+home1_drop5km                    0.744  0.569  0.990     0.990          1.000             1.000
+home_ses_drop5km                 0.744  0.569  0.990     0.990          1.000             1.000
+  communities: spatial_double_no4 6, home0 6, home1 9, home_ses 9, home1_drop5km 10, home_ses_drop5km 10
+
+[k] La Serena + Coquimbo (4101, 4102), SAE 2024, cod_nivel [0]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  825 families, 63 list one city school (left out of the null, as in steps 14-15); null families 762, 99 schools; 2,499 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 365 (47.9%)
+  calidad_georef: 1: 522, 2: 162, 4: 29, 5: 49  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 29 (3.8%) of 762 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 9 (1.2% of the kept families); km to the nearest school: 5-10 km 4, 10-20 km 0, 20-50 km 1, > 50 km 4
+    nearest school of the 5-20 km homes, by comuna: LA SERENA 1; COQUIMBO 3
+  copay schools: 21 of 99; schools by comuna (copay): LA SERENA 51 (12); COQUIMBO 48 (9)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (99 of 99 schools, 3,668 co-listings; converged=True, lbfgs=386, max row err 9.6e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2031; communities per seed {6: 17, 7: 43, 8: 40}; stability ARI 0.687
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.794
+  far pairs: school pairs >= 9.01 km apart (the grade's median pair distance): 74 copay-copay, 727 copay-free, 1625 free-free (of 210, 1638, 3003 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 733 families (calidad_georef 4 dropped from observed and null; 3,668 of 3,818 co-listings remain) ==
+  distance bins: 20 equal-count bins of 72,567 candidate (family, school) pairs; inner edges 1.32, 2.13, 2.86, 3.57, 4.23, 4.95, 5.72, 6.57, 7.41, 8.19, 8.89, 9.66, 10.51, 11.57, 12.69, 13.76, 15.01, 18.05, 27.11 km
+  [home0] fit: 61 L-BFGS + 0 polish iterations, largest relative margin error 5.5e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.59 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.48 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.279, largest E 15.0; sum E 3668.0 (= observed total weight 3668)
+  home0 communities: best off-diagonal Q_spa 0.5252; communities per seed {7: 100}; stability ARI 0.905
+  home0 (E from seed 2): best off-diagonal Q_spa 0.5252; communities per seed {7: 100}; stability ARI 0.897
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.283
+    home0: 7 communities; most copay in C2: 11 of 21 copay schools (by comuna: LA SERENA 11); C2 has 18 schools in 1 comuna(s), 7 free (by comuna: LA SERENA 7)
+    home0            far>=9.0km copay-copay   74 pairs: observed   10, expected   302.3, obs/exp  0.03, null 95% 260-348, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=9.0km free-free    1625 pairs: observed   47, expected   327.8, obs/exp  0.14, null 95% 282-380, p 1.0000, pairs with p<=0.05: 11
+    home0            far>=9.0km copay-free   727 pairs: observed   24, expected   580.3, obs/exp  0.04, null 95% 530-633, p 1.0000, pairs with p<=0.05: 2
+    check vs stage 20 shuffle mean on 949 observed edges: correlation 0.9989, max |diff| 0.94, median ratio 0.955
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 155 L-BFGS + 0 polish iterations, largest relative margin error 4.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 5 (0.71% of listings)
+    NOTE: structural zero g = 0 in 1 (group, bin) cell(s) (multi-bin families never listed a school in those bin(s), so the null assigns probability 0 there for multi-bin families; same S4 zero-bin issue as stage 30, resolved later by a smooth decay)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.54 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.43 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.581, largest E 35.6; sum E 3668.0 (= observed total weight 3668)
+  home1 communities: best off-diagonal Q_spa 0.2669; communities per seed {12: 9, 13: 38, 14: 18, 15: 35}; stability ARI 0.763
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2665; communities per seed {10: 1, 11: 15, 12: 42, 13: 15, 14: 9, 15: 18}; stability ARI 0.783
+      partition from E seed 1 vs seed 2: ARI 0.967; vs spatial reference (no code 4): ARI 0.579
+    home1: 12 communities; most copay in C5: 10 of 21 copay schools (by comuna: LA SERENA 10); C5 has 10 schools in 1 comuna(s), 0 free (by comuna: none)
+    home1            far>=9.0km copay-copay   74 pairs: observed   10, expected    43.3, obs/exp  0.23, null 95% 26-63, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=9.0km free-free    1625 pairs: observed   47, expected    75.5, obs/exp  0.62, null 95% 52-102, p 0.9940, pairs with p<=0.05: 21
+    home1            far>=9.0km copay-free   727 pairs: observed   24, expected   104.5, obs/exp  0.23, null 95% 81-133, p 1.0000, pairs with p<=0.05: 6
+  [home_ses] fit: 146 L-BFGS + 0 polish iterations, largest relative margin error 4.5e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 2 (0.74% of listings), prio1 3 (0.67% of listings)
+    NOTE: structural zero g = 0 in 2 (group, bin) cell(s) (multi-bin families never listed a school in those bin(s), so the null assigns probability 0 there for multi-bin families; same S4 zero-bin issue as stage 30, resolved later by a smooth decay)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.54 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.34 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.551, largest E 35.6; sum E 3668.0 (= observed total weight 3668)
+  home_ses communities: best off-diagonal Q_spa 0.2671; communities per seed {12: 9, 13: 40, 14: 14, 15: 30, 16: 7}; stability ARI 0.742
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2667; communities per seed {12: 11, 13: 37, 14: 22, 15: 25, 16: 5}; stability ARI 0.772
+      partition from E seed 1 vs seed 2: ARI 0.942; vs spatial reference (no code 4): ARI 0.579
+    home_ses: 12 communities; most copay in C5: 10 of 21 copay schools (by comuna: LA SERENA 10); C5 has 10 schools in 1 comuna(s), 0 free (by comuna: none)
+    home_ses         far>=9.0km copay-copay   74 pairs: observed   10, expected    43.9, obs/exp  0.23, null 95% 26-64, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=9.0km free-free    1625 pairs: observed   47, expected    74.3, obs/exp  0.63, null 95% 51-100, p 0.9920, pairs with p<=0.05: 22
+    home_ses         far>=9.0km copay-free   727 pairs: observed   24, expected   105.0, obs/exp  0.23, null 95% 79-133, p 1.0000, pairs with p<=0.05: 6
+
+== descriptive (not part of any null): families listing a far pair (>= 9.01 km, the median school-pair distance) ==
+  all null families in this network: 733 families, prioritario 46.9%
+  at least one far copay-copay pair: 6 families, prioritario 33.3%
+  at least one far free-free pair: 19 families, prioritario 63.2%
+  at least one far copay-free pair: 11 families, prioritario 36.4%
+
+== home null, drop5km: 724 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 3,618 of 3,818 co-listings remain) ==
+  distance bins: 20 equal-count bins of 71,676 candidate (family, school) pairs; inner edges 1.32, 2.12, 2.83, 3.54, 4.19, 4.90, 5.65, 6.49, 7.31, 8.10, 8.80, 9.55, 10.36, 11.38, 12.50, 13.57, 14.75, 16.92, 25.79 km
+  [home1] fit: 194 L-BFGS + 1 polish iterations, largest relative margin error 8.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    NOTE: structural zero g = 0 in 1 (group, bin) cell(s) (multi-bin families never listed a school in those bin(s), so the null assigns probability 0 there for multi-bin families; same S4 zero-bin issue as stage 30, resolved later by a smooth decay)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.45 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.43 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.415, largest E 36.2; sum E 3618.0 (= observed total weight 3618)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2663; communities per seed {12: 10, 13: 41, 14: 25, 15: 18, 16: 6}; stability ARI 0.811
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2667; communities per seed {11: 1, 12: 9, 13: 56, 14: 21, 15: 9, 16: 4}; stability ARI 0.843
+      partition from E seed 1 vs seed 2: ARI 0.945; vs spatial reference (no code 4): ARI 0.528
+    home1_drop5km: 13 communities; most copay in C5: 10 of 21 copay schools (by comuna: LA SERENA 10); C5 has 10 schools in 1 comuna(s), 0 free (by comuna: none)
+    home1_drop5km    far>=9.0km copay-copay   74 pairs: observed   10, expected    40.7, obs/exp  0.25, null 95% 24-61, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=9.0km free-free    1625 pairs: observed   41, expected    69.9, obs/exp  0.59, null 95% 48-94, p 0.9970, pairs with p<=0.05: 20
+    home1_drop5km    far>=9.0km copay-free   727 pairs: observed   20, expected    90.4, obs/exp  0.22, null 95% 66-117, p 1.0000, pairs with p<=0.05: 6
+  [home_ses] fit: 173 L-BFGS + 0 polish iterations, largest relative margin error 8.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    NOTE: structural zero g = 0 in 3 (group, bin) cell(s) (multi-bin families never listed a school in those bin(s), so the null assigns probability 0 there for multi-bin families; same S4 zero-bin issue as stage 30, resolved later by a smooth decay)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.37 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.40 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.399, largest E 36.1; sum E 3618.0 (= observed total weight 3618)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2668; communities per seed {11: 14, 12: 36, 13: 19, 14: 15, 15: 11, 16: 5}; stability ARI 0.785
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2672; communities per seed {12: 18, 13: 48, 14: 19, 15: 12, 16: 3}; stability ARI 0.809
+      partition from E seed 1 vs seed 2: ARI 0.873; vs spatial reference (no code 4): ARI 0.585
+    home_ses_drop5km: 11 communities; most copay in C4: 10 of 21 copay schools (by comuna: LA SERENA 10); C4 has 10 schools in 1 comuna(s), 0 free (by comuna: none)
+    home_ses_drop5km far>=9.0km copay-copay   74 pairs: observed   10, expected    41.9, obs/exp  0.24, null 95% 25-63, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=9.0km free-free    1625 pairs: observed   41, expected    67.3, obs/exp  0.61, null 95% 46-91, p 0.9920, pairs with p<=0.05: 19
+    home_ses_drop5km far>=9.0km copay-free   727 pairs: observed   20, expected    90.5, obs/exp  0.22, null 95% 66-117, p 1.0000, pairs with p<=0.05: 6
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.876      1.000           1.000           1.000
+1          1.761      0.331           0.353           0.303
+2          2.512      0.169           0.181           0.154
+3          3.226      0.103           0.123           0.078
+4          3.902      0.062           0.082           0.041
+5          4.582      0.038           0.037           0.038
+6          5.320      0.032           0.029           0.034
+7          6.146      0.020           0.028           0.012
+8          7.006      0.011           0.016           0.007
+9          7.815      0.011           0.014           0.007
+10         8.542      0.006           0.006           0.006
+11         9.268      0.004           0.002           0.005
+12        10.052      0.003           0.003           0.003
+13        10.988      0.002           0.002           0.002
+14        12.145      0.001           0.002           0.000
+15        13.241      0.002           0.003           0.001
+16        14.321      0.002           0.003           0.002
+17        15.990      0.002           0.002           0.001
+18        21.655      0.001           0.001           0.000
+19        33.609      0.000           0.000           0.000
+  home1:all: g at bin 10 (median 8.5 km) = 0.006 of bin 0; last bin 0.0000
+  home_ses:prio0: g at bin 10 (median 8.5 km) = 0.006 of bin 0; last bin 0.0000
+  home_ses:prio1: g at bin 10 (median 8.5 km) = 0.006 of bin 0; last bin 0.0000
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.283  0.579     0.579          0.528             0.585
+home0                            0.283  1.000  0.293     0.293          0.301             0.311
+home1                            0.579  0.293  1.000     1.000          0.868             0.939
+home_ses                         0.579  0.293  1.000     1.000          0.868             0.939
+home1_drop5km                    0.528  0.301  0.868     0.868          1.000             0.918
+home_ses_drop5km                 0.585  0.311  0.939     0.939          0.918             1.000
+  communities: spatial_double_no4 8, home0 7, home1 12, home_ses 12, home1_drop5km 13, home_ses_drop5km 11
+
+[b1] La Serena + Coquimbo (4101, 4102), SAE 2024, cod_nivel [1]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  1,816 families, 183 list one city school (left out of the null, as in steps 14-15); null families 1,633, 134 schools; 6,052 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 967 (59.2%)
+  calidad_georef: 1: 1071, 2: 400, 4: 69, 5: 93  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 69 (4.2%) of 1,633 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 11 (0.7% of the kept families); km to the nearest school: 5-10 km 6, 10-20 km 0, 20-50 km 2, > 50 km 3
+    nearest school of the 5-20 km homes, by comuna: LA SERENA 2; COQUIMBO 4
+  copay schools: 28 of 134; schools by comuna (copay): LA SERENA 67 (19); COQUIMBO 67 (9)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (133 of 134 schools, 10,479 co-listings; converged=True, lbfgs=535, max row err 9.1e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1658; communities per seed {6: 38, 7: 42, 8: 20}; stability ARI 0.603
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.798
+  far pairs: school pairs >= 9.75 km apart (the grade's median pair distance): 112 copay-copay, 1258 copay-free, 3086 free-free (of 378, 2968, 5565 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,564 families (calidad_georef 4 dropped from observed and null; 10,479 of 10,978 co-listings remain) ==
+  distance bins: 20 equal-count bins of 206,448 candidate (family, school) pairs; inner edges 1.36, 2.19, 2.98, 3.72, 4.43, 5.29, 6.25, 7.25, 8.12, 8.85, 9.56, 10.39, 11.35, 12.43, 13.42, 14.50, 16.20, 20.85, 30.61 km
+  [home0] fit: 81 L-BFGS + 1 polish iterations, largest relative margin error 2.0e-09 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.47 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.52 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.322, largest E 23.5; sum E 10479.0 (= observed total weight 10479)
+  home0 communities: best off-diagonal Q_spa 0.5959; communities per seed {8: 98, 9: 2}; stability ARI 0.991
+  home0 (E from seed 2): best off-diagonal Q_spa 0.5961; communities per seed {8: 95, 9: 5}; stability ARI 0.978
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.372
+    home0: 8 communities; most copay in C3: 18 of 28 copay schools (by comuna: LA SERENA 18); C3 has 38 schools in 1 comuna(s), 20 free (by comuna: LA SERENA 20)
+    home0            far>=9.7km copay-copay  112 pairs: observed   22, expected   615.5, obs/exp  0.04, null 95% 554-678, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=9.7km free-free    3086 pairs: observed   79, expected  1348.4, obs/exp  0.06, null 95% 1256-1446, p 1.0000, pairs with p<=0.05: 15
+    home0            far>=9.7km copay-free   1258 pairs: observed   53, expected  1621.0, obs/exp  0.03, null 95% 1535-1711, p 1.0000, pairs with p<=0.05: 0
+    check vs stage 20 shuffle mean on 2003 observed edges: correlation 0.9991, max |diff| 1.13, median ratio 0.960
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 190 L-BFGS + 4 polish iterations, largest relative margin error 9.4e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 5 (0.35% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.74 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.81 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.461, largest E 54.3; sum E 10479.0 (= observed total weight 10479)
+  home1 communities: best off-diagonal Q_spa 0.2522; communities per seed {12: 1, 13: 3, 14: 32, 15: 52, 16: 12}; stability ARI 0.879
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2524; communities per seed {13: 4, 14: 42, 15: 47, 16: 7}; stability ARI 0.856
+      partition from E seed 1 vs seed 2: ARI 0.918; vs spatial reference (no code 4): ARI 0.367
+    home1: 15 communities; most copay in C8: 17 of 28 copay schools (by comuna: LA SERENA 17); C8 has 28 schools in 1 comuna(s), 11 free (by comuna: LA SERENA 11)
+    home1            far>=9.7km copay-copay  112 pairs: observed   22, expected    76.8, obs/exp  0.29, null 95% 53-104, p 1.0000, pairs with p<=0.05: 1
+    home1            far>=9.7km free-free    3086 pairs: observed   79, expected   200.1, obs/exp  0.39, null 95% 159-241, p 1.0000, pairs with p<=0.05: 17
+    home1            far>=9.7km copay-free   1258 pairs: observed   53, expected   225.3, obs/exp  0.24, null 95% 184-270, p 1.0000, pairs with p<=0.05: 1
+  [home_ses] fit: 190 L-BFGS + 4 polish iterations, largest relative margin error 8.4e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 4 (0.70% of listings), prio1 1 (0.06% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.55 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.87 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.464, largest E 54.3; sum E 10479.0 (= observed total weight 10479)
+  home_ses communities: best off-diagonal Q_spa 0.2502; communities per seed {13: 10, 14: 36, 15: 37, 16: 17}; stability ARI 0.854
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2515; communities per seed {13: 3, 14: 23, 15: 61, 16: 13}; stability ARI 0.861
+      partition from E seed 1 vs seed 2: ARI 0.788; vs spatial reference (no code 4): ARI 0.321
+    home_ses: 15 communities; most copay in C7: 17 of 28 copay schools (by comuna: LA SERENA 17); C7 has 30 schools in 1 comuna(s), 13 free (by comuna: LA SERENA 13)
+    home_ses         far>=9.7km copay-copay  112 pairs: observed   22, expected    76.2, obs/exp  0.29, null 95% 53-103, p 1.0000, pairs with p<=0.05: 1
+    home_ses         far>=9.7km free-free    3086 pairs: observed   79, expected   197.2, obs/exp  0.40, null 95% 158-238, p 1.0000, pairs with p<=0.05: 18
+    home_ses         far>=9.7km copay-free   1258 pairs: observed   53, expected   225.7, obs/exp  0.23, null 95% 185-270, p 1.0000, pairs with p<=0.05: 1
+
+== descriptive (not part of any null): families listing a far pair (>= 9.75 km, the median school-pair distance) ==
+  all null families in this network: 1,564 families, prioritario 59.0%
+  at least one far copay-copay pair: 7 families, prioritario 42.9%
+  at least one far free-free pair: 35 families, prioritario 68.6%
+  at least one far copay-free pair: 23 families, prioritario 60.9%
+
+== home null, drop5km: 1,553 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 10,390 of 10,978 co-listings remain) ==
+  distance bins: 20 equal-count bins of 204,996 candidate (family, school) pairs; inner edges 1.36, 2.18, 2.96, 3.70, 4.40, 5.25, 6.20, 7.20, 8.07, 8.79, 9.51, 10.32, 11.25, 12.34, 13.33, 14.40, 16.00, 20.40, 29.55 km
+  [home1] fit: 202 L-BFGS + 4 polish iterations, largest relative margin error 8.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.59 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.84 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.609, largest E 54.2; sum E 10390.0 (= observed total weight 10390)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2502; communities per seed {12: 2, 13: 17, 14: 22, 15: 47, 16: 12}; stability ARI 0.827
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2499; communities per seed {12: 2, 13: 52, 14: 19, 15: 26, 16: 1}; stability ARI 0.830
+      partition from E seed 1 vs seed 2: ARI 0.659; vs spatial reference (no code 4): ARI 0.262
+    home1_drop5km: 15 communities; most copay in C6: 17 of 28 copay schools (by comuna: LA SERENA 17); C6 has 24 schools in 1 comuna(s), 7 free (by comuna: LA SERENA 7)
+    home1_drop5km    far>=9.7km copay-copay  112 pairs: observed   22, expected    72.3, obs/exp  0.30, null 95% 48-99, p 1.0000, pairs with p<=0.05: 1
+    home1_drop5km    far>=9.7km free-free    3086 pairs: observed   77, expected   180.2, obs/exp  0.43, null 95% 140-224, p 1.0000, pairs with p<=0.05: 16
+    home1_drop5km    far>=9.7km copay-free   1258 pairs: observed   52, expected   207.5, obs/exp  0.25, null 95% 169-248, p 1.0000, pairs with p<=0.05: 0
+  [home_ses] fit: 203 L-BFGS + 0 polish iterations, largest relative margin error 7.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.53 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.96 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.548, largest E 54.4; sum E 10390.0 (= observed total weight 10390)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2497; communities per seed {12: 3, 13: 15, 14: 24, 15: 26, 16: 32}; stability ARI 0.795
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2489; communities per seed {13: 7, 14: 10, 15: 36, 16: 47}; stability ARI 0.836
+      partition from E seed 1 vs seed 2: ARI 0.742; vs spatial reference (no code 4): ARI 0.260
+    home_ses_drop5km: 14 communities; most copay in C7: 17 of 28 copay schools (by comuna: LA SERENA 17); C7 has 25 schools in 1 comuna(s), 8 free (by comuna: LA SERENA 8)
+    home_ses_drop5km far>=9.7km copay-copay  112 pairs: observed   22, expected    71.9, obs/exp  0.31, null 95% 49-97, p 1.0000, pairs with p<=0.05: 1
+    home_ses_drop5km far>=9.7km free-free    3086 pairs: observed   77, expected   177.9, obs/exp  0.43, null 95% 140-221, p 1.0000, pairs with p<=0.05: 16
+    home_ses_drop5km far>=9.7km copay-free   1258 pairs: observed   52, expected   206.5, obs/exp  0.25, null 95% 166-250, p 1.0000, pairs with p<=0.05: 0
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.883      1.000           1.000           1.000
+1          1.787      0.362           0.418           0.329
+2          2.597      0.179           0.248           0.137
+3          3.363      0.093           0.129           0.071
+4          4.067      0.066           0.082           0.055
+5          4.841      0.047           0.060           0.037
+6          5.768      0.016           0.021           0.013
+7          6.751      0.013           0.016           0.010
+8          7.717      0.009           0.012           0.008
+9          8.494      0.009           0.010           0.009
+10         9.204      0.006           0.005           0.006
+11         9.967      0.004           0.004           0.004
+12        10.843      0.003           0.001           0.003
+13        11.890      0.002           0.002           0.002
+14        12.921      0.002           0.003           0.002
+15        13.938      0.003           0.003           0.002
+16        15.204      0.001           0.001           0.001
+17        18.059      0.001           0.002           0.001
+18        24.914      0.001           0.001           0.001
+19        38.372      0.000           0.000           0.000
+  home1:all: g at bin 10 (median 9.2 km) = 0.006 of bin 0; last bin 0.0001
+  home_ses:prio0: g at bin 10 (median 9.2 km) = 0.005 of bin 0; last bin 0.0002
+  home_ses:prio1: g at bin 10 (median 9.2 km) = 0.006 of bin 0; last bin 0.0001
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.372  0.367     0.321          0.262             0.260
+home0                            0.372  1.000  0.537     0.561          0.441             0.418
+home1                            0.367  0.537  1.000     0.878          0.633             0.607
+home_ses                         0.321  0.561  0.878     1.000          0.665             0.546
+home1_drop5km                    0.262  0.441  0.633     0.665          1.000             0.738
+home_ses_drop5km                 0.260  0.418  0.607     0.546          0.738             1.000
+  communities: spatial_double_no4 8, home0 8, home1 15, home_ses 15, home1_drop5km 15, home_ses_drop5km 14
+
+[b2_6] La Serena + Coquimbo (4101, 4102), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  3,459 families, 870 list one city school (left out of the null, as in steps 14-15); null families 2,589, 130 schools; 10,029 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,392 (53.8%)
+  calidad_georef: 1: 1717, 2: 641, 4: 98, 5: 133  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 98 (3.8%) of 2,589 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 52 (2.1% of the kept families); km to the nearest school: 5-10 km 17, 10-20 km 3, 20-50 km 4, > 50 km 28
+    nearest school of the 5-20 km homes, by comuna: LA SERENA 10; COQUIMBO 10
+  copay schools: 28 of 130; schools by comuna (copay): LA SERENA 66 (19); COQUIMBO 64 (9)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (130 of 130 schools, 19,781 co-listings; converged=True, lbfgs=382, max row err 9.0e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1427; communities per seed {5: 5, 6: 51, 7: 44}; stability ARI 0.741
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.724
+  far pairs: school pairs >= 9.43 km apart (the grade's median pair distance): 120 copay-copay, 1237 copay-free, 2836 free-free (of 378, 2856, 5151 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,491 families (calidad_georef 4 dropped from observed and null; 19,781 of 20,622 co-listings remain) ==
+  distance bins: 20 equal-count bins of 290,808 candidate (family, school) pairs; inner edges 1.33, 2.10, 2.81, 3.51, 4.14, 4.81, 5.58, 6.42, 7.30, 8.13, 8.87, 9.61, 10.45, 11.42, 12.53, 13.61, 14.83, 17.79, 30.04 km
+  [home0] fit: 124 L-BFGS + 0 polish iterations, largest relative margin error 5.2e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.01 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.73 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.807, largest E 86.9; sum E 19781.0 (= observed total weight 19781)
+  home0 communities: best off-diagonal Q_spa 0.4961; communities per seed {6: 4, 7: 96}; stability ARI 0.976
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4959; communities per seed {6: 4, 7: 96}; stability ARI 0.958
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.427
+    home0: 6 communities; most copay in C3: 18 of 28 copay schools (by comuna: LA SERENA 18); C3 has 34 schools in 1 comuna(s), 16 free (by comuna: LA SERENA 16)
+    home0            far>=9.4km copay-copay  120 pairs: observed   80, expected  1904.1, obs/exp  0.04, null 95% 1780-2027, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=9.4km free-free    2836 pairs: observed  153, expected  1394.1, obs/exp  0.11, null 95% 1290-1505, p 1.0000, pairs with p<=0.05: 29
+    home0            far>=9.4km copay-free   1237 pairs: observed  156, expected  2875.7, obs/exp  0.05, null 95% 2740-3006, p 1.0000, pairs with p<=0.05: 2
+    check vs stage 20 shuffle mean on 2227 observed edges: correlation 0.9995, max |diff| 3.80, median ratio 0.957
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 362 L-BFGS + 3 polish iterations, largest relative margin error 8.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 32 (1.25% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.08 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.77 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.706, largest E 155.5; sum E 19781.0 (= observed total weight 19781)
+  home1 communities: best off-diagonal Q_spa 0.2269; communities per seed {8: 18, 9: 57, 10: 23, 11: 2}; stability ARI 0.790
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2270; communities per seed {8: 16, 9: 52, 10: 27, 11: 5}; stability ARI 0.789
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.437
+    home1: 9 communities; most copay in C3: 19 of 28 copay schools (by comuna: LA SERENA 18; COQUIMBO 1); C3 has 23 schools in 2 comuna(s), 4 free (by comuna: LA SERENA 4)
+    home1            far>=9.4km copay-copay  120 pairs: observed   80, expected   313.3, obs/exp  0.26, null 95% 254-377, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=9.4km free-free    2836 pairs: observed  153, expected   269.6, obs/exp  0.57, null 95% 216-329, p 1.0000, pairs with p<=0.05: 31
+    home1            far>=9.4km copay-free   1237 pairs: observed  156, expected   522.5, obs/exp  0.30, null 95% 454-600, p 1.0000, pairs with p<=0.05: 10
+  [home_ses] fit: 353 L-BFGS + 3 polish iterations, largest relative margin error 9.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 17 (1.45% of listings), prio1 15 (1.07% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.18 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.91 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.848, largest E 155.7; sum E 19781.0 (= observed total weight 19781)
+  home_ses communities: best off-diagonal Q_spa 0.2226; communities per seed {9: 40, 10: 53, 11: 7}; stability ARI 0.837
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2257; communities per seed {8: 1, 9: 43, 10: 50, 11: 6}; stability ARI 0.854
+      partition from E seed 1 vs seed 2: ARI 0.698; vs spatial reference (no code 4): ARI 0.414
+    home_ses: 10 communities; most copay in C4: 11 of 28 copay schools (by comuna: LA SERENA 10; COQUIMBO 1); C4 has 21 schools in 2 comuna(s), 10 free (by comuna: LA SERENA 10)
+    home_ses         far>=9.4km copay-copay  120 pairs: observed   80, expected   312.9, obs/exp  0.26, null 95% 257-375, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=9.4km free-free    2836 pairs: observed  153, expected   269.0, obs/exp  0.57, null 95% 220-325, p 1.0000, pairs with p<=0.05: 31
+    home_ses         far>=9.4km copay-free   1237 pairs: observed  156, expected   519.9, obs/exp  0.30, null 95% 449-590, p 1.0000, pairs with p<=0.05: 10
+
+== descriptive (not part of any null): families listing a far pair (>= 9.43 km, the median school-pair distance) ==
+  all null families in this network: 2,491 families, prioritario 53.6%
+  at least one far copay-copay pair: 19 families, prioritario 36.8%
+  at least one far free-free pair: 62 families, prioritario 71.0%
+  at least one far copay-free pair: 47 families, prioritario 48.9%
+
+== home null, drop5km: 2,439 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 19,452 of 20,622 co-listings remain) ==
+  distance bins: 20 equal-count bins of 284,737 candidate (family, school) pairs; inner edges 1.31, 2.06, 2.77, 3.45, 4.08, 4.72, 5.46, 6.28, 7.14, 7.98, 8.71, 9.42, 10.22, 11.12, 12.22, 13.27, 14.41, 16.29, 25.17 km
+  [home1] fit: 416 L-BFGS + 2 polish iterations, largest relative margin error 7.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.27 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.81 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.783, largest E 152.3; sum E 19452.0 (= observed total weight 19452)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2222; communities per seed {9: 2, 10: 47, 11: 50, 12: 1}; stability ARI 0.827
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2217; communities per seed {9: 2, 10: 35, 11: 57, 12: 6}; stability ARI 0.825
+      partition from E seed 1 vs seed 2: ARI 0.959; vs spatial reference (no code 4): ARI 0.420
+    home1_drop5km: 11 communities; most copay in C5: 19 of 28 copay schools (by comuna: LA SERENA 18; COQUIMBO 1); C5 has 22 schools in 2 comuna(s), 3 free (by comuna: LA SERENA 3)
+    home1_drop5km    far>=9.4km copay-copay  120 pairs: observed   80, expected   285.9, obs/exp  0.28, null 95% 229-350, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=9.4km free-free    2836 pairs: observed  146, expected   257.6, obs/exp  0.57, null 95% 204-320, p 1.0000, pairs with p<=0.05: 26
+    home1_drop5km    far>=9.4km copay-free   1237 pairs: observed  155, expected   480.8, obs/exp  0.32, null 95% 408-550, p 1.0000, pairs with p<=0.05: 8
+  [home_ses] fit: 385 L-BFGS + 8 polish iterations, largest relative margin error 9.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.35 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.00 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.022, largest E 152.5; sum E 19452.0 (= observed total weight 19452)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2210; communities per seed {9: 3, 10: 29, 11: 56, 12: 12}; stability ARI 0.825
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2205; communities per seed {9: 1, 10: 32, 11: 61, 12: 6}; stability ARI 0.844
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.436
+    home_ses_drop5km: 11 communities; most copay in C5: 19 of 28 copay schools (by comuna: LA SERENA 18; COQUIMBO 1); C5 has 22 schools in 2 comuna(s), 3 free (by comuna: LA SERENA 3)
+    home_ses_drop5km far>=9.4km copay-copay  120 pairs: observed   80, expected   285.9, obs/exp  0.28, null 95% 228-347, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=9.4km free-free    2836 pairs: observed  146, expected   257.1, obs/exp  0.57, null 95% 201-319, p 1.0000, pairs with p<=0.05: 26
+    home_ses_drop5km far>=9.4km copay-free   1237 pairs: observed  155, expected   480.8, obs/exp  0.32, null 95% 408-558, p 1.0000, pairs with p<=0.05: 9
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.865      1.000           1.000           1.000
+1          1.732      0.327           0.358           0.302
+2          2.464      0.174           0.208           0.146
+3          3.170      0.109           0.137           0.086
+4          3.831      0.069           0.088           0.055
+5          4.460      0.048           0.058           0.039
+6          5.180      0.036           0.043           0.031
+7          6.001      0.019           0.023           0.016
+8          6.855      0.013           0.014           0.013
+9          7.735      0.010           0.013           0.008
+10         8.510      0.007           0.007           0.007
+11         9.226      0.004           0.006           0.003
+12        10.018      0.004           0.003           0.004
+13        10.902      0.003           0.004           0.002
+14        11.992      0.002           0.002           0.002
+15        13.056      0.002           0.002           0.002
+16        14.175      0.001           0.002           0.001
+17        15.834      0.001           0.001           0.001
+18        22.213      0.001           0.001           0.000
+19        38.805      0.000           0.000           0.000
+  home1:all: g at bin 10 (median 8.5 km) = 0.007 of bin 0; last bin 0.0001
+  home_ses:prio0: g at bin 10 (median 8.5 km) = 0.007 of bin 0; last bin 0.0001
+  home_ses:prio1: g at bin 10 (median 8.5 km) = 0.007 of bin 0; last bin 0.0001
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.427  0.437     0.414          0.420             0.436
+home0                            0.427  1.000  0.549     0.568          0.538             0.522
+home1                            0.437  0.549  1.000     0.781          0.901             0.881
+home_ses                         0.414  0.568  0.781     1.000          0.764             0.743
+home1_drop5km                    0.420  0.538  0.901     0.764          1.000             0.979
+home_ses_drop5km                 0.436  0.522  0.881     0.743          0.979             1.000
+  communities: spatial_double_no4 6, home0 6, home1 9, home_ses 10, home1_drop5km 11, home_ses_drop5km 11
+
+[b7_8] La Serena + Coquimbo (4101, 4102), SAE 2024, cod_nivel [7, 8]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  2,421 families, 593 list one city school (left out of the null, as in steps 14-15); null families 1,828, 128 schools; 7,190 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,054 (57.7%)
+  calidad_georef: 1: 1162, 2: 486, 4: 72, 5: 108  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 72 (3.9%) of 1,828 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 50 (2.8% of the kept families); km to the nearest school: 5-10 km 21, 10-20 km 4, 20-50 km 11, > 50 km 14
+    nearest school of the 5-20 km homes, by comuna: LA SERENA 4; COQUIMBO 21
+  copay schools: 29 of 128; schools by comuna (copay): LA SERENA 70 (20); COQUIMBO 58 (9)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (127 of 128 schools, 13,883 co-listings; converged=True, lbfgs=537, max row err 9.4e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1458; communities per seed {6: 6, 7: 44, 8: 50}; stability ARI 0.678
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 0.865
+  far pairs: school pairs >= 8.74 km apart (the grade's median pair distance): 135 copay-copay, 1261 copay-free, 2668 free-free (of 406, 2871, 4851 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,756 families (calidad_georef 4 dropped from observed and null; 13,883 of 14,571 co-listings remain) ==
+  distance bins: 20 equal-count bins of 200,714 candidate (family, school) pairs; inner edges 1.29, 2.05, 2.77, 3.44, 4.03, 4.67, 5.45, 6.34, 7.26, 8.13, 8.92, 9.74, 10.65, 11.70, 12.75, 13.71, 14.80, 16.63, 27.29 km
+  [home0] fit: 85 L-BFGS + 1 polish iterations, largest relative margin error 5.6e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.87 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.30 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.713, largest E 63.4; sum E 13883.0 (= observed total weight 13883)
+  home0 communities: best off-diagonal Q_spa 0.4928; communities per seed {8: 9, 9: 86, 10: 1, 11: 4}; stability ARI 0.975
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4926; communities per seed {8: 5, 9: 90, 10: 2, 11: 3}; stability ARI 0.976
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.379
+    home0: 9 communities; most copay in C3: 19 of 29 copay schools (by comuna: LA SERENA 19); C3 has 33 schools in 2 comuna(s), 14 free (by comuna: LA SERENA 13; COQUIMBO 1)
+    home0            far>=8.7km copay-copay  135 pairs: observed   69, expected  1219.8, obs/exp  0.06, null 95% 1120-1318, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=8.7km free-free    2668 pairs: observed  153, expected  1459.4, obs/exp  0.10, null 95% 1356-1565, p 1.0000, pairs with p<=0.05: 23
+    home0            far>=8.7km copay-free   1261 pairs: observed  103, expected  2578.3, obs/exp  0.04, null 95% 2474-2687, p 1.0000, pairs with p<=0.05: 2
+    check vs stage 20 shuffle mean on 1938 observed edges: correlation 0.9993, max |diff| 3.66, median ratio 0.949
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 208 L-BFGS + 3 polish iterations, largest relative margin error 7.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 23 (1.54% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.92 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.830, largest E 109.4; sum E 13883.0 (= observed total weight 13883)
+  home1 communities: best off-diagonal Q_spa 0.2318; communities per seed {11: 2, 12: 33, 13: 13, 14: 51, 15: 1}; stability ARI 0.869
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2323; communities per seed {11: 1, 12: 13, 13: 15, 14: 70, 15: 1}; stability ARI 0.880
+      partition from E seed 1 vs seed 2: ARI 0.874; vs spatial reference (no code 4): ARI 0.416
+    home1: 14 communities; most copay in C7: 18 of 29 copay schools (by comuna: LA SERENA 18); C7 has 27 schools in 2 comuna(s), 9 free (by comuna: LA SERENA 8; COQUIMBO 1)
+    home1            far>=8.7km copay-copay  135 pairs: observed   69, expected   251.2, obs/exp  0.27, null 95% 209-296, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=8.7km free-free    2668 pairs: observed  153, expected   294.2, obs/exp  0.52, null 95% 246-344, p 1.0000, pairs with p<=0.05: 27
+    home1            far>=8.7km copay-free   1261 pairs: observed  103, expected   562.4, obs/exp  0.18, null 95% 502-625, p 1.0000, pairs with p<=0.05: 4
+  [home_ses] fit: 196 L-BFGS + 2 polish iterations, largest relative margin error 8.7e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 12 (1.96% of listings), prio1 11 (1.21% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.757, largest E 109.5; sum E 13883.0 (= observed total weight 13883)
+  home_ses communities: best off-diagonal Q_spa 0.2317; communities per seed {11: 3, 12: 34, 13: 17, 14: 46}; stability ARI 0.859
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2322; communities per seed {12: 16, 13: 15, 14: 69}; stability ARI 0.875
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.411
+    home_ses: 14 communities; most copay in C7: 18 of 29 copay schools (by comuna: LA SERENA 18); C7 has 27 schools in 2 comuna(s), 9 free (by comuna: LA SERENA 8; COQUIMBO 1)
+    home_ses         far>=8.7km copay-copay  135 pairs: observed   69, expected   252.0, obs/exp  0.27, null 95% 209-296, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=8.7km free-free    2668 pairs: observed  153, expected   294.8, obs/exp  0.52, null 95% 245-343, p 1.0000, pairs with p<=0.05: 29
+    home_ses         far>=8.7km copay-free   1261 pairs: observed  103, expected   564.1, obs/exp  0.18, null 95% 502-623, p 1.0000, pairs with p<=0.05: 4
+
+== descriptive (not part of any null): families listing a far pair (>= 8.74 km, the median school-pair distance) ==
+  all null families in this network: 1,756 families, prioritario 57.7%
+  at least one far copay-copay pair: 25 families, prioritario 52.0%
+  at least one far free-free pair: 60 families, prioritario 68.3%
+  at least one far copay-free pair: 43 families, prioritario 53.5%
+
+== home null, drop5km: 1,706 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 13,504 of 14,571 co-listings remain) ==
+  distance bins: 20 equal-count bins of 195,010 candidate (family, school) pairs; inner edges 1.26, 2.01, 2.71, 3.37, 3.95, 4.55, 5.28, 6.14, 7.03, 7.91, 8.69, 9.46, 10.31, 11.28, 12.37, 13.31, 14.31, 15.69, 21.23 km
+  [home1] fit: 204 L-BFGS + 1 polish iterations, largest relative margin error 4.5e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 3 (0.27% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.67 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.99 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.526, largest E 112.6; sum E 13504.0 (= observed total weight 13504)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2250; communities per seed {12: 12, 13: 37, 14: 42, 15: 8, 16: 1}; stability ARI 0.808
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2252; communities per seed {12: 8, 13: 40, 14: 38, 15: 14}; stability ARI 0.795
+      partition from E seed 1 vs seed 2: ARI 0.762; vs spatial reference (no code 4): ARI 0.411
+    home1_drop5km: 14 communities; most copay in C7: 17 of 29 copay schools (by comuna: LA SERENA 17); C7 has 24 schools in 2 comuna(s), 7 free (by comuna: LA SERENA 6; COQUIMBO 1)
+    home1_drop5km    far>=8.7km copay-copay  135 pairs: observed   64, expected   222.7, obs/exp  0.29, null 95% 179-271, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=8.7km free-free    2668 pairs: observed  132, expected   249.3, obs/exp  0.53, null 95% 202-300, p 1.0000, pairs with p<=0.05: 28
+    home1_drop5km    far>=8.7km copay-free   1261 pairs: observed   91, expected   482.3, obs/exp  0.19, null 95% 423-549, p 1.0000, pairs with p<=0.05: 2
+  [home_ses] fit: 187 L-BFGS + 1 polish iterations, largest relative margin error 5.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 2 (0.44% of listings), prio1 1 (0.13% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.70 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.96 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.607, largest E 112.7; sum E 13504.0 (= observed total weight 13504)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2249; communities per seed {12: 9, 13: 38, 14: 43, 15: 10}; stability ARI 0.811
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2249; communities per seed {12: 7, 13: 35, 14: 44, 15: 14}; stability ARI 0.802
+      partition from E seed 1 vs seed 2: ARI 0.890; vs spatial reference (no code 4): ARI 0.436
+    home_ses_drop5km: 13 communities; most copay in C6: 17 of 29 copay schools (by comuna: LA SERENA 17); C6 has 24 schools in 2 comuna(s), 7 free (by comuna: LA SERENA 6; COQUIMBO 1)
+    home_ses_drop5km far>=8.7km copay-copay  135 pairs: observed   64, expected   223.2, obs/exp  0.29, null 95% 181-270, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=8.7km free-free    2668 pairs: observed  132, expected   249.2, obs/exp  0.53, null 95% 203-297, p 1.0000, pairs with p<=0.05: 29
+    home_ses_drop5km far>=8.7km copay-free   1261 pairs: observed   91, expected   482.2, obs/exp  0.19, null 95% 424-548, p 1.0000, pairs with p<=0.05: 1
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.833      1.000           1.000           1.000
+1          1.688      0.362           0.347           0.374
+2          2.422      0.204           0.213           0.198
+3          3.113      0.124           0.137           0.114
+4          3.741      0.081           0.092           0.074
+5          4.333      0.067           0.074           0.062
+6          5.044      0.040           0.047           0.035
+7          5.899      0.027           0.028           0.027
+8          6.800      0.013           0.014           0.013
+9          7.718      0.016           0.016           0.016
+10         8.532      0.010           0.011           0.009
+11         9.317      0.005           0.006           0.005
+12        10.182      0.005           0.007           0.003
+13        11.140      0.003           0.004           0.003
+14        12.259      0.002           0.001           0.002
+15        13.228      0.003           0.002           0.003
+16        14.230      0.003           0.004           0.002
+17        15.579      0.001           0.002           0.001
+18        20.366      0.001           0.001           0.001
+19        36.628      0.001           0.001           0.001
+  home1:all: g at bin 10 (median 8.5 km) = 0.010 of bin 0; last bin 0.0008
+  home_ses:prio0: g at bin 10 (median 8.5 km) = 0.011 of bin 0; last bin 0.0011
+  home_ses:prio1: g at bin 10 (median 8.5 km) = 0.009 of bin 0; last bin 0.0007
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.379  0.416     0.411          0.411             0.436
+home0                            0.379  1.000  0.549     0.545          0.468             0.513
+home1                            0.416  0.549  1.000     0.874          0.883             0.659
+home_ses                         0.411  0.545  0.874     1.000          0.755             0.774
+home1_drop5km                    0.411  0.468  0.883     0.755          1.000             0.704
+home_ses_drop5km                 0.436  0.513  0.659     0.774          0.704             1.000
+  communities: spatial_double_no4 9, home0 9, home1 14, home_ses 14, home1_drop5km 14, home_ses_drop5km 13
+
+[medio1] La Serena + Coquimbo (4101, 4102), SAE 2024, cod_nivel [9]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  3,070 families, 242 list one city school (left out of the null, as in steps 14-15); null families 2,828, 81 schools; 13,144 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,842 (65.1%)
+  calidad_georef: 1: 1685, 2: 768, 4: 169, 5: 206  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 169 (6.0%) of 2,828 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 181 (6.8% of the kept families); km to the nearest school: 5-10 km 55, 10-20 km 41, 20-50 km 45, > 50 km 40
+    nearest school of the 5-20 km homes, by comuna: LA SERENA 51; COQUIMBO 45
+  copay schools: 30 of 81; schools by comuna (copay): LA SERENA 46 (19); COQUIMBO 35 (11)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (81 of 81 schools, 31,403 co-listings; converged=True, lbfgs=104, max row err 8.5e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.1787; communities per seed {3: 9, 4: 80, 5: 11}; stability ARI 0.784
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 7.27 km apart (the grade's median pair distance): 189 copay-copay, 733 copay-free, 698 free-free (of 435, 1530, 1275 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,659 families (calidad_georef 4 dropped from observed and null; 31,403 of 33,079 co-listings remain) ==
+  distance bins: 20 equal-count bins of 215,379 candidate (family, school) pairs; inner edges 1.28, 2.03, 2.73, 3.44, 4.06, 4.78, 5.66, 6.57, 7.52, 8.29, 8.97, 9.67, 10.50, 11.50, 12.64, 13.64, 14.85, 18.18, 36.72 km
+  [home0] fit: 38 L-BFGS + 0 polish iterations, largest relative margin error 1.3e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.93 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.10 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.813, largest E 64.4; sum E 31403.0 (= observed total weight 31403)
+  home0 communities: best off-diagonal Q_spa 0.4481; communities per seed {3: 2, 4: 98}; stability ARI 0.905
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4483; communities per seed {3: 1, 4: 99}; stability ARI 0.902
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.311
+    home0: 4 communities; most copay in C2: 17 of 30 copay schools (by comuna: LA SERENA 17); C2 has 25 schools in 1 comuna(s), 8 free (by comuna: LA SERENA 8)
+    home0            far>=7.3km copay-copay  189 pairs: observed  423, expected  1824.9, obs/exp  0.23, null 95% 1696-1942, p 1.0000, pairs with p<=0.05: 1
+    home0            far>=7.3km free-free    698 pairs: observed 1123, expected  6283.8, obs/exp  0.18, null 95% 6048-6527, p 1.0000, pairs with p<=0.05: 23
+    home0            far>=7.3km copay-free   733 pairs: observed  761, expected  6619.5, obs/exp  0.11, null 95% 6440-6796, p 1.0000, pairs with p<=0.05: 4
+    check vs stage 20 shuffle mean on 2371 observed edges: correlation 0.9986, max |diff| 5.04, median ratio 0.947
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 64 L-BFGS + 0 polish iterations, largest relative margin error 2.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 53 (1.83% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.06 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.824, largest E 118.5; sum E 31403.0 (= observed total weight 31403)
+  home1 communities: best off-diagonal Q_spa 0.2316; communities per seed {6: 25, 7: 75}; stability ARI 0.970
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2316; communities per seed {6: 18, 7: 82}; stability ARI 0.981
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.345
+    home1: 6 communities; most copay in C3: 17 of 30 copay schools (by comuna: LA SERENA 17); C3 has 24 schools in 1 comuna(s), 7 free (by comuna: LA SERENA 7)
+    home1            far>=7.3km copay-copay  189 pairs: observed  423, expected   561.1, obs/exp  0.75, null 95% 486-642, p 0.9990, pairs with p<=0.05: 5
+    home1            far>=7.3km free-free    698 pairs: observed 1123, expected  2056.6, obs/exp  0.55, null 95% 1907-2220, p 1.0000, pairs with p<=0.05: 32
+    home1            far>=7.3km copay-free   733 pairs: observed  761, expected  2132.7, obs/exp  0.36, null 95% 1999-2274, p 1.0000, pairs with p<=0.05: 9
+  [home_ses] fit: 83 L-BFGS + 0 polish iterations, largest relative margin error 2.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 15 (1.91% of listings), prio1 38 (1.79% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.02 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.95 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.821, largest E 118.4; sum E 31403.0 (= observed total weight 31403)
+  home_ses communities: best off-diagonal Q_spa 0.2314; communities per seed {6: 23, 7: 77}; stability ARI 0.969
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2315; communities per seed {6: 15, 7: 85}; stability ARI 0.981
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.345
+    home_ses: 6 communities; most copay in C3: 17 of 30 copay schools (by comuna: LA SERENA 17); C3 has 24 schools in 1 comuna(s), 7 free (by comuna: LA SERENA 7)
+    home_ses         far>=7.3km copay-copay  189 pairs: observed  423, expected   559.7, obs/exp  0.76, null 95% 485-643, p 0.9990, pairs with p<=0.05: 5
+    home_ses         far>=7.3km free-free    698 pairs: observed 1123, expected  2055.5, obs/exp  0.55, null 95% 1898-2222, p 1.0000, pairs with p<=0.05: 32
+    home_ses         far>=7.3km copay-free   733 pairs: observed  761, expected  2129.3, obs/exp  0.36, null 95% 1989-2263, p 1.0000, pairs with p<=0.05: 10
+
+== descriptive (not part of any null): families listing a far pair (>= 7.27 km, the median school-pair distance) ==
+  all null families in this network: 2,659 families, prioritario 64.7%
+  at least one far copay-copay pair: 70 families, prioritario 55.7%
+  at least one far free-free pair: 334 families, prioritario 71.9%
+  at least one far copay-free pair: 229 families, prioritario 62.4%
+
+== home null, drop5km: 2,478 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 29,625 of 33,079 co-listings remain) ==
+  distance bins: 20 equal-count bins of 200,718 candidate (family, school) pairs; inner edges 1.23, 1.94, 2.59, 3.26, 3.85, 4.45, 5.23, 6.09, 6.95, 7.79, 8.46, 9.11, 9.78, 10.57, 11.55, 12.63, 13.58, 14.71, 17.07 km
+  [home1] fit: 71 L-BFGS + 0 polish iterations, largest relative margin error 9.8e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.86 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.83 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.918, largest E 118.3; sum E 29625.0 (= observed total weight 29625)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2226; communities per seed {6: 100}; stability ARI 0.953
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2224; communities per seed {6: 100}; stability ARI 0.961
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.375
+    home1_drop5km: 6 communities; most copay in C3: 17 of 30 copay schools (by comuna: LA SERENA 17); C3 has 25 schools in 1 comuna(s), 8 free (by comuna: LA SERENA 8)
+    home1_drop5km    far>=7.3km copay-copay  189 pairs: observed  399, expected   472.1, obs/exp  0.85, null 95% 404-547, p 0.9810, pairs with p<=0.05: 6
+    home1_drop5km    far>=7.3km free-free    698 pairs: observed 1028, expected  1758.6, obs/exp  0.58, null 95% 1606-1906, p 1.0000, pairs with p<=0.05: 33
+    home1_drop5km    far>=7.3km copay-free   733 pairs: observed  709, expected  1818.7, obs/exp  0.39, null 95% 1685-1945, p 1.0000, pairs with p<=0.05: 13
+  [home_ses] fit: 92 L-BFGS + 0 polish iterations, largest relative margin error 2.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.81 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.935, largest E 118.3; sum E 29625.0 (= observed total weight 29625)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2225; communities per seed {6: 100}; stability ARI 0.953
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2223; communities per seed {6: 100}; stability ARI 0.962
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.375
+    home_ses_drop5km: 6 communities; most copay in C3: 17 of 30 copay schools (by comuna: LA SERENA 17); C3 has 25 schools in 1 comuna(s), 8 free (by comuna: LA SERENA 8)
+    home_ses_drop5km far>=7.3km copay-copay  189 pairs: observed  399, expected   472.7, obs/exp  0.84, null 95% 405-548, p 0.9830, pairs with p<=0.05: 6
+    home_ses_drop5km far>=7.3km free-free    698 pairs: observed 1028, expected  1757.7, obs/exp  0.58, null 95% 1605-1904, p 1.0000, pairs with p<=0.05: 33
+    home_ses_drop5km far>=7.3km copay-free   733 pairs: observed  709, expected  1819.7, obs/exp  0.39, null 95% 1688-1946, p 1.0000, pairs with p<=0.05: 14
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.829      1.000           1.000           1.000
+1          1.683      0.474           0.458           0.484
+2          2.383      0.306           0.293           0.314
+3          3.096      0.191           0.188           0.193
+4          3.754      0.134           0.145           0.128
+5          4.389      0.109           0.107           0.109
+6          5.205      0.068           0.063           0.071
+7          6.124      0.040           0.041           0.039
+8          7.059      0.028           0.026           0.029
+9          7.934      0.021           0.019           0.023
+10         8.628      0.016           0.016           0.016
+11         9.302      0.014           0.014           0.015
+12        10.071      0.010           0.009           0.010
+13        10.951      0.007           0.007           0.008
+14        12.092      0.006           0.004           0.007
+15        13.131      0.005           0.006           0.004
+16        14.207      0.004           0.003           0.004
+17        15.848      0.002           0.002           0.002
+18        25.249      0.002           0.002           0.002
+19        42.782      0.000           0.001           0.000
+  home1:all: g at bin 10 (median 8.6 km) = 0.016 of bin 0; last bin 0.0005
+  home_ses:prio0: g at bin 10 (median 8.6 km) = 0.016 of bin 0; last bin 0.0006
+  home_ses:prio1: g at bin 10 (median 8.6 km) = 0.016 of bin 0; last bin 0.0004
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.311  0.345     0.345          0.375             0.375
+home0                            0.311  1.000  0.699     0.699          0.710             0.710
+home1                            0.345  0.699  1.000     1.000          0.926             0.926
+home_ses                         0.345  0.699  1.000     1.000          0.926             0.926
+home1_drop5km                    0.375  0.710  0.926     0.926          1.000             1.000
+home_ses_drop5km                 0.375  0.710  0.926     0.926          1.000             1.000
+  communities: spatial_double_no4 4, home0 4, home1 6, home_ses 6, home1_drop5km 6, home_ses_drop5km 6

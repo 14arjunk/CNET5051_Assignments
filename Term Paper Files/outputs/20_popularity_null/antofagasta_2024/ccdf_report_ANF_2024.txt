@@ -1,0 +1,22 @@
+Antofagasta (comunas [2101]), SAE 2024: CCDFs vs. 1,000 within-grade curveball shuffles (seed 1, 10 trades per family)
+spec                        prek       k      b1    b2_6    b7_8  medio1
+pairs                        820    1081    1770    1770    1770     666
+share_lift_ge1_obs        0.3329  0.3691  0.3102   0.326  0.4232  0.4054
+share_lift_ge1_null_mean   0.526   0.488  0.4854   0.478  0.4566   0.575
+share_lift_ge1_null_p025  0.5061  0.4699  0.4706  0.4638  0.4367  0.5526
+share_lift_ge1_null_p975  0.5476   0.506  0.4994  0.4927  0.4774  0.5991
+share_lift_ge2_obs        0.1915  0.2118  0.1887   0.209  0.2684  0.1111
+share_lift_ge2_null_mean  0.0132  0.0615  0.0496  0.0622  0.1032  0.0001
+share_lift_ge2_null_p975  0.0207  0.0731  0.0576  0.0712  0.1198  0.0015
+ks_lift_D_obs             0.4559  0.2978  0.3721  0.3589  0.1845  0.4028
+ks_lift_D_null_max        0.0395  0.0441  0.0316  0.0348  0.0679  0.0379
+ks_lift_p                  0.001   0.001   0.001   0.001   0.001   0.001
+ks_dist_D_obs             0.3377   0.273  0.3199  0.3254  0.2243  0.1446
+ks_dist_D_null_max        0.0137  0.0225  0.0132  0.0163   0.017    0.01
+ks_dist_p                  0.001   0.001   0.001   0.001   0.001   0.001
+families                    2596    1099    1848    2937    1523    3097
+list_len_mean             3.4788  3.4449  3.8009  3.1498  3.2626  4.4269
+list_len_median              3.0     3.0     3.0     3.0     3.0     4.0
+list_len_max                  18      21      33      18      41      22
+share_len1                0.0108  0.0864   0.072  0.2145   0.283  0.0345
+share_len_ge5             0.2296  0.2084  0.2911   0.206  0.2292  0.3855

@@ -1,0 +1,143 @@
+Antofagasta, SAE 2024: area-free type-market checks on far school pairs (stage 30, step 32; single null), per grade network
+
+Descriptive, no significance (spatial null singly constrained, KNOWN_ISSUES S9; in ANF strength misassigned 3.4-5.3%).
+
+Definitions (pre-specified replication baseline):
+  Pairs i<j of the grade network (all schools, rural included); A = stage-10 weights,
+  k = strengths, m = sum_{i<j} A_ij, D = great-circle distance (km).
+  copay = school_flags(...).copay == 1 (SAE offer, con_copago in any course of the grade); missing = not copay.
+  Classes: CC both copay, CF exactly one copay, FF neither.
+  Nulls: spatial P_ij = k_i k_j F_ij (singly constrained, 20 equal-count distance bins, saved by step 30); Newman = zero-diagonal configuration expectation x_i x_j, row sums = k_i (S12).
+  1. Far-pair excess R_X(d) = sum A_ij / sum P_ij over class-X pairs with D_ij >= d.
+  2. Co-assignment S_X(d) = share of class-X pairs with D_ij >= d in the same community
+     (spatial: best-Q partition of step 30; spatial_ensemble: 100-seed average; raw_leiden: stage 10); contrasts CC-CF, CC-FF.
+  Key d: 0; the city's stage-20 axis cut (14 km); the grade's median pair distance.
+  Sparse cell (*): < 10 pairs, or expected weight < 5 (excess).
+  The CSV also has every whole km and banded sets [d, d+2) km.
+
+[prek] Pre-K: 41 schools, 11 copay (missing 0); pairs CC 55, CF 330, FF 435; median pair distance 4.28 km, CC p75 8.45 km, farthest 28.9 km
+  far-pair excess R_X(d) = observed / expected weight, D_ij >= d (pairs; observed weight); * sparse
+    d               null          CC                        CF                        FF                        
+    d0 = 0          spatial       1.43  (55; 6262)          0.48  (330; 3588)         1.61  (435; 5131)         
+    d0 = 0          newman        1.49  (55; 6262)          0.46  (330; 3588)         1.68  (435; 5131)         
+    cut = 14        spatial       n/a (0 pairs)             0.78  (12; 33)            1.35  (30; 30)            
+    cut = 14        newman        n/a (0 pairs)             0.54  (12; 33)            0.91  (30; 30)            
+    median = 4.28   spatial       1.89  (30; 1659)          0.49  (174; 689)          0.89  (206; 510)          
+    median = 4.28   newman        0.71  (30; 1659)          0.17  (174; 689)          0.34  (206; 510)          
+  co-assignment: share of pairs with D_ij >= d in the same community (pairs CC/CF/FF); * sparse
+    d               partition              CC      CF      FF      CC-CF   CC-FF   pairs
+    d0 = 0          spatial                1.00    0.10    0.41    +0.90   +0.59   55/330/435
+    d0 = 0          spatial_ensemble       1.00    0.10    0.41    +0.90   +0.59   55/330/435
+    d0 = 0          raw_leiden             0.38    0.08    0.40    +0.30   -0.02   55/330/435
+    cut = 14        spatial                n/a     1.00    0.07    n/a     n/a     0/12/30
+    cut = 14        spatial_ensemble       n/a     0.99    0.07    n/a     n/a     0/12/30
+    cut = 14        raw_leiden             n/a     0.33    0.00    n/a     n/a     0/12/30
+    median = 4.28   spatial                1.00    0.14    0.07    +0.86   +0.93   30/174/206
+    median = 4.28   spatial_ensemble       1.00    0.14    0.08    +0.86   +0.92   30/174/206
+    median = 4.28   raw_leiden             0.00    0.04    0.06    -0.04   -0.06   30/174/206
+
+[k] Kinder: 47 schools, 13 copay (missing 0); pairs CC 78, CF 442, FF 561; median pair distance 4.14 km, CC p75 8.03 km, farthest 28.9 km
+  far-pair excess R_X(d) = observed / expected weight, D_ij >= d (pairs; observed weight); * sparse
+    d               null          CC                        CF                        FF                        
+    d0 = 0          spatial       1.43  (78; 3246)          0.50  (442; 1812)         1.64  (561; 2114)         
+    d0 = 0          newman        1.38  (78; 3246)          0.50  (442; 1812)         1.74  (561; 2114)         
+    cut = 14        spatial       n/a (0 pairs)             1.37  (14; 8)             2.04* (34; 7)             
+    cut = 14        newman        n/a (0 pairs)             0.59  (14; 8)             0.91  (34; 7)             
+    median = 4.14   spatial       1.88  (42; 1073)          0.40  (232; 339)          1.00  (267; 273)          
+    median = 4.14   newman        0.86  (42; 1073)          0.19  (232; 339)          0.49  (267; 273)          
+  co-assignment: share of pairs with D_ij >= d in the same community (pairs CC/CF/FF); * sparse
+    d               partition              CC      CF      FF      CC-CF   CC-FF   pairs
+    d0 = 0          spatial                0.62    0.08    0.73    +0.53   -0.12   78/442/561
+    d0 = 0          spatial_ensemble       0.62    0.08    0.73    +0.53   -0.11   78/442/561
+    d0 = 0          raw_leiden             0.46    0.24    0.47    +0.23   -0.01   78/442/561
+    cut = 14        spatial                n/a     0.79    0.06    n/a     n/a     0/14/34
+    cut = 14        spatial_ensemble       n/a     0.79    0.06    n/a     n/a     0/14/34
+    cut = 14        raw_leiden             n/a     0.50    0.38    n/a     n/a     0/14/34
+    median = 4.14   spatial                0.62    0.11    0.57    +0.51   +0.05   42/232/267
+    median = 4.14   spatial_ensemble       0.62    0.11    0.57    +0.51   +0.05   42/232/267
+    median = 4.14   raw_leiden             0.00    0.05    0.21    -0.05   -0.21   42/232/267
+
+[b1] 1° básico: 60 schools, 19 copay (missing 0); pairs CC 171, CF 779, FF 820; median pair distance 4.13 km, CC p75 7.72 km, farthest 28.9 km
+  far-pair excess R_X(d) = observed / expected weight, D_ij >= d (pairs; observed weight); * sparse
+    d               null          CC                        CF                        FF                        
+    d0 = 0          spatial       1.29  (171; 6831)         0.60  (779; 4104)         1.52  (820; 3681)         
+    d0 = 0          newman        1.29  (171; 6831)         0.57  (779; 4104)         1.70  (820; 3681)         
+    cut = 14        spatial       n/a (0 pairs)             0.71* (20; 3)             4.19* (42; 13)            
+    cut = 14        newman        n/a (0 pairs)             0.20  (20; 3)             1.23  (42; 13)            
+    median = 4.13   spatial       1.68  (88; 1730)          0.59  (397; 868)          0.72  (400; 281)          
+    median = 4.13   newman        0.61  (88; 1730)          0.24  (397; 868)          0.31  (400; 281)          
+  co-assignment: share of pairs with D_ij >= d in the same community (pairs CC/CF/FF); * sparse
+    d               partition              CC      CF      FF      CC-CF   CC-FF   pairs
+    d0 = 0          spatial                0.63    0.08    0.41    +0.55   +0.22   171/779/820
+    d0 = 0          spatial_ensemble       0.63    0.08    0.41    +0.56   +0.23   171/779/820
+    d0 = 0          raw_leiden             0.40    0.27    0.34    +0.13   +0.06   171/779/820
+    cut = 14        spatial                n/a     0.10    0.52    n/a     n/a     0/20/42
+    cut = 14        spatial_ensemble       n/a     0.09    0.52    n/a     n/a     0/20/42
+    cut = 14        raw_leiden             n/a     0.15    0.40    n/a     n/a     0/20/42
+    median = 4.13   spatial                0.57    0.05    0.16    +0.52   +0.41   88/397/400
+    median = 4.13   spatial_ensemble       0.57    0.05    0.17    +0.52   +0.40   88/397/400
+    median = 4.13   raw_leiden             0.00    0.04    0.09    -0.04   -0.09   88/397/400
+
+[b2_6] 2°–6° básico: 60 schools, 19 copay (missing 0); pairs CC 171, CF 779, FF 820; median pair distance 4.13 km, CC p75 7.72 km, farthest 28.9 km
+  far-pair excess R_X(d) = observed / expected weight, D_ij >= d (pairs; observed weight); * sparse
+    d               null          CC                        CF                        FF                        
+    d0 = 0          spatial       1.27  (171; 9023)         0.51  (779; 3558)         1.84  (820; 3459)         
+    d0 = 0          newman        1.25  (171; 9023)         0.49  (779; 3558)         2.12  (820; 3459)         
+    cut = 14        spatial       n/a (0 pairs)             1.07  (20; 8)             1.39* (42; 5)             
+    cut = 14        newman        n/a (0 pairs)             0.32  (20; 8)             0.43  (42; 5)             
+    median = 4.13   spatial       1.51  (88; 1908)          0.53  (397; 735)          0.98  (400; 282)          
+    median = 4.13   newman        0.50  (88; 1908)          0.20  (397; 735)          0.39  (400; 282)          
+  co-assignment: share of pairs with D_ij >= d in the same community (pairs CC/CF/FF); * sparse
+    d               partition              CC      CF      FF      CC-CF   CC-FF   pairs
+    d0 = 0          spatial                0.63    0.11    0.77    +0.52   -0.14   171/779/820
+    d0 = 0          spatial_ensemble       0.59    0.10    0.77    +0.49   -0.18   171/779/820
+    d0 = 0          raw_leiden             0.40    0.11    0.41    +0.29   -0.01   171/779/820
+    cut = 14        spatial                n/a     0.80    0.05    n/a     n/a     0/20/42
+    cut = 14        spatial_ensemble       n/a     0.72    0.03    n/a     n/a     0/20/42
+    cut = 14        raw_leiden             n/a     0.25    0.00    n/a     n/a     0/20/42
+    median = 4.13   spatial                0.57    0.12    0.64    +0.45   -0.07   88/397/400
+    median = 4.13   spatial_ensemble       0.55    0.11    0.64    +0.44   -0.09   88/397/400
+    median = 4.13   raw_leiden             0.00    0.04    0.08    -0.04   -0.08   88/397/400
+
+[b7_8] 7°–8° básico: 60 schools, 20 copay (missing 0); pairs CC 190, CF 800, FF 780; median pair distance 4.15 km, CC p75 8.02 km, farthest 28.9 km
+  far-pair excess R_X(d) = observed / expected weight, D_ij >= d (pairs; observed weight); * sparse
+    d               null          CC                        CF                        FF                        
+    d0 = 0          spatial       1.17  (190; 6643)         0.57  (800; 2458)         2.23  (780; 1679)         
+    d0 = 0          newman        1.16  (190; 6643)         0.57  (800; 2458)         2.27  (780; 1679)         
+    cut = 14        spatial       n/a (0 pairs)             1.01  (21; 8)             0.00* (41; 0)             
+    cut = 14        newman        n/a (0 pairs)             0.51  (21; 8)             0.00* (41; 0)             
+    median = 4.15   spatial       1.25  (99; 1928)          0.57  (406; 721)          1.65  (380; 404)          
+    median = 4.15   newman        0.65  (99; 1928)          0.33  (406; 721)          1.01  (380; 404)          
+  co-assignment: share of pairs with D_ij >= d in the same community (pairs CC/CF/FF); * sparse
+    d               partition              CC      CF      FF      CC-CF   CC-FF   pairs
+    d0 = 0          spatial                0.61    0.06    0.81    +0.54   -0.21   190/800/780
+    d0 = 0          spatial_ensemble       0.54    0.06    0.79    +0.48   -0.25   190/800/780
+    d0 = 0          raw_leiden             0.48    0.05    0.81    +0.43   -0.33   190/800/780
+    cut = 14        spatial                n/a     0.76    0.05    n/a     n/a     0/21/41
+    cut = 14        spatial_ensemble       n/a     0.64    0.02    n/a     n/a     0/21/41
+    cut = 14        raw_leiden             n/a     0.43    0.02    n/a     n/a     0/21/41
+    median = 4.15   spatial                0.55    0.09    0.68    +0.46   -0.13   99/406/380
+    median = 4.15   spatial_ensemble       0.52    0.08    0.67    +0.44   -0.15   99/406/380
+    median = 4.15   raw_leiden             0.00    0.05    0.68    -0.05   -0.68   99/406/380
+
+[medio1] 1° medio: 37 schools, 22 copay (missing 0); pairs CC 231, CF 330, FF 105; median pair distance 4.62 km, CC p75 7.69 km, farthest 15.1 km
+  far-pair excess R_X(d) = observed / expected weight, D_ij >= d (pairs; observed weight); * sparse
+    d               null          CC                        CF                        FF                        
+    d0 = 0          spatial       1.34  (231; 13898)        0.58  (330; 9516)         1.53  (105; 9689)         
+    d0 = 0          newman        1.36  (231; 13898)        0.56  (330; 9516)         1.61  (105; 9689)         
+    cut = 14        spatial       n/a (0 pairs)             0.48* (1; 5)              1.27* (1; 9)              
+    cut = 14        newman        n/a (0 pairs)             0.26* (1; 5)              0.70* (1; 9)              
+    median = 4.62   spatial       1.31  (115; 4692)         0.55  (159; 2882)         1.54  (59; 3547)          
+    median = 4.62   newman        0.91  (115; 4692)         0.38  (159; 2882)         1.18  (59; 3547)          
+  co-assignment: share of pairs with D_ij >= d in the same community (pairs CC/CF/FF); * sparse
+    d               partition              CC      CF      FF      CC-CF   CC-FF   pairs
+    d0 = 0          spatial                0.91    0.29    0.58    +0.62   +0.33   231/330/105
+    d0 = 0          spatial_ensemble       0.91    0.29    0.58    +0.62   +0.33   231/330/105
+    d0 = 0          raw_leiden             0.46    0.20    0.47    +0.26   -0.01   231/330/105
+    cut = 14        spatial                n/a     1.00*   0.00*   n/a     n/a     0/1/1
+    cut = 14        spatial_ensemble       n/a     0.99*   0.01*   n/a     n/a     0/1/1
+    cut = 14        raw_leiden             n/a     0.00*   0.00*   n/a     n/a     0/1/1
+    median = 4.62   spatial                0.89    0.36    0.54    +0.53   +0.34   115/159/59
+    median = 4.62   spatial_ensemble       0.89    0.36    0.54    +0.53   +0.34   115/159/59
+    median = 4.62   raw_leiden             0.00    0.09    0.39    -0.09   -0.39   115/159/59
+

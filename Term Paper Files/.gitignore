@@ -1,0 +1,28 @@
+# Never track downloaded raw data, processed intermediates, or Monte Carlo arrays
+data/
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.rar
+*.xlsx
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS junk
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz

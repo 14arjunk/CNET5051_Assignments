@@ -1,0 +1,22 @@
+Gran Concepción (CCP_2024), SAE 2024: trimmed [d_ov_p05, d_ov_p95] border exp(beta)
+Script: src/30_spatial_null/35_gravity_diagnostics.py (outline_5050.md item 11)
+
+Definitions:
+  - Trimmed support: pairs with d_ov_p05 <= d_ij <= d_ov_p95, where
+    d_ov_p05 = max(q05 within, q05 cross) and d_ov_p95 = min(q95 within, q95 cross)
+    (identical to shared.spatial.overlap_support and spatial_beta_<CODE>_<year>.csv).
+  - Model: doubly constrained monotone_spline + comuna border beta, refitted on the
+    trimmed pair mask with interior knots recomputed on trimmed pair distances.
+  - Uncertainty: B = 400 household-cluster bootstrap (F1 sibling
+    clusters, matching stage 30 S13); 95% percentile CI [ci_lo, ci_hi].
+  NOTE: underidentified trimmed window (n_pairs_active <= n_params) in: medio1. In that grade within_p95 barely exceeds cross_p05, collapsing [d_ov_p05, d_ov_p95] to a tiny sliver with fewer active pairs than model parameters; treat its trimmed estimate as non-identifiable.
+  NOTE: point fit max_row_err >= 1e-9 in: b1 (check max_row_err and n_on_bound).
+
+== Side-by-side comparison: full vs common-support (ov) vs trimmed [p05, p95] ==
+  spec  d_ov_p05_km  d_ov_p95_km  n_pairs_trimmed  n_pairs_active  weight_share_trimmed  exp_beta_full  exp_beta_ov  exp_beta_trimmed  ci_lo      ci_hi  boot_n_valid  converged  underidentified
+  prek        6.081       13.380             7046            3688                 0.105          0.167        0.168             0.163  0.092      0.233           400       True            False
+     k        5.736        7.879             1778             371                 0.081          0.197        0.201             0.174  0.044 210239.953           390       True            False
+    b1        5.844        7.917             2128             599                 0.065          0.180        0.178             0.067  0.000      0.213           252      False            False
+  b2_6        5.917        8.923             2833            1014                 0.092          0.228        0.256             0.388  0.214      0.758           398       True            False
+  b7_8        5.681        9.735             2805            1029                 0.134          0.256        0.279             0.175  0.119      0.259           400       True            False
+medio1        5.789        5.930               55              46                 0.014          0.311        0.394           276.045  0.059 584655.553           391       True             True

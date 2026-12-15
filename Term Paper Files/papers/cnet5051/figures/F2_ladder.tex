@@ -1,0 +1,25 @@
+% CNET 5051 Figure F2: the null-model ladder and the margins each rung fixes.
+% Standalone preview (pdflatex F2_ladder.tex). The table itself lives in F2_ladder_body.tex,
+% which the paper \inputs; here it is set in a 6.5in box so the preview matches the paper's
+% text width (geometry margin=1in on letter paper).
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage[table]{xcolor}
+\definecolor{exact}{HTML}{2E7D4F}
+\definecolor{expect}{HTML}{D0743C}
+\definecolor{free}{HTML}{9A9A94}
+\newcommand{\EX}{\textcolor{exact}{\textbf{exact}}}
+\newcommand{\EV}{\textcolor{expect}{\textbf{in expectation}}}
+\newcommand{\NO}{\textcolor{free}{free}}
+\newcommand{\NA}{\textcolor{free}{n/a}}
+\begin{document}
+\begin{minipage}{6.5in}
+\input{F2_ladder_body.tex}
+\end{minipage}
+\end{document}

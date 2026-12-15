@@ -1,0 +1,236 @@
+Iquique + Alto Hospicio, SAE 2024: doubly constrained smooth gravity null (f = monotone_spline, CV-selected; P_ij = x_i x_j f(d_ij), row sums = k_i, n_iterations=-1; joint comuna border beta + B=400 household-cluster bootstrap), per grade network; off-diagonal Q_spa (S1)
+
+[prek] Pre-K: 43 schools, 445 edges; raw Leiden (stage 10): 3 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 505452440646.0x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=99, max row err=6.96e-11, n_on_bound=1); balancing factors a_i: p10=0.73, med=1.00, p90=1.90, range=[0.67, 3.11]
+  check, constant f (Newman): best off-diagonal Q_spa 0.5122; communities per seed {3: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.1292; communities per seed {5: 100}; stability ARI 0.983
+    vs raw Leiden: ARI 0.454
+    crosstab (rows = spatial, cols = raw):
+raw   1   2  3
+spa           
+1    10   0  0
+2    11   1  0
+3     0  12  0
+4     0   8  0
+5     0   0  1
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       10      1156   -20.231     0.704       0.550     10            0.000
+2       12      1233   -20.237     0.669       0.454     12            0.833
+3       12      1212   -20.268     0.726       0.724     12            0.917
+4        8      1804   -20.271     0.794       0.677      8            1.000
+5        1         5   -21.114     0.753       0.800      1            0.000
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       10          0            0              0        10             0            0          0
+    2       12         10            2              0         8             4            0          2
+    3       12         11            0              0        12             0            0          6
+    4        8          8            0              0         8             0            0          4
+    5        1          0            0              0         1             0            0          0
+    median within-community distance (km): C1 1.7, C2 3.0, C3 2.2, C4 1.4
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1041; communities per seed {4: 100}; stability ARI 0.959
+    RQ2 vs RQ1 spatial: ARI 0.400; vs raw Leiden: ARI 0.053
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.047 [95% CI 0.029, 0.071] (beta = -3.056; 400/400 valid; row err 1.2e-10, cross err 2.2e-16)
+    common support: [1.87, 96.39] km (p05-p95 [3.00, 8.81] km; 73.5% pairs, 20.8% weight; within 19.8%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.039 [95% CI 0.022, 0.058] (beta_ov = -3.244; 400/400 valid)
+    f-form sens   : exp=0.066, power=0.053, exp_power=0.053, monotone_spline=0.047, spline_free=0.032
+    secondary comuna metrics (RQ1): ARI=0.421, NMI=0.571, multi-comuna comm=1 (1 minority schools); cross share obs=0.0125, obs/exp Newman=0.025, smooth spatial=0.174
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[k] Kinder: 48 schools, 466 edges; raw Leiden (stage 10): 3 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 57.3x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=98, max row err=8.70e-11, n_on_bound=0); balancing factors a_i: p10=0.82, med=1.00, p90=1.49, range=[0.76, 18.34]
+  check, constant f (Newman): best off-diagonal Q_spa 0.5016; communities per seed {3: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2634; communities per seed {4: 5, 5: 95}; stability ARI 0.906
+    vs raw Leiden: ARI 0.577
+    crosstab (rows = spatial, cols = raw):
+raw   1  2   3
+spa           
+1    17  0   0
+2     0  0   6
+3     0  1   0
+4     0  0  16
+5     8  0   0
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       17       383   -20.232     0.695       0.512     17            0.235
+2        6        84   -20.255     0.674       0.464      6            1.000
+3        1         1   -20.262     0.600       1.000      1            1.000
+4       16       965   -20.273     0.784       0.679     16            0.938
+5        8       776   -20.302     0.634       0.423      8            0.875
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       17          4            0              0        16             1            0          0
+    2        6          6            0              0         6             0            0          0
+    3        1          1            0              0         1             0            0          0
+    4       16         15            0              0        16             0            0         11
+    5        8          7            5              0         3             5            0          2
+    median within-community distance (km): C1 1.9, C2 1.7, C4 1.6, C5 7.6
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.2061; communities per seed {4: 1, 5: 36, 6: 63}; stability ARI 0.765
+    RQ2 vs RQ1 spatial: ARI 0.357; vs raw Leiden: ARI 0.105
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.058 [95% CI 0.018, 0.114] (beta = -2.848; 400/400 valid; row err 3.8e-10, cross err 3.3e-16)
+    common support: [1.87, 51.46] km (p05-p95 [2.94, 8.72] km; 74.5% pairs, 35.2% weight; within 33.0%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.059 [95% CI 0.016, 0.109] (beta_ov = -2.822; 400/400 valid)
+    f-form sens   : exp=0.062, power=0.061, exp_power=0.061, monotone_spline=0.058, spline_free=0.055
+    secondary comuna metrics (RQ1): ARI=0.545, NMI=0.670, multi-comuna comm=0 (0 minority schools); cross share obs=0.0330, obs/exp Newman=0.064, smooth spatial=0.169
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[b1] 1° básico: 75 schools, 1,129 edges; raw Leiden (stage 10): 2 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 4168.4x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=171, max row err=9.79e-11, n_on_bound=0); balancing factors a_i: p10=0.77, med=1.00, p90=1.71, range=[0.70, 878.87]
+  check, constant f (Newman): best off-diagonal Q_spa 0.5066; communities per seed {2: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2148; communities per seed {4: 4, 5: 96}; stability ARI 0.991
+    vs raw Leiden: ARI 0.555
+    crosstab (rows = spatial, cols = raw):
+raw   1   2
+spa        
+1    10   0
+2     0  10
+3    37   0
+4     0   8
+5     0  10
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       10      1434   -20.234     0.582       0.406     10            1.000
+2       10       855   -20.258     0.731       0.711     10            1.000
+3       37      1883   -20.268     0.714       0.522     37            0.568
+4        8      1391   -20.271     0.794       0.668      8            1.000
+5       10       782   -20.280     0.721       0.671     10            0.900
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       10         10           10              0         0            10            0          1
+    2       10         10            0              0        10             0            0          3
+    3       37         21            4              0        33             4            0          2
+    4        8          8            0              0         8             0            0          4
+    5       10          9            0              0        10             0            0          6
+    median within-community distance (km): C1 2.7, C2 1.3, C3 2.4, C4 1.4, C5 1.4
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1872; communities per seed {4: 87, 5: 13}; stability ARI 0.854
+    RQ2 vs RQ1 spatial: ARI 0.465; vs raw Leiden: ARI 0.155
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.044 [95% CI 0.028, 0.064] (beta = -3.117; 400/400 valid; row err 1.9e-10, cross err 0.0e+00)
+    common support: [1.84, 96.39] km (p05-p95 [2.92, 10.14] km; 73.5% pairs, 25.4% weight; within 24.0%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.056 [95% CI 0.036, 0.080] (beta_ov = -2.888; 400/400 valid)
+    f-form sens   : exp=0.055, power=0.051, exp_power=0.051, monotone_spline=0.044, spline_free=0.043
+    secondary comuna metrics (RQ1): ARI=0.555, NMI=0.643, multi-comuna comm=0 (0 minority schools); cross share obs=0.0172, obs/exp Newman=0.034, smooth spatial=0.142
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[b2_6] 2°–6° básico: 76 schools, 1,182 edges; raw Leiden (stage 10): 2 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 1134.4x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=274, max row err=5.95e-11, n_on_bound=0); balancing factors a_i: p10=0.70, med=1.00, p90=1.45, range=[0.62, 296.81]
+  check, constant f (Newman): best off-diagonal Q_spa 0.4671; communities per seed {2: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.1790; communities per seed {4: 100}; stability ARI 0.947
+    vs raw Leiden: ARI 0.532
+    crosstab (rows = spatial, cols = raw):
+raw   1   2
+spa        
+1    32   0
+2     0  19
+3     0   9
+4    16   0
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       32      1569   -20.254     0.716       0.505     32            0.531
+2       19      2055   -20.269     0.714       0.678     19            0.947
+3        9      3240   -20.270     0.810       0.705      9            1.000
+4       16      2109   -20.276     0.630       0.413     16            0.938
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       32         17            3              0        29             3            0          2
+    2       19         18            0              0        19             0            0          7
+    3        9          9            0              0         9             0            0          6
+    4       16         15           11              0         5            11            0          1
+    median within-community distance (km): C1 1.6, C2 2.0, C3 1.5, C4 4.1
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1340; communities per seed {4: 81, 5: 19}; stability ARI 0.847
+    RQ2 vs RQ1 spatial: ARI 0.599; vs raw Leiden: ARI 0.257
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.035 [95% CI 0.024, 0.050] (beta = -3.340; 400/400 valid; row err 5.5e-11, cross err 4.4e-16)
+    common support: [1.84, 96.39] km (p05-p95 [2.87, 10.09] km; 74.1% pairs, 30.0% weight; within 28.9%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.037 [95% CI 0.025, 0.054] (beta_ov = -3.298; 400/400 valid)
+    f-form sens   : exp=0.039, power=0.039, exp_power=0.039, monotone_spline=0.035, spline_free=0.035
+    secondary comuna metrics (RQ1): ARI=0.532, NMI=0.675, multi-comuna comm=0 (0 minority schools); cross share obs=0.0161, obs/exp Newman=0.035, smooth spatial=0.114
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[b7_8] 7°–8° básico: 71 schools, 1,164 edges; raw Leiden (stage 10): 2 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 152.0x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=179, max row err=7.14e-11, n_on_bound=0); balancing factors a_i: p10=0.68, med=1.00, p90=1.44, range=[0.61, 69.73]
+  check, constant f (Newman): best off-diagonal Q_spa 0.4421; communities per seed {2: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.1766; communities per seed {4: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 0.608
+    crosstab (rows = spatial, cols = raw):
+raw   1   2
+spa        
+1    11   0
+2    35   0
+3     0   6
+4     0  19
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       11       969   -20.239     0.583       0.412     11            1.000
+2       35       985   -20.246     0.719       0.505     35            0.514
+3        6      2459   -20.268     0.791       0.676      6            0.833
+4       19      1493   -20.269     0.745       0.699     19            0.947
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       11         11           11              0         0            11            0          1
+    2       35         18            3              0        32             3            0          3
+    3        6          5            0              0         6             0            0          5
+    4       19         18            0              0        19             0            0         10
+    median within-community distance (km): C1 3.1, C2 2.3, C3 1.3, C4 1.7
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1407; communities per seed {3: 87, 4: 13}; stability ARI 0.861
+    RQ2 vs RQ1 spatial: ARI 0.390; vs raw Leiden: ARI 0.154
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.094 [95% CI 0.065, 0.136] (beta = -2.361; 400/400 valid; row err 4.0e-10, cross err 1.1e-16)
+    common support: [1.85, 51.46] km (p05-p95 [2.88, 8.64] km; 72.9% pairs, 32.5% weight; within 28.9%, cross 100.0%)
+    common-sup est: exp(beta_ov) = 0.091 [95% CI 0.060, 0.133] (beta_ov = -2.392; 400/400 valid)
+    f-form sens   : exp=0.100, power=0.097, exp_power=0.097, monotone_spline=0.094, spline_free=0.093
+    secondary comuna metrics (RQ1): ARI=0.608, NMI=0.702, multi-comuna comm=0 (0 minority schools); cross share obs=0.0508, obs/exp Newman=0.109, smooth spatial=0.304
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+
+[medio1] 1° medio: 49 schools, 867 edges; raw Leiden (stage 10): 3 communities
+  smooth f(d) = monotone_spline (CV-selected): f(d_bin1)/f(d_bin20) = 18.7x (strictly positive; 0 zero bins)
+  RQ1 doubly constrained fit (no beta): converged=True (lbfgs=53, max row err=5.37e-11, n_on_bound=0); balancing factors a_i: p10=0.92, med=1.00, p90=1.41, range=[0.85, 1.98]
+  check, constant f (Newman): best off-diagonal Q_spa 0.4921; communities per seed {3: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+  spatial null: best off-diagonal Q_spa 0.2602; communities per seed {3: 100}; stability ARI 1.000
+    vs raw Leiden: ARI 1.000
+    crosstab (rows = spatial, cols = raw):
+raw  1   2   3
+spa           
+1    9   0   0
+2    0  23   0
+3    0   0  17
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9      2375   -20.232     0.738       0.580      9            0.111
+2       23      2528   -20.238     0.663       0.462     23            1.000
+3       17      3616   -20.271     0.792       0.747     17            0.882
+    composition (spatial null; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          1            0              0         9             0            0          6
+    2       23         23           12              0        11            12            0          1
+    3       17         15            0              0        17             0            0         15
+    median within-community distance (km): C1 2.7, C2 2.7, C3 1.6
+  spatial null + beta (RQ2): best off-diagonal Q_spa 0.1664; communities per seed {4: 11, 5: 89}; stability ARI 0.957
+    RQ2 vs RQ1 spatial: ARI 0.404; vs raw Leiden: ARI 0.404
+  HEADLINE RQ1 border effect (joint Poisson gravity, monotone_spline, B=400 household-cluster bootstrap):
+    full sample   : exp(beta) = 0.068 [95% CI 0.053, 0.084] (beta = -2.688; 400/400 valid; row err 5.0e-10, cross err 0.0e+00)
+    common support: [1.85, 9.62] km (p05-p95 [2.66, 8.23] km; 72.4% pairs, 42.2% weight; within 39.4%, cross 95.4%)
+    common-sup est: exp(beta_ov) = 0.068 [95% CI 0.055, 0.083] (beta_ov = -2.687; 400/400 valid)
+    f-form sens   : exp=0.070, power=0.068, exp_power=0.068, monotone_spline=0.068, spline_free=0.068
+    secondary comuna metrics (RQ1): ARI=0.655, NMI=0.769, multi-comuna comm=0 (0 minority schools); cross share obs=0.0493, obs/exp Newman=0.096, smooth spatial=0.242
+    caveat: beta measures 'the border' (coincides with SLEP, social sorting, physical barriers, and averages unlike borders in VAP/CCP), not an administrative cause.
+

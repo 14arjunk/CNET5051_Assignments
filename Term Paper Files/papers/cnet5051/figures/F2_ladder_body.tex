@@ -1,0 +1,32 @@
+% CNET 5051 Figure F2 body: the null-model ladder and the margins each rung fixes.
+% Sized to \linewidth (tabularx), so it fits the 6.5in text block of the paper.
+% Needs booktabs, array, tabularx, xcolor and the \EX \EV \NO \NA macros (../preamble.tex).
+% Used by Kumar_5051.tex (\input inside a table float) and by F2_ladder.tex (standalone).
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\renewcommand{\EV}{\textcolor{expect}{\textbf{expected}}}% local: narrow columns
+\begin{tabularx}{\linewidth}{@{}l
+    >{\raggedright\arraybackslash\hsize=1.9\hsize}X
+    *{6}{>{\centering\arraybackslash\hsize=0.85\hsize}X}@{}}
+\toprule
+ & Null & List length $k_f$ & Popularity $p_i$ & Strength $s_i$ & School distance & Home distance & Comuna border \\
+\midrule
+Rung 1 & Curveball shuffle of the family--school matrix & \EX & \EX & \NO & \NO & \NO & \NO \\
+\addlinespace
+ & Strength only (constant decay) & \NA & \NA & \EV & \NO & \NA & \NO \\
+Rung 2 & Doubly constrained gravity, smooth monotone decay $f(d_{ij})$ & \NA & \NA & \EV$^{a}$ & \textcolor{expect}{\textbf{modelled}} & \NA & optional $\beta^{c}$ \\
+\addlinespace
+ & Popularity only (flat home decay) & \EX & \EV & \NO & \NO & \NO & \NO \\
+Rung 3 & Home location, conditional Poisson with binned decay $g(d_{fs})$, overall or by SES group & \EX & \EV & \NO$^{b}$ & \NO & \EV & \NO \\
+\bottomrule
+\end{tabularx}
+
+\vspace{3pt}
+\noindent\parbox{\linewidth}{\raggedright
+\textcolor{exact}{\textbf{exact}} = fixed in every draw, \textcolor{expect}{\textbf{expected}} = matched in expectation, \textcolor{free}{free} = not constrained.
+$^{a}$~The fitted expectation matches every school's strength exactly. The Poisson draws generated from it for the distribution tests match strength only on average. Rung 2 has no family layer, so list length and popularity are not defined.
+$^{b}$~The home-location null does not match projected strength, so copay schools, whose applicants list more schools, can show excess co-listing that comes from the margin.
+$^{c}$~When fitted, $\beta$ makes the expected cross-comuna total equal the observed one.}
+}

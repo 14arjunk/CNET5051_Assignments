@@ -1,0 +1,59 @@
+Iquique + Alto Hospicio, SAE 2024: Stage 30 Step 1c diagnostics (double spatial null)
+  Balancing factors a_i = x_i / k_i (double null) and 100-seed Leiden ensemble stability.
+  K_eff = exp(-sum_c p_c ln p_c) (Hill-1, weighted by school listing count `popularity`;
+  matches docs/statistics_review.md §3(e)). No consensus partition is constructed.
+
+[prek] Pre-K (43 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 6.96e-11; a_i p10=0.73, med=1.00, p90=1.90 (max/min 4.7x); Spearman(a_i, mean_dist) = +0.279
+  highest a_i / med: 12762 (IQUIQUE, 3.11x, d̄=7.3km), 40295 (IQUIQUE, 3.07x, d̄=7.1km), 40422 (ALTO HOSPICIO, 2.14x, d̄=7.8km)
+  lowest  a_i / med: 12726 (ALTO HOSPICIO, 0.67x, d̄=5.8km), 12691 (ALTO HOSPICIO, 0.68x, d̄=5.7km), 12634 (ALTO HOSPICIO, 0.70x, d̄=5.9km)
+  off-diagonal Q_spa: best 0.1292 (min 0.1262, med 0.1262, 3/100 within 1% of best)
+  communities K: best 5, range 5–5, mode 5 (100%), counts {5: 100}
+  K_eff (listings): best 3.95, med 3.93 [p10 3.93, p90 3.93, range 3.93–3.95] (schools-weighted: best 4.27, med 4.21)
+  co-assignment: mean ARI vs best 0.722 (min 0.716); pairs always same 18.1%, always diff 71.9%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.020 bits
+
+[k] Kinder (48 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.70e-11; a_i p10=0.82, med=1.00, p90=1.49 (max/min 24.1x); Spearman(a_i, mean_dist) = +0.394
+  highest a_i / med: 10916 (IQUIQUE, 18.34x, d̄=50.7km), 132 (IQUIQUE, 1.87x, d̄=6.1km), 40422 (ALTO HOSPICIO, 1.75x, d̄=6.6km)
+  lowest  a_i / med: 12726 (ALTO HOSPICIO, 0.76x, d̄=4.6km), 12634 (ALTO HOSPICIO, 0.78x, d̄=4.7km), 12567 (ALTO HOSPICIO, 0.79x, d̄=4.6km)
+  off-diagonal Q_spa: best 0.2634 (min 0.2549, med 0.2634, 78/100 within 1% of best)
+  communities K: best 5, range 4–5, mode 5 (95%), counts {4: 5, 5: 95}
+  K_eff (listings): best 3.19, med 3.19 [p10 3.19, p90 3.53, range 2.80–3.66] (schools-weighted: best 3.95, med 3.95)
+  co-assignment: mean ARI vs best 0.944 (min 0.727); pairs always same 15.9%, always diff 59.3%, ambiguous [0.1,0.9] 9.9%, mean entropy 0.092 bits
+
+[b1] 1° básico (75 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.79e-11; a_i p10=0.77, med=1.00, p90=1.71 (max/min 1251.2x); Spearman(a_i, mean_dist) = +0.099
+  highest a_i / med: 12542 (IQUIQUE, 878.87x, d̄=95.8km), 10916 (IQUIQUE, 216.33x, d̄=51.1km), 132 (IQUIQUE, 2.85x, d̄=7.4km)
+  lowest  a_i / med: 117 (IQUIQUE, 0.70x, d̄=6.0km), 12588 (ALTO HOSPICIO, 0.71x, d̄=6.2km), 12726 (ALTO HOSPICIO, 0.73x, d̄=6.0km)
+  off-diagonal Q_spa: best 0.2148 (min 0.2066, med 0.2148, 97/100 within 1% of best)
+  communities K: best 5, range 4–5, mode 5 (96%), counts {4: 4, 5: 96}
+  K_eff (listings): best 4.75, med 4.75 [p10 4.75, p90 4.75, range 3.97–4.75] (schools-weighted: best 4.03, med 4.03)
+  co-assignment: mean ARI vs best 0.995 (min 0.917); pairs always same 28.3%, always diff 63.1%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.013 bits
+
+[b2_6] 2°–6° básico (76 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.95e-11; a_i p10=0.70, med=1.00, p90=1.45 (max/min 477.0x); Spearman(a_i, mean_dist) = +0.023
+  highest a_i / med: 12542 (IQUIQUE, 296.81x, d̄=95.7km), 10916 (IQUIQUE, 95.91x, d̄=51.0km), 132 (IQUIQUE, 2.43x, d̄=7.3km)
+  lowest  a_i / med: 12588 (ALTO HOSPICIO, 0.62x, d̄=6.1km), 12691 (ALTO HOSPICIO, 0.63x, d̄=5.8km), 12726 (ALTO HOSPICIO, 0.65x, d̄=6.0km)
+  off-diagonal Q_spa: best 0.1790 (min 0.1744, med 0.1790, 73/100 within 1% of best)
+  communities K: best 4, range 4–4, mode 4 (100%), counts {4: 100}
+  K_eff (listings): best 3.86, med 3.86 [p10 3.51, p90 3.86, range 3.13–3.86] (schools-weighted: best 3.64, med 3.64)
+  co-assignment: mean ARI vs best 0.968 (min 0.841); pairs always same 20.3%, always diff 66.4%, ambiguous [0.1,0.9] 5.8%, mean entropy 0.052 bits
+
+[b7_8] 7°–8° básico (71 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 7.14e-11; a_i p10=0.68, med=1.00, p90=1.44 (max/min 113.4x); Spearman(a_i, mean_dist) = -0.081
+  highest a_i / med: 10916 (IQUIQUE, 69.73x, d̄=51.1km), 132 (IQUIQUE, 2.10x, d̄=6.2km), 106 (IQUIQUE, 1.80x, d̄=6.6km)
+  lowest  a_i / med: 12588 (ALTO HOSPICIO, 0.61x, d̄=5.1km), 12726 (ALTO HOSPICIO, 0.64x, d̄=4.9km), 12686 (ALTO HOSPICIO, 0.65x, d̄=5.5km)
+  off-diagonal Q_spa: best 0.1766 (min 0.1766, med 0.1766, 100/100 within 1% of best)
+  communities K: best 4, range 4–4, mode 4 (100%), counts {4: 100}
+  K_eff (listings): best 3.70, med 3.70 [p10 3.70, p90 3.70, range 3.70–3.70] (schools-weighted: best 3.32, med 3.32)
+  co-assignment: mean ARI vs best 1.000 (min 1.000); pairs always same 33.6%, always diff 66.4%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.000 bits
+
+[medio1] 1° medio (49 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 5.37e-11; a_i p10=0.92, med=1.00, p90=1.41 (max/min 2.3x); Spearman(a_i, mean_dist) = +0.265
+  highest a_i / med: 106 (IQUIQUE, 1.98x, d̄=5.8km), 132 (IQUIQUE, 1.95x, d̄=5.5km), 40422 (ALTO HOSPICIO, 1.56x, d̄=6.3km)
+  lowest  a_i / med: 12719 (ALTO HOSPICIO, 0.85x, d̄=4.5km), 12566 (ALTO HOSPICIO, 0.89x, d̄=4.4km), 131 (IQUIQUE, 0.91x, d̄=4.1km)
+  off-diagonal Q_spa: best 0.2602 (min 0.2602, med 0.2602, 100/100 within 1% of best)
+  communities K: best 3, range 3–3, mode 3 (100%), counts {3: 100}
+  K_eff (listings): best 2.95, med 2.95 [p10 2.95, p90 2.95, range 2.95–2.95] (schools-weighted: best 2.81, med 2.81)
+  co-assignment: mean ARI vs best 1.000 (min 1.000); pairs always same 36.1%, always diff 63.9%, ambiguous [0.1,0.9] 0.0%, mean entropy 0.000 bits
+

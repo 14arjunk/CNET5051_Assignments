@@ -1,0 +1,32 @@
+School strength under the singly constrained spatial null (KNOWN_ISSUES S9), SAE 2024
+Written by src/30_spatial_null/30c_single_null_strength.py from the saved `_single` nulls; definitions in its docstring.
+misassigned = Σ|e_i − k_i| / (2 Σ k_i); r_i = e_i / k_i; off20 = |r_i − 1| > 0.2.
+
+Ranges over the six grades, by area:
+  ANF: misassigned 3.4%–5.3%; schools off > 20% 3–9 (5%–22%); Spearman(r, mean distance) -0.89 to +0.23; doubly constrained misassigned max 7.9e-12
+  IQQ: misassigned 4.4%–13.8%; schools off > 20% 5–62 (10%–85%); Spearman(r, mean distance) -0.39 to +0.11; doubly constrained misassigned max 1.0e-11
+  LSC: misassigned 11.5%–17.3%; schools off > 20% 59–105 (61%–81%); Spearman(r, mean distance) -0.82 to -0.57; doubly constrained misassigned max 4.4e-13
+  VAP: misassigned 10.1%–17.8%; schools off > 20% 116–156 (46%–83%); Spearman(r, mean distance) -0.20 to +0.04; doubly constrained misassigned max 9.7e-13
+  CCP: misassigned 18.2%–26.0%; schools off > 20% 101–198 (72%–84%); Spearman(r, mean distance) -0.95 to -0.81; doubly constrained misassigned max 4.1e-13
+
+Σe / Σk by comuna, range over the six grades (pooled over grades):
+  ANF ANTOFAGASTA: 1.00–1.00 (1.00)
+  IQQ IQUIQUE: 0.69–0.96 (0.85)
+  IQQ ALTO HOSPICIO: 1.04–1.17 (1.12)
+  LSC LA SERENA: 1.15–1.19 (1.17)
+  LSC COQUIMBO: 0.56–0.80 (0.68)
+  VAP VALPARAÍSO: 0.72–1.29 (1.16)
+  VAP CONCÓN: 0.21–0.38 (0.29)
+  VAP VIÑA DEL MAR: 0.86–1.09 (1.04)
+  VAP QUILPUÉ: 0.64–1.00 (0.80)
+  VAP VILLA ALEMANA: 0.63–1.36 (0.93)
+  CCP CONCEPCIÓN: 1.48–1.73 (1.61)
+  CCP CORONEL: 0.32–0.95 (0.70)
+  CCP CHIGUAYANTE: 0.33–0.53 (0.48)
+  CCP HUALQUI: 0.04–0.13 (0.11)
+  CCP LOTA: 0.07–0.25 (0.21)
+  CCP PENCO: 0.32–0.48 (0.40)
+  CCP SAN PEDRO DE LA PAZ: 0.85–0.97 (0.91)
+  CCP TALCAHUANO: 0.55–0.98 (0.75)
+  CCP TOMÉ: 0.05–0.21 (0.18)
+  CCP HUALPÉN: 0.94–1.31 (1.13)

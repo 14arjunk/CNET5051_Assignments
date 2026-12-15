@@ -1,0 +1,309 @@
+[pooled] all grades: 314 schools, 9348 edges, total weight 95,013
+  louvain: best Q 0.6122 (by hand 0.6122); Q range 0.6089-0.6122
+    communities per seed: {4: 16, 5: 84}
+    stability: mean pairwise ARI 0.988; 80/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       10      3139   -32.930     0.766       0.500     10            0.600
+2       97     20097   -33.019     0.820       0.566     97            0.536
+3       93     16882   -33.046     0.875       0.671     93            0.495
+4      105     18072   -33.050     0.823       0.578    105            0.695
+5        9      2971   -33.120     0.747       0.523      9            0.778
+  leiden: best Q 0.6122 (by hand 0.6122); Q range 0.6090-0.6122
+    communities per seed: {4: 19, 5: 81}
+    stability: mean pairwise ARI 0.987; 81/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       10      3139   -32.930     0.766       0.500     10            0.600
+2       97     20097   -33.019     0.820       0.566     97            0.536
+3       93     16882   -33.046     0.875       0.671     93            0.495
+4      105     18072   -33.050     0.823       0.578    105            0.695
+5        9      2971   -33.120     0.747       0.523      9            0.778
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       10          6            3              0         7             3            0          2
+    2       97         52           20              0        77            20            0          8
+    3       93         46           12              0        82            11            0         11
+    4      105         73           24              0        81            24            0          8
+    5        9          7            3              0         6             3            0          1
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+[pooled_cortes] all grades, system-added rows kept (as Cortés 2026): 314 schools, 11338 edges, total weight 113,190
+  louvain: best Q 0.6062 (by hand 0.6062); Q range 0.6038-0.6062
+    communities per seed: {4: 53, 5: 47}
+    stability: mean pairwise ARI 0.978; 7/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       10      3524   -32.930     0.766       0.503     10            0.600
+2       97     22547   -33.019     0.820       0.570     97            0.536
+3       93     19029   -33.046     0.875       0.672     93            0.495
+4      105     20683   -33.050     0.823       0.579    105            0.695
+5        9      3392   -33.120     0.747       0.529      9            0.778
+  leiden: best Q 0.6062 (by hand 0.6062); Q range 0.6039-0.6062
+    communities per seed: {4: 48, 5: 52}
+    stability: mean pairwise ARI 0.980; 52/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1       10      3524   -32.930     0.766       0.503     10            0.600
+2       97     22547   -33.019     0.820       0.570     97            0.536
+3       93     19029   -33.046     0.875       0.672     93            0.495
+4      105     20683   -33.050     0.823       0.579    105            0.695
+5        9      3392   -33.120     0.747       0.529      9            0.778
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1       10          6            3              0         7             3            0          2
+    2       97         52           20              0        77            20            0          8
+    3       93         46           12              0        82            11            0         11
+    4      105         73           24              0        81            24            0          8
+    5        9          7            3              0         6             3            0          1
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+[prek] Pre-K: 236 schools, 3031 edges, total weight 12,275
+  louvain: best Q 0.6832 (by hand 0.6832); Q range 0.6790-0.6832
+    communities per seed: {6: 100}
+    stability: mean pairwise ARI 0.996; 86/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        8       619   -32.931     0.752       0.447      8            0.625
+2       69      2889   -33.018     0.814       0.516     69            0.478
+3       70      2801   -33.047     0.880       0.634     70            0.457
+4       50      1831   -33.048     0.800       0.480     50            0.700
+5       32      1402   -33.053     0.823       0.514     32            0.594
+6        7       531   -33.120     0.779       0.456      7            0.714
+  leiden: best Q 0.6832 (by hand 0.6832); Q range 0.6697-0.6832
+    communities per seed: {5: 1, 6: 90, 7: 9}
+    stability: mean pairwise ARI 0.968; 90/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        8       619   -32.931     0.752       0.447      8            0.625
+2       69      2889   -33.018     0.814       0.516     69            0.478
+3       70      2801   -33.047     0.880       0.634     70            0.457
+4       50      1831   -33.048     0.800       0.480     50            0.700
+5       32      1402   -33.053     0.823       0.514     32            0.594
+6        7       531   -33.120     0.779       0.456      7            0.714
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        8          5            2              0         6             2            0          1
+    2       69         33           10              0        59            10            0          3
+    3       70         32            4              0        66             4            0          4
+    4       50         35            9              0        36            14            0          2
+    5       32         19            6              0        23             9            0          0
+    6        7          5            1              0         6             1            0          1
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+[k] Kinder: 251 schools, 1707 edges, total weight 4,454
+  louvain: best Q 0.6850 (by hand 0.6850); Q range 0.6835-0.6850
+    communities per seed: {7: 100}
+    stability: mean pairwise ARI 0.995; 91/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       171   -32.930     0.760       0.497      9            0.667
+2       69       997   -33.018     0.811       0.506     69            0.507
+3        8        23   -33.031     0.872       0.783      8            0.250
+4       27       267   -33.041     0.898       0.644     27            0.519
+5       48       850   -33.049     0.851       0.564     48            0.604
+6       79       979   -33.051     0.810       0.505     79            0.684
+7       11       351   -33.107     0.762       0.467     11            0.727
+  leiden: best Q 0.6850 (by hand 0.6850); Q range 0.6819-0.6850
+    communities per seed: {6: 5, 7: 95}
+    stability: mean pairwise ARI 0.991; 91/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       171   -32.930     0.760       0.497      9            0.667
+2       69       997   -33.018     0.811       0.506     69            0.507
+3        8        23   -33.031     0.872       0.783      8            0.250
+4       27       267   -33.041     0.898       0.644     27            0.519
+5       48       850   -33.049     0.851       0.564     48            0.604
+6       79       979   -33.051     0.810       0.505     79            0.684
+7       11       351   -33.107     0.762       0.467     11            0.727
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       69         35           12              0        57            12            0          3
+    3        8          2            0              0         8             0            0          1
+    4       27         14            2              0        25             2            0          2
+    5       48         29            8              0        40             8            0          3
+    6       79         54           21              0        56            23            0          0
+    7       11          8            3              0         8             3            0          1
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+[b1] 1° básico: 282 schools, 3474 edges, total weight 10,233
+  louvain: best Q 0.6656 (by hand 0.6656); Q range 0.6511-0.6656
+    communities per seed: {7: 15, 8: 85}
+    stability: mean pairwise ARI 0.958; 32/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       360   -32.930     0.760       0.494      9            0.667
+2       47      1334   -33.007     0.836       0.610     47            0.596
+3       40      1361   -33.033     0.792       0.567     40            0.500
+4       80      1232   -33.045     0.866       0.647     80            0.562
+5       55      1447   -33.048     0.802       0.586     55            0.745
+6       41      1292   -33.050     0.841       0.580     41            0.683
+7        1         1   -33.101     0.956       1.000      1            0.000
+8        9       394   -33.120     0.747       0.553      9            0.778
+  leiden: best Q 0.6656 (by hand 0.6656); Q range 0.6523-0.6656
+    communities per seed: {7: 39, 8: 61}
+    stability: mean pairwise ARI 0.927; 25/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       360   -32.930     0.760       0.494      9            0.667
+2       47      1334   -33.007     0.836       0.610     47            0.596
+3       40      1361   -33.033     0.792       0.567     40            0.500
+4       80      1232   -33.045     0.866       0.647     80            0.562
+5       55      1447   -33.048     0.802       0.586     55            0.745
+6       41      1292   -33.050     0.841       0.580     41            0.683
+7        1         1   -33.101     0.956       1.000      1            0.000
+8        9       394   -33.120     0.747       0.553      9            0.778
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       47         28            5              0        42             5            0          1
+    3       40         20           12              0        28            12            0          2
+    4       80         45           12              0        69            11            0          5
+    5       55         41           14              0        41            14            0          2
+    6       41         28           10              0        31            10            0          0
+    7        1          0            0              0         1             0            0          0
+    8        9          7            3              0         6             3            0          1
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+[b2_6] 2°–6° básico: 281 schools, 3634 edges, total weight 12,997
+  louvain: best Q 0.6476 (by hand 0.6476); Q range 0.6466-0.6476
+    communities per seed: {6: 100}
+    stability: mean pairwise ARI 1.000; 98/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       639   -32.930     0.760       0.449      9            0.667
+2       86      2892   -33.019     0.817       0.492     86            0.547
+3        1         1   -33.043     0.938       1.000      1            0.000
+4       80      2388   -33.046     0.868       0.621     80            0.550
+5       95      3110   -33.050     0.819       0.528     95            0.716
+6       10       947   -33.114     0.759       0.556     10            0.800
+  leiden: best Q 0.6476 (by hand 0.6476); Q range 0.6476-0.6476
+    communities per seed: {6: 100}
+    stability: mean pairwise ARI 1.000; 100/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        9       639   -32.930     0.760       0.449      9            0.667
+2       86      2892   -33.019     0.817       0.492     86            0.547
+3        1         1   -33.043     0.938       1.000      1            0.000
+4       80      2388   -33.046     0.868       0.621     80            0.550
+5       95      3110   -33.050     0.819       0.528     95            0.716
+6       10       947   -33.114     0.759       0.556     10            0.800
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        9          6            3              0         6             3            0          1
+    2       86         47           17              0        69            17            0          3
+    3        1          0            0              0         1             0            0          0
+    4       80         44           11              0        69            11            0          5
+    5       95         68           24              0        71            24            0          3
+    6       10          8            4              0         7             3            0          1
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+[b7_8] 7°–8° básico: 258 schools, 2534 edges, total weight 7,846
+  louvain: best Q 0.6051 (by hand 0.6051); Q range 0.6048-0.6051
+    communities per seed: {10: 16, 11: 84}
+    stability: mean pairwise ARI 0.987; 65/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       328   -32.930     0.760       0.473      9            0.667
+2         1         1   -32.994     0.867       1.000      1            1.000
+3         2         3   -32.996     0.772       0.000      2            0.500
+4         1         1   -33.007     0.865       1.000      1            0.000
+5         1         1   -33.010     0.914       1.000      1            0.000
+6        71      1641   -33.020     0.802       0.520     71            0.577
+7         1         1   -33.037     0.625       1.000      1            1.000
+8         4        19   -33.046     0.926       0.895      4            0.750
+9        89      1821   -33.050     0.817       0.590     89            0.730
+10       78      1590   -33.054     0.852       0.594     78            0.603
+11        1         1   -33.065     0.852       1.000      1            0.000
+  leiden: best Q 0.6053 (by hand 0.6053); Q range 0.6049-0.6053
+    communities per seed: {10: 40, 11: 60}
+    stability: mean pairwise ARI 0.983; 57/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+    schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                            
+1         9       328   -32.930     0.760       0.473      9            0.667
+2         1         1   -32.994     0.867       1.000      1            1.000
+3         2         3   -32.996     0.772       0.000      2            0.500
+4         1         1   -33.007     0.865       1.000      1            0.000
+5         1         1   -33.010     0.914       1.000      1            0.000
+6        69      1638   -33.020     0.799       0.519     69            0.580
+7         1         1   -33.037     0.625       1.000      1            1.000
+8         6        22   -33.038     0.916       0.909      6            0.667
+9        89      1821   -33.050     0.817       0.590     89            0.730
+10       78      1590   -33.054     0.852       0.594     78            0.603
+11        1         1   -33.065     0.852       1.000      1            0.000
+    composition (raw Leiden; exact counts from data fields):
+        schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                 
+    1         9          6            3              0         6             3            0          1
+    2         1          1            0              0         1             0            0          0
+    3         2          1            0              0         2             0            0          0
+    4         1          0            0              0         1             0            0          0
+    5         1          0            0              0         1             0            0          0
+    6        69         40           17              0        52            17            0          4
+    7         1          1            1              0         0             1            0          0
+    8         6          4            0              0         6             0            0          0
+    9        89         65           23              0        66            23            0          4
+    10       78         47           13              0        65            13            0          6
+    11        1          0            0              0         1             0            0          0
+  Louvain vs Leiden (best partitions): ARI 0.989
+
+[medio1] 1° medio: 155 schools, 4192 edges, total weight 39,470
+  louvain: best Q 0.5702 (by hand 0.5702); Q range 0.5702-0.5702
+    communities per seed: {4: 100}
+    stability: mean pairwise ARI 1.000; 100/100 seeds give the best partition exactly
+    communities north->south (louvain, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        7       675   -32.930     0.761       0.597      7            0.857
+2       40      7041   -33.018     0.785       0.630     40            0.800
+3       65      4669   -33.047     0.805       0.666     65            0.769
+4       43      7206   -33.048     0.842       0.725     43            0.674
+  leiden: best Q 0.5702 (by hand 0.5702); Q range 0.5503-0.5702
+    communities per seed: {4: 99, 5: 1}
+    stability: mean pairwise ARI 0.996; 99/100 seeds give the best partition exactly
+    communities north->south (leiden, best partition):
+   schools  listings  mean_lat  mean_ive  prio_share  n_ive  share_part_subv
+c                                                                           
+1        7       675   -32.930     0.761       0.597      7            0.857
+2       40      7041   -33.018     0.785       0.630     40            0.800
+3       65      4669   -33.047     0.805       0.666     65            0.769
+4       43      7206   -33.048     0.842       0.725     43            0.674
+    composition (raw Leiden; exact counts from data fields):
+       schools  part_subv  copay_offer  copay_missing  sep_free  sep_not_free  sep_missing  tp_3medio
+    c                                                                                                
+    1        7          6            3              0         4             3            0          2
+    2       40         32           18              0        22            18            0          8
+    3       65         50           20              0        45            20            0          8
+    4       43         29           11              0        32            11            0         12
+  Louvain vs Leiden (best partitions): ARI 1.000
+
+pooled vs pooled_cortes (continuity rows dropped vs kept), Leiden best partitions on 314 shared schools: ARI 1.000
+  crosstab (rows = pooled, cols = pooled_cortes):
+pooled_cortes   1   2   3    4  5
+pooled                           
+1              10   0   0    0  0
+2               0  97   0    0  0
+3               0   0  93    0  0
+4               0   0   0  105  0
+5               0   0   0    0  9

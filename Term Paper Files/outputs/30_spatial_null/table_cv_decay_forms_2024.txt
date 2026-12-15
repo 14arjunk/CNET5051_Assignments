@@ -1,0 +1,23 @@
+Household CV comparison of decay forms, SAE 2024
+Script: src/30_spatial_null/37_table_cv_decay_forms.py (reads cv_f_selection_<year>.csv)
+
+| Decay form | Monotone | Finite networks | Zero-prediction events | Total held-out deviance | Median difference from I-spline | Wins among monotone forms |
+|---|---|---|---|---|---|---|
+| Exponential | yes | 30/30 | 0 | 611,748.3 | +1.78% | 0 |
+| Power | yes | 30/30 | 0 | 603,883.4 | +0.31% | 2 |
+| Exponential × power | yes | 30/30 | 0 | 603,767.7 | +0.31% | 2 |
+| Monotone I-spline (primary) | yes | 30/30 | 0 | 599,963.6 | 0 (reference) | 26 |
+| Unconstrained spline | no | 30/30 | 0 | 599,956.6 | +0.001% | – |
+| 20 distance bins | no | 19/30 | 43 | ∞ | -0.58% | – |
+
+Five-fold household-cluster cross-validation over the 30 grade networks. Median difference is (form − I-spline) / I-spline in held-out deviance, over networks where both are finite; negative means lower deviance than the I-spline.
+
+spline_free vs monotone_spline total: 599956.6 vs 599963.6 (0.0012% lower for spline_free); largest cost of monotonicity in one network 0.322%
+
+           form                       label  monotone  n_finite  zero_pred_hits  total_cv_deviance  median_pct_vs_monotone_spline  max_pct_vs_monotone_spline  min_pct_vs_monotone_spline  wins_among_monotone  wins_among_smooth
+            exp                 Exponential      True        30               0        611748.2721                         1.7837                      9.6588                      0.2033                  0.0                0.0
+          power                       Power      True        30               0        603883.3988                         0.3072                      4.4109                     -0.1618                  2.0                2.0
+      exp_power         Exponential × power      True        30               0        603767.7332                         0.3051                      4.4109                     -0.1464                  2.0                2.0
+monotone_spline Monotone I-spline (primary)      True        30               0        599963.5755                         0.0000                      0.0000                      0.0000                 26.0               19.0
+    spline_free        Unconstrained spline     False        30               0        599956.6093                         0.0009                      0.1927                     -0.3217                  NaN                7.0
+      binned_20            20 distance bins     False        19              43                inf                        -0.5845                      2.4059                     -3.0724                  NaN                NaN

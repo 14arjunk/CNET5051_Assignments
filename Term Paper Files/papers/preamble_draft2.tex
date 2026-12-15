@@ -1,0 +1,82 @@
+% Shared preamble for the CNET 5050 and CNET 5051 draft 2 project reports.
+% Load with \input{../preamble_draft2.tex} after \documentclass; each paper sets
+% its own \addbibresource{../refs_draft2.bib}. Compile: pdflatex -> biber -> pdflatex x2.
+
+% ---------------------------------------------------------------- page, fonts, encoding
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}          % text symbols such as \textdegree
+
+% ---------------------------------------------------------------- math, units
+\usepackage{amsmath,amssymb}
+\usepackage{siunitx}
+
+% ---------------------------------------------------------------- figures and tables
+\usepackage{graphicx}
+\graphicspath{{../../outputs/}{figures/}}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\captionsetup{font=small, labelfont=bf}
+
+% ---------------------------------------------------------------- colors and ladder macros (Figure F2)
+\usepackage[dvipsnames]{xcolor}
+\definecolor{exact}{HTML}{2E7D4F}
+\definecolor{expect}{HTML}{D0743C}
+\definecolor{free}{HTML}{9A9A94}
+\newcommand{\EX}{\textcolor{exact}{\textbf{exact}}}
+\newcommand{\EV}{\textcolor{expect}{\textbf{in expectation}}}
+\newcommand{\NO}{\textcolor{free}{free}}
+\newcommand{\NA}{\textcolor{free}{n/a}}
+
+% ---------------------------------------------------------------- quotes and bibliography
+\usepackage{csquotes}
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  citetracker=true,
+  maxcitenames=2,
+  mincitenames=1,
+  maxbibnames=99,
+  dashed=false,
+  uniquelist=false,
+]{biblatex}
+
+% First citation in a footnote: Author, "Short Title" (Year).
+% Subsequent citations: Author (Year) / First Author et al. (Year).
+\renewbibmacro*{cite}{%
+  \iffieldundef{shorthand}
+    {\ifciteseen
+       {\ifnameundef{labelname}
+          {\usebibmacro{cite:label}}
+          {\printnames{labelname}}%
+        \setunit{\addspace}%
+        \printtext[bibhyperref]{\mkbibparens{\usebibmacro{cite:labeldate+extradate}}}}
+       {\ifnameundef{labelname}
+          {}
+          {\printnames{labelname}%
+           \setunit{\addcomma\space}}%
+        \printtext[bibhyperref]{\printfield[citetitle]{labeltitle}}%
+        \setunit{\addspace}%
+        \printtext[bibhyperref]{\mkbibparens{\usebibmacro{cite:labeldate+extradate}}}}}
+    {\usebibmacro{cite:shorthand}}}
+
+\defbibheading{bibliography}[\refname]{%
+  \section*{\centering#1}\addcontentsline{toc}{section}{#1}%
+}
+
+% ---------------------------------------------------------------- links and cross-references (load last)
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+}
+\usepackage[capitalise,noabbrev]{cleveref}   % "Figure 1", "Table 2", "Section 3"

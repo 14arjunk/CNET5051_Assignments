@@ -1,0 +1,59 @@
+Gran Concepción, SAE 2024: Stage 30 Step 1c diagnostics (double spatial null)
+  Balancing factors a_i = x_i / k_i (double null) and 100-seed Leiden ensemble stability.
+  K_eff = exp(-sum_c p_c ln p_c) (Hill-1, weighted by school listing count `popularity`;
+  matches docs/statistics_review.md §3(e)). No consensus partition is constructed.
+
+[prek] Pre-K (237 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.56e-11; a_i p10=0.59, med=1.00, p90=2.25 (max/min 1085.2x); Spearman(a_i, mean_dist) = +0.880
+  highest a_i / med: 4902 (HUALQUI, 506.33x, d̄=40.7km), 4855 (TOMÉ, 78.70x, d̄=32.0km), 4908 (HUALQUI, 32.88x, d̄=29.2km)
+  lowest  a_i / med: 4572 (CONCEPCIÓN, 0.47x, d̄=13.4km), 4588 (CONCEPCIÓN, 0.47x, d̄=13.5km), 4636 (CONCEPCIÓN, 0.49x, d̄=13.5km)
+  off-diagonal Q_spa: best 0.2332 (min 0.2287, med 0.2325, 98/100 within 1% of best)
+  communities K: best 16, range 13–17, mode 15 (43%), counts {13: 2, 14: 25, 15: 43, 16: 27, 17: 3}
+  K_eff (listings): best 8.14, med 7.64 [p10 7.07, p90 8.67, range 6.37–8.88] (schools-weighted: best 10.35, med 10.49)
+  co-assignment: mean ARI vs best 0.810 (min 0.637); pairs always same 4.7%, always diff 74.1%, ambiguous [0.1,0.9] 8.0%, mean entropy 0.091 bits
+
+[k] Kinder (225 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.84e-11; a_i p10=0.62, med=1.00, p90=2.35 (max/min 125318.5x); Spearman(a_i, mean_dist) = +0.840
+  highest a_i / med: 5003 (CORONEL, 64432.10x, d̄=46.8km), 4902 (HUALQUI, 2055.25x, d̄=40.3km), 4852 (TOMÉ, 37.50x, d̄=35.7km)
+  lowest  a_i / med: 4572 (CONCEPCIÓN, 0.51x, d̄=12.4km), 4588 (CONCEPCIÓN, 0.52x, d̄=12.5km), 4648 (CONCEPCIÓN, 0.53x, d̄=12.4km)
+  off-diagonal Q_spa: best 0.2174 (min 0.2135, med 0.2166, 86/100 within 1% of best)
+  communities K: best 18, range 15–19, mode 18 (47%), counts {15: 1, 16: 6, 17: 31, 18: 47, 19: 15}
+  K_eff (listings): best 9.14, med 8.53 [p10 7.55, p90 9.40, range 6.63–10.35] (schools-weighted: best 11.99, med 11.34)
+  co-assignment: mean ARI vs best 0.777 (min 0.602); pairs always same 3.6%, always diff 70.6%, ambiguous [0.1,0.9] 11.4%, mean entropy 0.116 bits
+
+[b1] 1° básico (256 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.36e-11; a_i p10=0.65, med=1.00, p90=2.64 (max/min 62.9x); Spearman(a_i, mean_dist) = +0.731
+  highest a_i / med: 4834 (TOMÉ, 35.26x, d̄=35.7km), 4837 (TOMÉ, 35.15x, d̄=35.8km), 4867 (TOMÉ, 34.29x, d̄=35.6km)
+  lowest  a_i / med: 4588 (CONCEPCIÓN, 0.56x, d̄=12.6km), 4572 (CONCEPCIÓN, 0.56x, d̄=12.5km), 4636 (CONCEPCIÓN, 0.56x, d̄=12.5km)
+  off-diagonal Q_spa: best 0.2180 (min 0.2108, med 0.2177, 79/100 within 1% of best)
+  communities K: best 17, range 15–20, mode 19 (43%), counts {15: 1, 16: 1, 17: 9, 18: 29, 19: 43, 20: 17}
+  K_eff (listings): best 7.95, med 8.38 [p10 7.95, p90 9.00, range 7.11–9.71] (schools-weighted: best 12.35, med 13.52)
+  co-assignment: mean ARI vs best 0.846 (min 0.651); pairs always same 4.3%, always diff 78.1%, ambiguous [0.1,0.9] 5.3%, mean entropy 0.065 bits
+
+[b2_6] 2°–6° básico (248 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.01e-11; a_i p10=0.55, med=1.00, p90=3.58 (max/min 5484.7x); Spearman(a_i, mean_dist) = +0.896
+  highest a_i / med: 5002 (CORONEL, 2583.20x, d̄=45.1km), 4852 (TOMÉ, 48.17x, d̄=36.2km), 4845 (TOMÉ, 8.22x, d̄=23.4km)
+  lowest  a_i / med: 4572 (CONCEPCIÓN, 0.47x, d̄=12.5km), 4588 (CONCEPCIÓN, 0.48x, d̄=12.6km), 4639 (CONCEPCIÓN, 0.48x, d̄=12.5km)
+  off-diagonal Q_spa: best 0.2031 (min 0.1954, med 0.2028, 92/100 within 1% of best)
+  communities K: best 23, range 23–25, mode 23 (92%), counts {23: 92, 24: 6, 25: 2}
+  K_eff (listings): best 6.26, med 6.26 [p10 5.94, p90 6.65, range 5.54–8.05] (schools-weighted: best 10.18, med 10.59)
+  co-assignment: mean ARI vs best 0.889 (min 0.672); pairs always same 4.9%, always diff 76.2%, ambiguous [0.1,0.9] 7.4%, mean entropy 0.076 bits
+
+[b7_8] 7°–8° básico (209 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 9.13e-11; a_i p10=0.61, med=1.00, p90=3.62 (max/min 5305.5x); Spearman(a_i, mean_dist) = +0.862
+  highest a_i / med: 5002 (CORONEL, 2822.94x, d̄=45.5km), 4867 (TOMÉ, 55.07x, d̄=35.3km), 4844 (TOMÉ, 28.52x, d̄=37.6km)
+  lowest  a_i / med: 4561 (CONCEPCIÓN, 0.53x, d̄=12.4km), 4572 (CONCEPCIÓN, 0.54x, d̄=12.4km), 4588 (CONCEPCIÓN, 0.55x, d̄=12.5km)
+  off-diagonal Q_spa: best 0.1630 (min 0.1577, med 0.1628, 77/100 within 1% of best)
+  communities K: best 20, range 18–21, mode 20 (36%), counts {18: 14, 19: 30, 20: 36, 21: 20}
+  K_eff (listings): best 5.59, med 5.65 [p10 5.54, p90 6.04, range 5.39–6.11] (schools-weighted: best 10.74, med 10.70)
+  co-assignment: mean ARI vs best 0.886 (min 0.604); pairs always same 6.4%, always diff 76.7%, ambiguous [0.1,0.9] 5.2%, mean entropy 0.071 bits
+
+[medio1] 1° medio (133 schools, 100 seeds)
+  margins: max |sum_j P_ij / k_i - 1| = 8.79e-11; a_i p10=0.64, med=1.00, p90=2.14 (max/min 815.1x); Spearman(a_i, mean_dist) = +0.859
+  highest a_i / med: 5002 (CORONEL, 491.16x, d̄=44.0km), 4922 (HUALQUI, 6.60x, d̄=22.3km), 17782 (PENCO, 3.35x, d̄=20.5km)
+  lowest  a_i / med: 4561 (CONCEPCIÓN, 0.60x, d̄=11.1km), 4572 (CONCEPCIÓN, 0.60x, d̄=11.2km), 4536 (CONCEPCIÓN, 0.61x, d̄=11.1km)
+  off-diagonal Q_spa: best 0.1920 (min 0.1883, med 0.1908, 76/100 within 1% of best)
+  communities K: best 8, range 6–8, mode 7 (64%), counts {6: 14, 7: 64, 8: 22}
+  K_eff (listings): best 5.82, med 5.81 [p10 4.85, p90 5.83, range 4.68–6.04] (schools-weighted: best 6.13, med 6.13)
+  co-assignment: mean ARI vs best 0.822 (min 0.637); pairs always same 11.8%, always diff 69.0%, ambiguous [0.1,0.9] 17.3%, mean entropy 0.147 bits
+

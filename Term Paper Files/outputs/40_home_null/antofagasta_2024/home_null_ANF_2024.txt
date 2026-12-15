@@ -1,0 +1,869 @@
+[prek] Antofagasta (2101), SAE 2024, cod_nivel [-1]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  2,596 families, 28 list one city school (left out of the null, as in steps 14-15); null families 2,568, 41 schools; 9,003 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,130 (44.0%)
+  calidad_georef: 1: 2025, 2: 353, 4: 57, 5: 133  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 57 (2.2%) of 2,568 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 15 (0.6% of the kept families); km to the nearest school: 5-10 km 4, 10-20 km 5, 20-50 km 0, > 50 km 6
+    nearest school of the 5-20 km homes, by comuna: ANTOFAGASTA 9
+  copay schools: 11 of 41; school ends: North 17 (5 copay), Center-south 9 (0 copay), South 15 (6 copay)
+  schools by comuna (copay): ANTOFAGASTA 41 (11)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (41 of 41 schools, 14,639 co-listings; converged=True, lbfgs=70, max row err 5.8e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2665; communities per seed {3: 100}; stability ARI 1.000
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.28 km apart (the grade's median pair distance): 30 copay-copay, 174 copay-free, 206 free-free (of 55, 330, 435 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,511 families (calidad_georef 4 dropped from observed and null; 14,639 of 14,981 co-listings remain) ==
+  distance bins: 20 equal-count bins of 102,951 candidate (family, school) pairs; inner edges 0.76, 1.17, 1.54, 1.93, 2.33, 2.75, 3.22, 3.71, 4.23, 4.78, 5.36, 5.99, 6.62, 7.28, 7.98, 8.75, 9.65, 10.85, 13.26 km
+  [home0] fit: 32 L-BFGS + 0 polish iterations, largest relative margin error 1.6e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.85 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.74 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.815, largest E 140.0; sum E 14639.0 (= observed total weight 14639)
+  home0 communities: best off-diagonal Q_spa 0.4096; communities per seed {4: 100}; stability ARI 0.830
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4096; communities per seed {4: 100}; stability ARI 0.830
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.793
+    home0: 4 communities; most copay in C4: 6 of 11 copay schools (North 0, Center-south 0, South 6; by comuna: ANTOFAGASTA 6); C4 has 8 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home0            N x S copay-copay   30 pairs: observed 1641, expected  1941.0, obs/exp  0.85, null 95% 1841-2049, p 1.0000, pairs with p<=0.05: 6
+    home0            N x S free-free    108 pairs: observed  194, expected  1046.8, obs/exp  0.19, null 95% 969-1123, p 1.0000, pairs with p<=0.05: 0
+    home0            N x S copay-free   117 pairs: observed  431, expected  2923.2, obs/exp  0.15, null 95% 2828-3016, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=4.3km copay-copay   30 pairs: observed 1641, expected  1941.0, obs/exp  0.85, null 95% 1841-2049, p 1.0000, pairs with p<=0.05: 6
+    home0            far>=4.3km free-free    206 pairs: observed  482, expected  1701.1, obs/exp  0.28, null 95% 1605-1801, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=4.3km copay-free   174 pairs: observed  668, expected  3961.3, obs/exp  0.17, null 95% 3866-4056, p 1.0000, pairs with p<=0.05: 3
+    check vs stage 20 shuffle mean on 721 observed edges: correlation 0.9998, max |diff| 3.41, median ratio 0.976
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 42 L-BFGS + 0 polish iterations, largest relative margin error 3.5e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 8 (0.34% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.73 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.70 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.943, largest E 195.9; sum E 14639.0 (= observed total weight 14639)
+  home1 communities: best off-diagonal Q_spa 0.3118; communities per seed {3: 100}; stability ARI 1.000
+  home1 (E from seed 2): best off-diagonal Q_spa 0.3116; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.923
+    home1: 3 communities; most copay in C2: 10 of 11 copay schools (North 4, Center-south 0, South 6; by comuna: ANTOFAGASTA 10); C2 has 12 schools in 1 comuna(s), 2 free (North 1, Center-south 0, South 1; by comuna: ANTOFAGASTA 2)
+    home1            N x S copay-copay   30 pairs: observed 1641, expected   896.9, obs/exp  1.83, null 95% 820-980, p 0.0010, pairs with p<=0.05: 22
+    home1            N x S free-free    108 pairs: observed  194, expected   396.7, obs/exp  0.49, null 95% 342-453, p 1.0000, pairs with p<=0.05: 2
+    home1            N x S copay-free   117 pairs: observed  431, expected  1271.7, obs/exp  0.34, null 95% 1183-1361, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=4.3km copay-copay   30 pairs: observed 1641, expected   896.9, obs/exp  1.83, null 95% 820-980, p 0.0010, pairs with p<=0.05: 22
+    home1            far>=4.3km free-free    206 pairs: observed  482, expected   852.7, obs/exp  0.57, null 95% 775-934, p 1.0000, pairs with p<=0.05: 4
+    home1            far>=4.3km copay-free   174 pairs: observed  668, expected  2063.0, obs/exp  0.32, null 95% 1966-2165, p 1.0000, pairs with p<=0.05: 2
+  [home_ses] fit: 53 L-BFGS + 0 polish iterations, largest relative margin error 1.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 6 (0.37% of listings), prio1 2 (0.30% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.73 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.65 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.859, largest E 196.8; sum E 14639.0 (= observed total weight 14639)
+  home_ses communities: best off-diagonal Q_spa 0.3109; communities per seed {3: 100}; stability ARI 1.000
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.3108; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.923
+    home_ses: 3 communities; most copay in C2: 10 of 11 copay schools (North 4, Center-south 0, South 6; by comuna: ANTOFAGASTA 10); C2 has 12 schools in 1 comuna(s), 2 free (North 1, Center-south 0, South 1; by comuna: ANTOFAGASTA 2)
+    home_ses         N x S copay-copay   30 pairs: observed 1641, expected   905.4, obs/exp  1.81, null 95% 830-985, p 0.0010, pairs with p<=0.05: 22
+    home_ses         N x S free-free    108 pairs: observed  194, expected   395.5, obs/exp  0.49, null 95% 338-451, p 1.0000, pairs with p<=0.05: 2
+    home_ses         N x S copay-free   117 pairs: observed  431, expected  1274.5, obs/exp  0.34, null 95% 1187-1365, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=4.3km copay-copay   30 pairs: observed 1641, expected   905.4, obs/exp  1.81, null 95% 830-985, p 0.0010, pairs with p<=0.05: 22
+    home_ses         far>=4.3km free-free    206 pairs: observed  482, expected   848.2, obs/exp  0.57, null 95% 766-927, p 1.0000, pairs with p<=0.05: 4
+    home_ses         far>=4.3km copay-free   174 pairs: observed  668, expected  2066.2, obs/exp  0.32, null 95% 1974-2167, p 1.0000, pairs with p<=0.05: 2
+
+== descriptive (not part of any null): families listing both ends ==
+  all families: 2,511 families, prioritario 43.8%; with a home 2,511, home by school-end rule: North 1440, Center-south 436, South 635
+  North copay AND South copay: 298 families, prioritario 28.9%; with a home 298, home by school-end rule: North 190, Center-south 60, South 48
+  North free AND South free: 72 families, prioritario 44.4%; with a home 72, home by school-end rule: North 50, Center-south 12, South 10
+
+== descriptive (not part of any null): families listing a far pair (>= 4.28 km, the median school-pair distance) ==
+  all null families in this network: 2,511 families, prioritario 43.8%
+  at least one far copay-copay pair: 298 families, prioritario 28.9%
+  at least one far free-free pair: 192 families, prioritario 47.4%
+  at least one far copay-free pair: 254 families, prioritario 39.0%
+
+== home null, drop5km: 2,496 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 14,549 of 14,981 co-listings remain) ==
+  distance bins: 20 equal-count bins of 102,336 candidate (family, school) pairs; inner edges 0.76, 1.17, 1.54, 1.92, 2.32, 2.74, 3.20, 3.68, 4.21, 4.75, 5.32, 5.94, 6.58, 7.23, 7.92, 8.67, 9.55, 10.70, 12.87 km
+  [home1] fit: 41 L-BFGS + 0 polish iterations, largest relative margin error 4.1e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.93 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.93 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.879, largest E 196.4; sum E 14549.0 (= observed total weight 14549)
+  home1_drop5km communities: best off-diagonal Q_spa 0.3111; communities per seed {3: 100}; stability ARI 1.000
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.3109; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.923
+    home1_drop5km: 3 communities; most copay in C2: 10 of 11 copay schools (North 4, Center-south 0, South 6; by comuna: ANTOFAGASTA 10); C2 has 12 schools in 1 comuna(s), 2 free (North 1, Center-south 0, South 1; by comuna: ANTOFAGASTA 2)
+    home1_drop5km    N x S copay-copay   30 pairs: observed 1629, expected   884.7, obs/exp  1.84, null 95% 804-963, p 0.0010, pairs with p<=0.05: 22
+    home1_drop5km    N x S free-free    108 pairs: observed  194, expected   389.1, obs/exp  0.50, null 95% 337-447, p 1.0000, pairs with p<=0.05: 3
+    home1_drop5km    N x S copay-free   117 pairs: observed  431, expected  1257.5, obs/exp  0.34, null 95% 1173-1349, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=4.3km copay-copay   30 pairs: observed 1629, expected   884.7, obs/exp  1.84, null 95% 804-963, p 0.0010, pairs with p<=0.05: 22
+    home1_drop5km    far>=4.3km free-free    206 pairs: observed  481, expected   839.9, obs/exp  0.57, null 95% 770-915, p 1.0000, pairs with p<=0.05: 5
+    home1_drop5km    far>=4.3km copay-free   174 pairs: observed  667, expected  2044.2, obs/exp  0.33, null 95% 1952-2136, p 1.0000, pairs with p<=0.05: 1
+  [home_ses] fit: 52 L-BFGS + 0 polish iterations, largest relative margin error 2.3e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.17 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.98 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.939, largest E 198.0; sum E 14549.0 (= observed total weight 14549)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.3102; communities per seed {3: 100}; stability ARI 1.000
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.3101; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.923
+    home_ses_drop5km: 3 communities; most copay in C2: 10 of 11 copay schools (North 4, Center-south 0, South 6; by comuna: ANTOFAGASTA 10); C2 has 12 schools in 1 comuna(s), 2 free (North 1, Center-south 0, South 1; by comuna: ANTOFAGASTA 2)
+    home_ses_drop5km N x S copay-copay   30 pairs: observed 1629, expected   894.6, obs/exp  1.82, null 95% 816-974, p 0.0010, pairs with p<=0.05: 22
+    home_ses_drop5km N x S free-free    108 pairs: observed  194, expected   389.0, obs/exp  0.50, null 95% 338-448, p 1.0000, pairs with p<=0.05: 2
+    home_ses_drop5km N x S copay-free   117 pairs: observed  431, expected  1260.8, obs/exp  0.34, null 95% 1174-1348, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=4.3km copay-copay   30 pairs: observed 1629, expected   894.6, obs/exp  1.82, null 95% 816-974, p 0.0010, pairs with p<=0.05: 22
+    home_ses_drop5km far>=4.3km free-free    206 pairs: observed  481, expected   836.0, obs/exp  0.58, null 95% 765-909, p 1.0000, pairs with p<=0.05: 4
+    home_ses_drop5km far>=4.3km copay-free   174 pairs: observed  667, expected  2047.9, obs/exp  0.33, null 95% 1952-2139, p 1.0000, pairs with p<=0.05: 2
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.513      1.000           1.000           1.000
+1          0.979      0.399           0.446           0.351
+2          1.355      0.227           0.268           0.186
+3          1.735      0.157           0.192           0.123
+4          2.124      0.097           0.133           0.065
+5          2.534      0.081           0.102           0.060
+6          2.978      0.071           0.097           0.048
+7          3.457      0.066           0.092           0.041
+8          3.964      0.052           0.076           0.029
+9          4.504      0.037           0.057           0.019
+10         5.072      0.031           0.041           0.022
+11         5.665      0.026           0.034           0.018
+12         6.314      0.024           0.029           0.019
+13         6.946      0.021           0.028           0.014
+14         7.622      0.014           0.019           0.009
+15         8.345      0.015           0.021           0.009
+16         9.180      0.009           0.012           0.006
+17        10.200      0.007           0.010           0.005
+18        11.742      0.004           0.005           0.003
+19        16.213      0.001           0.001           0.001
+  home1:all: g at bin 10 (median 5.1 km) = 0.031 of bin 0; last bin 0.0010
+  home_ses:prio0: g at bin 10 (median 5.1 km) = 0.041 of bin 0; last bin 0.0013
+  home_ses:prio1: g at bin 10 (median 5.1 km) = 0.022 of bin 0; last bin 0.0008
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.793  0.923     0.923          0.923             0.923
+home0                            0.793  1.000  0.832     0.832          0.832             0.832
+home1                            0.923  0.832  1.000     1.000          1.000             1.000
+home_ses                         0.923  0.832  1.000     1.000          1.000             1.000
+home1_drop5km                    0.923  0.832  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.923  0.832  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 3, home0 4, home1 3, home_ses 3, home1_drop5km 3, home_ses_drop5km 3
+
+[k] Antofagasta (2101), SAE 2024, cod_nivel [0]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  1,099 families, 95 list one city school (left out of the null, as in steps 14-15); null families 1,004, 47 schools; 3,691 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 449 (44.7%)
+  calidad_georef: 1: 764, 2: 168, 4: 26, 5: 46  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 26 (2.6%) of 1,004 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 6 (0.6% of the kept families); km to the nearest school: 5-10 km 0, 10-20 km 1, 20-50 km 0, > 50 km 5
+    nearest school of the 5-20 km homes, by comuna: ANTOFAGASTA 1
+  copay schools: 13 of 47; school ends: North 18 (6 copay), Center-south 10 (0 copay), South 19 (7 copay)
+  schools by comuna (copay): ANTOFAGASTA 47 (13)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (47 of 47 schools, 7,027 co-listings; converged=True, lbfgs=116, max row err 9.4e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2612; communities per seed {3: 100}; stability ARI 1.000
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.14 km apart (the grade's median pair distance): 42 copay-copay, 232 copay-free, 267 free-free (of 78, 442, 561 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 978 families (calidad_georef 4 dropped from observed and null; 7,027 of 7,172 co-listings remain) ==
+  distance bins: 20 equal-count bins of 45,966 candidate (family, school) pairs; inner edges 0.76, 1.16, 1.52, 1.91, 2.33, 2.78, 3.30, 3.82, 4.40, 4.97, 5.59, 6.21, 6.83, 7.45, 8.11, 8.83, 9.67, 10.85, 13.13 km
+  [home0] fit: 43 L-BFGS + 0 polish iterations, largest relative margin error 1.3e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.45 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.73 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.665, largest E 58.4; sum E 7027.0 (= observed total weight 7027)
+  home0 communities: best off-diagonal Q_spa 0.3373; communities per seed {4: 8, 5: 92}; stability ARI 0.948
+  home0 (E from seed 2): best off-diagonal Q_spa 0.3373; communities per seed {4: 9, 5: 91}; stability ARI 0.940
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.459
+    home0: 5 communities; most copay in C5: 7 of 13 copay schools (North 0, Center-south 0, South 7; by comuna: ANTOFAGASTA 7); C5 has 10 schools in 1 comuna(s), 3 free (North 0, Center-south 0, South 3; by comuna: ANTOFAGASTA 3)
+    home0            N x S copay-copay   42 pairs: observed 1059, expected  1054.2, obs/exp  1.00, null 95% 974-1132, p 0.4635, pairs with p<=0.05: 13
+    home0            N x S free-free    144 pairs: observed  136, expected   499.6, obs/exp  0.27, null 95% 438-563, p 1.0000, pairs with p<=0.05: 0
+    home0            N x S copay-free   156 pairs: observed  221, expected  1462.1, obs/exp  0.15, null 95% 1397-1529, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=4.1km copay-copay   42 pairs: observed 1059, expected  1054.2, obs/exp  1.00, null 95% 974-1132, p 0.4635, pairs with p<=0.05: 13
+    home0            far>=4.1km free-free    267 pairs: observed  269, expected   702.9, obs/exp  0.38, null 95% 630-774, p 1.0000, pairs with p<=0.05: 1
+    home0            far>=4.1km copay-free   232 pairs: observed  333, expected  1822.7, obs/exp  0.18, null 95% 1756-1883, p 1.0000, pairs with p<=0.05: 0
+    check vs stage 20 shuffle mean on 792 observed edges: correlation 0.9995, max |diff| 1.70, median ratio 0.976
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 50 L-BFGS + 0 polish iterations, largest relative margin error 1.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 5 (0.39% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.01 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.65 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.043, largest E 80.0; sum E 7027.0 (= observed total weight 7027)
+  home1 communities: best off-diagonal Q_spa 0.2946; communities per seed {6: 100}; stability ARI 0.997
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2947; communities per seed {6: 100}; stability ARI 0.997
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.557
+    home1: 6 communities; most copay in C4: 11 of 13 copay schools (North 4, Center-south 0, South 7; by comuna: ANTOFAGASTA 11); C4 has 12 schools in 1 comuna(s), 1 free (North 0, Center-south 0, South 1; by comuna: ANTOFAGASTA 1)
+    home1            N x S copay-copay   42 pairs: observed 1059, expected   605.9, obs/exp  1.75, null 95% 537-681, p 0.0010, pairs with p<=0.05: 19
+    home1            N x S free-free    144 pairs: observed  136, expected   253.9, obs/exp  0.54, null 95% 202-310, p 1.0000, pairs with p<=0.05: 0
+    home1            N x S copay-free   156 pairs: observed  221, expected   812.1, obs/exp  0.27, null 95% 746-878, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=4.1km copay-copay   42 pairs: observed 1059, expected   605.9, obs/exp  1.75, null 95% 537-681, p 0.0010, pairs with p<=0.05: 19
+    home1            far>=4.1km free-free    267 pairs: observed  269, expected   420.9, obs/exp  0.64, null 95% 360-486, p 1.0000, pairs with p<=0.05: 1
+    home1            far>=4.1km copay-free   232 pairs: observed  333, expected  1138.5, obs/exp  0.29, null 95% 1072-1207, p 1.0000, pairs with p<=0.05: 0
+  [home_ses] fit: 58 L-BFGS + 0 polish iterations, largest relative margin error 2.7e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 4 (0.56% of listings), prio1 1 (0.14% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.08 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.66 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.105, largest E 79.9; sum E 7027.0 (= observed total weight 7027)
+  home_ses communities: best off-diagonal Q_spa 0.2941; communities per seed {6: 100}; stability ARI 0.993
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2940; communities per seed {6: 100}; stability ARI 0.993
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.557
+    home_ses: 6 communities; most copay in C4: 11 of 13 copay schools (North 4, Center-south 0, South 7; by comuna: ANTOFAGASTA 11); C4 has 12 schools in 1 comuna(s), 1 free (North 0, Center-south 0, South 1; by comuna: ANTOFAGASTA 1)
+    home_ses         N x S copay-copay   42 pairs: observed 1059, expected   612.1, obs/exp  1.73, null 95% 543-686, p 0.0010, pairs with p<=0.05: 19
+    home_ses         N x S free-free    144 pairs: observed  136, expected   256.0, obs/exp  0.53, null 95% 207-315, p 1.0000, pairs with p<=0.05: 0
+    home_ses         N x S copay-free   156 pairs: observed  221, expected   819.0, obs/exp  0.27, null 95% 756-883, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=4.1km copay-copay   42 pairs: observed 1059, expected   612.1, obs/exp  1.73, null 95% 543-686, p 0.0010, pairs with p<=0.05: 19
+    home_ses         far>=4.1km free-free    267 pairs: observed  269, expected   420.9, obs/exp  0.64, null 95% 362-486, p 1.0000, pairs with p<=0.05: 1
+    home_ses         far>=4.1km copay-free   232 pairs: observed  333, expected  1144.1, obs/exp  0.29, null 95% 1078-1208, p 1.0000, pairs with p<=0.05: 0
+
+== descriptive (not part of any null): families listing both ends ==
+  all families: 978 families, prioritario 44.9%; with a home 978, home by school-end rule: North 610, Center-south 126, South 242
+  North copay AND South copay: 148 families, prioritario 31.1%; with a home 148, home by school-end rule: North 101, Center-south 27, South 20
+  North free AND South free: 30 families, prioritario 50.0%; with a home 30, home by school-end rule: North 21, Center-south 3, South 6
+
+== descriptive (not part of any null): families listing a far pair (>= 4.14 km, the median school-pair distance) ==
+  all null families in this network: 978 families, prioritario 44.9%
+  at least one far copay-copay pair: 148 families, prioritario 31.1%
+  at least one far free-free pair: 57 families, prioritario 45.6%
+  at least one far copay-free pair: 111 families, prioritario 46.8%
+
+== home null, drop5km: 972 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 7,007 of 7,172 co-listings remain) ==
+  distance bins: 20 equal-count bins of 45,684 candidate (family, school) pairs; inner edges 0.76, 1.15, 1.51, 1.89, 2.31, 2.77, 3.28, 3.79, 4.37, 4.94, 5.55, 6.17, 6.77, 7.40, 8.05, 8.77, 9.58, 10.71, 12.73 km
+  [home1] fit: 50 L-BFGS + 0 polish iterations, largest relative margin error 1.4e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.67 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.57 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.733, largest E 81.0; sum E 7007.0 (= observed total weight 7007)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2932; communities per seed {6: 100}; stability ARI 0.990
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2931; communities per seed {6: 100}; stability ARI 0.993
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.557
+    home1_drop5km: 6 communities; most copay in C4: 11 of 13 copay schools (North 4, Center-south 0, South 7; by comuna: ANTOFAGASTA 11); C4 has 12 schools in 1 comuna(s), 1 free (North 0, Center-south 0, South 1; by comuna: ANTOFAGASTA 1)
+    home1_drop5km    N x S copay-copay   42 pairs: observed 1050, expected   601.7, obs/exp  1.75, null 95% 533-670, p 0.0010, pairs with p<=0.05: 20
+    home1_drop5km    N x S free-free    144 pairs: observed  136, expected   252.2, obs/exp  0.54, null 95% 202-300, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    N x S copay-free   156 pairs: observed  221, expected   806.3, obs/exp  0.27, null 95% 738-877, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=4.1km copay-copay   42 pairs: observed 1050, expected   601.7, obs/exp  1.75, null 95% 533-670, p 0.0010, pairs with p<=0.05: 20
+    home1_drop5km    far>=4.1km free-free    267 pairs: observed  269, expected   417.6, obs/exp  0.64, null 95% 358-477, p 1.0000, pairs with p<=0.05: 1
+    home1_drop5km    far>=4.1km copay-free   232 pairs: observed  333, expected  1129.6, obs/exp  0.29, null 95% 1058-1204, p 1.0000, pairs with p<=0.05: 0
+  [home_ses] fit: 59 L-BFGS + 0 polish iterations, largest relative margin error 2.9e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.83 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.59 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.731, largest E 81.0; sum E 7007.0 (= observed total weight 7007)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2925; communities per seed {6: 100}; stability ARI 0.997
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2926; communities per seed {6: 100}; stability ARI 0.993
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.557
+    home_ses_drop5km: 6 communities; most copay in C4: 11 of 13 copay schools (North 4, Center-south 0, South 7; by comuna: ANTOFAGASTA 11); C4 has 12 schools in 1 comuna(s), 1 free (North 0, Center-south 0, South 1; by comuna: ANTOFAGASTA 1)
+    home_ses_drop5km N x S copay-copay   42 pairs: observed 1050, expected   608.5, obs/exp  1.73, null 95% 537-678, p 0.0010, pairs with p<=0.05: 20
+    home_ses_drop5km N x S free-free    144 pairs: observed  136, expected   254.1, obs/exp  0.54, null 95% 204-304, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km N x S copay-free   156 pairs: observed  221, expected   813.1, obs/exp  0.27, null 95% 744-882, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=4.1km copay-copay   42 pairs: observed 1050, expected   608.5, obs/exp  1.73, null 95% 537-678, p 0.0010, pairs with p<=0.05: 20
+    home_ses_drop5km far>=4.1km free-free    267 pairs: observed  269, expected   417.8, obs/exp  0.64, null 95% 356-476, p 1.0000, pairs with p<=0.05: 1
+    home_ses_drop5km far>=4.1km copay-free   232 pairs: observed  333, expected  1135.3, obs/exp  0.29, null 95% 1067-1205, p 1.0000, pairs with p<=0.05: 0
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.510      1.000           1.000           1.000
+1          0.974      0.467           0.458           0.477
+2          1.338      0.233           0.255           0.210
+3          1.710      0.180           0.207           0.152
+4          2.112      0.123           0.162           0.087
+5          2.546      0.122           0.167           0.083
+6          3.038      0.117           0.161           0.076
+7          3.548      0.078           0.101           0.056
+8          4.093      0.080           0.105           0.055
+9          4.681      0.065           0.089           0.043
+10         5.292      0.038           0.048           0.028
+11         5.896      0.031           0.035           0.026
+12         6.523      0.030           0.037           0.024
+13         7.141      0.032           0.038           0.026
+14         7.771      0.026           0.030           0.023
+15         8.462      0.024           0.036           0.013
+16         9.231      0.020           0.026           0.015
+17        10.206      0.011           0.016           0.005
+18        11.719      0.005           0.008           0.002
+19        15.545      0.004           0.005           0.003
+  home1:all: g at bin 10 (median 5.3 km) = 0.038 of bin 0; last bin 0.0038
+  home_ses:prio0: g at bin 10 (median 5.3 km) = 0.048 of bin 0; last bin 0.0046
+  home_ses:prio1: g at bin 10 (median 5.3 km) = 0.028 of bin 0; last bin 0.0034
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.459  0.557     0.557          0.557             0.557
+home0                            0.459  1.000  0.716     0.716          0.716             0.716
+home1                            0.557  0.716  1.000     1.000          1.000             1.000
+home_ses                         0.557  0.716  1.000     1.000          1.000             1.000
+home1_drop5km                    0.557  0.716  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.557  0.716  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 3, home0 5, home1 6, home_ses 6, home1_drop5km 6, home_ses_drop5km 6
+
+[b1] Antofagasta (2101), SAE 2024, cod_nivel [1]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  1,848 families, 133 list one city school (left out of the null, as in steps 14-15); null families 1,715, 60 schools; 6,891 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 798 (46.5%)
+  calidad_georef: 1: 1318, 2: 263, 4: 45, 5: 89  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 45 (2.6%) of 1,715 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 12 (0.7% of the kept families); km to the nearest school: 5-10 km 1, 10-20 km 0, 20-50 km 2, > 50 km 9
+    nearest school of the 5-20 km homes, by comuna: ANTOFAGASTA 1
+  copay schools: 19 of 60; school ends: North 25 (8 copay), Center-south 12 (1 copay), South 23 (10 copay)
+  schools by comuna (copay): ANTOFAGASTA 60 (19)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (60 of 60 schools, 14,079 co-listings; converged=True, lbfgs=93, max row err 6.7e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2038; communities per seed {3: 34, 4: 66}; stability ARI 0.690
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.13 km apart (the grade's median pair distance): 88 copay-copay, 397 copay-free, 400 free-free (of 171, 779, 820 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,670 families (calidad_georef 4 dropped from observed and null; 14,079 of 14,616 co-listings remain) ==
+  distance bins: 20 equal-count bins of 100,200 candidate (family, school) pairs; inner edges 0.71, 1.09, 1.44, 1.79, 2.16, 2.57, 3.04, 3.51, 3.99, 4.51, 5.08, 5.71, 6.34, 6.93, 7.59, 8.31, 9.09, 10.10, 12.01 km
+  [home0] fit: 44 L-BFGS + 0 polish iterations, largest relative margin error 1.1e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.04 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.76 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.756, largest E 55.7; sum E 14079.0 (= observed total weight 14079)
+  home0 communities: best off-diagonal Q_spa 0.3603; communities per seed {5: 100}; stability ARI 0.902
+  home0 (E from seed 2): best off-diagonal Q_spa 0.3602; communities per seed {5: 99, 6: 1}; stability ARI 0.900
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.585
+    home0: 5 communities; most copay in C5: 11 of 19 copay schools (North 0, Center-south 1, South 10; by comuna: ANTOFAGASTA 11); C5 has 14 schools in 1 comuna(s), 3 free (North 0, Center-south 0, South 3; by comuna: ANTOFAGASTA 3)
+    home0            N x S copay-copay   80 pairs: observed 1471, expected  1935.1, obs/exp  0.76, null 95% 1831-2052, p 1.0000, pairs with p<=0.05: 8
+    home0            N x S free-free    221 pairs: observed   89, expected   763.5, obs/exp  0.12, null 95% 685-845, p 1.0000, pairs with p<=0.05: 1
+    home0            N x S copay-free   274 pairs: observed  481, expected  2678.5, obs/exp  0.18, null 95% 2570-2784, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=4.1km copay-copay   88 pairs: observed 1696, expected  2157.7, obs/exp  0.79, null 95% 2043-2277, p 1.0000, pairs with p<=0.05: 9
+    home0            far>=4.1km free-free    400 pairs: observed  269, expected  1249.0, obs/exp  0.22, null 95% 1151-1354, p 1.0000, pairs with p<=0.05: 4
+    home0            far>=4.1km copay-free   397 pairs: observed  836, expected  3574.7, obs/exp  0.23, null 95% 3473-3669, p 1.0000, pairs with p<=0.05: 5
+    check vs stage 20 shuffle mean on 1254 observed edges: correlation 0.9994, max |diff| 2.41, median ratio 0.971
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 61 L-BFGS + 1 polish iterations, largest relative margin error 1.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 11 (0.64% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.85 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.770, largest E 98.0; sum E 14079.0 (= observed total weight 14079)
+  home1 communities: best off-diagonal Q_spa 0.2732; communities per seed {5: 100}; stability ARI 1.000
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2732; communities per seed {5: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.620
+    home1: 5 communities; most copay in C5: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C5 has 17 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home1            N x S copay-copay   80 pairs: observed 1471, expected   869.9, obs/exp  1.69, null 95% 782-958, p 0.0010, pairs with p<=0.05: 36
+    home1            N x S free-free    221 pairs: observed   89, expected   315.3, obs/exp  0.28, null 95% 258-378, p 1.0000, pairs with p<=0.05: 2
+    home1            N x S copay-free   274 pairs: observed  481, expected  1219.4, obs/exp  0.39, null 95% 1125-1318, p 1.0000, pairs with p<=0.05: 1
+    home1            far>=4.1km copay-copay   88 pairs: observed 1696, expected  1027.2, obs/exp  1.65, null 95% 930-1121, p 0.0010, pairs with p<=0.05: 41
+    home1            far>=4.1km free-free    400 pairs: observed  269, expected   656.5, obs/exp  0.41, null 95% 576-736, p 1.0000, pairs with p<=0.05: 5
+    home1            far>=4.1km copay-free   397 pairs: observed  836, expected  1921.6, obs/exp  0.44, null 95% 1823-2019, p 1.0000, pairs with p<=0.05: 1
+  [home_ses] fit: 68 L-BFGS + 0 polish iterations, largest relative margin error 2.7e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 3 (0.19% of listings), prio1 8 (1.21% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.82 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.08 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.734, largest E 97.8; sum E 14079.0 (= observed total weight 14079)
+  home_ses communities: best off-diagonal Q_spa 0.2727; communities per seed {5: 100}; stability ARI 1.000
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2728; communities per seed {5: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.620
+    home_ses: 5 communities; most copay in C5: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C5 has 17 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home_ses         N x S copay-copay   80 pairs: observed 1471, expected   872.7, obs/exp  1.69, null 95% 786-957, p 0.0010, pairs with p<=0.05: 35
+    home_ses         N x S free-free    221 pairs: observed   89, expected   316.9, obs/exp  0.28, null 95% 259-384, p 1.0000, pairs with p<=0.05: 2
+    home_ses         N x S copay-free   274 pairs: observed  481, expected  1223.9, obs/exp  0.39, null 95% 1130-1326, p 1.0000, pairs with p<=0.05: 1
+    home_ses         far>=4.1km copay-copay   88 pairs: observed 1696, expected  1030.4, obs/exp  1.65, null 95% 938-1125, p 0.0010, pairs with p<=0.05: 39
+    home_ses         far>=4.1km free-free    400 pairs: observed  269, expected   656.0, obs/exp  0.41, null 95% 579-739, p 1.0000, pairs with p<=0.05: 4
+    home_ses         far>=4.1km copay-free   397 pairs: observed  836, expected  1925.7, obs/exp  0.43, null 95% 1826-2029, p 1.0000, pairs with p<=0.05: 1
+
+== descriptive (not part of any null): families listing both ends ==
+  all families: 1,670 families, prioritario 46.7%; with a home 1,670, home by school-end rule: North 979, Center-south 314, South 377
+  North copay AND South copay: 194 families, prioritario 44.3%; with a home 194, home by school-end rule: North 116, Center-south 56, South 22
+  North free AND South free: 47 families, prioritario 51.1%; with a home 47, home by school-end rule: North 26, Center-south 15, South 6
+
+== descriptive (not part of any null): families listing a far pair (>= 4.13 km, the median school-pair distance) ==
+  all null families in this network: 1,670 families, prioritario 46.7%
+  at least one far copay-copay pair: 226 families, prioritario 43.4%
+  at least one far free-free pair: 109 families, prioritario 51.4%
+  at least one far copay-free pair: 223 families, prioritario 50.2%
+
+== home null, drop5km: 1,658 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 14,001 of 14,616 co-listings remain) ==
+  distance bins: 20 equal-count bins of 99,480 candidate (family, school) pairs; inner edges 0.71, 1.09, 1.43, 1.78, 2.15, 2.55, 3.02, 3.48, 3.96, 4.47, 5.03, 5.65, 6.28, 6.87, 7.52, 8.22, 8.99, 9.94, 11.62 km
+  [home1] fit: 67 L-BFGS + 0 polish iterations, largest relative margin error 4.4e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.89 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.11 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.699, largest E 97.3; sum E 14001.0 (= observed total weight 14001)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2732; communities per seed {5: 100}; stability ARI 0.997
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2735; communities per seed {5: 100}; stability ARI 0.997
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.620
+    home1_drop5km: 5 communities; most copay in C5: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C5 has 17 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home1_drop5km    N x S copay-copay   80 pairs: observed 1466, expected   857.0, obs/exp  1.71, null 95% 773-944, p 0.0010, pairs with p<=0.05: 36
+    home1_drop5km    N x S free-free    221 pairs: observed   86, expected   316.4, obs/exp  0.27, null 95% 255-381, p 1.0000, pairs with p<=0.05: 2
+    home1_drop5km    N x S copay-free   274 pairs: observed  481, expected  1209.9, obs/exp  0.40, null 95% 1116-1307, p 1.0000, pairs with p<=0.05: 1
+    home1_drop5km    far>=4.1km copay-copay   88 pairs: observed 1691, expected  1014.2, obs/exp  1.67, null 95% 920-1106, p 0.0010, pairs with p<=0.05: 41
+    home1_drop5km    far>=4.1km free-free    400 pairs: observed  262, expected   656.8, obs/exp  0.40, null 95% 579-734, p 1.0000, pairs with p<=0.05: 3
+    home1_drop5km    far>=4.1km copay-free   397 pairs: observed  836, expected  1910.1, obs/exp  0.44, null 95% 1806-2013, p 1.0000, pairs with p<=0.05: 1
+  [home_ses] fit: 66 L-BFGS + 0 polish iterations, largest relative margin error 5.8e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.92 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.26 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.663, largest E 96.9; sum E 14001.0 (= observed total weight 14001)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2727; communities per seed {5: 100}; stability ARI 0.997
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2731; communities per seed {5: 100}; stability ARI 0.995
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.620
+    home_ses_drop5km: 5 communities; most copay in C5: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C5 has 17 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home_ses_drop5km N x S copay-copay   80 pairs: observed 1466, expected   858.5, obs/exp  1.71, null 95% 775-953, p 0.0010, pairs with p<=0.05: 36
+    home_ses_drop5km N x S free-free    221 pairs: observed   86, expected   317.6, obs/exp  0.27, null 95% 256-378, p 1.0000, pairs with p<=0.05: 2
+    home_ses_drop5km N x S copay-free   274 pairs: observed  481, expected  1212.8, obs/exp  0.40, null 95% 1119-1308, p 1.0000, pairs with p<=0.05: 1
+    home_ses_drop5km far>=4.1km copay-copay   88 pairs: observed 1691, expected  1016.0, obs/exp  1.66, null 95% 924-1116, p 0.0010, pairs with p<=0.05: 41
+    home_ses_drop5km far>=4.1km free-free    400 pairs: observed  262, expected   655.3, obs/exp  0.40, null 95% 577-730, p 1.0000, pairs with p<=0.05: 3
+    home_ses_drop5km far>=4.1km copay-free   397 pairs: observed  836, expected  1911.7, obs/exp  0.44, null 95% 1808-2011, p 1.0000, pairs with p<=0.05: 1
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.490      1.000           1.000           1.000
+1          0.906      0.476           0.497           0.453
+2          1.262      0.264           0.296           0.232
+3          1.611      0.178           0.198           0.157
+4          1.969      0.148           0.166           0.129
+5          2.361      0.115           0.152           0.081
+6          2.803      0.101           0.118           0.084
+7          3.275      0.082           0.101           0.064
+8          3.743      0.069           0.081           0.056
+9          4.243      0.056           0.069           0.043
+10         4.792      0.045           0.055           0.035
+11         5.395      0.035           0.040           0.030
+12         6.031      0.032           0.036           0.027
+13         6.638      0.022           0.022           0.021
+14         7.256      0.023           0.025           0.021
+15         7.946      0.019           0.021           0.017
+16         8.695      0.010           0.013           0.007
+17         9.530      0.008           0.010           0.006
+18        10.839      0.007           0.008           0.006
+19        14.319      0.002           0.002           0.001
+  home1:all: g at bin 10 (median 4.8 km) = 0.045 of bin 0; last bin 0.0016
+  home_ses:prio0: g at bin 10 (median 4.8 km) = 0.055 of bin 0; last bin 0.0019
+  home_ses:prio1: g at bin 10 (median 4.8 km) = 0.035 of bin 0; last bin 0.0011
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.585  0.620     0.620          0.620             0.620
+home0                            0.585  1.000  0.613     0.613          0.613             0.613
+home1                            0.620  0.613  1.000     1.000          1.000             1.000
+home_ses                         0.620  0.613  1.000     1.000          1.000             1.000
+home1_drop5km                    0.620  0.613  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.620  0.613  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 4, home0 5, home1 5, home_ses 5, home1_drop5km 5, home_ses_drop5km 5
+
+[b2_6] Antofagasta (2101), SAE 2024, cod_nivel [2, 3, 4, 5, 6]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  2,937 families, 630 list one city school (left out of the null, as in steps 14-15); null families 2,307, 60 schools; 8,621 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,038 (45.0%)
+  calidad_georef: 1: 1749, 2: 402, 4: 48, 5: 108  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 48 (2.1%) of 2,307 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 20 (0.9% of the kept families); km to the nearest school: 5-10 km 5, 10-20 km 1, 20-50 km 0, > 50 km 14
+    nearest school of the 5-20 km homes, by comuna: ANTOFAGASTA 6
+  copay schools: 19 of 60; school ends: North 25 (8 copay), Center-south 12 (1 copay), South 23 (10 copay)
+  schools by comuna (copay): ANTOFAGASTA 60 (19)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (60 of 60 schools, 15,706 co-listings; converged=True, lbfgs=175, max row err 8.9e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2255; communities per seed {3: 98, 4: 2}; stability ARI 0.913
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.13 km apart (the grade's median pair distance): 88 copay-copay, 397 copay-free, 400 free-free (of 171, 779, 820 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,259 families (calidad_georef 4 dropped from observed and null; 15,706 of 16,040 co-listings remain) ==
+  distance bins: 20 equal-count bins of 135,173 candidate (family, school) pairs; inner edges 0.74, 1.15, 1.53, 1.91, 2.34, 2.83, 3.34, 3.87, 4.44, 5.05, 5.72, 6.38, 6.99, 7.60, 8.27, 9.00, 9.85, 10.93, 13.00 km
+  [home0] fit: 91 L-BFGS + 0 polish iterations, largest relative margin error 8.5e-07 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.54 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.64 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.987, largest E 99.8; sum E 15706.0 (= observed total weight 15706)
+  home0 communities: best off-diagonal Q_spa 0.4040; communities per seed {4: 100}; stability ARI 0.940
+  home0 (E from seed 2): best off-diagonal Q_spa 0.4040; communities per seed {4: 100}; stability ARI 0.964
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.369
+    home0: 4 communities; most copay in C4: 11 of 19 copay schools (North 0, Center-south 1, South 10; by comuna: ANTOFAGASTA 11); C4 has 14 schools in 1 comuna(s), 3 free (North 0, Center-south 0, South 3; by comuna: ANTOFAGASTA 3)
+    home0            N x S copay-copay   80 pairs: observed 1680, expected  2916.3, obs/exp  0.58, null 95% 2785-3049, p 1.0000, pairs with p<=0.05: 2
+    home0            N x S free-free    221 pairs: observed  122, expected   682.8, obs/exp  0.18, null 95% 615-759, p 1.0000, pairs with p<=0.05: 2
+    home0            N x S copay-free   274 pairs: observed  395, expected  3021.7, obs/exp  0.13, null 95% 2908-3129, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=4.1km copay-copay   88 pairs: observed 1863, expected  3140.3, obs/exp  0.59, null 95% 3002-3277, p 1.0000, pairs with p<=0.05: 2
+    home0            far>=4.1km free-free    400 pairs: observed  270, expected  1002.2, obs/exp  0.27, null 95% 924-1088, p 1.0000, pairs with p<=0.05: 5
+    home0            far>=4.1km copay-free   397 pairs: observed  718, expected  3838.9, obs/exp  0.19, null 95% 3729-3954, p 1.0000, pairs with p<=0.05: 5
+    check vs stage 20 shuffle mean on 1142 observed edges: correlation 0.9998, max |diff| 2.54, median ratio 0.980
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 228 L-BFGS + 1 polish iterations, largest relative margin error 5.5e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 15 (0.71% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.92 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.49 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.342, largest E 145.3; sum E 15706.0 (= observed total weight 15706)
+  home1 communities: best off-diagonal Q_spa 0.2821; communities per seed {4: 56, 5: 44}; stability ARI 0.975
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2822; communities per seed {4: 53, 5: 47}; stability ARI 0.970
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.517
+    home1: 5 communities; most copay in C4: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C4 has 15 schools in 1 comuna(s), 0 free (North 0, Center-south 0, South 0; by comuna: none)
+    home1            N x S copay-copay   80 pairs: observed 1680, expected  1367.4, obs/exp  1.23, null 95% 1256-1485, p 0.0010, pairs with p<=0.05: 21
+    home1            N x S free-free    221 pairs: observed  122, expected   260.5, obs/exp  0.47, null 95% 214-307, p 1.0000, pairs with p<=0.05: 5
+    home1            N x S copay-free   274 pairs: observed  395, expected  1352.7, obs/exp  0.29, null 95% 1258-1459, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=4.1km copay-copay   88 pairs: observed 1863, expected  1530.5, obs/exp  1.22, null 95% 1414-1650, p 0.0010, pairs with p<=0.05: 22
+    home1            far>=4.1km free-free    400 pairs: observed  270, expected   507.8, obs/exp  0.53, null 95% 444-569, p 1.0000, pairs with p<=0.05: 7
+    home1            far>=4.1km copay-free   397 pairs: observed  718, expected  2058.8, obs/exp  0.35, null 95% 1950-2167, p 1.0000, pairs with p<=0.05: 2
+  [home_ses] fit: 178 L-BFGS + 2 polish iterations, largest relative margin error 9.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 8 (0.57% of listings), prio1 7 (0.88% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.84 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.24 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.437, largest E 145.0; sum E 15706.0 (= observed total weight 15706)
+  home_ses communities: best off-diagonal Q_spa 0.2817; communities per seed {4: 55, 5: 45}; stability ARI 0.979
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2818; communities per seed {4: 56, 5: 44}; stability ARI 0.964
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.517
+    home_ses: 5 communities; most copay in C4: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C4 has 15 schools in 1 comuna(s), 0 free (North 0, Center-south 0, South 0; by comuna: none)
+    home_ses         N x S copay-copay   80 pairs: observed 1680, expected  1371.4, obs/exp  1.23, null 95% 1257-1487, p 0.0010, pairs with p<=0.05: 21
+    home_ses         N x S free-free    221 pairs: observed  122, expected   260.4, obs/exp  0.47, null 95% 213-308, p 1.0000, pairs with p<=0.05: 4
+    home_ses         N x S copay-free   274 pairs: observed  395, expected  1354.7, obs/exp  0.29, null 95% 1261-1457, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=4.1km copay-copay   88 pairs: observed 1863, expected  1534.5, obs/exp  1.21, null 95% 1412-1660, p 0.0010, pairs with p<=0.05: 22
+    home_ses         far>=4.1km free-free    400 pairs: observed  270, expected   506.2, obs/exp  0.53, null 95% 443-571, p 1.0000, pairs with p<=0.05: 6
+    home_ses         far>=4.1km copay-free   397 pairs: observed  718, expected  2060.5, obs/exp  0.35, null 95% 1955-2167, p 1.0000, pairs with p<=0.05: 2
+
+== descriptive (not part of any null): families listing both ends ==
+  all families: 2,259 families, prioritario 44.8%; with a home 2,259, home by school-end rule: North 1394, Center-south 274, South 591
+  North copay AND South copay: 278 families, prioritario 38.1%; with a home 278, home by school-end rule: North 195, Center-south 45, South 38
+  North free AND South free: 64 families, prioritario 53.1%; with a home 64, home by school-end rule: North 47, Center-south 7, South 10
+
+== descriptive (not part of any null): families listing a far pair (>= 4.13 km, the median school-pair distance) ==
+  all null families in this network: 2,259 families, prioritario 44.8%
+  at least one far copay-copay pair: 307 families, prioritario 40.4%
+  at least one far free-free pair: 129 families, prioritario 49.6%
+  at least one far copay-free pair: 249 families, prioritario 52.2%
+
+== home null, drop5km: 2,239 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 15,565 of 16,040 co-listings remain) ==
+  distance bins: 20 equal-count bins of 133,976 candidate (family, school) pairs; inner edges 0.74, 1.14, 1.52, 1.90, 2.32, 2.80, 3.30, 3.83, 4.39, 4.99, 5.65, 6.31, 6.92, 7.53, 8.18, 8.90, 9.71, 10.74, 12.50 km
+  [home1] fit: 217 L-BFGS + 1 polish iterations, largest relative margin error 5.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.96 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.06 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.989, largest E 143.7; sum E 15565.0 (= observed total weight 15565)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2814; communities per seed {4: 99, 5: 1}; stability ARI 0.984
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2813; communities per seed {4: 100}; stability ARI 0.991
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.503
+    home1_drop5km: 4 communities; most copay in C4: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C4 has 17 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home1_drop5km    N x S copay-copay   80 pairs: observed 1642, expected  1339.5, obs/exp  1.23, null 95% 1225-1454, p 0.0010, pairs with p<=0.05: 22
+    home1_drop5km    N x S free-free    221 pairs: observed  122, expected   255.2, obs/exp  0.48, null 95% 208-305, p 1.0000, pairs with p<=0.05: 5
+    home1_drop5km    N x S copay-free   274 pairs: observed  392, expected  1328.1, obs/exp  0.30, null 95% 1233-1426, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=4.1km copay-copay   88 pairs: observed 1816, expected  1499.5, obs/exp  1.21, null 95% 1383-1618, p 0.0010, pairs with p<=0.05: 23
+    home1_drop5km    far>=4.1km free-free    400 pairs: observed  266, expected   497.0, obs/exp  0.54, null 95% 438-563, p 1.0000, pairs with p<=0.05: 8
+    home1_drop5km    far>=4.1km copay-free   397 pairs: observed  712, expected  2022.1, obs/exp  0.35, null 95% 1912-2130, p 1.0000, pairs with p<=0.05: 2
+  [home_ses] fit: 179 L-BFGS + 1 polish iterations, largest relative margin error 1.8e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.99 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.14 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.699, largest E 143.4; sum E 15565.0 (= observed total weight 15565)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2809; communities per seed {4: 100}; stability ARI 1.000
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2809; communities per seed {4: 100}; stability ARI 0.991
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.503
+    home_ses_drop5km: 4 communities; most copay in C4: 15 of 19 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C4 has 17 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home_ses_drop5km N x S copay-copay   80 pairs: observed 1642, expected  1341.7, obs/exp  1.22, null 95% 1230-1448, p 0.0010, pairs with p<=0.05: 22
+    home_ses_drop5km N x S free-free    221 pairs: observed  122, expected   255.5, obs/exp  0.48, null 95% 207-304, p 1.0000, pairs with p<=0.05: 5
+    home_ses_drop5km N x S copay-free   274 pairs: observed  392, expected  1328.6, obs/exp  0.30, null 95% 1234-1428, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=4.1km copay-copay   88 pairs: observed 1816, expected  1502.6, obs/exp  1.21, null 95% 1388-1622, p 0.0010, pairs with p<=0.05: 23
+    home_ses_drop5km far>=4.1km free-free    400 pairs: observed  266, expected   496.1, obs/exp  0.54, null 95% 438-560, p 1.0000, pairs with p<=0.05: 8
+    home_ses_drop5km far>=4.1km copay-free   397 pairs: observed  712, expected  2022.5, obs/exp  0.35, null 95% 1915-2131, p 1.0000, pairs with p<=0.05: 2
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.500      1.000           1.000           1.000
+1          0.953      0.482           0.435           0.537
+2          1.331      0.254           0.245           0.265
+3          1.718      0.182           0.183           0.180
+4          2.121      0.149           0.159           0.137
+5          2.572      0.128           0.136           0.118
+6          3.081      0.101           0.107           0.093
+7          3.591      0.087           0.094           0.080
+8          4.146      0.068           0.077           0.057
+9          4.733      0.061           0.067           0.054
+10         5.378      0.036           0.037           0.035
+11         6.050      0.033           0.033           0.034
+12         6.678      0.033           0.032           0.035
+13         7.293      0.024           0.025           0.024
+14         7.931      0.022           0.027           0.016
+15         8.628      0.017           0.018           0.017
+16         9.405      0.014           0.016           0.012
+17        10.354      0.012           0.014           0.009
+18        11.697      0.005           0.006           0.005
+19        14.820      0.003           0.003           0.002
+  home1:all: g at bin 10 (median 5.4 km) = 0.036 of bin 0; last bin 0.0026
+  home_ses:prio0: g at bin 10 (median 5.4 km) = 0.037 of bin 0; last bin 0.0032
+  home_ses:prio1: g at bin 10 (median 5.4 km) = 0.035 of bin 0; last bin 0.0016
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.369  0.517     0.517          0.503             0.503
+home0                            0.369  1.000  0.649     0.649          0.671             0.671
+home1                            0.517  0.649  1.000     1.000          0.958             0.958
+home_ses                         0.517  0.649  1.000     1.000          0.958             0.958
+home1_drop5km                    0.503  0.671  0.958     0.958          1.000             1.000
+home_ses_drop5km                 0.503  0.671  0.958     0.958          1.000             1.000
+  communities: spatial_double_no4 3, home0 4, home1 5, home_ses 5, home1_drop5km 4, home_ses_drop5km 4
+
+[b7_8] Antofagasta (2101), SAE 2024, cod_nivel [7, 8]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  1,523 families, 431 list one city school (left out of the null, as in steps 14-15); null families 1,092, 60 schools; 4,538 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 481 (44.0%)
+  calidad_georef: 1: 862, 2: 163, 4: 22, 5: 45  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 22 (2.0%) of 1,092 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 16 (1.5% of the kept families); km to the nearest school: 5-10 km 0, 10-20 km 0, 20-50 km 3, > 50 km 13
+    nearest school of the 5-20 km homes, by comuna: none
+  copay schools: 20 of 60; school ends: North 24 (9 copay), Center-south 13 (1 copay), South 23 (10 copay)
+  schools by comuna (copay): ANTOFAGASTA 60 (20)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (60 of 60 schools, 10,630 co-listings; converged=True, lbfgs=133, max row err 6.3e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2113; communities per seed {3: 100}; stability ARI 1.000
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.15 km apart (the grade's median pair distance): 99 copay-copay, 406 copay-free, 380 free-free (of 190, 800, 780 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 1,070 families (calidad_georef 4 dropped from observed and null; 10,630 of 10,780 co-listings remain) ==
+  distance bins: 20 equal-count bins of 63,130 candidate (family, school) pairs; inner edges 0.74, 1.14, 1.53, 1.93, 2.35, 2.82, 3.32, 3.87, 4.43, 5.03, 5.66, 6.32, 6.95, 7.60, 8.26, 8.94, 9.70, 10.72, 12.75 km
+  [home0] fit: 89 L-BFGS + 1 polish iterations, largest relative margin error 1.9e-08 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.30 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.81 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.735, largest E 70.2; sum E 10630.0 (= observed total weight 10630)
+  home0 communities: best off-diagonal Q_spa 0.2893; communities per seed {4: 99, 5: 1}; stability ARI 0.893
+  home0 (E from seed 2): best off-diagonal Q_spa 0.2893; communities per seed {4: 100}; stability ARI 0.900
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.869
+    home0: 4 communities; most copay in C4: 11 of 20 copay schools (North 0, Center-south 1, South 10; by comuna: ANTOFAGASTA 11); C4 has 13 schools in 1 comuna(s), 2 free (North 0, Center-south 0, South 2; by comuna: ANTOFAGASTA 2)
+    home0            N x S copay-copay   90 pairs: observed 1630, expected  2404.7, obs/exp  0.68, null 95% 2281-2519, p 1.0000, pairs with p<=0.05: 7
+    home0            N x S free-free    195 pairs: observed  172, expected   296.6, obs/exp  0.58, null 95% 252-343, p 1.0000, pairs with p<=0.05: 2
+    home0            N x S copay-free   267 pairs: observed  383, expected  1609.4, obs/exp  0.24, null 95% 1520-1697, p 1.0000, pairs with p<=0.05: 0
+    home0            far>=4.2km copay-copay   99 pairs: observed 1890, expected  2677.0, obs/exp  0.71, null 95% 2555-2792, p 1.0000, pairs with p<=0.05: 8
+    home0            far>=4.2km free-free    380 pairs: observed  401, expected   501.0, obs/exp  0.80, null 95% 447-561, p 0.9990, pairs with p<=0.05: 8
+    home0            far>=4.2km copay-free   406 pairs: observed  717, expected  2214.9, obs/exp  0.32, null 95% 2124-2302, p 1.0000, pairs with p<=0.05: 2
+    check vs stage 20 shuffle mean on 1323 observed edges: correlation 0.9998, max |diff| 2.15, median ratio 0.979
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 137 L-BFGS + 0 polish iterations, largest relative margin error 6.2e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 17 (1.62% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.77 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.96 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.577, largest E 87.8; sum E 10630.0 (= observed total weight 10630)
+  home1 communities: best off-diagonal Q_spa 0.2351; communities per seed {4: 84, 5: 16}; stability ARI 0.986
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2351; communities per seed {4: 80, 5: 20}; stability ARI 0.983
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.894
+    home1: 4 communities; most copay in C2: 15 of 20 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C2 has 16 schools in 1 comuna(s), 1 free (North 1, Center-south 0, South 0; by comuna: ANTOFAGASTA 1)
+    home1            N x S copay-copay   90 pairs: observed 1630, expected  1506.2, obs/exp  1.08, null 95% 1401-1624, p 0.0200, pairs with p<=0.05: 23
+    home1            N x S free-free    195 pairs: observed  172, expected   185.9, obs/exp  0.93, null 95% 148-227, p 0.7622, pairs with p<=0.05: 5
+    home1            N x S copay-free   267 pairs: observed  383, expected   984.8, obs/exp  0.39, null 95% 903-1067, p 1.0000, pairs with p<=0.05: 0
+    home1            far>=4.2km copay-copay   99 pairs: observed 1890, expected  1730.7, obs/exp  1.09, null 95% 1617-1850, p 0.0050, pairs with p<=0.05: 27
+    home1            far>=4.2km free-free    380 pairs: observed  401, expected   375.6, obs/exp  1.07, null 95% 329-427, p 0.1618, pairs with p<=0.05: 15
+    home1            far>=4.2km copay-free   406 pairs: observed  717, expected  1539.2, obs/exp  0.47, null 95% 1455-1633, p 1.0000, pairs with p<=0.05: 0
+  [home_ses] fit: 116 L-BFGS + 1 polish iterations, largest relative margin error 8.2e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 5 (0.70% of listings), prio1 12 (2.87% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.67 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.688, largest E 87.6; sum E 10630.0 (= observed total weight 10630)
+  home_ses communities: best off-diagonal Q_spa 0.2344; communities per seed {4: 81, 5: 19}; stability ARI 0.984
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2344; communities per seed {4: 76, 5: 24}; stability ARI 0.981
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.894
+    home_ses: 4 communities; most copay in C2: 15 of 20 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C2 has 16 schools in 1 comuna(s), 1 free (North 1, Center-south 0, South 0; by comuna: ANTOFAGASTA 1)
+    home_ses         N x S copay-copay   90 pairs: observed 1630, expected  1507.0, obs/exp  1.08, null 95% 1403-1622, p 0.0220, pairs with p<=0.05: 23
+    home_ses         N x S free-free    195 pairs: observed  172, expected   186.0, obs/exp  0.92, null 95% 150-228, p 0.7622, pairs with p<=0.05: 3
+    home_ses         N x S copay-free   267 pairs: observed  383, expected   982.2, obs/exp  0.39, null 95% 899-1064, p 1.0000, pairs with p<=0.05: 0
+    home_ses         far>=4.2km copay-copay   99 pairs: observed 1890, expected  1732.1, obs/exp  1.09, null 95% 1621-1847, p 0.0040, pairs with p<=0.05: 27
+    home_ses         far>=4.2km free-free    380 pairs: observed  401, expected   376.1, obs/exp  1.07, null 95% 328-429, p 0.1718, pairs with p<=0.05: 12
+    home_ses         far>=4.2km copay-free   406 pairs: observed  717, expected  1538.5, obs/exp  0.47, null 95% 1448-1629, p 1.0000, pairs with p<=0.05: 0
+
+== descriptive (not part of any null): families listing both ends ==
+  all families: 1,070 families, prioritario 44.2%; with a home 1,070, home by school-end rule: North 688, Center-south 153, South 229
+  North copay AND South copay: 218 families, prioritario 34.9%; with a home 218, home by school-end rule: North 148, Center-south 44, South 26
+  North free AND South free: 31 families, prioritario 58.1%; with a home 31, home by school-end rule: North 21, Center-south 6, South 4
+
+== descriptive (not part of any null): families listing a far pair (>= 4.15 km, the median school-pair distance) ==
+  all null families in this network: 1,070 families, prioritario 44.2%
+  at least one far copay-copay pair: 251 families, prioritario 37.1%
+  at least one far free-free pair: 82 families, prioritario 54.9%
+  at least one far copay-free pair: 175 families, prioritario 52.0%
+
+== home null, drop5km: 1,054 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 10,480 of 10,780 co-listings remain) ==
+  distance bins: 20 equal-count bins of 62,186 candidate (family, school) pairs; inner edges 0.73, 1.13, 1.51, 1.91, 2.32, 2.78, 3.27, 3.80, 4.36, 4.93, 5.55, 6.20, 6.82, 7.46, 8.12, 8.78, 9.47, 10.40, 11.92 km
+  [home1] fit: 135 L-BFGS + 0 polish iterations, largest relative margin error 3.1e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 1 (0.09% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.63 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.76 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.675, largest E 85.5; sum E 10480.0 (= observed total weight 10480)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2338; communities per seed {4: 59, 5: 41}; stability ARI 0.975
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2336; communities per seed {4: 60, 5: 40}; stability ARI 0.975
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.894
+    home1_drop5km: 4 communities; most copay in C2: 15 of 20 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C2 has 16 schools in 1 comuna(s), 1 free (North 1, Center-south 0, South 0; by comuna: ANTOFAGASTA 1)
+    home1_drop5km    N x S copay-copay   90 pairs: observed 1581, expected  1461.5, obs/exp  1.08, null 95% 1350-1569, p 0.0230, pairs with p<=0.05: 23
+    home1_drop5km    N x S free-free    195 pairs: observed  172, expected   185.2, obs/exp  0.93, null 95% 145-228, p 0.7233, pairs with p<=0.05: 3
+    home1_drop5km    N x S copay-free   267 pairs: observed  381, expected   964.2, obs/exp  0.40, null 95% 882-1047, p 1.0000, pairs with p<=0.05: 0
+    home1_drop5km    far>=4.2km copay-copay   99 pairs: observed 1837, expected  1681.4, obs/exp  1.09, null 95% 1569-1799, p 0.0100, pairs with p<=0.05: 27
+    home1_drop5km    far>=4.2km free-free    380 pairs: observed  401, expected   370.8, obs/exp  1.08, null 95% 322-425, p 0.1269, pairs with p<=0.05: 13
+    home1_drop5km    far>=4.2km copay-free   406 pairs: observed  714, expected  1509.5, obs/exp  0.47, null 95% 1418-1598, p 1.0000, pairs with p<=0.05: 0
+  [home_ses] fit: 112 L-BFGS + 0 polish iterations, largest relative margin error 8.4e-07 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 1 (0.22% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 0.73 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.75 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 0.707, largest E 85.2; sum E 10480.0 (= observed total weight 10480)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2332; communities per seed {4: 62, 5: 38}; stability ARI 0.975
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2331; communities per seed {4: 58, 5: 42}; stability ARI 0.974
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.894
+    home_ses_drop5km: 4 communities; most copay in C2: 15 of 20 copay schools (North 5, Center-south 1, South 9; by comuna: ANTOFAGASTA 15); C2 has 16 schools in 1 comuna(s), 1 free (North 1, Center-south 0, South 0; by comuna: ANTOFAGASTA 1)
+    home_ses_drop5km N x S copay-copay   90 pairs: observed 1581, expected  1461.7, obs/exp  1.08, null 95% 1352-1578, p 0.0240, pairs with p<=0.05: 22
+    home_ses_drop5km N x S free-free    195 pairs: observed  172, expected   186.9, obs/exp  0.92, null 95% 146-229, p 0.7502, pairs with p<=0.05: 3
+    home_ses_drop5km N x S copay-free   267 pairs: observed  381, expected   962.3, obs/exp  0.40, null 95% 880-1043, p 1.0000, pairs with p<=0.05: 0
+    home_ses_drop5km far>=4.2km copay-copay   99 pairs: observed 1837, expected  1682.1, obs/exp  1.09, null 95% 1560-1801, p 0.0090, pairs with p<=0.05: 26
+    home_ses_drop5km far>=4.2km free-free    380 pairs: observed  401, expected   373.3, obs/exp  1.07, null 95% 323-428, p 0.1528, pairs with p<=0.05: 13
+    home_ses_drop5km far>=4.2km copay-free   406 pairs: observed  714, expected  1510.1, obs/exp  0.47, null 95% 1426-1599, p 1.0000, pairs with p<=0.05: 0
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.495      1.000           1.000           1.000
+1          0.957      0.519           0.485           0.554
+2          1.336      0.332           0.365           0.296
+3          1.731      0.239           0.285           0.194
+4          2.131      0.226           0.249           0.202
+5          2.584      0.178           0.204           0.151
+6          3.079      0.170           0.194           0.144
+7          3.593      0.140           0.171           0.106
+8          4.149      0.119           0.131           0.105
+9          4.718      0.098           0.102           0.096
+10         5.343      0.063           0.063           0.064
+11         5.983      0.058           0.057           0.060
+12         6.629      0.050           0.053           0.049
+13         7.281      0.046           0.049           0.042
+14         7.930      0.039           0.049           0.027
+15         8.600      0.031           0.034           0.028
+16         9.296      0.025           0.034           0.015
+17        10.159      0.022           0.032           0.013
+18        11.461      0.011           0.018           0.003
+19        14.399      0.006           0.007           0.001
+  home1:all: g at bin 10 (median 5.3 km) = 0.063 of bin 0; last bin 0.0055
+  home_ses:prio0: g at bin 10 (median 5.3 km) = 0.063 of bin 0; last bin 0.0072
+  home_ses:prio1: g at bin 10 (median 5.3 km) = 0.064 of bin 0; last bin 0.0010
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.869  0.894     0.894          0.894             0.894
+home0                            0.869  1.000  0.888     0.888          0.888             0.888
+home1                            0.894  0.888  1.000     1.000          1.000             1.000
+home_ses                         0.894  0.888  1.000     1.000          1.000             1.000
+home1_drop5km                    0.894  0.888  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.894  0.888  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 3, home0 4, home1 4, home_ses 4, home1_drop5km 4, home_ses_drop5km 4
+
+[medio1] Antofagasta (2101), SAE 2024, cod_nivel [9]: home-based null (calidad_georef 4 dropped, homes > 5 km kept, Leiden n_iterations=-1)
+  3,097 families, 107 list one city school (left out of the null, as in steps 14-15); null families 2,990, 37 schools; 13,603 listings
+  (all counts below are of null families, i.e. those listing >= 2 city schools)
+  prioritario = 1: 1,632 (54.6%)
+  calidad_georef: 1: 2233, 2: 506, 4: 81, 5: 170  (1 rooftop or range-interpolated, 2 geometric center, 3 several answers centered, 4 municipality coordinates imputed, 5 shared by the user)
+  calidad_georef 4 (municipality coordinates imputed): 81 (2.7%) of 2,990 null families, dropped from observed and null
+  homes > 5 km from every school (kept, with their real distance): 69 (2.4% of the kept families); km to the nearest school: 5-10 km 1, 10-20 km 17, 20-50 km 2, > 50 km 49
+    nearest school of the 5-20 km homes, by comuna: ANTOFAGASTA 18
+  copay schools: 22 of 37; school ends: North 15 (9 copay), Center-south 4 (2 copay), South 18 (11 copay)
+  schools by comuna (copay): ANTOFAGASTA 37 (22)
+  spatial-null reference (`spatial_double_no4`): stage 30's primary RQ1 null (smooth monotone_spline f(d), doubly constrained, no beta) recomputed on the code-4-free observed network (37 of 37 schools, 32,360 co-listings; converged=True, lbfgs=51, max row err 7.1e-11, n_on_bound=0); every stage-40 vs spatial comparison below uses it
+  spatial reference communities: best off-diagonal Q_spa 0.2447; communities per seed {2: 100}; stability ARI 1.000
+    (diagnostic) vs the saved stage-30 partition on all families: ARI 1.000
+  far pairs: school pairs >= 4.62 km apart (the grade's median pair distance): 115 copay-copay, 159 copay-free, 59 free-free (of 231, 330, 105 pairs); upper copay-copay quantile far point: pending (design Q8)
+
+== home null, primary: 2,909 families (calidad_georef 4 dropped from observed and null; 32,360 of 33,103 co-listings remain) ==
+  distance bins: 20 equal-count bins of 107,633 candidate (family, school) pairs; inner edges 0.77, 1.16, 1.51, 1.86, 2.26, 2.70, 3.17, 3.64, 4.16, 4.73, 5.31, 5.94, 6.54, 7.16, 7.79, 8.45, 9.17, 10.15, 12.12 km
+  [home0] fit: 26 L-BFGS + 0 polish iterations, largest relative margin error 1.5e-09 (converged), 0 on bound
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.29 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.36 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.519, largest E 360.2; sum E 32360.0 (= observed total weight 32360)
+  home0 communities: best off-diagonal Q_spa 0.2768; communities per seed {3: 100}; stability ARI 0.986
+  home0 (E from seed 2): best off-diagonal Q_spa 0.2766; communities per seed {3: 100}; stability ARI 0.986
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.682
+    home0: 3 communities; most copay in C2: 21 of 22 copay schools (North 8, Center-south 2, South 11; by comuna: ANTOFAGASTA 21); C2 has 25 schools in 1 comuna(s), 4 free (North 2, Center-south 0, South 2; by comuna: ANTOFAGASTA 4)
+    home0            N x S copay-copay   99 pairs: observed 3874, expected  3274.3, obs/exp  1.18, null 95% 3122-3417, p 0.0010, pairs with p<=0.05: 33
+    home0            N x S free-free     42 pairs: observed 1977, expected  2497.5, obs/exp  0.79, null 95% 2375-2624, p 1.0000, pairs with p<=0.05: 1
+    home0            N x S copay-free   129 pairs: observed 1818, expected  5724.1, obs/exp  0.32, null 95% 5596-5854, p 1.0000, pairs with p<=0.05: 1
+    home0            far>=4.6km copay-copay  115 pairs: observed 4592, expected  3855.2, obs/exp  1.19, null 95% 3699-4011, p 0.0010, pairs with p<=0.05: 40
+    home0            far>=4.6km free-free     59 pairs: observed 3429, expected  3946.3, obs/exp  0.87, null 95% 3790-4112, p 1.0000, pairs with p<=0.05: 7
+    home0            far>=4.6km copay-free   159 pairs: observed 2832, expected  7485.0, obs/exp  0.38, null 95% 7358-7625, p 1.0000, pairs with p<=0.05: 8
+    check vs stage 20 shuffle mean on 662 observed edges: correlation 0.9999, max |diff| 16.19, median ratio 0.980
+      (home0 here leaves out the calidad_georef 4 families; the stage-20 shuffle keeps them)
+  [home1] fit: 34 L-BFGS + 0 polish iterations, largest relative margin error 2.2e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 68 (2.50% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.41 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.31 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.356, largest E 356.0; sum E 32360.0 (= observed total weight 32360)
+  home1 communities: best off-diagonal Q_spa 0.2726; communities per seed {3: 100}; stability ARI 1.000
+  home1 (E from seed 2): best off-diagonal Q_spa 0.2726; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.662
+    home1: 3 communities; most copay in C3: 21 of 22 copay schools (North 8, Center-south 2, South 11; by comuna: ANTOFAGASTA 21); C3 has 26 schools in 1 comuna(s), 5 free (North 2, Center-south 0, South 3; by comuna: ANTOFAGASTA 5)
+    home1            N x S copay-copay   99 pairs: observed 3874, expected  2412.9, obs/exp  1.61, null 95% 2277-2558, p 0.0010, pairs with p<=0.05: 66
+    home1            N x S free-free     42 pairs: observed 1977, expected  2020.8, obs/exp  0.98, null 95% 1902-2148, p 0.7812, pairs with p<=0.05: 4
+    home1            N x S copay-free   129 pairs: observed 1818, expected  4447.1, obs/exp  0.41, null 95% 4311-4583, p 1.0000, pairs with p<=0.05: 5
+    home1            far>=4.6km copay-copay  115 pairs: observed 4592, expected  2896.7, obs/exp  1.59, null 95% 2748-3042, p 0.0010, pairs with p<=0.05: 73
+    home1            far>=4.6km free-free     59 pairs: observed 3429, expected  3418.0, obs/exp  1.00, null 95% 3268-3577, p 0.4296, pairs with p<=0.05: 10
+    home1            far>=4.6km copay-free   159 pairs: observed 2832, expected  6074.9, obs/exp  0.47, null 95% 5933-6220, p 1.0000, pairs with p<=0.05: 12
+  [home_ses] fit: 39 L-BFGS + 0 polish iterations, largest relative margin error 6.3e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 35 (2.50% of listings), prio1 33 (2.50% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.23 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.50 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.487, largest E 355.8; sum E 32360.0 (= observed total weight 32360)
+  home_ses communities: best off-diagonal Q_spa 0.2725; communities per seed {3: 100}; stability ARI 1.000
+  home_ses (E from seed 2): best off-diagonal Q_spa 0.2725; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.662
+    home_ses: 3 communities; most copay in C3: 21 of 22 copay schools (North 8, Center-south 2, South 11; by comuna: ANTOFAGASTA 21); C3 has 26 schools in 1 comuna(s), 5 free (North 2, Center-south 0, South 3; by comuna: ANTOFAGASTA 5)
+    home_ses         N x S copay-copay   99 pairs: observed 3874, expected  2414.0, obs/exp  1.60, null 95% 2286-2562, p 0.0010, pairs with p<=0.05: 66
+    home_ses         N x S free-free     42 pairs: observed 1977, expected  2020.7, obs/exp  0.98, null 95% 1904-2139, p 0.7772, pairs with p<=0.05: 4
+    home_ses         N x S copay-free   129 pairs: observed 1818, expected  4448.3, obs/exp  0.41, null 95% 4312-4589, p 1.0000, pairs with p<=0.05: 5
+    home_ses         far>=4.6km copay-copay  115 pairs: observed 4592, expected  2897.6, obs/exp  1.58, null 95% 2754-3048, p 0.0010, pairs with p<=0.05: 73
+    home_ses         far>=4.6km free-free     59 pairs: observed 3429, expected  3417.2, obs/exp  1.00, null 95% 3273-3576, p 0.4256, pairs with p<=0.05: 10
+    home_ses         far>=4.6km copay-free   159 pairs: observed 2832, expected  6074.9, obs/exp  0.47, null 95% 5935-6213, p 1.0000, pairs with p<=0.05: 12
+
+== descriptive (not part of any null): families listing both ends ==
+  all families: 2,909 families, prioritario 54.7%; with a home 2,909, home by school-end rule: North 1650, Center-south 679, South 580
+  North copay AND South copay: 566 families, prioritario 50.7%; with a home 566, home by school-end rule: North 352, Center-south 148, South 66
+  North free AND South free: 722 families, prioritario 55.0%; with a home 722, home by school-end rule: North 469, Center-south 170, South 83
+
+== descriptive (not part of any null): families listing a far pair (>= 4.62 km, the median school-pair distance) ==
+  all null families in this network: 2,909 families, prioritario 54.7%
+  at least one far copay-copay pair: 631 families, prioritario 52.6%
+  at least one far free-free pair: 1,166 families, prioritario 55.7%
+  at least one far copay-free pair: 850 families, prioritario 56.8%
+
+== home null, drop5km: 2,840 families (sensitivity: calidad_georef 4 AND homes > 5 km from every school dropped from observed and null; 31,373 of 33,103 co-listings remain) ==
+  distance bins: 20 equal-count bins of 105,080 candidate (family, school) pairs; inner edges 0.75, 1.14, 1.49, 1.83, 2.21, 2.64, 3.10, 3.55, 4.05, 4.60, 5.16, 5.75, 6.35, 6.95, 7.57, 8.20, 8.86, 9.66, 10.98 km
+  [home1] fit: 33 L-BFGS + 0 polish iterations, largest relative margin error 5.3e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): all 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.06 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 1.14 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.066, largest E 355.4; sum E 31373.0 (= observed total weight 31373)
+  home1_drop5km communities: best off-diagonal Q_spa 0.2716; communities per seed {3: 100}; stability ARI 1.000
+  home1_drop5km (E from seed 2): best off-diagonal Q_spa 0.2717; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.662
+    home1_drop5km: 3 communities; most copay in C3: 21 of 22 copay schools (North 8, Center-south 2, South 11; by comuna: ANTOFAGASTA 21); C3 has 26 schools in 1 comuna(s), 5 free (North 2, Center-south 0, South 3; by comuna: ANTOFAGASTA 5)
+    home1_drop5km    N x S copay-copay   99 pairs: observed 3672, expected  2252.5, obs/exp  1.63, null 95% 2123-2386, p 0.0010, pairs with p<=0.05: 70
+    home1_drop5km    N x S free-free     42 pairs: observed 1967, expected  1994.9, obs/exp  0.99, null 95% 1881-2105, p 0.7013, pairs with p<=0.05: 4
+    home1_drop5km    N x S copay-free   129 pairs: observed 1755, expected  4269.3, obs/exp  0.41, null 95% 4134-4398, p 1.0000, pairs with p<=0.05: 5
+    home1_drop5km    far>=4.6km copay-copay  115 pairs: observed 4380, expected  2716.1, obs/exp  1.61, null 95% 2569-2867, p 0.0010, pairs with p<=0.05: 80
+    home1_drop5km    far>=4.6km free-free     59 pairs: observed 3386, expected  3357.6, obs/exp  1.01, null 95% 3218-3505, p 0.3427, pairs with p<=0.05: 11
+    home1_drop5km    far>=4.6km copay-free   159 pairs: observed 2747, expected  5843.1, obs/exp  0.47, null 95% 5709-5974, p 1.0000, pairs with p<=0.05: 11
+  [home_ses] fit: 34 L-BFGS + 0 polish iterations, largest relative margin error 3.4e-08 (converged), 0 on bound
+    single-bin families (g cancels from P(S), excluded from decay): prio0 0 (0.00% of listings), prio1 0 (0.00% of listings)
+    MC seed 1: 1000 networks; mean school count vs exact expectation: max |diff| 1.08 families
+    MC seed 2: 1000 networks; mean school count vs exact expectation: max |diff| 0.88 families
+    convergence of E[M_ij] (seed 1 vs 2): max |diff| 1.173, largest E 355.1; sum E 31373.0 (= observed total weight 31373)
+  home_ses_drop5km communities: best off-diagonal Q_spa 0.2715; communities per seed {3: 100}; stability ARI 1.000
+  home_ses_drop5km (E from seed 2): best off-diagonal Q_spa 0.2717; communities per seed {3: 100}; stability ARI 1.000
+      partition from E seed 1 vs seed 2: ARI 1.000; vs spatial reference (no code 4): ARI 0.662
+    home_ses_drop5km: 3 communities; most copay in C3: 21 of 22 copay schools (North 8, Center-south 2, South 11; by comuna: ANTOFAGASTA 21); C3 has 26 schools in 1 comuna(s), 5 free (North 2, Center-south 0, South 3; by comuna: ANTOFAGASTA 5)
+    home_ses_drop5km N x S copay-copay   99 pairs: observed 3672, expected  2254.6, obs/exp  1.63, null 95% 2130-2387, p 0.0010, pairs with p<=0.05: 67
+    home_ses_drop5km N x S free-free     42 pairs: observed 1967, expected  1994.0, obs/exp  0.99, null 95% 1881-2110, p 0.7023, pairs with p<=0.05: 5
+    home_ses_drop5km N x S copay-free   129 pairs: observed 1755, expected  4270.1, obs/exp  0.41, null 95% 4136-4399, p 1.0000, pairs with p<=0.05: 5
+    home_ses_drop5km far>=4.6km copay-copay  115 pairs: observed 4380, expected  2718.1, obs/exp  1.61, null 95% 2575-2865, p 0.0010, pairs with p<=0.05: 76
+    home_ses_drop5km far>=4.6km free-free     59 pairs: observed 3386, expected  3356.1, obs/exp  1.01, null 95% 3216-3503, p 0.3447, pairs with p<=0.05: 12
+    home_ses_drop5km far>=4.6km copay-free   159 pairs: observed 2747, expected  5843.1, obs/exp  0.47, null 95% 5709-5981, p 1.0000, pairs with p<=0.05: 12
+
+== fitted decay g(d), primary, relative to the first bin ==
+     d_median_km  home1:all  home_ses:prio0  home_ses:prio1
+bin                                                        
+0          0.523      1.000           1.000           1.000
+1          0.973      0.661           0.652           0.670
+2          1.334      0.538           0.494           0.579
+3          1.687      0.454           0.457           0.452
+4          2.051      0.420           0.421           0.420
+5          2.474      0.363           0.337           0.389
+6          2.941      0.344           0.346           0.343
+7          3.395      0.313           0.268           0.357
+8          3.897      0.271           0.276           0.267
+9          4.450      0.264           0.245           0.281
+10         5.026      0.220           0.192           0.247
+11         5.612      0.166           0.145           0.187
+12         6.235      0.146           0.136           0.156
+13         6.843      0.126           0.130           0.121
+14         7.477      0.120           0.113           0.125
+15         8.128      0.099           0.099           0.098
+16         8.790      0.082           0.078           0.086
+17         9.597      0.068           0.064           0.071
+18        10.898      0.045           0.050           0.039
+19        13.267      0.028           0.028           0.026
+  home1:all: g at bin 10 (median 5.0 km) = 0.220 of bin 0; last bin 0.0277
+  home_ses:prio0: g at bin 10 (median 5.0 km) = 0.192 of bin 0; last bin 0.0283
+  home_ses:prio1: g at bin 10 (median 5.0 km) = 0.247 of bin 0; last bin 0.0259
+
+== agreement between partitions (ARI) ==
+                    spatial_double_no4  home0  home1  home_ses  home1_drop5km  home_ses_drop5km
+spatial_double_no4               1.000  0.682  0.662     0.662          0.662             0.662
+home0                            0.682  1.000  0.820     0.820          0.820             0.820
+home1                            0.662  0.820  1.000     1.000          1.000             1.000
+home_ses                         0.662  0.820  1.000     1.000          1.000             1.000
+home1_drop5km                    0.662  0.820  1.000     1.000          1.000             1.000
+home_ses_drop5km                 0.662  0.820  1.000     1.000          1.000             1.000
+  communities: spatial_double_no4 2, home0 3, home1 3, home_ses 3, home1_drop5km 3, home_ses_drop5km 3

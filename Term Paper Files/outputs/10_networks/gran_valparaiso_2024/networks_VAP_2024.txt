@@ -1,0 +1,57 @@
+Gran Valparaíso (comunas [5101, 5103, 5109, 5801, 5804]), SAE 2024
+
+[pooled] all grades: 20,230 families, 314 schools
+  families listing only 1 city school (add no edges): 3,197 (15.8%); mean city-list length 3.02
+  edges 9,348 of 49,141 possible (density 0.19); w=1 34.5%, median w 2, max w 518
+  coords for 314/314 schools; prioritario share of listings 59.3% (families with missing flag: 0)
+  heaviest edge: 1581 -- 1586, weight 518
+  listings outside the city by its 20,230 families: 846 of 62,007 (1.4%), by 358 families; top comunas: LIMACHE 163, CASABLANCA 113, QUILLOTA 97
+
+[pooled_cortes] all grades, system-added rows kept (as Cortés 2026): 20,734 families, 314 schools
+  families listing only 1 city school (add no edges): 894 (4.3%); mean city-list length 3.34
+  edges 11,338 of 49,141 possible (density 0.23); w=1 34.6%, median w 3, max w 535
+  coords for 314/314 schools; prioritario share of listings 59.5% (families with missing flag: 0)
+  heaviest edge: 1581 -- 1586, weight 535
+  listings outside the city by its 20,734 families: 3,250 of 72,425 (4.5%), by 1,464 families; top comunas: LIMACHE 357, PUNTA ARENAS 293, QUILLOTA 195
+
+[prek] Pre-K: 3,501 families, 236 schools
+  families listing only 1 city school (add no edges): 36 (1.0%); mean city-list length 2.88
+  edges 3,031 of 27,730 possible (density 0.11); w=1 46.9%, median w 2, max w 104
+  coords for 236/236 schools; prioritario share of listings 53.5% (families with missing flag: 0)
+  heaviest edge: 1620 -- 14413, weight 104
+  listings outside the city by its 3,501 families: 62 of 10,135 (0.6%), by 35 families; top comunas: LIMACHE 8, QUINTERO 8, QUILLOTA 5
+
+[k] Kinder: 1,303 families, 251 schools
+  families listing only 1 city school (add no edges): 127 (9.7%); mean city-list length 2.79
+  edges 1,707 of 31,375 possible (density 0.05); w=1 59.5%, median w 1, max w 67
+  coords for 251/251 schools; prioritario share of listings 52.7% (families with missing flag: 0)
+  heaviest edge: 1581 -- 1586, weight 67
+  listings outside the city by its 1,303 families: 23 of 3,661 (0.6%), by 13 families; top comunas: LIMACHE 8, BUIN 3, MACUL 3
+
+[b1] 1° básico: 2,497 families, 282 schools
+  families listing only 1 city school (add no edges): 213 (8.5%); mean city-list length 2.97
+  edges 3,474 of 39,621 possible (density 0.09); w=1 53.1%, median w 1, max w 60
+  coords for 282/282 schools; prioritario share of listings 59.0% (families with missing flag: 0)
+  heaviest edge: 1620 -- 14413, weight 60
+  listings outside the city by its 2,497 families: 64 of 7,485 (0.9%), by 25 families; top comunas: LIMACHE 12, MAIPÚ 10, LA CRUZ 6
+
+[b2_6] 2°–6° básico: 3,985 families, 281 schools
+  families listing only 1 city school (add no edges): 1,262 (31.7%); mean city-list length 2.50
+  edges 3,634 of 39,340 possible (density 0.09); w=1 54.7%, median w 1, max w 128
+  coords for 281/281 schools; prioritario share of listings 53.7% (families with missing flag: 0)
+  heaviest edge: 1620 -- 14413, weight 128
+  listings outside the city by its 3,985 families: 153 of 10,130 (1.5%), by 73 families; top comunas: LIMACHE 26, CASABLANCA 21, QUILLOTA 20
+
+[b7_8] 7°–8° básico: 2,035 families, 258 schools
+  families listing only 1 city school (add no edges): 622 (30.6%); mean city-list length 2.66
+  edges 2,534 of 33,153 possible (density 0.08); w=1 54.7%, median w 1, max w 68
+  coords for 258/258 schools; prioritario share of listings 56.4% (families with missing flag: 0)
+  heaviest edge: 1581 -- 1586, weight 68
+  listings outside the city by its 2,035 families: 106 of 5,513 (1.9%), by 36 families; top comunas: LIMACHE 21, LAS CONDES 15, QUILLOTA 12
+
+[medio1] 1° medio: 5,061 families, 155 schools
+  families listing only 1 city school (add no edges): 359 (7.1%); mean city-list length 3.87
+  edges 4,192 of 11,935 possible (density 0.35); w=1 28.8%, median w 3, max w 296
+  coords for 155/155 schools; prioritario share of listings 67.2% (families with missing flag: 0)
+  heaviest edge: 1747 -- 14284, weight 296
+  listings outside the city by its 5,061 families: 298 of 19,889 (1.5%), by 125 families; top comunas: CASABLANCA 59, LIMACHE 59, QUILLOTA 29

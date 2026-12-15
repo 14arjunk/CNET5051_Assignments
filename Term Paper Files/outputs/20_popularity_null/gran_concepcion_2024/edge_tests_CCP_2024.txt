@@ -1,0 +1,77 @@
+[prek] Pre-K: Gran Concepción, SAE 2024, cod_nivel [-1]; continuity rows dropped
+  4,874 families, 237 schools; 105 list one city school; mean city-list length 3.01
+  2,642 edges of 27,966 possible; median weight 2, max 188
+  families shuffled (>= 2 schools), by grade: -1: 4,769
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 2052 of 2642; t-test (two-tailed): 120; one-tailed: 162
+  shuffle test (φ > 0, p <= 0.05): seed 1 1511, seed 2 1517; changing status 34; with BH 1376
+  shuffle on raw counts (V3): 1334
+  BOTH (Candia's full recipe): 120; t-test edges failing the shuffle: 0
+  null φ: mean 0.0001, median sd 0.0050; null mean weight / (Mi Mj / 2Z): median 0.94 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[k] Kinder: Gran Concepción, SAE 2024, cod_nivel [0]; continuity rows dropped
+  1,576 families, 225 schools; 140 list one city school; mean city-list length 2.91
+  1,692 edges of 25,200 possible; median weight 1, max 55
+  families shuffled (>= 2 schools), by grade: 0: 1,436
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 1432 of 1692; t-test (two-tailed): 25; one-tailed: 44
+  shuffle test (φ > 0, p <= 0.05): seed 1 977, seed 2 964; changing status 35; with BH 833
+  shuffle on raw counts (V3): 837
+  BOTH (Candia's full recipe): 25; t-test edges failing the shuffle: 0
+  null φ: mean 0.0001, median sd 0.0089; null mean weight / (Mi Mj / 2Z): median 0.91 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b1] 1° básico: Gran Concepción, SAE 2024, cod_nivel [1]; continuity rows dropped
+  2,828 families, 256 schools; 255 list one city school; mean city-list length 3.07
+  2,615 edges of 32,640 possible; median weight 2, max 114
+  families shuffled (>= 2 schools), by grade: 1: 2,573
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 2230 of 2615; t-test (two-tailed): 45; one-tailed: 75
+  shuffle test (φ > 0, p <= 0.05): seed 1 1563, seed 2 1575; changing status 40; with BH 1419
+  shuffle on raw counts (V3): 1317
+  BOTH (Candia's full recipe): 45; t-test edges failing the shuffle: 0
+  null φ: mean 0.0001, median sd 0.0062; null mean weight / (Mi Mj / 2Z): median 0.98 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b2_6] 2°–6° básico: Gran Concepción, SAE 2024, cod_nivel [2, 3, 4, 5, 6]; continuity rows dropped
+  4,335 families, 248 schools; 1,335 list one city school; mean city-list length 2.64
+  2,459 edges of 30,628 possible; median weight 2, max 225
+  families shuffled (>= 2 schools), by grade: 2: 418, 3: 585, 4: 609, 5: 805, 6: 583
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, stratified by grade) ==
+  φ > 0: 1855 of 2459; t-test (two-tailed): 58; one-tailed: 83
+  shuffle test (φ > 0, p <= 0.05): seed 1 1358, seed 2 1361; changing status 37; with BH 1206
+  shuffle on raw counts (V3): 1170
+  BOTH (Candia's full recipe): 58; t-test edges failing the shuffle: 0
+  null φ: mean 0.0002, median sd 0.0054; null mean weight / (Mi Mj / 2Z): median 1.01 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[b7_8] 7°–8° básico: Gran Concepción, SAE 2024, cod_nivel [7, 8]; continuity rows dropped
+  2,747 families, 209 schools; 731 list one city school; mean city-list length 2.99
+  2,233 edges of 21,736 possible; median weight 2, max 308
+  families shuffled (>= 2 schools), by grade: 7: 1,011, 8: 1,005
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, stratified by grade) ==
+  φ > 0: 1594 of 2233; t-test (two-tailed): 45; one-tailed: 69
+  shuffle test (φ > 0, p <= 0.05): seed 1 1038, seed 2 1051; changing status 29; with BH 894
+  shuffle on raw counts (V3): 895
+  BOTH (Candia's full recipe): 45; t-test edges failing the shuffle: 0
+  null φ: mean 0.0003, median sd 0.0057; null mean weight / (Mi Mj / 2Z): median 0.94 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)
+
+[medio1] 1° medio: Gran Concepción, SAE 2024, cod_nivel [9]; continuity rows dropped
+  6,797 families, 133 schools; 231 list one city school; mean city-list length 4.10
+  3,605 edges of 8,778 possible; median weight 4, max 486
+  families shuffled (>= 2 schools), by grade: 9: 6,566
+
+== edge tests, φ normalisation: 2z (Z = Σ M_i, zero at the configuration expectation) ==
+== (1000 shuffles x 2 seeds, 10 trades per family, one grade) ==
+  φ > 0: 1677 of 3605; t-test (two-tailed): 220; one-tailed: 276
+  shuffle test (φ > 0, p <= 0.05): seed 1 1167, seed 2 1163; changing status 12; with BH 1027
+  shuffle on raw counts (V3): 1228
+  BOTH (Candia's full recipe): 220; t-test edges failing the shuffle: 0
+  null φ: mean 0.0001, median sd 0.0028; null mean weight / (Mi Mj / 2Z): median 0.87 (Z = sum of weights; Candia's φ = 0 sits at Mi Mj / Z, twice this)

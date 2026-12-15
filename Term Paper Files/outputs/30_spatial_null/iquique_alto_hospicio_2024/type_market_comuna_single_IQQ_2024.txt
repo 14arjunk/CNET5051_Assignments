@@ -1,0 +1,94 @@
+Iquique + Alto Hospicio, SAE 2024: type-market test and comuna agreement, per grade network, raw Leiden and spatial-null (single) partitions
+
+Rules (pre-specified; descriptive, no significance claimed):
+(a) TYPE MARKET. copay = school_flags(...).copay == 1 (SAE offer, con_copago in any course
+    of the grade); missing copay counts as not copay (number reported). Take the community
+    holding the most copay schools (ties: every tied community reported). TYPE MARKET if
+      (i)   it holds >= half of all copay schools in the network,
+      (ii)  >= half of its schools are copay, and
+      (iii) its copay schools lie in at least two areas.
+    Areas: city with >= 2 comunas: the comunas (directory cod_comuna). One-comuna city:
+    the northern and southern third of the grade network's schools by latitude
+    (south: lat <= q(1/3), north: lat >= q(2/3), np.quantile, linear interpolation);
+    (iii) requires copay schools in BOTH the northern and the southern third.
+(b) COMUNA AGREEMENT (>= 2 comunas only). ARI, NMI (partition vs comuna); communities with
+    schools from > 1 comuna, and schools on the minority side (outside the community's most
+    common comuna); cross-comuna share of edge weight: observed sum_{i<j,diff} A_ij /
+    sum_{i<j} A_ij; expected under Newman (zero-diagonal configuration
+    expectation, row sums = k_i; S12) and spatial null (singly constrained (P_ij = k_i k_j f(d_ij)))
+    as sum over different-comuna pairs / sum over all pairs; ratios observed / expected.
+    Observed / expected (spatial) < 1: less cross-comuna co-application than distance and
+    popularity predict.
+
+[prek] Pre-K: 43 schools; copay schools 2; copay missing 0
+  raw Leiden (stage 10): 3 communities
+    (a) top copay community C1: 21 schools, 2 copay of 2; copay by area: 1101: 2; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.953, NMI 0.936; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0125; expected Newman 0.5066, spatial 0.0649; observed/expected: Newman 0.025, spatial 0.192
+  spatial null (step 30): 7 communities
+    (a) top copay community C2: 11 schools, 2 copay of 2; copay by area: 1101: 2; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.378, NMI 0.526; 1 communities span > 1 comuna (1 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0125; expected Newman 0.5066, spatial 0.0649; observed/expected: Newman 0.025, spatial 0.192
+
+[k] Kinder: 48 schools; copay schools 5; copay missing 0
+  raw Leiden (stage 10): 3 communities
+    (a) top copay community C1: 25 schools, 5 copay of 5; copay by area: 1101: 5; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.961, NMI 0.942; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0330; expected Newman 0.5183, spatial 0.1886; observed/expected: Newman 0.064, spatial 0.175
+  spatial null (step 30): 8 communities
+    (a) top copay community C7: 13 schools, 5 copay of 5; copay by area: 1101: 5; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.364, NMI 0.558; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0330; expected Newman 0.5183, spatial 0.1886; observed/expected: Newman 0.064, spatial 0.175
+
+[b1] 1° básico: 75 schools; copay schools 14; copay missing 0
+  raw Leiden (stage 10): 2 communities
+    (a) top copay community C1: 47 schools, 14 copay of 14; copay by area: 1101: 14; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 1.000, NMI 1.000; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0172; expected Newman 0.5121, spatial 0.1130; observed/expected: Newman 0.034, spatial 0.152
+  spatial null (step 30): 6 communities
+    (a) top copay community C2: 17 schools, 11 copay of 14; copay by area: 1101: 11; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: True; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.347, NMI 0.531; 1 communities span > 1 comuna (1 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0172; expected Newman 0.5121, spatial 0.1130; observed/expected: Newman 0.034, spatial 0.152
+
+[b2_6] 2°–6° básico: 76 schools; copay schools 14; copay missing 0
+  raw Leiden (stage 10): 2 communities
+    (a) top copay community C1: 48 schools, 14 copay of 14; copay by area: 1101: 14; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 1.000, NMI 1.000; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0161; expected Newman 0.4654, spatial 0.1339; observed/expected: Newman 0.035, spatial 0.120
+  spatial null (step 30): 7 communities
+    (a) top copay community C1: 48 schools, 14 copay of 14; copay by area: 1101: 14; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.819, NMI 0.719; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0161; expected Newman 0.4654, spatial 0.1339; observed/expected: Newman 0.035, spatial 0.120
+
+[b7_8] 7°–8° básico: 71 schools; copay schools 14; copay missing 0
+  raw Leiden (stage 10): 2 communities
+    (a) top copay community C1: 46 schools, 14 copay of 14; copay by area: 1101: 14; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 1.000, NMI 1.000; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0508; expected Newman 0.4678, spatial 0.1651; observed/expected: Newman 0.109, spatial 0.307
+  spatial null (step 30): 6 communities
+    (a) top copay community C1: 46 schools, 14 copay of 14; copay by area: 1101: 14; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: False; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.862, NMI 0.768; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0508; expected Newman 0.4678, spatial 0.1651; observed/expected: Newman 0.109, spatial 0.307
+
+[medio1] 1° medio: 49 schools; copay schools 12; copay missing 0
+  raw Leiden (stage 10): 3 communities
+    (a) top copay community C2: 23 schools, 12 copay of 12; copay by area: 1101: 12; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: True; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.655, NMI 0.769; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0493; expected Newman 0.5134, spatial 0.2072; observed/expected: Newman 0.096, spatial 0.238
+  spatial null (step 30): 3 communities
+    (a) top copay community C2: 23 schools, 12 copay of 12; copay by area: 1101: 12; 1107: 0
+        (i) >= half of copay: True; (ii) >= half copay: True; (iii) two areas: False  ->  not a type market
+    (b) vs comuna: ARI 0.655, NMI 0.769; 0 communities span > 1 comuna (0 schools on the minority side)
+        cross-comuna share of edge weight: observed 0.0493; expected Newman 0.5134, spatial 0.2072; observed/expected: Newman 0.096, spatial 0.238
+

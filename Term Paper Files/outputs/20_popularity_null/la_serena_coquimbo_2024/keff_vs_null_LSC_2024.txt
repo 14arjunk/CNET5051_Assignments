@@ -1,0 +1,33 @@
+La Serena + Coquimbo (LSC_2024), SAE 2024: keff_vs_null
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Communities vs the curveball null. Best of 10 Leiden seeds (modularity, gamma = 1, n_iterations = -1) on the observed network and on each of the first 200 null draws (no null partitions were saved by stage 22). keff = exp(-sum_c p_c ln p_c), p_c = community share of listings (sum of member schools' popularity, fixed by the null). n_communities = raw count; n_communities_lt3 = communities with fewer than 3 schools (isolated schools are their own community). modularity_q for reference (matches stage 22 on these draws).
+
+
+  spec         statistic  observed  null_mean  null_sd  null_lo  null_hi  ratio_obs_null  p_upper  p_lower  n_null  n_leiden_seeds  n_iterations
+  prek              keff     4.372        3.8   0.4573    2.896    4.901            1.15   0.1144   0.8905     200              10            -1
+  prek     n_communities         6      3.995   0.4949        3        5           1.502 0.004975        1     200              10            -1
+  prek n_communities_lt3         1          0        0        0        0             NaN 0.004975        1     200              10            -1
+  prek      modularity_q    0.5477    0.04157 0.002199  0.03788  0.04587           13.18 0.004975        1     200              10            -1
+     k              keff     3.918      4.037   0.4786     2.97    4.926          0.9705   0.4677   0.5373     200              10            -1
+     k     n_communities         6       4.27   0.5451        3        5           1.405   0.0199        1     200              10            -1
+     k n_communities_lt3         1       0.02     0.14        0        0              50  0.02488        1     200              10            -1
+     k      modularity_q    0.4857    0.07495 0.003607  0.06818  0.08311            6.48 0.004975        1     200              10            -1
+    b1              keff     4.033      4.403   0.5226     3.65    5.022          0.9159   0.5473   0.4577     200              10            -1
+    b1     n_communities         7       6.56   0.5625        6    7.025           1.067   0.5473   0.9751     200              10            -1
+    b1 n_communities_lt3         2          2        0        2        2               1        1        1     200              10            -1
+    b1      modularity_q    0.5648    0.05391 0.001988  0.04991  0.05805           10.48 0.004975        1     200              10            -1
+  b2_6              keff      4.71      3.537   0.4458    2.807    4.305           1.331   0.0199   0.9851     200              10            -1
+  b2_6     n_communities         5      3.775   0.5044        3        5           1.325  0.04478        1     200              10            -1
+  b2_6 n_communities_lt3         0      0.005  0.07053        0        0               0        1    0.995     200              10            -1
+  b2_6      modularity_q    0.4292    0.02737 0.001466  0.02447  0.03022           15.68 0.004975        1     200              10            -1
+  b7_8              keff     3.819      3.673   0.4252    2.892    4.664            1.04    0.403    0.602     200              10            -1
+  b7_8     n_communities         6      4.925   0.5286        4        6           1.218   0.1095        1     200              10            -1
+  b7_8 n_communities_lt3         1       1.02     0.14        1        1          0.9804        1   0.9801     200              10            -1
+  b7_8      modularity_q    0.4382    0.03345 0.001807  0.03056  0.03703            13.1 0.004975        1     200              10            -1
+medio1              keff     3.862      3.164   0.4051    2.744    3.963           1.221   0.1343   0.8706     200              10            -1
+medio1     n_communities         4      3.275   0.4465        3        4           1.221   0.2786        1     200              10            -1
+medio1 n_communities_lt3         0          0        0        0        0             NaN        1        1     200              10            -1
+medio1      modularity_q    0.4291    0.01632 0.001124  0.01428   0.0186           26.29 0.004975        1     200              10            -1
+
+Cross-checks vs stage 22 (first draws): prek count mismatches 0, max |dQ| 0.00e+00; k count mismatches 0, max |dQ| 0.00e+00; b1 count mismatches 0, max |dQ| 0.00e+00; b2_6 count mismatches 0, max |dQ| 0.00e+00; b7_8 count mismatches 0, max |dQ| 0.00e+00; medio1 count mismatches 0, max |dQ| 0.00e+00

@@ -1,0 +1,13 @@
+Gran Valparaíso (VAP_2024), SAE 2024: triangle_lift
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Triangle lift. T = sum_i sum_(j != h) w_ij w_ih w_jh / sum_i sum_(j != h) w_ij w_ih, the wedge-weighted mean weight of the closing edge. lift = T_obs / mean T_null; lift_null_lo/hi = null 2.5/97.5% of T divided by its mean. The null keeps list lengths, so the C(k,3) triangles each list adds are in both.
+
+
+  spec  T_obs  T_null_mean  T_null_sd  T_null_lo  T_null_hi  lift  lift_null_lo  lift_null_hi  p_upper  p_lower  n_null
+  prek  10.33         1.82    0.04087       1.74      1.907 5.676        0.9558         1.048 0.000999        1    1000
+     k  6.167       0.9461    0.03922     0.8754      1.024 6.518        0.9252         1.082 0.000999        1    1000
+    b1  5.937       0.9625     0.0228     0.9163      1.011 6.169         0.952          1.05 0.000999        1    1000
+  b2_6  12.74        2.384    0.05761      2.284      2.498 5.345        0.9579         1.048 0.000999        1    1000
+  b7_8  6.544        1.852    0.05278      1.751      1.956 3.533        0.9454         1.056 0.000999        1    1000
+medio1  31.78        11.86      0.142       11.6      12.15 2.679        0.9779         1.024 0.000999        1    1000

@@ -1,0 +1,42 @@
+Stage 30 Step 2 pre-result model selection: 5-fold household-level CV (SAE 2024)
+  30 grade networks (5 active areas x 6 grades); seed = 202400; elapsed = 52.2s
+  Held-out Poisson deviance scored strictly on pairs where both schools have k_train > 0,
+  with strictly out-of-sample fold scaling N_test / N_train.
+  Share of held-out weight excluded (k_train == 0): min 0.0000%, med 0.0491%, max 2.6001%
+
+=== Overall summary across all 30 networks ===
+           form  monotone  n_finite  zero_pred_hits_total  total_cv_deviance  weighted_dev_per_weight  mean_dev_per_weight  median_pct_diff_vs_monotone_spline  mono_wins  smooth_wins
+            exp      True        30                     0       6.117483e+05                 1.323706             1.582609                            1.783742          0            0
+          power      True        30                     0       6.038834e+05                 1.306688             1.559236                            0.307232          2            2
+      exp_power      True        30                     0       6.037677e+05                 1.306438             1.558978                            0.305117          2            2
+monotone_spline      True        30                     0       5.999636e+05                 1.298207             1.551904                            0.000000         26           19
+    spline_free     False        30                     0       5.999566e+05                 1.298192             1.552049                            0.000944          0            7
+      binned_20     False        19                    43                inf                      inf             1.194540                           -0.584475          0            0
+
+=== Per-city mean CV deviance per held-out weight (lower is better) ===
+form    exp  power  exp_power  monotone_spline  spline_free  binned_20
+code                                                                  
+ANF  0.8919 0.8702     0.8686           0.8645       0.8646     0.8493
+IQQ  1.1903 1.1566     1.1566           1.1368       1.1363        inf
+LSC  1.1100 1.0906     1.0906           1.0833       1.0834        inf
+VAP  2.0606 2.0464     2.0467           2.0428       2.0429        inf
+CCP  1.3677 1.3621     1.3622           1.3526       1.3527        inf
+
+=== Cost of monotonicity: (monotone_spline - spline_free) / spline_free (%) ===
+spec                     prek       k      b1    b2_6    b7_8  medio1
+city                                                                 
+antofagasta           -0.041% +0.015% +0.018% -0.000% -0.008% -0.006%
+gran_concepcion       -0.000% -0.001% -0.023% -0.000% -0.000% -0.000%
+gran_valparaiso       -0.001% -0.013% -0.000% -0.003% -0.001% -0.010%
+iquique_alto_hospicio -0.094% -0.192% -0.047% +0.013% -0.039% +0.323%
+la_serena_coquimbo    +0.000% -0.025% +0.000% -0.018% -0.009% +0.000%
+
+=== Winner per network among monotone forms ===
+spec             prek                k               b1             b2_6             b7_8           medio1
+code                                                                                                      
+ANF   monotone_spline  monotone_spline  monotone_spline        exp_power  monotone_spline  monotone_spline
+CCP   monotone_spline  monotone_spline  monotone_spline  monotone_spline  monotone_spline  monotone_spline
+IQQ   monotone_spline  monotone_spline  monotone_spline  monotone_spline  monotone_spline  monotone_spline
+LSC   monotone_spline  monotone_spline  monotone_spline  monotone_spline  monotone_spline  monotone_spline
+VAP         exp_power  monotone_spline  monotone_spline            power            power  monotone_spline
+

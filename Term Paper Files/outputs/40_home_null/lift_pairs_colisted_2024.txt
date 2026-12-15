@@ -1,0 +1,110 @@
+Share of school pairs co-listed (lift >= 0.01), observed vs null mean, SAE 2024
+Script: src/40_home_null/46_table_lift_coverage.py (reads step-43 saved curves).
+Network x null cells: 174; observed below the null mean in 173.
+Exceptions (observed >= null mean):
+  ANF 7°–8° básico spatial: obs 0.747, null 0.696
+High lift (>= 1.995): observed above the null mean in 80 of 174 cells; above the null 97.5th percentile in 67.
+  below: IQQ Kinder spatial_beta
+  below: IQQ 1° básico spatial_beta
+  below: IQQ 1° básico home1
+  below: IQQ 1° básico home_ses
+  below: IQQ 2°–6° básico spatial_beta
+  below: IQQ 7°–8° básico spatial_beta
+  below: LSC Pre-K curveball
+  below: LSC Pre-K spatial
+  below: LSC Pre-K spatial_beta
+  below: LSC Pre-K home1
+  below: LSC Pre-K home_ses
+  below: LSC Kinder curveball
+  below: LSC Kinder home1
+  below: LSC Kinder home_ses
+  below: LSC 1° básico curveball
+  below: LSC 1° básico spatial
+  below: LSC 1° básico spatial_beta
+  below: LSC 1° básico home1
+  below: LSC 1° básico home_ses
+  below: LSC 2°–6° básico spatial_beta
+  below: LSC 2°–6° básico home1
+  below: LSC 2°–6° básico home_ses
+  below: LSC 7°–8° básico home1
+  below: LSC 7°–8° básico home_ses
+  below: LSC 1° medio spatial
+  below: LSC 1° medio spatial_beta
+  below: VAP Pre-K curveball
+  below: VAP Pre-K spatial
+  below: VAP Pre-K spatial_beta
+  below: VAP Pre-K home0
+  below: VAP Pre-K home1
+  below: VAP Pre-K home_ses
+  below: VAP Kinder curveball
+  below: VAP Kinder spatial
+  below: VAP Kinder spatial_beta
+  below: VAP Kinder home0
+  below: VAP Kinder home1
+  below: VAP Kinder home_ses
+  below: VAP 1° básico curveball
+  below: VAP 1° básico spatial
+  below: VAP 1° básico spatial_beta
+  below: VAP 1° básico home0
+  below: VAP 1° básico home1
+  below: VAP 1° básico home_ses
+  below: VAP 2°–6° básico curveball
+  below: VAP 2°–6° básico spatial
+  below: VAP 2°–6° básico spatial_beta
+  below: VAP 2°–6° básico home0
+  below: VAP 2°–6° básico home1
+  below: VAP 2°–6° básico home_ses
+  below: VAP 7°–8° básico curveball
+  below: VAP 7°–8° básico spatial
+  below: VAP 7°–8° básico spatial_beta
+  below: VAP 7°–8° básico home0
+  below: VAP 7°–8° básico home1
+  below: VAP 7°–8° básico home_ses
+  below: VAP 1° medio spatial
+  below: VAP 1° medio spatial_beta
+  below: VAP 1° medio home1
+  below: VAP 1° medio home_ses
+  below: CCP Pre-K curveball
+  below: CCP Pre-K spatial
+  below: CCP Pre-K spatial_beta
+  below: CCP Pre-K home0
+  below: CCP Pre-K home1
+  below: CCP Pre-K home_ses
+  below: CCP Kinder curveball
+  below: CCP Kinder spatial
+  below: CCP Kinder spatial_beta
+  below: CCP Kinder home0
+  below: CCP Kinder home1
+  below: CCP Kinder home_ses
+  below: CCP 1° básico curveball
+  below: CCP 1° básico spatial
+  below: CCP 1° básico spatial_beta
+  below: CCP 1° básico home0
+  below: CCP 1° básico home1
+  below: CCP 1° básico home_ses
+  below: CCP 2°–6° básico curveball
+  below: CCP 2°–6° básico spatial
+  below: CCP 2°–6° básico spatial_beta
+  below: CCP 2°–6° básico home0
+  below: CCP 2°–6° básico home1
+  below: CCP 2°–6° básico home_ses
+  below: CCP 7°–8° básico curveball
+  below: CCP 7°–8° básico spatial
+  below: CCP 7°–8° básico spatial_beta
+  below: CCP 7°–8° básico home0
+  below: CCP 7°–8° básico home1
+  below: CCP 7°–8° básico home_ses
+  below: CCP 1° medio spatial
+  below: CCP 1° medio spatial_beta
+  below: CCP 1° medio home1
+  below: CCP 1° medio home_ses
+
+Antofagasta, observed / null mean share co-listed:
+null    obs_all  obs_no4  curveball  home0  home1  home_ses  spatial
+spec                                                                
+prek      0.879    0.873      0.979  0.975  0.961     0.960    0.942
+k         0.733    0.724      0.856  0.841  0.831     0.830    0.800
+b1        0.708    0.706      0.886  0.877  0.853     0.853    0.790
+b2_6      0.645    0.636      0.850  0.841  0.826     0.826    0.749
+b7_8      0.747    0.747      0.780  0.752  0.749     0.748    0.696
+medio1    0.994    0.994      1.000  1.000  1.000     1.000    1.000

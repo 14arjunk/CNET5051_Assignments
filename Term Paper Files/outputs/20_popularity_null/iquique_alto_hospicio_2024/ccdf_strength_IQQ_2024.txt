@@ -1,0 +1,13 @@
+Iquique + Alto Hospicio (IQQ_2024), SAE 2024: ccdf_strength
+Script: src/20_popularity_null/26_netstats_vs_null.py. Null: 1000 within-grade curveball draws (seed 1, 10 trades per family), the stage-20 ensemble rebuilt and checked edge by edge against <spec>_w_null.npy.
+
+Strength CCDF vs the curveball null. strength s_i = sum_j M_ij (families co-listing i with any other city school, counted once per partner). ccdf = share of schools with s >= strength. Null: mean and 2.5-97.5% band of the CCDF over 1000 seed-1 draws. Monte Carlo KS: D_obs = max |CCDF_obs - mean null CCDF| on every integer strength; ks_p = (1 + #{D_null >= D_obs}) / (N + 1). Rows: observed strength values plus 101 quantiles of the pooled null strengths. The null fixes popularity and list lengths, not strength.
+
+
+  spec  ks_D_obs  ks_D_null_p95  ks_D_null_max     ks_p  mean_strength_obs  mean_strength_null  max_strength_obs  max_strength_null_mean
+  prek    0.0603        0.07449         0.1123   0.2867                317                 317               940                   897.5
+     k     0.105        0.08674         0.1083 0.004995                111                 111               394                   542.7
+    b1   0.06299        0.05625        0.07709  0.01898              256.2               256.2              1012                   954.2
+  b2_6   0.07854        0.05663        0.07505 0.000999              382.1               382.1              1697                    1590
+  b7_8   0.08965        0.07404         0.1026 0.005994              264.7               264.7              1914                    2130
+medio1     0.105        0.06746        0.08739 0.000999              714.9               714.9              1975                    2050
