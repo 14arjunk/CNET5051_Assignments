@@ -1,0 +1,427 @@
+% CNET 5050 final project report (draft 2).
+% Compile from this folder with pdflatex, biber, and two pdflatex passes
+% or latexmk -r ../latexmkrc Kumar_5050_draft2.tex.
+% Figures resolve from ../../outputs/ first, then figures/ (see ../preamble.tex).
+\documentclass[10pt]{article}
+\input{../preamble_draft2.tex}
+\addbibresource{../refs_draft2.bib}
+% Float placement settings so figures share pages with text cleanly.
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.5}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.7}
+
+\title{\textit{Project Report:}\\Topology and Municipal Borders in Chilean School Co-Application Networks}
+\author{Arjun G. Kumar\\ \small Network Science Institute, Northeastern University\\ \small CNET 5050}
+\date{December 2026}
+
+\begin{document}
+\setlength{\emergencystretch}{1.5em}
+\maketitle
+
+\begin{abstract}
+Where does one school's choice market end and another begin? Administrative municipalities (comunas in Chile) offer a convenient boundary, yet families' application lists need not follow them. I build school co-application networks from Chile's 2024 centralized school admission system (SAE), where an edge counts families listing both schools, covering six grade networks across Antofagasta (CL), Iquique--Alto Hospicio, La Serena--Coquimbo, Gran Valparaíso, and Gran Concepción. Against a bipartite configuration null preserving list lengths and school popularity, co-listed schools are closer together, more alike in type and pupil vulnerability, more tightly closed into triangles, and more modular in all 30 networks. Because local search in spatially segregated cities can produce every one of those departures, I fit a doubly constrained gravity model with school balancing factors and a monotone geographical distance decay selected by household-cluster cross-validation. Continuous distance alone explains 21\%--80\% of the deviance left by a strength-only baseline, while exact margin matching avoids the up to 26\% border-aligned strength distortion of singly constrained spatial nulls. Even after controlling for school size and continuous distance, crossing a comuna line cuts expected co-listing by 38\%--96\% in all 24 multi-comuna networks, with multipliers spanning 0.035--0.094 in Iquique--Alto Hospicio to 0.308--0.622 in La Serena--Coquimbo. Furthermore, every 95\% household-cluster's upper bound is below 0.76. The direction holds across five decay forms and on common distance support, although point magnitudes shift with specification. Comuna borders mark sharp empirical edges of revealed school markets, representing physical terrain, residential sorting, school supply, and municipal governance.
+\end{abstract}
+
+% ====================================================================
+\section{Introduction}\label{sec:intro}
+
+School-choice studies typically define a market before observing choices, commonly as the municipality where a student lives or a school sits,\footcites{hsieh2006effects}{kutscher2023centralized} as a fixed radius around the home,\footcite{agte2024search} or as flow-merged municipalities.\footcite{elacqua2025navigating} That convention keeps empirical work accessible, yet it can confuse an administrative boundary with the alternatives families actually compare. Centralized admission lists offer a direct behavioral measure. Chile's Sistema de Admisión Escolar (SAE) uses deferred acceptance with unrestricted preference list lengths and intentionally omits walk-zone priorities because of urban spatial segregation.\footcite{correa2022school} When a family lists schools $i$ and $j$ on the same application, both enter that family's revealed consideration set regardless of eventual enrollment. Linking all co-listed pairs yields a weighted school co-application network, adapting the projection Candia, Encarnação, and Pinheiro\footcite{candia2019higher} use for university programs. This report uses the weighted communities as reveal school substitution markets, and tests how far those readings holds under preliminary constraints.
+
+Prior network studies of US school choice mostly trace realized student flows across school districts, such as enrollments in Chicago\footcite{sirer2015currents} or transfers in Baltimore.\footcite{burdickwill2020socially} Similar Chilean studies use the same SAE application data. Cortés\footcite{cortes2026school} projects Antofagasta applications onto families sharing a listed school to study sociospatial inequality. I project onto schools instead, expand coverage to five urban areas ranging from 1 to 10 comunas, and test the resulting networks against explicit null models.
+
+Raw co-application graphs mix market structure with structural artifacts. Popular schools gather more listings, families submit lists of different lengths, and a list of $k$ schools mechanically creates $\binom{k}{2}$ possible edges and $\binom{k}{3}$ possible triangles. Nearby schools are also co-listed more often, and residential sorting makes nearby schools alike in fees and pupil economic status. Clustering, assortativity, or modularity on a raw graph therefore might not establish a distinct choice market.
+
+This report then seeks to address two linked questions. First, how do co-application networks depart from random graphs preserving school popularity and family list lengths? Second, does continuous distance account for those departures, or do comuna borders remain in the residuals?
+
+I do not claim to create a new border estimator. Gravity models routinely measure border friction with an indicator alongside distance,\footcite{mccallum1995national} unit fixed effects for multilateral resistance,\footcite{anderson2003gravity} and Poisson pseudo-maximum likelihood.\footcite{santossilva2006log} Prior studies also document administrative border effects in commuting, mobility, and migration,\footcites{li2025quantifying}{yu2025unveiling}{robiglio2026multiscale} while Grauwin et al.\footcite{grauwin2017identifying} detect boundary breaks in networks without distance. Comparing interaction communities against administrative regions is also standard,\footcites{ratti2010redrawing}{thiemann2010structure}{rinzivillo2012discovering}{sobolevsky2013delineating}{gadar2018settlement} as are spatial modularity nulls,\footcites{newman2004finding}{expert2011uncovering} degree-constrained gravity nulls,\footcite{cazabet2017enhancing} and border-aware nulls.\footcite{flori2025carbon} Rather than proposing a new estimator in isolation, this report establishes the baseline required for empirical market definition in Chilean school choice, pairing school-fixed-effect gravity modelling and flexible monotone decay with household-clustered uncertainty and explicit distance-support checks. Showing if municipal borders persist regardless of straight-line distance is a necessary first step before future extentions can separate physical terrain from administrative and socioeconomic sorting using street distance or computed travel times, track whether revealed markets reorganize across 2018--2025 as Chile phases out copayment while transitioning to multi-comuna SLEPs, and connect applicant consideration sets to realized enrollment and identified bridge schools. 
+
+This preliminary report contains three main findings. First, across all 30 networks, raw co-application topology departs sharply from popularity and list lengths, and continuous geographical distance alone accounts for 21\%--80\% of the deviance left by a strength-only baseline. Second, standard singly constrained spatial nulls misassign up to 26\% of school strength along the exact borders under test, whereas a doubly constrained monotone-spline gravity model matches every school margin cleanly. Third, even after controlling for school size and continuous distance, crossing a comuna line cuts expected co-listing by 38\% to 96\% across all 24 multi-comuna networks, with $\exp(\beta)$ ranging from 0.035--0.094 in Iquique--Alto Hospicio to 0.308--0.622 in La Serena--Coquimbo and every 95\% household-cluster bootstrap upper bound below 0.76.
+
+% ====================================================================
+\section{Data and network construction}\label{sec:data}
+
+\subsection{Application records and study areas}\label{sec:records}
+
+The public MINEDUC data comes from the 2024 SAE regular stage, linked to the 2024 official school directory, SEP school attributes, and the nearest published JUNAEB vulnerability index (IVE).\footcites{mineduc2024sae}{mineduc2024directorio}{mineduc2024sep}{junaeb2025ive} Each applicant submits a rank-ordered list, and each school-grade offer records coordinates, school governance status (municipal, SLEP, public, voucher-private), and copayment status.
+
+The five study areas span 1 to 10 comunas (\cref{tab:areas}), with Antofagasta (ANF) as a single-comuna reference and Iquique--Alto Hospicio (IQQ), La Serena--Coquimbo (LSC), Gran Valparaíso (VAP), and Gran Concepción (CCP)\footnote{IATA codes are used as abbreviations for metro areas.} carrying the border analysis. I selected functional urban clusters with minimal external leakage (0.4\%--1.4\%) and substantial cross-listing, keeping every SAE school inside the included comunas. These span a two-comuna conurbation split by physical geography (IQQ), a contiguous twin-city of intermediate density (LSC), and sprawling metros with sparse primary networks and mixed street and river crossings (VAP and CCP).
+
+
+\begin{table}[htbp]
+    \centering
+    \caption{Study areas, all grades pooled, SAE 2024.}
+    \label{tab:areas}
+    {\small
+    \begin{tabularx}{\linewidth}{@{}l>{\raggedleft\arraybackslash\hsize=0.6\hsize}X>{\raggedleft\arraybackslash\hsize=1.0\hsize}X>{\raggedleft\arraybackslash\hsize=1.0\hsize}X>{\raggedleft\arraybackslash\hsize=1.4\hsize}X@{}}
+    \toprule
+    Area & Comunas & Pooled families & Pooled schools & Pooled listings outside the area \\
+    \midrule
+    Antofagasta (ANF) & 1 & 14,696 & 71 & 0.4\% \\
+    Iquique--Alto Hospicio (IQQ) & 2 & 13,699 & 84 & 0.6\% \\
+    La Serena--Coquimbo (LSC) & 2 & 15,606 & 155 & 1.3\% \\
+    Gran Valparaíso (VAP) & 5 & 20,230 & 314 & 1.4\% \\
+    Gran Concepción (CCP) & 10 & 24,902 & 311 & 0.6\% \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Pooled counts are descriptive totals and are not used as an inference network.}
+    }
+\end{table}
+
+\Cref{fig:rawIQQ} is a clear example of the central question on Iquique--Alto Hospicio. Raw Leiden communities\footcite{traag2019louvain} split the conurbation cleanly along the municipal border into 54 coastal Iquique schools (holding all 14 copay schools) and 30 schools on the Alto Hospicio plateau. Yet a raw partition cannot distinguish a border barrier from local families' search on opposite sides of a steep escarpment.
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{10_networks/iquique_alto_hospicio_2024/fig_raw_markets_pooled_IQQ_2024.png}
+    \caption[Raw co-listing communities in Iquique--Alto Hospicio, all grades pooled]{Raw co-listing communities in Iquique--Alto Hospicio, all grades pooled, before any null adjustment. Schools sit at their geographic coordinates and are colored by Leiden community. Node size shows total listings, and copay schools are diamonds with dark borders. The left panel shows the network used for analysis and the right shows no changes in assignment even with system added rows. Both recover the same two communities, separating 54 coastal Iquique schools from 30 Alto Hospicio schools, with all 14 copay schools in Iquique.}
+    \label{fig:rawIQQ}
+\end{figure}
+
+\subsection{Grade networks and bipartite projection}\label{sec:projection}
+
+I build six separate grade networks per area (Pre-K, Kinder, 1° básico, 2°--6°, 7°--8°, and 1° medio) so primary and secondary schools do not mix in one artificial pool, yielding 30 networks. Let $B\in\{0,1\}^{F\times n}$ indicate whether family $f$ lists school $s$. The weighted school projection is
+\[
+M = B^\mathsf{T} B,\qquad M_{ii} = 0,
+\]
+so $M_{ij}$ counts families listing both schools. School popularity is $p_s=\sum_f B_{fs}$, whereas projected strength is $s_i=\sum_{j\ne i} M_{ij}=\sum_f B_{fi}(k_f-1)$, with $k_f$ the family's list length inside the area. One-school lists add to popularity but create no edges. Popularity and strength are distinct margins, a separation analyzed in the companion CNET 5051 report. School-pair distances are great-circle distances at this time.
+
+\Cref{tab:grades} summarizes the 30 grade networks. Density spans from 0.05 in VAP Kinder to 0.99 in ANF 1° medio, while lists stay short and bounded (see \cref{fig:listVAP} in \cref{app:figures} for Gran Valparaíso as an example). Because unweighted binary measures saturate in dense graphs and become noisy in sparse ones, I rely on weighted, null-relative metrics and do not fit power laws to bounded lists.
+
+\begin{table}[tbp]
+    \centering
+    \caption{The 30 grade networks by area, SAE 2024.}
+    \label{tab:grades}
+    {\small
+    \begin{tabular}{@{}llllll@{}}
+    \toprule
+    Area & Schools per grade pool & Families per grade pool & Mean list length & One-school lists & Binary density \\
+    \midrule
+    ANF & 37--60 & 1,099--3,097 & 3.15--4.43 & 1.1--28.3\% & 0.65--0.99 \\
+    IQQ & 43--76 & 817--3,030 & 2.70--3.81 & 4.7--24.2\% & 0.41--0.74 \\
+    LSC & 81--134 & 825--3,459 & 2.94--4.36 & 5.1--25.2\% & 0.20--0.73 \\
+    VAP & 155--282 & 1,303--5,061 & 2.50--3.87 & 1.0--31.7\% & 0.05--0.35 \\
+    CCP & 133--256 & 1,576--6,797 & 2.64--4.10 & 2.2--30.8\% & 0.07--0.41 \\
+    \bottomrule
+    \end{tabular}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Ranges span the six grade networks of each area. List length counts schools inside the area.}
+    }
+\end{table}
+
+\subsection{Coverage and household dependence}\label{sec:coverage}
+
+These networks observe participating SAE schools and active applicants in a single year. Fully private schools lie outside SAE, and non-applicants are not included. Because siblings applying under the same guardian often submit nearly identical lists, I link siblings into household components and resample households as units for cross-validation and inference while keeping each application in the descriptive weights. All source data is public and checksum-verified and full script-to-output is documented in \cref{app:repro}.
+
+% ====================================================================
+\section{Topology against a popularity null}\label{sec:topology}
+
+\subsection{Popularity baseline and margin departures}\label{sec:null}
+
+My topological baseline is a within-grade curveball shuffle of the family-school incidence matrix.\footcite{strona2014fast} Across 1,000 draws per network, this bipartite configuration null preserves every family's list length and every school's popularity exactly while leaving strength, geography, comuna, and school type free. Because large ensembles make tiny gaps significant, I show effect sizes alongside 95\% null bands (\cref{fig:stats}).
+
+Fixing popularity and list lengths does not determine the weighted projection. A Monte Carlo Kolmogorov--Smirnov test calibrated against the 1,000-draw ensemble (avoiding the false independence assumption of a textbook two-sample KS test) rejects the null strength distribution in 20 of 30 networks ($D$ from 0.024 to 0.206) and rejects binary degree in all 30. Strength Gini coefficients, measuring cross-school inequality in total co-listing volume, shift in both directions across grades (for example 0.231--0.521 versus null 0.306--0.515 in ANF). Because the curveball leaves school strength unconstrained, the gravity model in \cref{sec:gravity} utilizes exact strength margins.
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/fig_statistics_vs_null_cross_city_2024.png}
+    \caption{Six network statistics across all 30 grade networks, one dot per grade, against the popularity null (gray band spanning 95\% intervals across grades around the null mean line). Leiden modularity, the share of co-listing weight within 2 km, and copay, vulnerability (IVE), and dependency assortativity lie above the band in every area, while mean distance lies below it. The narrowest gap is IQQ 7°--8° dependency assortativity, just above its null. Nearby choice in a residentially sorted city can produce every difference without a separate preference for school type.}
+    \label{fig:stats}
+\end{figure}
+
+\subsection{Distance compression, closure, similarity, and communities}\label{sec:distance}
+
+Observed co-listing is strongly localized relative to the popularity null (\cref{tab:topology}). Mean distance is 1.26--5.28 times shorter than null, and 38\%--82\% of weight lies within 2 km versus 6\%--35\% under random lists. Because relative distances vary with city geography, my primary measure is the share of observed weight below the null's weighted median distance $d^*$ (0.50 by construction under the null), spanning 0.636--0.989 across all 30 networks and steepest in larger VAP and CCP topologies (example in \cref{fig:distCCP} in \cref{app:figures}).
+
+Every network also shows excess closure, attribute assortativity, and modularity (\cref{tab:topology}). Weighted triangle lift (the ratio of observed to null weighted triangle closure) ranges from 1.05 to 7.70 and beats every null draw in all 30 networks, avoiding the density bias of Barrat weighted clustering,\footcite{barrat2004architecture} which, here, sits below its null in 23 networks. The three-class school-type assortativity ($r_{\mathrm{type3}}$, measuring weighted same-type co-listing across public, free voucher-private, and copay voucher-private schools) and vulnerability (IVE) assortativity (0.27--0.56 against null means of $-0.06$ to $-0.01$) also exceed every null draw.
+
+Weighted Leiden modularity\footcites{newman2004analysis}{traag2019louvain} runs 0.25--0.71 against null means of 0.00--0.15. Because raw community counts (2--20) include tiny groups, I report the listing-weighted effective count $K_{\mathrm{eff}}=\exp(-\sum_c q_c \log q_c)$, where $q_c$ is community $c$'s share of listings.\footcites{hill1973diversity}{jost2006entropy} Unlike modularity, $K_{\mathrm{eff}}$ rises above the null in ANF (6/6) and CCP (5/6) but falls below it in four IQQ and three VAP grades. In IQQ, five of six grades (Pre-K through 7°--8°) collapse into two dominant communities matching its two comunas ($K_{\mathrm{eff}}$ of 1.89--2.00 versus 2.28--3.36 under the null), with only 1° medio subdividing into three ($K_{\mathrm{eff}}=2.95$). Higher $Q$ in larger areas tracks size and sparsity rather than proving deeper fragmentation, consistent with the resolution limit and scale dependence of modularity maximization.\footcites{fortunato2007resolution}{good2010performance}
+\begin{table}[tbp]
+    \centering
+    \caption{Observed network topology versus the curveball popularity null across all 30 grade networks, SAE 2024.}
+    \label{tab:topology}
+    {\footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.18}
+    \begin{tabularx}{\linewidth}{@{}l
+        >{\raggedright\arraybackslash\hsize=0.95\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.0\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.75\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.15\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.05\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.1\hsize}X@{}}
+    \toprule
+    Area & Weight below null median $d^*$ (null 0.50) & Weighted median km (null) & Triangle lift (null 1.0) & School-type assort. $r_{\mathrm{type3}}$ (null) & Leiden modularity $Q$ (null) & Effective comm. $K_{\mathrm{eff}}$ (null) \\
+    \midrule
+    ANF & 0.64--0.82 & 1.57--2.72 \newline (4.06--4.55) & 1.05--2.26 & 0.32--0.44 \newline ($-0.04$ to $0.01$) & 0.25--0.38 \newline (0.00--0.02) & 2.77--3.95 \newline (1.30--2.78) \\
+    \addlinespace[2pt]
+    IQQ & 0.83--0.96 & 1.02--1.47 \newline (3.24--4.32) & 1.79--2.81 & 0.20--0.49 \newline ($-0.05$ to $-0.02$) & 0.40--0.48 \newline (0.01--0.04) & 1.89--2.95 \newline (2.03--3.36) \\
+    \addlinespace[2pt]
+    LSC & 0.91--0.97 & 1.73--2.18 \newline (5.90--7.44) & 1.87--3.46 & 0.20--0.32 \newline ($-0.02$ to $-0.01$) & 0.43--0.56 \newline (0.02--0.07) & 3.82--4.71 \newline (3.16--4.40) \\
+    \addlinespace[2pt]
+    VAP & 0.95--0.99 & 1.30--2.17 \newline (8.65--10.98) & 2.68--6.52 & 0.17--0.24 \newline ($-0.01$ to $-0.01$) & 0.57--0.69 \newline (0.03--0.15) & 3.30--6.33 \newline (4.12--6.18) \\
+    \addlinespace[2pt]
+    CCP & 0.95--0.98 & 1.68--2.43 \newline (11.01--14.61) & 4.05--7.70 & 0.11--0.27 \newline ($-0.02$ to $-0.01$) & 0.57--0.71 \newline (0.02--0.11) & 4.76--8.11 \newline (3.98--5.56) \\
+    \midrule
+    Beyond null & 30/30 above & 30/30 below & 30/30 above & 30/30 above & 30/30 above & 13 above, 7 below, 10 within \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Each cell shows the observed range across the six grades of an area, with the curveball null-mean range in parentheses below. Weight below $d^*$ is the share of co-listings closer than the null median distance (0.496--0.500 under the null). Triangle lift is observed over null weighted triangle closure (1.0 under the null). School-type assortativity $r_{\mathrm{type3}}$ measures same-type co-listing across public, free voucher-private, and copay voucher-private schools. Leiden $Q$ measures community strength and $K_{\mathrm{eff}}$ gives the listing-weighted effective community count. Beyond null indicates one-sided Monte Carlo $p\le 0.05$ over 1,000 curveball draws (simulation floor $p<0.001$), and over 200 draws with ten Leiden seeds each for $K_{\mathrm{eff}}$.}
+    }
+\end{table}
+
+
+Against the popularity null, all 30 networks move in the same direction. Because families applying to nearby schools in a residentially segregated city naturally co-list nearby and similar schools even without administrative barriers, the popularity null serves only as a non-spatial baseline rather than proof of municipal borders. Modelling continuous geographical distance comes next.
+
+% ====================================================================
+\section{A doubly constrained gravity model}\label{sec:gravity}
+
+\subsection{Specification and margin preservation}\label{sec:spec}
+
+For each unordered school pair $i<j$, I model co-listing counts $M_{ij}$ as Poisson with expected weight $\mu_{ij}$ given by
+\[
+\log \mu_{ij} = \log x_i + \log x_j + \log f(d_{ij}) + \beta\,\mathbf{1}[c_i \ne c_j],
+\]
+where $x_i, x_j > 0$ are school-specific multiplicative weights (school fixed effects in the gravity model), $d_{ij}$ is the great-circle distance between schools $i$ and $j$, $f(d_{ij})>0$ is a decreasing spatial deterrence function, and $c_i$ is school $i$'s comuna. The indicator $\mathbf{1}[c_i \ne c_j]$ equals one when schools $i$ and $j$ sit in different comunas, so $\exp(\beta)$ gives the change in expected co-listing across a municipal border (values below one indicate a cross-border deficit). The school weights $x_i$ are solved jointly so that every school's expected co-listing strength matches its observed strength exactly,
+\[
+\sum_{j\ne i} \mu_{ij} = s_i \quad \text{for every school } i.
+\]
+Unlike raw strengths $s_i$, the fitted weights $x_i$ adjust for urban geography, producing larger relative factors $a_i = x_i / s_i$ for peripheral schools that have fewer nearby neighbors. I fit the model first with $\beta=0$ so residuals can reveal borders, then estimate $\beta$ jointly. With constant $f$ and $\beta=0$, the model reduces to a zero-diagonal strength-only configuration expectation,\footcite{newman2001random} making it a spatial extension akin to Cazabet, Borgnat, and Jensen\footcite{cazabet2017enhancing} within the wider family of spatial modularity nulls.\footcite{sarzynska2016null} Symmetric iterative proportional fitting\footcite{sinkhorn1967concerning} and an independently coded Poisson maximum-likelihood fit\footcite{santossilva2006log} agree to a relative error of at most $1.4\times 10^{-10}$ across all 30 networks, with every school margin matched within $10^{-9}$.
+
+Doubly constraining node margins is instructive for measuring borders. The widely used singly constrained spatial null of Expert et al.,\footcite{expert2011uncovering} $P_{ij}=N_i N_j f(d_{ij})$ with $N_i=s_i$, conserves total network weight but violates individual school strength. Across these 30 networks, it misassigns 3.4\%--26.0\% of total strength along the very borders under examination. In La Serena--Coquimbo, expected strength reaches 1.15--1.19 times observed strength in La Serena but drops to 0.56--0.80 in Coquimbo. A reference null that shifts expected mass across a municipal line contaminates both border ratios and modularity, so every border estimate below uses the doubly constrained fit.
+
+\subsection{Selecting distance decay}\label{sec:decay}
+
+Before introducing $\beta$, I compared six candidate decay regimes by five-fold household-cluster cross-validation across all 30 networks (\cref{tab:cv}). Unconstrained naively-binned kernels can dip over the distance range dominated by cross-comuna pairs, absorbing border friction into $f(d)$, and empty training bins produce zero held-out predictions.
+
+\begin{table}[tbp]
+    \centering
+    \caption{Household cross-validation of six distance-decay forms, 30 grade networks.}
+    \label{tab:cv}
+    {\footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.15}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hsize=1.45\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.75\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.8\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.9\hsize}X
+        >{\raggedright\arraybackslash\hsize=0.95\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.05\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.1\hsize}X@{}}
+    \toprule
+    Decay form & Monotone & Finite networks & Zero-prediction events & Total held-out deviance & Median difference from I-spline & Wins among monotone forms \\
+    \midrule
+    Exponential & yes & 30/30 & 0 & 611,748.3 & +1.78\% & 0 \\
+    Power & yes & 30/30 & 0 & 603,883.4 & +0.31\% & 2 \\
+    Exponential $\times$ power & yes & 30/30 & 0 & 603,767.7 & +0.31\% & 2 \\
+    Monotone I-spline (primary) & yes & 30/30 & 0 & 599,963.6 & reference & 26 \\
+    Unconstrained spline & no & 30/30 & 0 & 599,956.6 & +0.001\% & not applicable \\
+    20 distance bins & no & 19/30 & 43 & infinite & $-0.58$\% & not applicable \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Five folds of household clusters per network. Median difference is (form $-$ I-spline) / I-spline in held-out Poisson deviance over networks where both forms are finite, so negative values denote lower deviance than the I-spline.}
+    }
+\end{table}
+
+I use a positive quadratic Ramsay I-spline\footcite{ramsay1988monotone} with nonnegative weights as the primary kernel. It wins 26 of 30 networks among monotone forms, remains strictly positive and finite everywhere, and sacrifices at most 0.32\% deviance in any network relative to an unconstrained spline while avoiding the infinite deviance that hits the 20-bin case in 11 networks (cross-validation totals and far-tail spline notes appear in \cref{app:tech}).
+
+\subsection{Fit and spatial diagnostics}\label{sec:fit}
+
+Continuous distance accounts for most of the weighted structure left by the strength-only baseline. Smooth $f(d)$ explains 21.2\%--52.3\% of in-sample Poisson deviance in single-comuna ANF (lowest in dense 1° medio) and 48.7\%--80.2\% across the multi-comuna areas (63.2\%--77.5\% in LSC, VAP, and CCP). Adding $\beta$ explains a further 8.7\%--25.7\% of deviance in IQQ and 0.7\%--3.9\% in LSC, VAP, and CCP, where within-comuna pairs carry most weight and dominate.
+
+\Cref{fig:decay} compares the smooth monotone decay curve against empirical 20-bin averages separated into within-comuna and cross-comuna pairs for LSC and CCP. At equal distances, schools in the same comuna are generally co-listed more often than schools across a municipal line, although the two sets overlap at mid-range distances in LSC and within-comuna pairs grow sparse beyond 10--20 km in CCP. Once the border term $\beta$ is added, observed-to-expected ratios stay centered near one across within-comuna distance bins, while cross-comuna ratios still vary with distance, running above prediction at short range in VAP and CCP and below prediction at short range in LSC (\cref{app:tech}). That pattern reflects a single city-wide $\beta$ averaging across very different borders, from contiguous urban streets to wider rivers and peripheral corridors.
+
+The relative balancing factors $a_i = x_i / s_i$ reflect each city's spatial layout rather than school quality. In CCP and LSC, $a_i$ rises smoothly from central to outer neighborhoods (Spearman correlation with mean school distance 0.73--0.90 in CCP and 0.53--0.77 in LSC, mapped in \cref{fig:balancing} of \cref{app:figures}), because peripheral schools have fewer nearby neighbors and require larger weights to match their observed co-listing strength. In multi-centric VAP, by contrast, multiple urban centers flatten that center-to-edge gradient ($-0.04$ to 0.12).
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth]{30_spatial_null/la_serena_coquimbo_2024/fig_decay_LSC_2024.png}\\[4pt]
+    \includegraphics[width=\linewidth]{30_spatial_null/gran_concepcion_2024/fig_decay_CCP_2024.png}
+    \caption{Fitted distance decay $f(d)/f(0)$ on a log scale for each grade in La Serena--Coquimbo (top) and Gran Concepción (bottom). Solid curves show the monotone spline without the border term and dashed curves show the refit with $\beta$. Circles mark empirical 20-bin values for within-comuna pairs, triangles mark cross-comuna pairs, and shaded bands show distances where both pair types occur. Within-comuna bins mostly exceed cross-comuna bins at equal distances, though they cross around 4--12 km in several LSC grades and within-comuna bins empty beyond 10--20 km in CCP. Panel headers list each grade's $\exp(\beta)$ and 95\% bootstrap interval.}
+    \label{fig:decay}
+\end{figure}
+
+% ====================================================================
+\section{Comuna borders beyond distance}\label{sec:borders}
+
+\subsection{Descriptive alignment versus conditional borders}\label{sec:descriptive}
+
+Raw Leiden partitions already align closely with comunas. The adjusted Rand index\footcite{hubert1985comparing} (ARI, where 1 marks exact partition agreement and 0 matches chance) between grade-level raw partitions and comunas reaches 0.655--1.000 in IQQ, 0.746--0.954 in CCP, 0.641--0.918 in VAP, and 0.426--0.491 in LSC (all-grades-pooled normalized mutual information,\footcite{danon2005comparing} a companion 0--1 partition-agreement score, appears in \cref{app:tech}). LSC's lower ARI reflects internal neighborhood submarkets rather than cross-border mixing, since zero raw communities span its border from Pre-K through 2°--6°. Similarly, the Benjamini--Hochberg\footcite{benjamini1995controlling} edge backbone splits IQQ into two strictly comuna-following components in all six grades.
+
+Descriptive partition alignment, however, cannot separate municipal boundaries from plain distance decay. Even after fitting the gravity model with continuous distance ($\beta=0$), observed cross-comuna co-listing weight still reaches only 0.11--0.30 of its spatial expectation in IQQ, 0.46--0.80 in LSC, 0.54--0.70 in VAP, and 0.60--0.86 in CCP. Estimating $\beta$ directly translates that spatial shortfall into a conditional border term with household-based uncertainty.
+
+\subsection{Main border result and robustness}\label{sec:main}
+
+Every one of the 24 multi-comuna networks displays a sharp cross-comuna deficit, with $\exp(\beta)<1$ and every 95\% household-cluster upper bound at or below 0.756 (\cref{tab:border,fig:expBeta}).
+
+\begin{table}[tbp]
+    \centering
+    \caption{Cross-comuna co-listing multiplier $\exp(\beta)$ by area, SAE 2024.}
+    \label{tab:border}
+    {\small
+    \begin{tabularx}{\linewidth}{@{}l*{4}{>{\raggedleft\arraybackslash}X}@{}}
+    \toprule
+    Area & $\exp(\beta)$ across six grades & Largest upper 95\% bound & Common-support range & Range over five decay forms \\
+    \midrule
+    IQQ & 0.035--0.094 & 0.136 & 0.037--0.091 & 0.032--0.100 \\
+    CCP & 0.167--0.311 & 0.346 & 0.168--0.394 & 0.167--0.379 \\
+    VAP & 0.285--0.389 & 0.526 & 0.293--0.391 & 0.285--0.428 \\
+    LSC & 0.308--0.622 & 0.756 & 0.333--0.626 & 0.308--0.632 \\
+    \bottomrule
+    \end{tabularx}
+
+    \vspace{4pt}
+    \parbox{\linewidth}{\raggedright Monotone-spline decay with 400 household-cluster bootstrap replicates. ANF has one comuna and no border coefficient.}
+    }
+\end{table}
+
+Holding both schools' total co-listing strength and continuous distance decay fixed, crossing a comuna line cuts expected co-listing by 91\%--96\% in IQQ and by 38\%--69\% in LSC, with CCP and VAP between them (\cref{tab:border}). Iquique--Alto Hospicio stands cleanly apart because its highest 95\% upper bound (0.136) lies below the lowest 95\% lower bound anywhere else (0.140 in CCP 1° básico). By contrast, CCP, VAP, and LSC overlap substantially..
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=0.9\linewidth]{30_spatial_null/fig_exp_beta_cross_city_2024.png}
+    \caption{$\exp(\beta)$ by grade across the four multi-comuna areas, ordered from largest deficit in IQQ to smallest in LSC. Filled circles with bars mark full-sample estimates and 95\% household-cluster intervals, open diamonds mark common-support estimates, and shaded bands span all five smooth decay forms. The dashed line at one marks no border deficit. Every interval sits well below one, with IQQ near zero and LSC widest.}
+    \label{fig:expBeta}
+\end{figure}
+
+The sign of the deficit holds across all five smooth decay forms and on common support (retaining 21\%--42\% of weight in IQQ, 66\%--80\% in LSC, 69\%--86\% in CCP, and 93\%--96\% in VAP), although point magnitudes shift with specification (for example CCP 1° medio moves from 0.311 to 0.394 on common support and IQQ Pre-K spans 0.032--0.066 across forms). Under a strict interior 5th--95th percentile distance consideration, IQQ and VAP stay strictly below one in all six grades and LSC in five of six, while sparse overlapping grades in CCP hit finite-sample limits (\cref{app:tech}), showing that the border multiplier leans on extrapolation where same- and cross-comuna distances barely overlap.
+
+\subsection{Grade patterns, residual communities, and interpretation}\label{sec:grades}
+
+Grade patterns differ across areas without supporting a grade-level effect. LSC is U-shaped, dipping to 0.308 in 1° básico (95\% interval [0.230, 0.423]) against 0.585 in 7°--8° and 0.622 in 1° medio. CCP rises non-monotonically from 0.167 in Pre-K to 0.311 in 1° medio, VAP stays flat, and IQQ remains below 0.10 throughout. Because grade networks vary sharply in school supply and list length (for example, LSC 1° medio has 81 schools and mean list length 4.36) and adjacent intervals overlap, these profiles cannot be read as an grade-level effect.
+
+The border multiplier captures an empirical deficit rather than a pure administrative cause. Comuna boundaries coincide with municipal governance boundaries, residential sorting, school supply, and even physical terrain. In IQQ, the Alto Hospicio escarpment divides the plateau from the coast while all 14 copay schools sit inside Iquique. In CCP, the Biobío River splits several comunas, and a single city-wide $\beta$ in VAP and CCP averages contiguous urban streets against harder river or infrastructure crossings.
+
+Residual communities confirm how much overall structure this border term explains (\cref{fig:rq1rq2}). Detected against the gravity null without $\beta$ in IQQ, communities remain almost entirely inside single comunas (ARI 0.421--0.655 against comunas). Adding $\beta$ drops ARI to 0.014--0.257 as residual communities span both sides of the escarpment, mirroring the border-aware null behavior of Flori and Spelta.\footcite{flori2025carbon} This shift does not show that municipal borders cause communities, but it proves that residual market partitions hinge on whether the null already accounts for the border deficit.
+
+\begin{figure}[tbp]
+    \centering
+    \includegraphics[width=\linewidth,height=0.85\textheight,keepaspectratio]{30_spatial_null/iquique_alto_hospicio_2024/fig_spatial_null_rq1_vs_rq2_IQQ_2024.png}
+    \caption{Residual communities detected against the gravity null in Iquique--Alto Hospicio without the border term (first and third rows) and with it (second and fourth rows), one column per grade. Colors match paired panels by school overlap, and copay schools are diamonds. Without $\beta$, every community stays within one comuna except a single Pre-K group. With $\beta$ included, several communities span both sides of the escarpment. Panel headers list community counts and agreement with the no-border partition.}
+    \label{fig:rq1rq2}
+\end{figure}
+
+% ====================================================================
+\section{Discussion}\label{sec:discussion}
+
+One baseline pattern is evident across these findings. Continuous geographical distance accounts for 21\%--80\% of the weighted co-application structure left by a strength-only baseline, yet it does not erase municipal borders. Across all 24 multi-comuna networks, crossing a comuna line cuts expected co-listing by 38\%--96\%, led by Iquique--Alto Hospicio, and that deficit survives exact margin matching, five smooth decay forms, and common-support checks.
+
+These findings can directly influence Chilean education policy without making causal claims. Although Chile's Inclusion Law intentionally removed walk-zone priorities to avoid reinforcing urban segregation,\footcite{correa2022school} revealed family consideration sets still fracture sharply along comuna lines inside assumed urban clusters. Under Chile's Law 21.040 of 2017, public schools are gradually transferring from 345 municipal administrators into 70 multi-comuna Local Public Education Services (SLEPs), a staggered reform whose early literature remains largely qualitative and calls for quantitative territorial evaluation.\footcite{queupil2026slep} Where co-application edges already span municipal borders, multi-comuna governance aligns with active family search. Where steep border deficits persist over short distances, administrative reorganization alone may not integrate school markets if transit routes, school supply imbalances, or local information asymmetry effects keep search local.
+
+The results also inform how the economics of school choice defines consideration sets. Structural studies of Chilean admissions assume markets by comuna,\footcites{hsieh2006effects}{kutscher2023centralized} by a fixed 5 km radius around the home,\footcite{agte2024search} or by flow-merged comunas.\footcite{elacqua2025navigating} Co-application networks can help show what each convention misses. A comuna can impose a sharp drop in co-listing while subdividing internally into neighborhood submarkets, as in La Serena--Coquimbo, whereas active cross-border groups in Gran Valparaíso and Gran Concepción connect adjacent comunas more tightly than rigid administrative containers assume. Pairing co-application graphs with doubly constrained gravity residuals gives researchers a continuous, data-driven diagnostic for market definition before estimating preferences.
+
+Methodologically, null-model fit and residual community structure belong together. A popularity null flags almost everything as surprising by omitting space, while a singly constrained spatial null misplaces up to a quarter of school strength along the exact border under test. Though not a behavioral choice model, the doubly constrained monotone gravity model could provide a reliable statistical reference for empirical market boundaries.
+
+% ====================================================================
+\section{Limitations and planned next steps}\label{sec:limitations}
+
+The current methodological limits bound these cross-sectional findings. Distances are straight-line rather than street or travel distance, so the border multiplier cannot separate municipal lines from road detours or travel time across escarpments, rivers, hills, and urban infrastructure. One city-wide $\beta$ also averages distinct comuna pairs inside five- and ten-comuna conurbations, while school balancing factors absorb total co-listing volume rather than unobserved school quality. Empirically, SAE data excludes fully private schools and non-applicants, spans one admission cycle, and captures revealed consideration rather than actual enrollment or causal preferences, with siblings contributing separate edges to descriptive weights even though inference resamples households.
+
+Five planned extensions target specific empirical questions within by this framework.
+
+\paragraph{Road distance and travel time.} Replacing great-circle kilometers with OpenStreetMap routed street distances and free-flow driving times via OSMnx\footcite{boeing2017osmnx} will separate physical urban barriers (escarpments, rivers, hills, and infrastructure) from municipal borders. Better visualization and map tiling will also make the physical effects of barriers such as the Alto Hospicio escarpment, the Biobío River, and the Antofagasta railway easier to inspect directly. If Iquique--Alto Hospicio's extreme deficit moves sharply toward one once the climb is priced in while contiguous La Serena--Coquimbo and Gran Valparaíso stay strongly bounded, the contrast could isolate terrain from governance and residential sorting.
+
+\paragraph{Comuna-pair border heterogeneity.} Moving from one city-wide $\beta$ to border-specific parameters in Gran Valparaíso and Gran Concepción will distinguish hard crossings such as the Biobío River and peripheral corridors from ordinary contiguous streets, directly explaining the cross-comuna residual patterns found in \cref{sec:fit}.
+
+\paragraph{Longitudinal SAE panel across post-rollout cycles.} Because SAE rolled out sequentially across regions, starting in 2017 for Tarapacá and Coquimbo (IQQ and LSC) and in 2018 for Antofagasta, Valparaíso, and Biobío (ANF, VAP, and CCP),\footcite{elacqua2025navigating} extending this pipeline through 2025 yields eight balanced admission cycles across all five areas. That panel turns a single-year cross-section into a dynamic test of market reorganization around staggered SLEP transfers (14 of 70 planned services had completed school transfers by 2024),\footcite{queupil2026slep} under the gradual ten-year phase-out of copayment under Chile's 2015 Inclusion Law.\footcites{kutscher2023centralized}{elacqua2025navigating}
+
+\paragraph{Rank-ordered lists and realized enrollment.} Bringing list rank (top versus backup choices) and actual assignment outcomes into the network would separate aspirational cross-border applications from realized student integration. Alongside this, degree-corrected and nested stochastic block models\footcites{karrer2011stochastic}{peixoto2014hierarchical} and bridge-school diagnostics will identify specific schools, such as technical-professional high schools in 1° medio, that connect otherwise separate comunas.
+
+\paragraph{Strength-matched home-location nulls.} Linking this gravity framework to the companion CNET 5051 home-location null project will separate residential geography from institutional, informational, and supply-side borders beyond where families live.
+
+% ====================================================================
+\clearpage
+\appendix
+
+\section{Technical notes and robustness checks}\label{app:tech}
+
+\paragraph{Antofagasta sample check against prior work.} Retaining SAE continuity rows reproduces the Antofagasta sample analyzed by Cortés\footcite{cortes2026school} with 71 schools and 14,944 families against the 14,946 families reported in that study. All main networks in this report exclude continuity rows so that every edge reflects an active revealed choice.
+
+\paragraph{Cross-validation deviance and spline tail behavior.} Across all 30 grade networks in five-fold household-cluster cross-validation (\cref{tab:cv}), total held-out Poisson deviance is 599,963.6 for the primary monotone quadratic I-spline versus 599,956.6 for the unconstrained spline (a 0.0012\% difference), with a maximum monotonicity penalty of 0.32\% in any single network. The 20-bin step function produces 43 zero-prediction events across folds, yielding infinite held-out deviance in 11 of 30 networks. Across the 19 networks where the 20-bin form remains finite, its median deviance is 0.58\% lower than the monotone spline's. In 4 of the 30 in-sample gravity fits without $\beta$, the farthest-tail spline weight sits at its upper numerical bound, affecting only predicted decay beyond the farthest populated school-pair distances.
+
+\paragraph{Residual-bin diagnostics by pair type.} Under the gravity model with $\beta$, across 20 distance bins having expected weight at least five, median observed-to-expected ratios per grade sit between 0.86 and 1.02 for within-comuna bins (and 0.99--1.01 across the five shortest distance bins in all four multi-comuna areas). Cross-comuna bin medians span 0.70--1.49 and reveal systematic distance structure. In five-comuna VAP and ten-comuna CCP, short-range cross-comuna bins run above expectation (medians 1.16 and 1.04 in bins 0--4) while mid-range bins fall below one (0.91 and 0.92 in bins 5--14), consistent with averaging softer urban streets against steeper river or peripheral borders. In two-comuna LSC, near cross-comuna bins sit below expectation (median 0.68 in bins 0--4) and mid-range bins sit above one (1.23 in bins 5--14). In two-comuna IQQ, no cross-comuna bin reaches an expected weight of five in bins 0--4 because of the escarpment gap.
+
+\paragraph{Pooled comuna alignment and sparse school-type cells.} Normalized mutual information between pooled raw Leiden communities and comunas equals 1.000 in IQQ, 0.942 in CCP, 0.884 in VAP, and 0.619 in LSC. In grade-level school-type assortativity (\cref{sec:distance}), several small cells have few copay schools, such as IQQ Pre-K with only two copay schools among 43.
+
+% ====================================================================
+\section{Additional figures}\label{app:figures}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.75\linewidth]{20_popularity_null/gran_valparaiso_2024/fig_ccdf_list_length_VAP_2024.png}
+    \caption{Share of families listing at least $k$ area schools in each Gran Valparaíso grade on a log scale. Mean lists span 2.50 schools in 2°--6° to 3.87 in 1° medio, with medians of two or three schools and a maximum of 30 in 2°--6°. The 1° medio curve sits above the others beyond three schools because 30\% of its applicants list five or more. Short, bounded list lengths explain why no power-law form is fitted and why every null holds list lengths fixed.}
+    \label{fig:listVAP}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{20_popularity_null/gran_concepcion_2024/fig_ccdf_distance_CCP_2024.png}
+    \caption{Share of co-listings at or beyond distance $d$ in each Gran Concepción grade for the observed network (blue) and the popularity null (gray mean with a 95\% band too narrow to see). Observed curves fall much faster than the null in every grade, with Monte Carlo KS distances of 0.58--0.69 against a null maximum of at most 0.02 ($p < 0.001$ everywhere). The horizontal axis cuts at 49 km for display while the KS test uses the full range.}
+    \label{fig:distCCP}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{30_spatial_null/la_serena_coquimbo_2024/fig_balancing_factors_LSC_2024.png}
+    \caption{Balancing factors $a_i = x_i / s_i$ of the gravity fit without the border term on the La Serena--Coquimbo map, one panel per grade, colored by $\log_{10}$ of each school's factor relative to the grade median (blue below, red above). Copay schools are diamonds and node size reflects listings. Central La Serena schools carry the lowest factors while outer neighborhoods of both cities carry the highest. Schools outside the map window appear as triangles at its edge, and panel headers list Spearman correlations with mean distance (+0.53 to +0.77).}
+    \label{fig:balancing}
+\end{figure}
+
+% ====================================================================
+\clearpage
+\section{Reproducibility and script-to-output mapping}\label{app:repro}
+
+All source data is public, drawn from the MINEDUC open-data portal for the 2024 SAE regular admission cycle, the official school directory, the SEP priority-student summary, and JUNAEB IVE vulnerability records. A download script verifies every raw input against recorded SHA-256 checksums before execution so any upstream file change is detected automatically. All published artifacts under \path{outputs/} contain school-level, school-pair-level, and network-level aggregates only. The Python pipeline runs in four analytical stages (data preparation, network construction, popularity null, and spatial gravity null), accompanied by an independent IPF-versus-Poisson-MLE check. \Cref{tab:repro} maps every figure, table, and text diagnostic to its script and output path, where per-area files follow \path{outputs/<stage>/<city>_2024/<name>_<CODE>_2024.csv}.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Mapping of report figures, tables, and text diagnostics to scripts and outputs.}
+    \label{tab:repro}
+    {\scriptsize
+    \setlength{\tabcolsep}{3pt}
+    \renewcommand{\arraystretch}{1.12}
+    \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash\hsize=0.52\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.08\hsize}X
+        >{\raggedright\arraybackslash\hsize=1.40\hsize}X@{}}
+    \toprule
+    Report item & Generating script (under \path{src/}) & Primary output files (under \path{outputs/}) \\
+    \midrule
+    \Cref{fig:rawIQQ} & \path{10_networks/11_raw_markets.py} & \path{10_networks/iquique_alto_hospicio_2024/fig_raw_markets_pooled_IQQ_2024.png} \\
+    \Cref{fig:stats} & \path{20_popularity_null/22_statistics_vs_null.py} & \path{20_popularity_null/fig_statistics_vs_null_cross_city_2024.png} \\
+    \Cref{fig:decay} & \path{30_spatial_null/30_spatial_null.py} & \path{30_spatial_null/<city>_2024/fig_decay_<CODE>_2024.png} (LSC, CCP) \\
+    \Cref{fig:expBeta} & \path{30_spatial_null/30_spatial_null.py} & \path{30_spatial_null/fig_exp_beta_cross_city_2024.png} \\
+    \Cref{fig:rq1rq2} & \path{30_spatial_null/30_spatial_null.py} & \path{30_spatial_null/iquique_alto_hospicio_2024/fig_spatial_null_rq1_vs_rq2_IQQ_2024.png} \\
+    \Cref{fig:listVAP,fig:distCCP} & \path{20_popularity_null/23_ccdf_null.py} & \path{20_popularity_null/<city>_2024/fig_ccdf_*_<CODE>_2024.png} \\
+    \Cref{fig:balancing} & \path{30_spatial_null/33_spatial_diagnostics.py} & \path{30_spatial_null/la_serena_coquimbo_2024/fig_balancing_factors_LSC_2024.png} \\
+    \Cref{tab:areas} & \path{10_networks/10_build_networks.py}, \path{13_basic_descriptives.py} & \path{10_networks/basic_descriptives_2024.csv}, \path{networks_<CODE>_2024.txt} \\
+    \Cref{tab:grades} & \path{10_networks/14_table_grade_networks.py} & \path{10_networks/table_grade_networks_2024.csv} \\
+    \Cref{tab:topology} & \path{20_popularity_null/31_table_topology_summary.py} & Reads \path{distance_stats_*}, \path{triangle_lift_*}, \path{type3_assort_*}, \path{keff_vs_null_*} (\path{26_netstats_vs_null.py}) and \path{statistics_vs_null_*} (\path{22_statistics_vs_null.py}) \\
+    \Cref{tab:cv} & \path{30_spatial_null/37_table_cv_decay_forms.py} & \path{30_spatial_null/table_cv_decay_forms_2024.csv} (from \path{30a_cv_select_f.py}) \\
+    \Cref{tab:border} & \path{30_spatial_null/30_spatial_null.py} & \path{30_spatial_null/<city>_2024/spatial_beta_<CODE>_2024.csv} \\
+    Comuna agreement and backbone & \path{10_networks/13_basic_descriptives.py} & \path{10_networks/raw_comuna_agreement_2024.csv}, \path{basic_descriptives_2024.csv} \\
+    Single-null strength check & \path{30_spatial_null/30c_single_null_strength.py} & \path{30_spatial_null/single_null_strength_2024.csv}, \path{single_null_strength_by_comuna_2024.csv} \\
+    Deviance, residuals, trimmed support & \path{30_spatial_null/35_gravity_diagnostics.py} & \path{30_spatial_null/gravity_fit_deviance_2024.csv}, \path{beta_residual_bins_*}, \path{spatial_beta_trimmed_*} \\
+    Balancing-factor correlations & \path{30_spatial_null/36_table_balancing_distance_corr.py} & \path{30_spatial_null/balancing_distance_corr_2024.csv} \\
+    IPF against MLE check & Independent Poisson MLE cross-check & \path{verification/ipf_vs_mle_2024.csv} \\
+    \bottomrule
+    \end{tabularx}
+    }
+\end{table}
+
+\section{Acknowledgments}
+
+I thank Dr. Yasna Cort\'es (Universidad Cat\'olica del Norte, Antofagasta, CL) for discussions of SAE data
+and socio-spatial inequality in Antofagasta, in addition to her own study design, for helpful guidance and feedback on the research design and interpretation of results. All errors remain my own. I also wish to thank Dr. Daniel O'Brien for his review of school choice methods and public policy implications. Finally, I thank Dr. Milo Trujillo for ongoing guidance and feedback with statistical methods, implementation, and visualization.
+
+During this project, I used various AI coding assistants and generative models to help debug analysis scripts, format \LaTeX{} tables and figures, and reproduce prior work. These include Claude Opus 5.5, Gemini 4 Neon, and Kimi K3.1 Pro. I designed the research questions, verified all data pipelines, statistical outputs, and literature citations against primary sources.
+
+\clearpage
+\printbibliography
+
+\end{document}

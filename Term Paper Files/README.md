@@ -1,42 +1,48 @@
 # School Co-Application Networks in Chile (SAE 2024)
 
-Reproducible code, aggregated outputs, and LaTeX report for **CNET 5051**: testing revealed school markets across 30 grade-level co-application networks in five Chilean urban areas using a three-rung null-model ladder.
+Reproducible code, aggregated outputs, and LaTeX reports for **CNET 5051** and **CNET 5050**: analyzing revealed school markets across 30 grade-level co-application networks in five Chilean urban areas (SAE 2024) using a three-rung null-model ladder (curveball bipartite configuration, doubly constrained monotone-spline spatial gravity, and conditional-Poisson home-location models) and estimating municipal border deficits net of continuous distance.
 
-## Report
+## Reports
 
-- Compiled PDF: `papers/cnet5051/Kumar_5051_draft2.pdf`
-- LaTeX source: `papers/cnet5051/Kumar_5051_draft2.tex` (uses `papers/preamble_draft2.tex`, `papers/refs_draft2.bib`, `papers/latexmkrc`, and `papers/cnet5051/figures/F2_ladder_body.tex`)
-- Table 5 in Appendix C of the report maps every figure, table, and diagnostic to its generating script and output path.
+- **CNET 5051 (Null Model Constraints and Inference):**
+  - Compiled PDF: `papers/cnet5051/Kumar_5051_draft2.pdf`
+  - LaTeX source: `papers/cnet5051/Kumar_5051_draft2.tex` (uses `papers/preamble_draft2.tex`, `papers/refs_draft2.bib`, `papers/latexmkrc`, and `papers/cnet5051/figures/F2_ladder_body.tex`)
+  - Table 5 in Appendix C maps every figure, table, and diagnostic to its generating script and output path.
+- **CNET 5050 (Topology and Municipal Borders):**
+  - Compiled PDF: `papers/cnet5050/Kumar_5050_draft2.pdf`
+  - LaTeX source: `papers/cnet5050/Kumar_5050_draft2.tex` (uses `papers/preamble_draft2.tex`, `papers/refs_draft2.bib`, and `papers/latexmkrc`)
+  - Table 6 in Appendix C maps every figure, table, and diagnostic to its generating script and output path.
+
+## Study Areas (SAE 2024)
+
+Defined in `src/shared/config.py`; each area is an explicit list of official MINEDUC `cod_comuna` codes keeping every SAE school inside those municipalities.
+
+| Code | Area | Comunas |
+|---|---|---|
+| ANF | Antofagasta | 2101 |
+| IQQ | Iquique + Alto Hospicio | 1101, 1107 |
+| LSC | La Serena + Coquimbo | 4101, 4102 |
+| VAP | Gran Valparaíso | 5101, 5103, 5109, 5801, 5804 |
+| CCP | Gran Concepción | 8101–8103, 8105–8108, 8110–8112 |
 
 ## Layout
 
 ```text
-src/shared/          shared library modules (nulls, backbones, spatial, home_null, figures, ...)
+src/shared/                shared library modules (nulls, backbones, spatial, home_null, figures, ...)
 src/00_data_preparation/   public data download (SHA-256 verified), SAE profile, school attributes
-src/10_networks/     bipartite projection, raw Leiden/Louvain markets, descriptives
+src/10_networks/           bipartite projection, raw Leiden/Louvain markets, descriptives
 src/20_popularity_null/    Rung 1 curveball ensembles, Z vs 2Z phi, BH backbones, CCDFs, s_i/p_i
-src/30_spatial_null/ Rung 2 doubly constrained gravity model, household CV, border & far-pair checks
-src/40_home_null/    Rung 3 conditional-Poisson home null, rescaling diagnostic, cross-rung KS & ladder
-outputs/             privacy-safe school-, pair-, and network-level aggregates and PNG figures
-docs/                concise technical references (methods, network statistics, visualization conventions)
-papers/              CNET 5051 LaTeX source, bibliography, preamble, and compiled PDF
+src/30_spatial_null/       Rung 2 doubly constrained gravity model, household CV, border & far-pair checks
+src/40_home_null/          Rung 3 conditional-Poisson home null, rescaling diagnostic, cross-rung KS & ladder
+outputs/                   privacy-safe school-, pair-, and network-level aggregates and PNG figures
+docs/                      concise technical references (methods, network statistics, visualization conventions)
+papers/                    CNET 5051 and CNET 5050 LaTeX sources, shared preamble/bibliography, and compiled PDFs
 ```
 
-## Privacy and Public Data
-
-All inputs are public Chilean administrative datasets (MINEDUC Datos Abiertos SAE 2024, Official School Directory 2024, SEP School Summary 2024, and JUNAEB IVE-SINAE 2025) downloaded directly by `src/00_data_preparation/01_download.py` and verified against recorded SHA-256 checksums.
-
-Raw and intermediate files under `data/` are git-ignored and are not here.
-
-## Requirements
-
-- **Python 3.11+** with packages in `requirements.txt` (`pip install -r requirements.txt`).
-- **`bsdtar`** for extracting MINEDUC `.rar` archives in `01_download.py` (preinstalled on macOS; on Debian/Ubuntu install `libarchive-tools`).
-- **Internet access** for downloading MINEDUC/JUNAEB archives (`01_download.py`) and Esri basemap tiles used in map figures (`contextily`).
 
 ## Reproducing the Pipeline
 
-All aggregated CSV/TXT tables and PNG figures cited in the report are already included under `outputs/`. To rerun the full pipeline from scratch:
+All aggregated CSV/TXT tables and PNG figures cited in both reports are already included under `outputs/`. To rerun the full pipeline from scratch:
 
 ```bash
 # Stage 00: download & prepare national tables (once)
